@@ -1,12 +1,12 @@
 # Outcome
 
-[Strona główna](Home.md) | [Pełny słownik](Slownik.md) | [Fundamenty projektu](Fundamenty-projektu.md)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [Fundamenty projektu](Fundamenty-projektu)
 
 ## Definicja
 
 Outcome to biznesowy efekt lub zmiana, która ma nastąpić dzięki projektowi, produktowi albo funkcjonalności. Może nim być krótszy czas obsługi, większa konwersja, mniejsza liczba błędów, wyższa adopcja albo redukcja kosztów. Outcome opisuje wartość po stronie biznesu lub użytkownika, a nie samą rzecz dostarczoną przez zespół.
 
-**Kategoria:** [Fundamenty projektu](Fundamenty-projektu.md)
+**Kategoria:** [Fundamenty projektu](Fundamenty-projektu)
 
 ## Po co to istnieje
 
@@ -51,12 +51,12 @@ W codziennej pracy outcome pomaga zadawać pytanie: „czy to, co budujemy, real
 
 ## Powiązania
 
-* [Objective](Haslo-Objective.md) - cel wskazuje kierunek, a outcome opisuje oczekiwany efekt.
-* [Benefits Realization](Haslo-Benefits-Realization.md) - sprawdza, czy outcome faktycznie został osiągnięty.
-* [KPI](Haslo-KPI.md) - służy do mierzenia outcome.
-* [MVP](Haslo-MVP.md) - minimalny zakres powinien umożliwić sprawdzenie najważniejszego outcome.
-* [Feature](Haslo-Feature.md) - funkcja może wspierać outcome, ale nie jest nim sama w sobie.
-* [Product Backlog](Haslo-Product-Backlog.md) - backlog powinien być priorytetyzowany według wpływu na outcome.
+* [Objective](Haslo-Objective) - cel wskazuje kierunek, a outcome opisuje oczekiwany efekt.
+* [Benefits Realization](Haslo-Benefits-Realization) - sprawdza, czy outcome faktycznie został osiągnięty.
+* [KPI](Haslo-KPI) - służy do mierzenia outcome.
+* [MVP](Haslo-MVP) - minimalny zakres powinien umożliwić sprawdzenie najważniejszego outcome.
+* [Feature](Haslo-Feature) - funkcja może wspierać outcome, ale nie jest nim sama w sobie.
+* [Product Backlog](Haslo-Product-Backlog) - backlog powinien być priorytetyzowany według wpływu na outcome.
 
 ## Typowe błędy / nieporozumienia
 

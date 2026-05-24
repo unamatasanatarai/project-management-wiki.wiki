@@ -1,12 +1,12 @@
 # Milestone
 
-[Strona główna](Home.md) | [Pełny słownik](Slownik.md) | [Fundamenty projektu](Fundamenty-projektu.md)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [Fundamenty projektu](Fundamenty-projektu)
 
 ## Definicja
 
 Milestone to ważny punkt kontrolny w projekcie, który oznacza osiągnięcie konkretnego rezultatu, decyzji albo zakończenie etapu. Nie jest zadaniem i nie ma czasu trwania. Pokazuje, że projekt dotarł do istotnego momentu, który można potwierdzić lub zaraportować.
 
-**Kategoria:** [Fundamenty projektu](Fundamenty-projektu.md)
+**Kategoria:** [Fundamenty projektu](Fundamenty-projektu)
 
 ## Po co to istnieje
 
@@ -51,12 +51,12 @@ W codziennej pracy PM używa milestone'ów do rozmowy o tym, czy projekt osiąga
 
 ## Powiązania
 
-* [Milestone Plan](Haslo-Milestone-Plan.md) - plan zbudowany wokół kluczowych punktów kontrolnych.
-* [Timeline](Haslo-Timeline.md) - pokazuje milestones w układzie chronologicznym.
-* [Deliverable](Haslo-Deliverable.md) - osiągnięcie milestone często zależy od dostarczenia deliverable.
-* [Stage Gate](Haslo-Stage-Gate.md) - formalny punkt decyzyjny między fazami.
-* [Status Report](Haslo-Status-Report.md) - milestones są często raportowane jako główne punkty statusu.
-* [Schedule Baseline](Haslo-Schedule-Baseline.md) - daty milestone'ów mogą być częścią zatwierdzonego harmonogramu.
+* [Milestone Plan](Haslo-Milestone-Plan) - plan zbudowany wokół kluczowych punktów kontrolnych.
+* [Timeline](Haslo-Timeline) - pokazuje milestones w układzie chronologicznym.
+* [Deliverable](Haslo-Deliverable) - osiągnięcie milestone często zależy od dostarczenia deliverable.
+* [Stage Gate](Haslo-Stage-Gate) - formalny punkt decyzyjny między fazami.
+* [Status Report](Haslo-Status-Report) - milestones są często raportowane jako główne punkty statusu.
+* [Schedule Baseline](Haslo-Schedule-Baseline) - daty milestone'ów mogą być częścią zatwierdzonego harmonogramu.
 
 ## Typowe błędy / nieporozumienia
 

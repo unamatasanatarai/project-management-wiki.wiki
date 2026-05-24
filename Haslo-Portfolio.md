@@ -1,12 +1,12 @@
 # Portfolio
 
-[Strona główna](Home.md) | [Pełny słownik](Slownik.md) | [Fundamenty projektu](Fundamenty-projektu.md)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [Fundamenty projektu](Fundamenty-projektu)
 
 ## Definicja
 
 Portfolio to zbiór projektów, programów i inicjatyw zarządzanych razem z perspektywy strategii, budżetu, priorytetów i dostępnych zasobów. Elementy portfolio nie muszą być ze sobą bezpośrednio zależne. Łączy je to, że konkurują o uwagę organizacji, finansowanie i ludzi.
 
-**Kategoria:** [Fundamenty projektu](Fundamenty-projektu.md)
+**Kategoria:** [Fundamenty projektu](Fundamenty-projektu)
 
 ## Po co to istnieje
 
@@ -53,12 +53,12 @@ W codziennej pracy projektowej portfolio wpływa na dostępność ludzi, prioryt
 
 ## Powiązania
 
-* [Portfolio Manager](Haslo-Portfolio-Manager.md) - rola odpowiedzialna za zarządzanie portfolio.
-* [Program](Haslo-Program.md) - grupa powiązanych projektów, która może być częścią portfolio.
-* [PMO](Haslo-PMO.md) - często dostarcza dane i procesy dla portfolio management.
-* [Business Case](Haslo-Business-Case.md) - pomaga ocenić, czy inicjatywa powinna wejść do portfolio.
-* [Resource Planning / Allocation](Haslo-Resource-Planning-Allocation.md) - portfolio wymaga decyzji o alokacji ograniczonych zasobów.
-* [Roadmap](Haslo-Roadmap.md) - może pokazywać plan realizacji inicjatyw w czasie.
+* [Portfolio Manager](Haslo-Portfolio-Manager) - rola odpowiedzialna za zarządzanie portfolio.
+* [Program](Haslo-Program) - grupa powiązanych projektów, która może być częścią portfolio.
+* [PMO](Haslo-PMO) - często dostarcza dane i procesy dla portfolio management.
+* [Business Case](Haslo-Business-Case) - pomaga ocenić, czy inicjatywa powinna wejść do portfolio.
+* [Resource Planning / Allocation](Haslo-Resource-Planning-Allocation) - portfolio wymaga decyzji o alokacji ograniczonych zasobów.
+* [Roadmap](Haslo-Roadmap) - może pokazywać plan realizacji inicjatyw w czasie.
 
 ## Typowe błędy / nieporozumienia
 

@@ -1,12 +1,12 @@
 # PO
 
-[Strona główna](Home.md) | [Pełny słownik](Slownik.md) | [Role](Role.md)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [Role](Role)
 
 ## Definicja
 
 PO (Product Owner) to rola odpowiedzialna za maksymalizację wartości produktu przez decyzje o priorytetach, kierunku rozwoju i zawartości Product Backlogu. PO łączy potrzeby biznesu, użytkowników i zespołu delivery. Nie jest tylko „właścicielem listy zadań”, ale osobą podejmującą decyzje produktowe.
 
-**Kategoria:** [Role](Role.md)
+**Kategoria:** [Role](Role)
 
 ## Po co to istnieje
 
@@ -54,12 +54,12 @@ W codziennej pracy zespół powinien mieć dostęp do PO, gdy potrzebna jest dec
 
 ## Powiązania
 
-* [Product Backlog](Haslo-Product-Backlog.md) - główne narzędzie pracy PO.
-* [Prioritization](Haslo-Prioritization.md) - podstawowa odpowiedzialność PO.
-* [MVP](Haslo-MVP.md) - PO decyduje, jaki minimalny zakres ma dać wartość i feedback.
-* [Refinement / Grooming](Haslo-Refinement-Grooming.md) - PO uczestniczy w przygotowaniu backlog items.
-* [User Story](Haslo-User-Story.md) - częsty format opisu potrzeb w backlogu.
-* [PM](Haslo-PM.md) - PM i PO współpracują, ale odpowiadają za inne decyzje.
+* [Product Backlog](Haslo-Product-Backlog) - główne narzędzie pracy PO.
+* [Prioritization](Haslo-Prioritization) - podstawowa odpowiedzialność PO.
+* [MVP](Haslo-MVP) - PO decyduje, jaki minimalny zakres ma dać wartość i feedback.
+* [Refinement / Grooming](Haslo-Refinement-Grooming) - PO uczestniczy w przygotowaniu backlog items.
+* [User Story](Haslo-User-Story) - częsty format opisu potrzeb w backlogu.
+* [PM](Haslo-PM) - PM i PO współpracują, ale odpowiadają za inne decyzje.
 
 ## Typowe błędy / nieporozumienia
 

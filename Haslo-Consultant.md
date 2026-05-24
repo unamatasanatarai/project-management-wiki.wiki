@@ -1,12 +1,12 @@
 # Consultant
 
-[Strona główna](Home.md) | [Pełny słownik](Slownik.md) | [Role](Role.md)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [Role](Role)
 
 ## Definicja
 
 Consultant to ekspert, najczęściej zewnętrzny, który wnosi specjalistyczną wiedzę biznesową, technologiczną lub procesową do projektu. Pomaga zdiagnozować problem, zaproponować rozwiązanie, poprowadzić warsztat, przygotować rekomendację albo wesprzeć wdrożenie. Consultant nie zawsze jest właścicielem delivery; często odpowiada za doradztwo i jakość rekomendacji.
 
-**Kategoria:** [Role](Role.md)
+**Kategoria:** [Role](Role)
 
 ## Po co to istnieje
 
@@ -52,12 +52,12 @@ W codziennej pracy PM powinien traktować consultanta jako eksperta, ale nadal z
 
 ## Powiązania
 
-* [SME](Haslo-SME.md) - consultant może pełnić rolę eksperta dziedzinowego, ale zwykle jest angażowany zewnętrznie lub projektowo.
-* [Client Workshop](Haslo-Client-Workshop.md) - konsultanci często prowadzą lub wspierają warsztaty.
-* [Business Requirements](Haslo-Business-Requirements.md) - rekomendacje consultanta mogą wpływać na wymagania biznesowe.
-* [Solution Architect](Haslo-Solution-Architect.md) - consultant technologiczny często współpracuje z architektem rozwiązania.
-* [Vendor / Supplier](Haslo-Vendor-Supplier.md) - consultant może być częścią zespołu dostawcy.
-* [Deliverable](Haslo-Deliverable.md) - praca consultanta powinna kończyć się konkretnym rezultatem.
+* [SME](Haslo-SME) - consultant może pełnić rolę eksperta dziedzinowego, ale zwykle jest angażowany zewnętrznie lub projektowo.
+* [Client Workshop](Haslo-Client-Workshop) - konsultanci często prowadzą lub wspierają warsztaty.
+* [Business Requirements](Haslo-Business-Requirements) - rekomendacje consultanta mogą wpływać na wymagania biznesowe.
+* [Solution Architect](Haslo-Solution-Architect) - consultant technologiczny często współpracuje z architektem rozwiązania.
+* [Vendor / Supplier](Haslo-Vendor-Supplier) - consultant może być częścią zespołu dostawcy.
+* [Deliverable](Haslo-Deliverable) - praca consultanta powinna kończyć się konkretnym rezultatem.
 
 ## Typowe błędy / nieporozumienia
 

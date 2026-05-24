@@ -1,12 +1,12 @@
 # Project
 
-[Strona główna](Home.md) | [Pełny słownik](Slownik.md) | [Fundamenty projektu](Fundamenty-projektu.md)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [Fundamenty projektu](Fundamenty-projektu)
 
 ## Definicja
 
 Project to tymczasowe przedsięwzięcie prowadzone po to, żeby dostarczyć unikalny rezultat: produkt, usługę, zmianę procesu, wdrożenie systemu albo inny konkretny efekt. Projekt ma cel, zakres, budżet, harmonogram, zasoby, interesariuszy oraz moment rozpoczęcia i zakończenia. Różni się od pracy operacyjnej tym, że tworzy zmianę, a nie utrzymuje codzienną działalność.
 
-**Kategoria:** [Fundamenty projektu](Fundamenty-projektu.md)
+**Kategoria:** [Fundamenty projektu](Fundamenty-projektu)
 
 ## Po co to istnieje
 
@@ -54,12 +54,12 @@ W codziennej pracy rozpoznanie, że coś jest projektem, oznacza potrzebę jasne
 
 ## Powiązania
 
-* [Project Charter](Haslo-Project-Charter.md) - formalnie uruchamia projekt i nadaje mandat PM-owi.
-* [Scope](Haslo-Scope.md) - definiuje granice pracy w projekcie.
-* [PM](Haslo-PM.md) - rola odpowiedzialna za prowadzenie projektu.
-* [Deliverable](Haslo-Deliverable.md) - projekt dostarcza konkretne rezultaty.
-* [Baseline](Haslo-Baseline.md) - punkt odniesienia dla zakresu, czasu lub budżetu projektu.
-* [Triple Constraint](Haslo-Triple-Constraint.md) - pokazuje zależność między zakresem, czasem i kosztem.
+* [Project Charter](Haslo-Project-Charter) - formalnie uruchamia projekt i nadaje mandat PM-owi.
+* [Scope](Haslo-Scope) - definiuje granice pracy w projekcie.
+* [PM](Haslo-PM) - rola odpowiedzialna za prowadzenie projektu.
+* [Deliverable](Haslo-Deliverable) - projekt dostarcza konkretne rezultaty.
+* [Baseline](Haslo-Baseline) - punkt odniesienia dla zakresu, czasu lub budżetu projektu.
+* [Triple Constraint](Haslo-Triple-Constraint) - pokazuje zależność między zakresem, czasem i kosztem.
 
 ## Typowe błędy / nieporozumienia
 

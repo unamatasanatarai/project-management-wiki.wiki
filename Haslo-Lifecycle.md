@@ -1,12 +1,12 @@
 # Lifecycle
 
-[Strona główna](Home.md) | [Pełny słownik](Slownik.md) | [Fundamenty projektu](Fundamenty-projektu.md)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [Fundamenty projektu](Fundamenty-projektu)
 
 ## Definicja
 
 Lifecycle to cykl życia projektu lub produktu od pomysłu do zamknięcia, wdrożenia albo dalszego rozwoju. Określa, przez jakie etapy przechodzi praca, jakie decyzje są podejmowane po drodze i kiedy sprawdza się sens dalszej realizacji. Lifecycle może być waterfall, Agile, iteracyjny albo hybrydowy.
 
-**Kategoria:** [Fundamenty projektu](Fundamenty-projektu.md)
+**Kategoria:** [Fundamenty projektu](Fundamenty-projektu)
 
 ## Po co to istnieje
 
@@ -50,12 +50,12 @@ W codziennej pracy lifecycle pomaga odpowiedzieć: „na jakim etapie jesteśmy 
 
 ## Powiązania
 
-* [Phase](Haslo-Phase.md) - pojedynczy etap w lifecycle projektu.
-* [Stage Gate](Haslo-Stage-Gate.md) - formalna decyzja między etapami.
-* [Milestone](Haslo-Milestone.md) - ważny punkt kontrolny w cyklu życia.
-* [Roadmap](Haslo-Roadmap.md) - pokazuje kierunek rozwoju produktu lub inicjatywy w czasie.
-* [Project Charter](Haslo-Project-Charter.md) - może określać wybrany sposób prowadzenia projektu.
-* [Governance Model](Haslo-Governance-Model.md) - definiuje, kto podejmuje decyzje w trakcie lifecycle.
+* [Phase](Haslo-Phase) - pojedynczy etap w lifecycle projektu.
+* [Stage Gate](Haslo-Stage-Gate) - formalna decyzja między etapami.
+* [Milestone](Haslo-Milestone) - ważny punkt kontrolny w cyklu życia.
+* [Roadmap](Haslo-Roadmap) - pokazuje kierunek rozwoju produktu lub inicjatywy w czasie.
+* [Project Charter](Haslo-Project-Charter) - może określać wybrany sposób prowadzenia projektu.
+* [Governance Model](Haslo-Governance-Model) - definiuje, kto podejmuje decyzje w trakcie lifecycle.
 
 ## Typowe błędy / nieporozumienia
 

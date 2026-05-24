@@ -1,12 +1,12 @@
 # Enterprise Architect
 
-[Strona główna](Home.md) | [Pełny słownik](Slownik.md) | [Role](Role.md)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [Role](Role)
 
 ## Definicja
 
 Enterprise Architect to rola odpowiedzialna za spójność architektury na poziomie całej organizacji. Patrzy nie tylko na jeden projekt, ale na krajobraz systemów, integracji, danych, standardów technologicznych i zgodność rozwiązań ze strategią firmy. Pomaga uniknąć sytuacji, w której każdy projekt buduje własny, niekompatybilny fragment technologii.
 
-**Kategoria:** [Role](Role.md)
+**Kategoria:** [Role](Role)
 
 ## Po co to istnieje
 
@@ -52,12 +52,12 @@ W codziennej pracy PM powinien angażować Enterprise Architecta wcześnie, jeś
 
 ## Powiązania
 
-* [Solution Architect](Haslo-Solution-Architect.md) - projektuje rozwiązanie dla konkretnego projektu lub obszaru.
-* [Technical Lead / Architect](Haslo-Technical-Lead-Architect.md) - wspiera decyzje techniczne w zespole.
-* [Technical Requirements](Haslo-Technical-Requirements.md) - standardy enterprise wpływają na wymagania techniczne.
-* [Compliance](Haslo-Compliance.md) - architektura musi wspierać zgodność z regulacjami i politykami.
-* [Governance Model](Haslo-Governance-Model.md) - decyzje architektoniczne często wymagają formalnego governance.
-* [Dependency](Haslo-Dependency.md) - architektura enterprise ujawnia zależności między systemami i projektami.
+* [Solution Architect](Haslo-Solution-Architect) - projektuje rozwiązanie dla konkretnego projektu lub obszaru.
+* [Technical Lead / Architect](Haslo-Technical-Lead-Architect) - wspiera decyzje techniczne w zespole.
+* [Technical Requirements](Haslo-Technical-Requirements) - standardy enterprise wpływają na wymagania techniczne.
+* [Compliance](Haslo-Compliance) - architektura musi wspierać zgodność z regulacjami i politykami.
+* [Governance Model](Haslo-Governance-Model) - decyzje architektoniczne często wymagają formalnego governance.
+* [Dependency](Haslo-Dependency) - architektura enterprise ujawnia zależności między systemami i projektami.
 
 ## Typowe błędy / nieporozumienia
 

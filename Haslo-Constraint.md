@@ -1,12 +1,12 @@
 # Constraint
 
-[Strona główna](Home.md) | [Pełny słownik](Slownik.md) | [Fundamenty projektu](Fundamenty-projektu.md)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [Fundamenty projektu](Fundamenty-projektu)
 
 ## Definicja
 
 Constraint to ograniczenie, które wpływa na sposób realizacji projektu. Może dotyczyć budżetu, terminu, zasobów, technologii, regulacji, architektury, dostępności klienta albo modelu kontraktu. Constraint nie jest automatycznie problemem; jest warunkiem brzegowym, który trzeba uwzględnić w planowaniu i decyzjach.
 
-**Kategoria:** [Fundamenty projektu](Fundamenty-projektu.md)
+**Kategoria:** [Fundamenty projektu](Fundamenty-projektu)
 
 ## Po co to istnieje
 
@@ -52,12 +52,12 @@ W codziennej pracy PM używa constraints do obrony realności planu. To nie jest
 
 ## Powiązania
 
-* [Triple Constraint](Haslo-Triple-Constraint.md) - pokazuje zależność między zakresem, czasem i kosztem.
-* [Scope](Haslo-Scope.md) - zakres często musi być dopasowany do ograniczeń czasu lub budżetu.
-* [Budget / BAC](Haslo-Budget-BAC.md) - zatwierdzony budżet może być głównym ograniczeniem projektu.
-* [Timeline](Haslo-Timeline.md) - deadline albo okno wdrożeniowe mogą tworzyć ograniczenia harmonogramu.
-* [Risk](Haslo-Risk.md) - constraint może generować ryzyko, jeśli ogranicza opcje reakcji.
-* [Dependency](Haslo-Dependency.md) - zależność od innego zespołu może działać jak ograniczenie planu.
+* [Triple Constraint](Haslo-Triple-Constraint) - pokazuje zależność między zakresem, czasem i kosztem.
+* [Scope](Haslo-Scope) - zakres często musi być dopasowany do ograniczeń czasu lub budżetu.
+* [Budget / BAC](Haslo-Budget-BAC) - zatwierdzony budżet może być głównym ograniczeniem projektu.
+* [Timeline](Haslo-Timeline) - deadline albo okno wdrożeniowe mogą tworzyć ograniczenia harmonogramu.
+* [Risk](Haslo-Risk) - constraint może generować ryzyko, jeśli ogranicza opcje reakcji.
+* [Dependency](Haslo-Dependency) - zależność od innego zespołu może działać jak ograniczenie planu.
 
 ## Typowe błędy / nieporozumienia
 

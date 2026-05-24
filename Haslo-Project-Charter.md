@@ -1,12 +1,12 @@
 # Project Charter
 
-[Strona główna](Home.md) | [Pełny słownik](Slownik.md) | [Fundamenty projektu](Fundamenty-projektu.md)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [Fundamenty projektu](Fundamenty-projektu)
 
 ## Definicja
 
 Project Charter to dokument lub artefakt formalnie uruchamiający projekt i nadający PM-owi mandat do jego prowadzenia. Zawiera cel, uzasadnienie, zakres wysokiego poziomu, sponsora, kluczowych interesariuszy, główne ograniczenia, ryzyka i zasady podejmowania decyzji. Nie zastępuje szczegółowego planu, ale daje wspólne „dlaczego, co i kto decyduje”.
 
-**Kategoria:** [Fundamenty projektu](Fundamenty-projektu.md)
+**Kategoria:** [Fundamenty projektu](Fundamenty-projektu)
 
 ## Po co to istnieje
 
@@ -54,12 +54,12 @@ W codziennej pracy charter jest szczególnie przydatny na początku, gdy oczekiw
 
 ## Powiązania
 
-* [Project](Haslo-Project.md) - charter formalnie uruchamia projekt.
-* [Business Case](Haslo-Business-Case.md) - uzasadnia, dlaczego projekt ma sens.
-* [Sponsor](Haslo-Sponsor.md) - zatwierdza projekt i nadaje mandat.
-* [Key Stakeholder](Haslo-Key-Stakeholder.md) - kluczowe osoby powinny być wskazane lub rozpoznane w charterze.
-* [Scope](Haslo-Scope.md) - charter zawiera zakres wysokiego poziomu.
-* [Governance Model](Haslo-Governance-Model.md) - charter może określać podstawowe zasady decyzji i eskalacji.
+* [Project](Haslo-Project) - charter formalnie uruchamia projekt.
+* [Business Case](Haslo-Business-Case) - uzasadnia, dlaczego projekt ma sens.
+* [Sponsor](Haslo-Sponsor) - zatwierdza projekt i nadaje mandat.
+* [Key Stakeholder](Haslo-Key-Stakeholder) - kluczowe osoby powinny być wskazane lub rozpoznane w charterze.
+* [Scope](Haslo-Scope) - charter zawiera zakres wysokiego poziomu.
+* [Governance Model](Haslo-Governance-Model) - charter może określać podstawowe zasady decyzji i eskalacji.
 
 ## Typowe błędy / nieporozumienia
 

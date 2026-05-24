@@ -1,12 +1,12 @@
 # PM
 
-[Strona główna](Home.md) | [Pełny słownik](Slownik.md) | [Role](Role.md)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [Role](Role)
 
 ## Definicja
 
 PM (Project Manager) to osoba odpowiedzialna za prowadzenie projektu od inicjacji do zamknięcia. Zarządza zakresem, harmonogramem, budżetem, ryzykiem, komunikacją, interesariuszami i decyzjami potrzebnymi do delivery. PM nie musi być ekspertem od każdego obszaru, ale odpowiada za to, żeby projekt był kontrolowany i zmierzał do uzgodnionego celu.
 
-**Kategoria:** [Role](Role.md)
+**Kategoria:** [Role](Role)
 
 ## Po co to istnieje
 
@@ -53,12 +53,12 @@ W codziennej pracy PM jest osobą, która łączy informacje z wielu miejsc i za
 
 ## Powiązania
 
-* [Project](Haslo-Project.md) - PM prowadzi projekt jako całość.
-* [Project Charter](Haslo-Project-Charter.md) - nadaje PM-owi mandat do prowadzenia projektu.
-* [Scope](Haslo-Scope.md) - PM pilnuje granic zakresu.
-* [Risk Register](Haslo-Risk-Register.md) - PM zarządza ryzykami i działaniami reakcji.
-* [Status Report](Haslo-Status-Report.md) - podstawowe narzędzie komunikacji PM-a.
-* [Stakeholder Management](Haslo-Stakeholder-Management.md) - PM zarządza relacjami i oczekiwaniami interesariuszy.
+* [Project](Haslo-Project) - PM prowadzi projekt jako całość.
+* [Project Charter](Haslo-Project-Charter) - nadaje PM-owi mandat do prowadzenia projektu.
+* [Scope](Haslo-Scope) - PM pilnuje granic zakresu.
+* [Risk Register](Haslo-Risk-Register) - PM zarządza ryzykami i działaniami reakcji.
+* [Status Report](Haslo-Status-Report) - podstawowe narzędzie komunikacji PM-a.
+* [Stakeholder Management](Haslo-Stakeholder-Management) - PM zarządza relacjami i oczekiwaniami interesariuszy.
 
 ## Typowe błędy / nieporozumienia
 

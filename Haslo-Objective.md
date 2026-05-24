@@ -1,12 +1,12 @@
 # Objective
 
-[Strona główna](Home.md) | [Pełny słownik](Slownik.md) | [Fundamenty projektu](Fundamenty-projektu.md)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [Fundamenty projektu](Fundamenty-projektu)
 
 ## Definicja
 
 Objective to cel, który mówi, co projekt lub inicjatywa ma osiągnąć. Dobry objective opisuje oczekiwaną zmianę, a nie tylko listę prac do wykonania. Powinien być na tyle konkretny, żeby dało się z niego wyprowadzić kryteria sukcesu i decyzje o priorytetach.
 
-**Kategoria:** [Fundamenty projektu](Fundamenty-projektu.md)
+**Kategoria:** [Fundamenty projektu](Fundamenty-projektu)
 
 ## Po co to istnieje
 
@@ -48,12 +48,12 @@ W codziennej pracy objective powinien być używany przy decyzjach o scope. Jeś
 
 ## Powiązania
 
-* [Outcome](Haslo-Outcome.md) - opisuje efekt biznesowy osiągnięty dzięki realizacji celu.
-* [Success Criteria](Haslo-Success-Criteria.md) - mierzalne warunki uznania celu za osiągnięty.
-* [OKR](Haslo-OKR.md) - framework łączący objectives z mierzalnymi key results.
-* [KPI](Haslo-KPI.md) - wskaźniki używane do mierzenia postępu lub efektu.
-* [Business Case](Haslo-Business-Case.md) - uzasadnia, dlaczego dany objective jest wart inwestycji.
-* [Scope](Haslo-Scope.md) - powinien wynikać z celu, a nie być niezależną listą życzeń.
+* [Outcome](Haslo-Outcome) - opisuje efekt biznesowy osiągnięty dzięki realizacji celu.
+* [Success Criteria](Haslo-Success-Criteria) - mierzalne warunki uznania celu za osiągnięty.
+* [OKR](Haslo-OKR) - framework łączący objectives z mierzalnymi key results.
+* [KPI](Haslo-KPI) - wskaźniki używane do mierzenia postępu lub efektu.
+* [Business Case](Haslo-Business-Case) - uzasadnia, dlaczego dany objective jest wart inwestycji.
+* [Scope](Haslo-Scope) - powinien wynikać z celu, a nie być niezależną listą życzeń.
 
 ## Typowe błędy / nieporozumienia
 

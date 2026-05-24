@@ -1,12 +1,12 @@
 # Phase
 
-[Strona główna](Home.md) | [Pełny słownik](Slownik.md) | [Fundamenty projektu](Fundamenty-projektu.md)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [Fundamenty projektu](Fundamenty-projektu)
 
 ## Definicja
 
 Phase to wydzielony etap projektu z własnym celem, zakresem prac, deliverables i kryteriami zakończenia. Faza pomaga zarządzać projektem w logicznych częściach, zamiast traktować całość jako jeden długi blok pracy. Przejście do kolejnej fazy zwykle wymaga potwierdzenia, że poprzednia osiągnęła swój rezultat.
 
-**Kategoria:** [Fundamenty projektu](Fundamenty-projektu.md)
+**Kategoria:** [Fundamenty projektu](Fundamenty-projektu)
 
 ## Po co to istnieje
 
@@ -51,12 +51,12 @@ W codziennej pracy PM używa faz do ustawiania oczekiwań: co robimy teraz, czeg
 
 ## Powiązania
 
-* [Lifecycle](Haslo-Lifecycle.md) - fazy są elementami cyklu życia projektu.
-* [Stage Gate](Haslo-Stage-Gate.md) - formalny punkt przejścia między fazami.
-* [Milestone](Haslo-Milestone.md) - często oznacza zakończenie fazy.
-* [Deliverable](Haslo-Deliverable.md) - faza zwykle kończy się konkretnymi deliverables.
-* [Approval / Sign-off](Haslo-Approval-Sign-off.md) - potwierdza zamknięcie fazy lub odbiór jej rezultatów.
-* [Release Plan](Haslo-Release-Plan.md) - w produktach fazy mogą być powiązane z kolejnymi release'ami.
+* [Lifecycle](Haslo-Lifecycle) - fazy są elementami cyklu życia projektu.
+* [Stage Gate](Haslo-Stage-Gate) - formalny punkt przejścia między fazami.
+* [Milestone](Haslo-Milestone) - często oznacza zakończenie fazy.
+* [Deliverable](Haslo-Deliverable) - faza zwykle kończy się konkretnymi deliverables.
+* [Approval / Sign-off](Haslo-Approval-Sign-off) - potwierdza zamknięcie fazy lub odbiór jej rezultatów.
+* [Release Plan](Haslo-Release-Plan) - w produktach fazy mogą być powiązane z kolejnymi release'ami.
 
 ## Typowe błędy / nieporozumienia
 

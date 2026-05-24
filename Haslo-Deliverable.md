@@ -1,12 +1,12 @@
 # Deliverable
 
-[Strona główna](Home.md) | [Pełny słownik](Slownik.md) | [Fundamenty projektu](Fundamenty-projektu.md)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [Fundamenty projektu](Fundamenty-projektu)
 
 ## Definicja
 
 Deliverable to konkretny rezultat pracy, który można przekazać, sprawdzić i zaakceptować. Może nim być funkcjonalność systemu, dokumentacja, raport, prototyp, migracja danych, konfiguracja środowiska albo wdrożony produkt. Deliverable powinien mieć jasny zakres, ownera i kryteria akceptacji.
 
-**Kategoria:** [Fundamenty projektu](Fundamenty-projektu.md)
+**Kategoria:** [Fundamenty projektu](Fundamenty-projektu)
 
 ## Po co to istnieje
 
@@ -52,12 +52,12 @@ W codziennej pracy deliverable pomaga ustalić, czy rozmowa dotyczy pracy do wyk
 
 ## Powiązania
 
-* [Scope](Haslo-Scope.md) - określa, jakie deliverables są częścią projektu.
-* [Acceptance Criteria](Haslo-Acceptance-Criteria.md) - definiują warunki odbioru deliverable.
-* [Approval / Sign-off](Haslo-Approval-Sign-off.md) - formalna akceptacja deliverable przez uprawnioną osobę.
-* [WBS](Haslo-WBS.md) - rozbija projekt na mniejsze elementy pracy i rezultaty.
-* [Milestone](Haslo-Milestone.md) - często oznacza dostarczenie ważnego deliverable.
-* [DoD](Haslo-DoD.md) - pomaga określić, kiedy praca nad elementem jest zakończona.
+* [Scope](Haslo-Scope) - określa, jakie deliverables są częścią projektu.
+* [Acceptance Criteria](Haslo-Acceptance-Criteria) - definiują warunki odbioru deliverable.
+* [Approval / Sign-off](Haslo-Approval-Sign-off) - formalna akceptacja deliverable przez uprawnioną osobę.
+* [WBS](Haslo-WBS) - rozbija projekt na mniejsze elementy pracy i rezultaty.
+* [Milestone](Haslo-Milestone) - często oznacza dostarczenie ważnego deliverable.
+* [DoD](Haslo-DoD) - pomaga określić, kiedy praca nad elementem jest zakończona.
 
 ## Typowe błędy / nieporozumienia
 

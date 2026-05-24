@@ -26,4 +26,4 @@ Krótka definicja w języku polskim.
 
 ## Utrzymanie
 
-Postęp rozbudowy dokumentacji jest śledzony na stronie [Plan uzupełniania haseł](Plan-uzupelniania-hasel.md). Po dodaniu kompletnej dokumentacji hasła zaznacz odpowiadający mu checkbox w planie.
+Postęp rozbudowy dokumentacji jest śledzony na stronie [Plan uzupełniania haseł](Plan-uzupelniania-hasel). Po dodaniu kompletnej dokumentacji hasła zaznacz odpowiadający mu checkbox w planie.

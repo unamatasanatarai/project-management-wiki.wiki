@@ -1,12 +1,12 @@
 # Stage Gate
 
-[Strona główna](Home.md) | [Pełny słownik](Slownik.md) | [Fundamenty projektu](Fundamenty-projektu.md)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [Fundamenty projektu](Fundamenty-projektu)
 
 ## Definicja
 
 Stage Gate to formalny punkt decyzyjny między etapami projektu. W tym punkcie sprawdza się, czy projekt spełnia kryteria przejścia dalej: ma wymagane deliverables, akceptacje, kontrolę ryzyk, aktualny budżet i nadal ma sens biznesowy. Stage gate nie jest spotkaniem statusowym, tylko decyzją: go, no-go, hold albo rework.
 
-**Kategoria:** [Fundamenty projektu](Fundamenty-projektu.md)
+**Kategoria:** [Fundamenty projektu](Fundamenty-projektu)
 
 ## Po co to istnieje
 
@@ -50,12 +50,12 @@ W codziennej pracy PM używa stage gate do zebrania decyzji, których nie da si�
 
 ## Powiązania
 
-* [Phase](Haslo-Phase.md) - stage gate zwykle znajduje się między fazami.
-* [Lifecycle](Haslo-Lifecycle.md) - model cyklu życia określa, gdzie są punkty decyzyjne.
-* [Approval / Sign-off](Haslo-Approval-Sign-off.md) - akceptacje mogą być warunkiem przejścia przez gate.
-* [Steering Committee](Haslo-Steering-Committee.md) - często podejmuje decyzje stage gate.
-* [Health Check / Audit](Haslo-Health-Check-Audit.md) - może dostarczać danych do decyzji o kontynuacji.
-* [Business Case](Haslo-Business-Case.md) - stage gate może sprawdzać, czy projekt nadal ma sens biznesowy.
+* [Phase](Haslo-Phase) - stage gate zwykle znajduje się między fazami.
+* [Lifecycle](Haslo-Lifecycle) - model cyklu życia określa, gdzie są punkty decyzyjne.
+* [Approval / Sign-off](Haslo-Approval-Sign-off) - akceptacje mogą być warunkiem przejścia przez gate.
+* [Steering Committee](Haslo-Steering-Committee) - często podejmuje decyzje stage gate.
+* [Health Check / Audit](Haslo-Health-Check-Audit) - może dostarczać danych do decyzji o kontynuacji.
+* [Business Case](Haslo-Business-Case) - stage gate może sprawdzać, czy projekt nadal ma sens biznesowy.
 
 ## Typowe błędy / nieporozumienia
 

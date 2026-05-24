@@ -1,12 +1,12 @@
 # Engineering Manager
 
-[Strona główna](Home.md) | [Pełny słownik](Slownik.md) | [Role](Role.md)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [Role](Role)
 
 ## Definicja
 
 Engineering Manager to manager odpowiedzialny za ludzi, kompetencje, zdrowie zespołu inżynierskiego i warunki do skutecznego dostarczania technologii. Dba o rekrutację, rozwój developerów, organizację pracy, standardy techniczne i współpracę między engineeringiem a biznesem. Nie zawsze zarządza konkretnym projektem dzień po dniu.
 
-**Kategoria:** [Role](Role.md)
+**Kategoria:** [Role](Role)
 
 ## Po co to istnieje
 
@@ -53,12 +53,12 @@ W codziennej pracy PM powinien angażować Engineering Managera, gdy problem dot
 
 ## Powiązania
 
-* [Team](Haslo-Team.md) - Engineering Manager dba o skuteczność i zdrowie zespołu.
-* [Developer](Haslo-Developer.md) - często zarządza rozwojem developerów.
-* [Team Lead](Haslo-Team-Lead.md) - współpracuje przy codziennej koordynacji i wsparciu technicznym.
-* [Resource Manager](Haslo-Resource-Manager.md) - może współpracować przy alokacji ludzi.
-* [Delivery Manager](Haslo-Delivery-Manager.md) - skupia się bardziej na dowiezieniu usługi lub projektu.
-* [Capacity Planning](Haslo-Capacity-Planning.md) - wymaga danych o dostępności i realnym obciążeniu zespołu.
+* [Team](Haslo-Team) - Engineering Manager dba o skuteczność i zdrowie zespołu.
+* [Developer](Haslo-Developer) - często zarządza rozwojem developerów.
+* [Team Lead](Haslo-Team-Lead) - współpracuje przy codziennej koordynacji i wsparciu technicznym.
+* [Resource Manager](Haslo-Resource-Manager) - może współpracować przy alokacji ludzi.
+* [Delivery Manager](Haslo-Delivery-Manager) - skupia się bardziej na dowiezieniu usługi lub projektu.
+* [Capacity Planning](Haslo-Capacity-Planning) - wymaga danych o dostępności i realnym obciążeniu zespołu.
 
 ## Typowe błędy / nieporozumienia
 

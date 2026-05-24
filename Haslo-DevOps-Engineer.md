@@ -1,12 +1,12 @@
 # DevOps Engineer
 
-[Strona główna](Home.md) | [Pełny słownik](Slownik.md) | [Role](Role.md)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [Role](Role)
 
 ## Definicja
 
 DevOps Engineer to osoba wspierająca szybkie, powtarzalne i bezpieczne dostarczanie oprogramowania przez automatyzację infrastruktury, CI/CD, deploymentu, monitoringu i operacji. Łączy perspektywę developmentu i utrzymania. W praktyce pilnuje, żeby zespół mógł wdrażać bez ręcznego chaosu i bez zaskoczeń na produkcji.
 
-**Kategoria:** [Role](Role.md)
+**Kategoria:** [Role](Role)
 
 ## Po co to istnieje
 
@@ -53,12 +53,12 @@ W codziennej pracy PM powinien uwzględniać DevOps tasks w planie, bo pipeline,
 
 ## Powiązania
 
-* [Developer](Haslo-Developer.md) - DevOps wspiera przepływ kodu od developmentu do produkcji.
-* [Technical Requirements](Haslo-Technical-Requirements.md) - wymagania techniczne często obejmują infrastrukturę i deployment.
-* [Release Plan](Haslo-Release-Plan.md) - wdrożenia wymagają przygotowania pipeline'ów i środowisk.
-* [SLA](Haslo-SLA.md) - monitoring i stabilność pomagają spełniać poziomy usług.
-* [Compliance](Haslo-Compliance.md) - proces deploymentu i infrastruktura muszą spełniać wymagania organizacji.
-* [Risk](Haslo-Risk.md) - brak automatyzacji i monitoringu zwiększa ryzyko go-live.
+* [Developer](Haslo-Developer) - DevOps wspiera przepływ kodu od developmentu do produkcji.
+* [Technical Requirements](Haslo-Technical-Requirements) - wymagania techniczne często obejmują infrastrukturę i deployment.
+* [Release Plan](Haslo-Release-Plan) - wdrożenia wymagają przygotowania pipeline'ów i środowisk.
+* [SLA](Haslo-SLA) - monitoring i stabilność pomagają spełniać poziomy usług.
+* [Compliance](Haslo-Compliance) - proces deploymentu i infrastruktura muszą spełniać wymagania organizacji.
+* [Risk](Haslo-Risk) - brak automatyzacji i monitoringu zwiększa ryzyko go-live.
 
 ## Typowe błędy / nieporozumienia
 

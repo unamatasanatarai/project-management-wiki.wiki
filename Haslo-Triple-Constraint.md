@@ -1,12 +1,12 @@
 # Triple Constraint
 
-[Strona główna](Home.md) | [Pełny słownik](Slownik.md) | [Fundamenty projektu](Fundamenty-projektu.md)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [Fundamenty projektu](Fundamenty-projektu)
 
 ## Definicja
 
 Triple Constraint to model pokazujący zależność między zakresem, czasem i kosztem projektu. Jeśli jeden z tych parametrów się zmienia, zwykle wpływa na pozostałe. W praktyce oznacza to, że nie da się bez konsekwencji dodać zakresu, skrócić terminu albo obniżyć budżetu.
 
-**Kategoria:** [Fundamenty projektu](Fundamenty-projektu.md)
+**Kategoria:** [Fundamenty projektu](Fundamenty-projektu)
 
 ## Po co to istnieje
 
@@ -51,12 +51,12 @@ W codziennej pracy PM wraca do tego modelu za każdym razem, gdy ktoś chce zmie
 
 ## Powiązania
 
-* [Scope](Haslo-Scope.md) - jeden z głównych parametrów modelu.
-* [Budget / BAC](Haslo-Budget-BAC.md) - zatwierdzony budżet określa koszt projektu.
-* [Timeline](Haslo-Timeline.md) - pokazuje czas i kluczowe terminy projektu.
-* [Schedule Baseline](Haslo-Schedule-Baseline.md) - zatwierdzony harmonogram jest punktem odniesienia dla czasu.
-* [Change Control](Haslo-Change-Control.md) - formalnie ocenia wpływ zmian na zakres, czas i koszt.
-* [Constraint](Haslo-Constraint.md) - ograniczenia wskazują, który parametr ma najmniejszą elastyczność.
+* [Scope](Haslo-Scope) - jeden z głównych parametrów modelu.
+* [Budget / BAC](Haslo-Budget-BAC) - zatwierdzony budżet określa koszt projektu.
+* [Timeline](Haslo-Timeline) - pokazuje czas i kluczowe terminy projektu.
+* [Schedule Baseline](Haslo-Schedule-Baseline) - zatwierdzony harmonogram jest punktem odniesienia dla czasu.
+* [Change Control](Haslo-Change-Control) - formalnie ocenia wpływ zmian na zakres, czas i koszt.
+* [Constraint](Haslo-Constraint) - ograniczenia wskazują, który parametr ma najmniejszą elastyczność.
 
 ## Typowe błędy / nieporozumienia
 

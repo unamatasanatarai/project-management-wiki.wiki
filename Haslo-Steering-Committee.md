@@ -1,9 +1,9 @@
 # Steering Committee
 
-[Strona główna](Home.md) | [Pełny słownik](Slownik.md) | [Klient i współpraca](Klient-i-wspolpraca.md)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [Klient i współpraca](Klient-i-wspolpraca)
 
 ## Definicja
 
 Komitet sterujący składający się z kluczowych sponsorów i interesariuszy projektu. Podejmuje strategiczne decyzje, zatwierdza istotne zmiany, monitoruje status projektu oraz rozwiązuje wysokopoziomowe ryzyka i eskalacje.
 
-**Kategoria:** [Klient i współpraca](Klient-i-wspolpraca.md)
+**Kategoria:** [Klient i współpraca](Klient-i-wspolpraca)

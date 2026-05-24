@@ -1,9 +1,9 @@
 # Stakeholder Management
 
-[Strona główna](Home.md) | [Pełny słownik](Slownik.md) | [Klient i współpraca](Klient-i-wspolpraca.md)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [Klient i współpraca](Klient-i-wspolpraca)
 
 ## Definicja
 
 Proces identyfikacji, analizy i zarządzania relacjami z interesariuszami projektu. Obejmuje dopasowanie komunikacji, budowanie poparcia oraz minimalizowanie konfliktów i oporu wobec zmian.
 
-**Kategoria:** [Klient i współpraca](Klient-i-wspolpraca.md)
+**Kategoria:** [Klient i współpraca](Klient-i-wspolpraca)

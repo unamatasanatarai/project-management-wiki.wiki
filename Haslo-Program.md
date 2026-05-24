@@ -1,12 +1,12 @@
 # Program
 
-[Strona główna](Home.md) | [Pełny słownik](Slownik.md) | [Fundamenty projektu](Fundamenty-projektu.md)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [Fundamenty projektu](Fundamenty-projektu)
 
 ## Definicja
 
 Program to grupa powiązanych projektów zarządzanych razem, bo dopiero jako całość dostarczają istotną korzyść biznesową. Projekty w programie mają zależności, wspólne cele, wspólnych interesariuszy albo wspólną zmianę organizacyjną. Program nie jest po prostu dużym projektem; to mechanizm koordynacji wielu projektów.
 
-**Kategoria:** [Fundamenty projektu](Fundamenty-projektu.md)
+**Kategoria:** [Fundamenty projektu](Fundamenty-projektu)
 
 ## Po co to istnieje
 
@@ -53,12 +53,12 @@ W codziennej pracy projektowej program wpływa na terminy, zależności, decyzje
 
 ## Powiązania
 
-* [Program Manager](Haslo-Program-Manager.md) - rola odpowiedzialna za prowadzenie programu.
-* [Project](Haslo-Project.md) - program składa się z powiązanych projektów.
-* [Portfolio](Haslo-Portfolio.md) - program może być elementem szerszego portfolio.
-* [Dependency](Haslo-Dependency.md) - program silnie zarządza zależnościami między projektami.
-* [Benefits Realization](Haslo-Benefits-Realization.md) - program często istnieje po to, żeby dostarczyć wspólną korzyść.
-* [Governance Model](Haslo-Governance-Model.md) - program potrzebuje jasnego modelu decyzji i eskalacji.
+* [Program Manager](Haslo-Program-Manager) - rola odpowiedzialna za prowadzenie programu.
+* [Project](Haslo-Project) - program składa się z powiązanych projektów.
+* [Portfolio](Haslo-Portfolio) - program może być elementem szerszego portfolio.
+* [Dependency](Haslo-Dependency) - program silnie zarządza zależnościami między projektami.
+* [Benefits Realization](Haslo-Benefits-Realization) - program często istnieje po to, żeby dostarczyć wspólną korzyść.
+* [Governance Model](Haslo-Governance-Model) - program potrzebuje jasnego modelu decyzji i eskalacji.
 
 ## Typowe błędy / nieporozumienia
 

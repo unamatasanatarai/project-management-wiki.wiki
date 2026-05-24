@@ -1,12 +1,12 @@
 # Benefits Realization
 
-[Strona główna](Home.md) | [Pełny słownik](Slownik.md) | [Fundamenty projektu](Fundamenty-projektu.md)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [Fundamenty projektu](Fundamenty-projektu)
 
 ## Definicja
 
 Benefits Realization to sprawdzanie, czy projekt rzeczywiście dostarczył korzyści biznesowe obiecane w business case. Nie chodzi tylko o to, czy system został wdrożony, ale czy po wdrożeniu poprawiły się konkretne wyniki, np. koszty, czas obsługi, przychód, jakość albo satysfakcja klienta.
 
-**Kategoria:** [Fundamenty projektu](Fundamenty-projektu.md)
+**Kategoria:** [Fundamenty projektu](Fundamenty-projektu)
 
 ## Po co to istnieje
 
@@ -50,12 +50,12 @@ W praktyce PM powinien wracać do benefits przy zmianach zakresu. Jeśli CR zwi�
 
 ## Powiązania
 
-* [Business Case](Haslo-Business-Case.md) - opisuje, jakie korzyści uzasadniają projekt.
-* [KPI](Haslo-KPI.md) - pozwala mierzyć, czy korzyść została osiągnięta.
-* [ROI](Haslo-ROI.md) - pokazuje relację wartości finansowej do kosztu inwestycji.
-* [Outcome](Haslo-Outcome.md) - opisuje efekt biznesowy, który projekt ma wywołać.
-* [Success Criteria](Haslo-Success-Criteria.md) - definiują warunki uznania projektu za sukces.
-* [Sponsor](Haslo-Sponsor.md) - zwykle odpowiada za utrzymanie sensu biznesowego projektu.
+* [Business Case](Haslo-Business-Case) - opisuje, jakie korzyści uzasadniają projekt.
+* [KPI](Haslo-KPI) - pozwala mierzyć, czy korzyść została osiągnięta.
+* [ROI](Haslo-ROI) - pokazuje relację wartości finansowej do kosztu inwestycji.
+* [Outcome](Haslo-Outcome) - opisuje efekt biznesowy, który projekt ma wywołać.
+* [Success Criteria](Haslo-Success-Criteria) - definiują warunki uznania projektu za sukces.
+* [Sponsor](Haslo-Sponsor) - zwykle odpowiada za utrzymanie sensu biznesowego projektu.
 
 ## Typowe błędy / nieporozumienia
 

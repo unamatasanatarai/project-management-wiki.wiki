@@ -1,12 +1,12 @@
 # Developer
 
-[Strona główna](Home.md) | [Pełny słownik](Slownik.md) | [Role](Role.md)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [Role](Role)
 
 ## Definicja
 
 Developer to osoba odpowiedzialna za tworzenie, zmianę i utrzymanie oprogramowania. W projekcie nie tylko pisze kod, ale też uczestniczy w projektowaniu rozwiązania, estymacji, analizie technicznej, code review, naprawie defektów i dbaniu o jakość techniczną produktu.
 
-**Kategoria:** [Role](Role.md)
+**Kategoria:** [Role](Role)
 
 ## Po co to istnieje
 
@@ -53,12 +53,12 @@ W codziennej pracy developer powinien być włączany wcześniej niż na etapie 
 
 ## Powiązania
 
-* [Team](Haslo-Team.md) - developer jest częścią zespołu delivery.
-* [Technical Lead / Architect](Haslo-Technical-Lead-Architect.md) - wspiera decyzje techniczne i standardy implementacji.
-* [QA / Tester](Haslo-QA-Tester.md) - współpracuje z developerem przy jakości i defektach.
-* [User Story](Haslo-User-Story.md) - częsta jednostka pracy developera w Agile.
-* [Technical Requirements](Haslo-Technical-Requirements.md) - wpływają na sposób implementacji.
-* [DoD](Haslo-DoD.md) - określa, kiedy praca developera może być uznana za ukończoną.
+* [Team](Haslo-Team) - developer jest częścią zespołu delivery.
+* [Technical Lead / Architect](Haslo-Technical-Lead-Architect) - wspiera decyzje techniczne i standardy implementacji.
+* [QA / Tester](Haslo-QA-Tester) - współpracuje z developerem przy jakości i defektach.
+* [User Story](Haslo-User-Story) - częsta jednostka pracy developera w Agile.
+* [Technical Requirements](Haslo-Technical-Requirements) - wpływają na sposób implementacji.
+* [DoD](Haslo-DoD) - określa, kiedy praca developera może być uznana za ukończoną.
 
 ## Typowe błędy / nieporozumienia
 

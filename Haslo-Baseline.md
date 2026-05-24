@@ -1,12 +1,12 @@
 # Baseline
 
-[Strona główna](Home.md) | [Pełny słownik](Slownik.md) | [Fundamenty projektu](Fundamenty-projektu.md)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [Fundamenty projektu](Fundamenty-projektu)
 
 ## Definicja
 
 Baseline to zatwierdzona wersja planu, wobec której mierzy się późniejszy stan projektu. Najczęściej dotyczy zakresu, harmonogramu albo budżetu. Jeśli coś zmienia się względem baseline, PM może pokazać odchylenie i uruchomić decyzję, zamiast dyskutować na podstawie pamięci lub oczekiwań.
 
-**Kategoria:** [Fundamenty projektu](Fundamenty-projektu.md)
+**Kategoria:** [Fundamenty projektu](Fundamenty-projektu)
 
 ## Po co to istnieje
 
@@ -53,12 +53,12 @@ W codziennej pracy PM używa baseline, gdy musi odpowiedzieć na pytania: „czy
 
 ## Powiązania
 
-* [Scope](Haslo-Scope.md) - baseline zakresu pokazuje, co było formalnie uzgodnione jako część projektu.
-* [Schedule Baseline](Haslo-Schedule-Baseline.md) - szczególny typ baseline dotyczący harmonogramu.
-* [Cost Baseline](Haslo-Cost-Baseline.md) - szczególny typ baseline dotyczący budżetu rozłożonego w czasie.
-* [Change Control](Haslo-Change-Control.md) - proces zatwierdzania zmian względem baseline.
-* [Variance Analysis](Haslo-Variance-Analysis.md) - analiza różnic między baseline a aktualnym wynikiem projektu.
-* [Triple Constraint](Haslo-Triple-Constraint.md) - pokazuje, dlaczego zmiana zakresu wpływa na czas i koszt.
+* [Scope](Haslo-Scope) - baseline zakresu pokazuje, co było formalnie uzgodnione jako część projektu.
+* [Schedule Baseline](Haslo-Schedule-Baseline) - szczególny typ baseline dotyczący harmonogramu.
+* [Cost Baseline](Haslo-Cost-Baseline) - szczególny typ baseline dotyczący budżetu rozłożonego w czasie.
+* [Change Control](Haslo-Change-Control) - proces zatwierdzania zmian względem baseline.
+* [Variance Analysis](Haslo-Variance-Analysis) - analiza różnic między baseline a aktualnym wynikiem projektu.
+* [Triple Constraint](Haslo-Triple-Constraint) - pokazuje, dlaczego zmiana zakresu wpływa na czas i koszt.
 
 ## Typowe błędy / nieporozumienia
 

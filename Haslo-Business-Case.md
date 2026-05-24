@@ -1,12 +1,12 @@
 # Business Case
 
-[Strona główna](Home.md) | [Pełny słownik](Slownik.md) | [Fundamenty projektu](Fundamenty-projektu.md)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [Fundamenty projektu](Fundamenty-projektu)
 
 ## Definicja
 
 Business Case to uzasadnienie, dlaczego organizacja powinna uruchomić albo kontynuować projekt. Pokazuje problem biznesowy, możliwe korzyści, koszty, ryzyka, alternatywy i oczekiwany zwrot z inwestycji. To nie jest opis rozwiązania dla samego opisu, tylko argument decyzyjny: czy warto wydać pieniądze i zaangażować ludzi.
 
-**Kategoria:** [Fundamenty projektu](Fundamenty-projektu.md)
+**Kategoria:** [Fundamenty projektu](Fundamenty-projektu)
 
 ## Po co to istnieje
 
@@ -60,12 +60,12 @@ W codziennej pracy PM używa business case jako filtra. Jeśli jakaś decyzja ni
 
 ## Powiązania
 
-* [Benefits Realization](Haslo-Benefits-Realization.md) - sprawdza, czy korzyści z business case faktycznie się pojawiły.
-* [ROI](Haslo-ROI.md) - pomaga ocenić opłacalność inwestycji.
-* [Outcome](Haslo-Outcome.md) - opisuje efekt biznesowy, który business case obiecuje.
-* [Project Charter](Haslo-Project-Charter.md) - formalnie uruchamia projekt po decyzji biznesowej.
-* [Sponsor](Haslo-Sponsor.md) - odpowiada za utrzymanie sensu biznesowego projektu.
-* [Risk](Haslo-Risk.md) - business case powinien uwzględniać ryzyka wpływające na wartość.
+* [Benefits Realization](Haslo-Benefits-Realization) - sprawdza, czy korzyści z business case faktycznie się pojawiły.
+* [ROI](Haslo-ROI) - pomaga ocenić opłacalność inwestycji.
+* [Outcome](Haslo-Outcome) - opisuje efekt biznesowy, który business case obiecuje.
+* [Project Charter](Haslo-Project-Charter) - formalnie uruchamia projekt po decyzji biznesowej.
+* [Sponsor](Haslo-Sponsor) - odpowiada za utrzymanie sensu biznesowego projektu.
+* [Risk](Haslo-Risk) - business case powinien uwzględniać ryzyka wpływające na wartość.
 
 ## Typowe błędy / nieporozumienia
 

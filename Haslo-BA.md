@@ -1,12 +1,12 @@
 # BA
 
-[Strona główna](Home.md) | [Pełny słownik](Slownik.md) | [Role](Role.md)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [Role](Role)
 
 ## Definicja
 
 BA (Business Analyst) to osoba, która pomaga zrozumieć problem biznesowy i przełożyć go na wymagania możliwe do zaprojektowania, zbudowania, przetestowania i zaakceptowania. BA łączy język biznesu, użytkowników i zespołu technicznego. Nie jest tylko „osobą od notatek”, ale właścicielem jakości analizy.
 
-**Kategoria:** [Role](Role.md)
+**Kategoria:** [Role](Role)
 
 ## Po co to istnieje
 
@@ -52,12 +52,12 @@ W codziennej pracy BA jest szczególnie ważny tam, gdzie problem biznesowy jest
 
 ## Powiązania
 
-* [Requirements](Haslo-Requirements.md) - główny obszar pracy BA.
-* [Business Requirements](Haslo-Business-Requirements.md) - potrzeby biznesowe, które BA pomaga doprecyzować.
-* [Functional Requirements](Haslo-Functional-Requirements.md) - opis zachowań systemu wynikający z analizy.
-* [Use Case](Haslo-Use-Case.md) - jeden ze sposobów opisu scenariuszy.
-* [Acceptance Criteria](Haslo-Acceptance-Criteria.md) - warunki odbioru wymagań.
-* [SME](Haslo-SME.md) - ekspert dziedzinowy, z którym BA często pracuje.
+* [Requirements](Haslo-Requirements) - główny obszar pracy BA.
+* [Business Requirements](Haslo-Business-Requirements) - potrzeby biznesowe, które BA pomaga doprecyzować.
+* [Functional Requirements](Haslo-Functional-Requirements) - opis zachowań systemu wynikający z analizy.
+* [Use Case](Haslo-Use-Case) - jeden ze sposobów opisu scenariuszy.
+* [Acceptance Criteria](Haslo-Acceptance-Criteria) - warunki odbioru wymagań.
+* [SME](Haslo-SME) - ekspert dziedzinowy, z którym BA często pracuje.
 
 ## Typowe błędy / nieporozumienia
 

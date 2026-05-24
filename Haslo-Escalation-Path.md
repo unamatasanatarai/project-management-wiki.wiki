@@ -1,9 +1,9 @@
 # Escalation Path
 
-[Strona główna](Home.md) | [Pełny słownik](Slownik.md) | [Klient i współpraca](Klient-i-wspolpraca.md)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [Klient i współpraca](Klient-i-wspolpraca)
 
 ## Definicja
 
 Zdefiniowana ścieżka eskalacji określająca kolejność osób lub ról odpowiedzialnych za rozwiązywanie problemów na kolejnych poziomach organizacji. Zapewnia szybkie i uporządkowane podejmowanie decyzji krytycznych.
 
-**Kategoria:** [Klient i współpraca](Klient-i-wspolpraca.md)
+**Kategoria:** [Klient i współpraca](Klient-i-wspolpraca)

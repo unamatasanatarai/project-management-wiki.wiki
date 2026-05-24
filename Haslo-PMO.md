@@ -1,12 +1,12 @@
 # PMO
 
-[Strona główna](Home.md) | [Pełny słownik](Slownik.md) | [Fundamenty projektu](Fundamenty-projektu.md)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [Fundamenty projektu](Fundamenty-projektu)
 
 ## Definicja
 
 PMO (Project Management Office) to funkcja lub jednostka organizacyjna wspierająca zarządzanie projektami, programami i portfelem. PMO może dostarczać standardy, szablony, raportowanie, governance, kontrolę jakości danych projektowych i wsparcie dla PM-ów. W dojrzałych organizacjach PMO pomaga też decydować, które inicjatywy powinny dostać budżet i zasoby.
 
-**Kategoria:** [Fundamenty projektu](Fundamenty-projektu.md)
+**Kategoria:** [Fundamenty projektu](Fundamenty-projektu)
 
 ## Po co to istnieje
 
@@ -52,12 +52,12 @@ W codziennej pracy PM kontaktuje się z PMO przy statusach, szablonach, raportow
 
 ## Powiązania
 
-* [PM](Haslo-PM.md) - PMO wspiera lub kontroluje pracę Project Managerów.
-* [Portfolio](Haslo-Portfolio.md) - PMO często dostarcza dane do zarządzania portfelem.
-* [Program](Haslo-Program.md) - w programach PMO pomaga koordynować wiele projektów.
-* [Governance Model](Haslo-Governance-Model.md) - PMO często definiuje lub utrzymuje governance.
-* [Status Report](Haslo-Status-Report.md) - PMO standaryzuje raportowanie statusu.
-* [RAID Log](Haslo-RAID-Log.md) - PMO może wymagać spójnego prowadzenia ryzyk, problemów i zależności.
+* [PM](Haslo-PM) - PMO wspiera lub kontroluje pracę Project Managerów.
+* [Portfolio](Haslo-Portfolio) - PMO często dostarcza dane do zarządzania portfelem.
+* [Program](Haslo-Program) - w programach PMO pomaga koordynować wiele projektów.
+* [Governance Model](Haslo-Governance-Model) - PMO często definiuje lub utrzymuje governance.
+* [Status Report](Haslo-Status-Report) - PMO standaryzuje raportowanie statusu.
+* [RAID Log](Haslo-RAID-Log) - PMO może wymagać spójnego prowadzenia ryzyk, problemów i zależności.
 
 ## Typowe błędy / nieporozumienia
 

@@ -1,12 +1,12 @@
 # Success Criteria
 
-[Strona główna](Home.md) | [Pełny słownik](Slownik.md) | [Fundamenty projektu](Fundamenty-projektu.md)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [Fundamenty projektu](Fundamenty-projektu)
 
 ## Definicja
 
 Success Criteria to mierzalne warunki, po których można stwierdzić, że projekt lub inicjatywa zakończyły się sukcesem. Mogą dotyczyć delivery, jakości, budżetu, czasu, adopcji, efektu biznesowego lub satysfakcji użytkowników. Dobre kryteria sukcesu są ustalone przed oceną projektu, a nie dopisywane po fakcie.
 
-**Kategoria:** [Fundamenty projektu](Fundamenty-projektu.md)
+**Kategoria:** [Fundamenty projektu](Fundamenty-projektu)
 
 ## Po co to istnieje
 
@@ -57,12 +57,12 @@ W codziennej pracy PM używa ich do sprawdzania, czy projekt nadal zmierza do wy
 
 ## Powiązania
 
-* [Objective](Haslo-Objective.md) - cel wskazuje kierunek, a success criteria mówią, jak ocenić jego osiągnięcie.
-* [Outcome](Haslo-Outcome.md) - część kryteriów sukcesu może dotyczyć efektów biznesowych.
-* [KPI](Haslo-KPI.md) - wskaźniki mogą być używane jako kryteria sukcesu.
-* [Acceptance Criteria](Haslo-Acceptance-Criteria.md) - określają akceptację konkretnego elementu, a nie całego sukcesu projektu.
-* [Benefits Realization](Haslo-Benefits-Realization.md) - sprawdza, czy kryteria dotyczące korzyści zostały spełnione.
-* [Project Charter](Haslo-Project-Charter.md) - powinien zawierać lub wskazywać kryteria sukcesu.
+* [Objective](Haslo-Objective) - cel wskazuje kierunek, a success criteria mówią, jak ocenić jego osiągnięcie.
+* [Outcome](Haslo-Outcome) - część kryteriów sukcesu może dotyczyć efektów biznesowych.
+* [KPI](Haslo-KPI) - wskaźniki mogą być używane jako kryteria sukcesu.
+* [Acceptance Criteria](Haslo-Acceptance-Criteria) - określają akceptację konkretnego elementu, a nie całego sukcesu projektu.
+* [Benefits Realization](Haslo-Benefits-Realization) - sprawdza, czy kryteria dotyczące korzyści zostały spełnione.
+* [Project Charter](Haslo-Project-Charter) - powinien zawierać lub wskazywać kryteria sukcesu.
 
 ## Typowe błędy / nieporozumienia
 

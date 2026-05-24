@@ -1,9 +1,9 @@
 # Prioritization
 
-[Strona główna](Home.md) | [Pełny słownik](Slownik.md) | [Zakres i wymagania](Zakres-i-wymagania.md)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [Zakres i wymagania](Zakres-i-wymagania)
 
 ## Definicja
 
 Proces ustalania kolejności realizacji zadań na podstawie wartości biznesowej, ryzyka, zależności, kosztu i wpływu na cele produktu lub projektu.
 
-**Kategoria:** [Zakres i wymagania](Zakres-i-wymagania.md)
+**Kategoria:** [Zakres i wymagania](Zakres-i-wymagania)
