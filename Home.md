@@ -6,17 +6,17 @@ Zacznij naukę od [https://unamatasanatarai.github.io/fiszki-flashcards-project-
 
 ## Zacznij tutaj
 
-| Obszar | Liczba haseł | Do czego służy |
+| Obszar | Do czego służy |
 | --- | ---: | --- |
-| [Zakupy i kontakt z klientem](Zakupy-i-kontakt-z-klientem) | 20 | Zapytania, oferty, kontrakty, warunki handlowe i pierwsze rozmowy z klientem. |
-| [Klient i współpraca](Klient-i-wspolpraca) | 26 | Interesariusze, ład zarządczy, komunikacja, akceptacje i praktyki współpracy. |
-| [Fundamenty projektu](Fundamenty-projektu) | 18 | Podstawowe pojęcia opisujące projekty, programy, portfele, rezultaty i nadzór. |
-| [Zakres i wymagania](Zakres-i-wymagania) | 25 | Kontrola zakresu, wymagania, backlog, priorytety i kryteria akceptacji. |
-| [Role](Role) | 21 | Najczęstsze role projektowe, produktowe, dostawcze, techniczne i związane z dostawcami. |
-| [Planowanie i harmonogram](Planowanie-i-harmonogram) | 18 | Plany, estymacje, zależności, terminy, capacity i kontrola harmonogramu. |
-| [Budżet i finanse](Budzet-i-finanse) | 16 | Budżet, prognozy kosztowe, modele rozliczeń, rezerwy i kontrola finansowa. |
-| [Kontrola i raportowanie](Kontrola-i-raportowanie) | 14 | Raportowanie, metryki, rejestry, odchylenia, audyty, zgodność i wnioski z realizacji. |
-| [Ryzyko i problemy](Ryzyko-i-problemy) | 14 | Ryzyka, problemy, blockery, impedimenty, rejestry ryzyk i strategie reakcji. |
+| [Zakupy i kontakt z klientem](Zakupy-i-kontakt-z-klientem) | Zapytania, oferty, kontrakty, warunki handlowe i pierwsze rozmowy z klientem. |
+| [Klient i współpraca](Klient-i-wspolpraca) | Interesariusze, ład zarządczy, komunikacja, akceptacje i praktyki współpracy. |
+| [Fundamenty projektu](Fundamenty-projektu) | Podstawowe pojęcia opisujące projekty, programy, portfele, rezultaty i nadzór. |
+| [Zakres i wymagania](Zakres-i-wymagania) | Kontrola zakresu, wymagania, backlog, priorytety i kryteria akceptacji. |
+| [Role](Role) | Najczęstsze role projektowe, produktowe, dostawcze, techniczne i związane z dostawcami. |
+| [Planowanie i harmonogram](Planowanie-i-harmonogram) | Plany, estymacje, zależności, terminy, capacity i kontrola harmonogramu. |
+| [Budżet i finanse](Budzet-i-finanse) | Budżet, prognozy kosztowe, modele rozliczeń, rezerwy i kontrola finansowa. |
+| [Kontrola i raportowanie](Kontrola-i-raportowanie) | Raportowanie, metryki, rejestry, odchylenia, audyty, zgodność i wnioski z realizacji. |
+| [Ryzyko i problemy](Ryzyko-i-problemy) | Ryzyka, problemy, blockery, impedimenty, rejestry ryzyk i strategie reakcji. |
 
 ## Szybka nawigacja
 
@@ -24,4 +24,3 @@ Zacznij naukę od [https://unamatasanatarai.github.io/fiszki-flashcards-project-
 - [Ścieżki nauki](Sciezki-nauki) - proponowana kolejność czytania dla osób na różnych poziomach.
 - [Jak rozwijać wiki](Contributing) - zasady dodawania i utrzymywania haseł.
 
-Aktualny rozmiar słownika: **171 unikalnych haseł**.
