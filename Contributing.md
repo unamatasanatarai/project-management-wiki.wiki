@@ -2,20 +2,6 @@
 
 Wiki ma być praktyczna, łatwa do przeszukiwania i prosta w rozbudowie.
 
-# Plan uzupełniania haseł
-
-Ta strona służy do śledzenia postępu prac nad pełną dokumentacją każdego hasła w wiki. Checkbox przy haśle należy zaznaczyć dopiero wtedy, gdy strona hasła spełnia kryteria kompletności opisane niżej.
-
-[Strona główna](Home) | [Pełny słownik](Slownik)
-
-## Jak pracować z checklistą
-
-1. Wybierz hasło z checklisty.
-2. Otwórz podlinkowaną stronę hasła.
-3. Uzupełnij dokumentację zgodnie z kryteriami kompletności.
-4. Po przeglądzie merytorycznym zmień checkbox z `[ ]` na `[x]`.
-5. Jeśli hasło wymaga decyzji terminologicznej, zostaw checkbox niezaznaczony i dopisz notatkę na stronie hasła.
-
 # Standard uzupełniania haseł w wiki
 
 ## 1. Cel wiki
@@ -171,7 +157,7 @@ Hasło jest NIEKOMPLETNE jeśli:
 
 ## 12. Checklist review
 
-Przed oznaczeniem `[x]` sprawdź:
+Przed dodaniem hasła do wiki sprawdź:
 
 * [ ] Czy definicja jest jednoznaczna?
 * [ ] Czy przykład jest realny?
@@ -182,12 +168,11 @@ Przed oznaczeniem `[x]` sprawdź:
 
 ---
 
-## 13. Kryterium oznaczenia `[x]`
+## 13. Kryterium dodania hasła do listy
 
-Checkbox można zaznaczyć tylko jeśli:
+Zaznacz checkboxa tylko jeśli:
 
 * wszystkie sekcje obowiązkowe są uzupełnione,
-* reviewer nie ma pytań,
 * nie ma otwartych decyzji terminologicznych,
 * hasło nie zawiera „placeholder thinking”.
 
@@ -220,11 +205,11 @@ Reviewer:
 * nie poprawia stylu, tylko sens,
 * usuwa ogólne zdania,
 * wymusza przykład lub kontekst,
-* blokuje oznaczenie `[x]` jeśli hasło nie jest operacyjne.
+* blokuje dodanie do listy jeśli hasło nie jest operacyjne.
 
 Reviewer ma prawo:
 
-* cofnąć status kompletności,
+* usunąć dodanie do listy,
 * dodać notatkę decyzyjną,
 * wymusić rozbicie hasła na 2.
 

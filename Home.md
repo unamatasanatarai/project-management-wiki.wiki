@@ -22,7 +22,6 @@ Zacznij naukę od [https://unamatasanatarai.github.io/fiszki-flashcards-project-
 
 - [Pełny słownik](Slownik) - wszystkie hasła alfabetycznie, z linkami do dedykowanych stron.
 - [Ścieżki nauki](Sciezki-nauki) - proponowana kolejność czytania dla osób na różnych poziomach.
-- [Plan uzupełniania haseł](Plan-uzupelniania-hasel) - checklista postępu dla kompletnej dokumentacji każdego hasła.
 - [Jak rozwijać wiki](Contributing) - zasady dodawania i utrzymywania haseł.
 
 Aktualny rozmiar słownika: **171 unikalnych haseł**.
