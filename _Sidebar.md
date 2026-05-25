@@ -48,14 +48,15 @@
 
 ## Budżet i finanse
 - [Budget / BAC](Budget-BAC)
+- [[Burn Rate]]
+- [CAPEX / OPEX](CAPEX-OPEX)
 - [[Cost Baseline]]
 - [[Financial Tracking]]
+- [[Fixed Price]]
 - [[Forecast]]
+- [[PERT]]
 - [[ROI]]
 - [T&M](T-and-M)
-- [[Fixed Price]]
-- [CAPEX / OPEX](CAPEX-OPEX)
-- [[Burn Rate]]
 
 
 ## Ryzyko i problemy
@@ -245,6 +246,7 @@
 - [OKR](OKR)
 - [Outcome](Outcome)
 - [Persona](Persona)
+- [PERT](PERT)
 - [Phase](Phase)
 - [PM](PM)
 - [PMO](PMO)

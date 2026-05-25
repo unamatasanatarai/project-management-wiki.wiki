@@ -24,6 +24,7 @@ Budżet, prognozy kosztowe, modele rozliczeń, rezerwy i kontrola finansowa.
 | [Invoice / PO](Invoice-PO) | PO (Purchase Order) to formalne zamówienie klienta zatwierdzające zakup usług lub produktów, a Invoice to faktura wystawiana za zrealizowaną pracę. PO jest często wymagane przed rozpoczęciem prac lub wystawieniem faktury. Prawidłowy obieg tych dokumentów jest kluczowy dla rozliczeń i cash flow. |
 | [Burn Rate](Burn-Rate) | Wskaźnik pokazujący tempo zużywania budżetu projektu lub środków finansowych organizacji. Pomaga przewidywać, jak długo projekt może być finansowany przy obecnym poziomie wydatków. Jest szczególnie istotny w startupach i projektach finansowanych inwestycyjnie. |
 | [Financial Tracking](Financial-Tracking) | Proces bieżącego monitorowania budżetu, kosztów, forecastów, faktur i płatności projektowych. Pozwala szybko wykrywać odchylenia finansowe oraz podejmować działania korygujące. Jest jednym z podstawowych obowiązków PM-a i Delivery Managera. |
+| [PERT](PERT) | Program Evaluation and Review Technique to metoda oceny harmonogramu projektu i ryzyka opóźnień na podstawie różnych scenariuszy czasu realizacji zadań. Pomaga sprawdzić, czy projekt IT jest „zdrowy” pod względem terminów, zależności i realności planu. |
 
 ## Powiązane obszary
 
