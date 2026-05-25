@@ -8,20 +8,20 @@ Ryzyka, problemy, blockery, impedimenty, rejestry ryzyk i strategie reakcji.
 
 | Hasło | Krótka definicja |
 | --- | --- |
-| [Risk](Risk) | Potencjalne zdarzenie mogące pozytywnie lub negatywnie wpłynąć na projekt. Ryzyko jeszcze nie wystąpiło i wymaga identyfikacji, oceny oraz planu reakcji. |
-| [Issue](Issue) | Problem, który już wystąpił i wpływa na projekt. Wymaga natychmiastowego działania, właściciela oraz często eskalacji. |
 | [Blocker](Blocker) | Blocker to przeszkoda, która całkowicie uniemożliwia realizację zadania lub dalszy postęp prac. Usuwanie blockerów jest kluczową odpowiedzialnością PM-a lub Scrum Mastera. |
 | [Impediment](Impediment) | Impediment to przeszkoda, która nie blokuje pracy całkowicie, ale spowalnia działania zespołu lub utrudnia realizację zadania. Usuwanie impedimentów jest ważną odpowiedzialnością PM-a lub Scrum Mastera. |
-| [Risk Register](Risk-Register) | Formalny rejestr ryzyk projektu zawierający opis ryzyka, prawdopodobieństwo, wpływ, priorytet, właściciela i plan reakcji. |
-| [Mitigation](Mitigation) | Działania zmniejszające prawdopodobieństwo wystąpienia ryzyka lub ograniczające jego wpływ na projekt. Typowe strategie mitigacji obejmują m.in.: avoid, reduce, transfer, delegate, accept, ignore oraz contingency plan. |
+| [Issue](Issue) | Problem, który już wystąpił i wpływa na projekt. Wymaga natychmiastowego działania, właściciela oraz często eskalacji. |
+| [Mitigation: accept](Mitigation-accept) | Strategia mitigacji polegająca na świadomej akceptacji ryzyka bez podejmowania dodatkowych działań zapobiegawczych. Stosowana zwykle wtedy, gdy koszt mitigacji przewyższa potencjalne skutki ryzyka. |
 | [Mitigation: avoid](Mitigation-avoid) | Strategia mitigacji polegająca na całkowitym wyeliminowaniu ryzyka poprzez zmianę planu, zakresu lub sposobu realizacji projektu. Przykład: rezygnacja z niestabilnej technologii. |
+| [Mitigation: contingency plan](Mitigation-contingency-plan) | Strategia polegająca na przygotowaniu planu awaryjnego uruchamianego w przypadku materializacji ryzyka. Przykład: zapasowy dostawca lub procedura disaster recovery. |
+| [Mitigation: delegate](Mitigation-delegate) | Strategia mitigacji polegająca na przekazaniu zarządzania ryzykiem lub odpowiedzialności innemu zespołowi, ekspertowi albo dostawcy posiadającemu większe kompetencje w danym obszarze. |
+| [Mitigation: ignore](Mitigation-ignore) | Podejście polegające na braku reakcji na ryzyko, często bez formalnej analizy lub decyzji. W odróżnieniu od accept, ignore zwykle oznacza pasywne pominięcie ryzyka. |
 | [Mitigation: reduce](Mitigation-reduce) | Strategia mitigacji polegająca na zmniejszeniu prawdopodobieństwa wystąpienia ryzyka lub ograniczeniu jego wpływu. Przykład: dodatkowe testy, monitoring lub backup dostawcy. |
 | [Mitigation: transfer](Mitigation-transfer) | Strategia mitigacji polegająca na przeniesieniu odpowiedzialności lub skutków ryzyka na stronę trzecią. Przykład: outsourcing, ubezpieczenie lub gwarancja dostawcy. |
-| [Mitigation: delegate](Mitigation-delegate) | Strategia mitigacji polegająca na przekazaniu zarządzania ryzykiem lub odpowiedzialności innemu zespołowi, ekspertowi albo dostawcy posiadającemu większe kompetencje w danym obszarze. |
-| [Mitigation: accept](Mitigation-accept) | Strategia mitigacji polegająca na świadomej akceptacji ryzyka bez podejmowania dodatkowych działań zapobiegawczych. Stosowana zwykle wtedy, gdy koszt mitigacji przewyższa potencjalne skutki ryzyka. |
-| [Mitigation: ignore](Mitigation-ignore) | Podejście polegające na braku reakcji na ryzyko, często bez formalnej analizy lub decyzji. W odróżnieniu od accept, ignore zwykle oznacza pasywne pominięcie ryzyka. |
-| [Mitigation: contingency plan](Mitigation-contingency-plan) | Strategia polegająca na przygotowaniu planu awaryjnego uruchamianego w przypadku materializacji ryzyka. Przykład: zapasowy dostawca lub procedura disaster recovery. |
+| [Mitigation](Mitigation) | Działania zmniejszające prawdopodobieństwo wystąpienia ryzyka lub ograniczające jego wpływ na projekt. Typowe strategie mitigacji obejmują m.in.: avoid, reduce, transfer, delegate, accept, ignore oraz contingency plan. |
+| [Risk Register](Risk-Register) | Formalny rejestr ryzyk projektu zawierający opis ryzyka, prawdopodobieństwo, wpływ, priorytet, właściciela i plan reakcji. |
 | [Risk Response](Risk-Response) | Strategia reakcji na ryzyko: avoid, mitigate, transfer lub accept. Każde istotne ryzyko powinno mieć przypisany plan reakcji. |
+| [Risk](Risk) | Potencjalne zdarzenie mogące pozytywnie lub negatywnie wpłynąć na projekt. Ryzyko jeszcze nie wystąpiło i wymaga identyfikacji, oceny oraz planu reakcji. |
 
 ## Powiązane obszary
 
