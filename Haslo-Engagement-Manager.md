@@ -7,3 +7,52 @@
 Manager odpowiedzialny za całościową jakość współpracy z klientem od strony operacyjnej i biznesowej. Łączy sprzedaż z delivery, monitoruje ryzyka, satysfakcję klienta oraz zgodność realizacji z ustaleniami kontraktowymi.
 
 **Kategoria:** [Klient i współpraca](Klient-i-wspolpraca)
+
+## Po co to istnieje
+
+Rola Engagement Managera (EM) istnieje po to, aby zapewnić, że obietnice złożone klientowi na etapie sprzedaży (Sales) zostaną prawidłowo przetłumaczone na działania zespołu realizacyjnego (Delivery), a sam klient pozostanie usatysfakcjonowany w długiej perspektywie. Często w dużych kontraktach występuje luka komunikacyjna między handlowcem a inżynierami – EM wypełnia tę przestrzeń.
+
+Podczas gdy Project Manager pilnuje harmonogramu i ticketów w konkretnym projekcie, EM patrzy na całą relację z klientem (często obejmującą wiele równoległych projektów i strumieni prac). EM dba o zdrowie biznesowe kontraktu, rozwiązuje konflikty o charakterze politycznym i strategicznym oraz identyfikuje nowe obszary, w których firma może pomóc klientowi.
+
+## Jak to działa w praktyce
+
+Engagement Manager działa na styku biznesu i operacji. Jest kluczowym partnerem dla klienta na poziomie dyrektorskim (Sponsorzy, Executive Stakeholders) oraz mentorem i wsparciem dla podległych Project Managerów.
+
+Typowe zadania Engagement Managera:
+
+* nadzór nad uruchomieniem współpracy (onboarding klienta, uzgodnienie Governance Model),
+* monitorowanie rentowności i marży finansowej na koncie klienta,
+* pełnienie roli najwyższego punktu eskalacji operacyjnej przed zaangażowaniem zarządu,
+* regularne badanie satysfakcji klienta i dbanie o wysoki wskaźnik retencji (zatrzymania kontraktu),
+* koordynowanie procesów renegocjacji umów, stawek oraz rozszerzania zespołów.
+
+## Przykład z projektu
+
+Firma IT realizuje dla banku transformację cyfrową składającą się z pięciu projektów zarządzanych przez różnych PM-ów. W jednym z projektów dochodzi do krytycznego opóźnienia, co wywołuje furię po stronie dyrektora banku. Dyrektor grozi zerwaniem całego kontraktu i nałożeniem kar.
+
+Engagement Manager wkracza do akcji. Odbywa bezpośrednie spotkanie ze sponsorem po stronie banku, zdejmując emocje z dyskusji. EM proponuje plan naprawczy (Recovery Plan), realokuje budżet między pozostałymi, stabilnymi projektami i osobiście renegocjuje warunki odbioru opóźnionego etapu. Dzięki temu relacja zostaje uratowana, PM-owie mogą wrócić do pracy w spokojnych warunkach, a firma unika kar umownych.
+
+## Gdzie to się pojawia
+
+Engagement Manager pojawia się w:
+
+* dużych firmach doradczych (consulting), globalnych agencjach i software house'ach obsługujących klientów enterprise,
+* strukturach Governance dużych programów i transformacji biznesowych,
+* cyklicznych przeglądach strategicznych (Steering Committee, QBR),
+* fazach transformacji sprzedaży w delivery (Handover ze sprzedaży do operacji).
+
+Dla PM-a Engagement Manager to tarcza ochronna i doradca. PM raportuje do EM-a ryzyka, które mogą wpłynąć na ogólną relację z klientem lub rentowność kontraktu.
+
+## Powiązania
+
+* [Account Manager](Haslo-Account-Manager) – EM ściśle współpracuje z AM-em; AM skupia się na celach czysto handlowych i sprzedażowych, EM na operacyjno-biznesowej jakości i stabilności współpracy.
+* [Delivery Manager](Haslo-Delivery-Manager) – EM i DM wspólnie dbają o to, by projekty były dowożone; DM odpowiada za inżynieryjną doskonałość procesów, EM za biznesowy kontekst relacji i satysfakcję sponsora.
+* [Sponsor](Haslo-Sponsor) – EM jest naturalnym partnerem do rozmów dla Sponsora i Executive Sponsora po stronie klienta.
+* [Governance Model](Haslo-Governance-Model) – EM współtworzy i nadzoruje przestrzeganie ładu zarządczego w relacji z klientem.
+
+## Typowe błędy / nieporozumienia
+
+* Wchodzenie w mikrozarządzanie projektami. EM, który próbuje przejąć obowiązki PM-a, zarządzać codziennymi spotkaniami zespołu i kontrolować poszczególne zadania. EM powinien operować na poziomie strategicznym i makro-operacyjnym.
+* Ukrywanie złych wiadomości przed klientem w celu „utrzymania dobrej atmosfery”. Zwlekanie z informacją o problemach w delivery niszczy zaufanie, którego EM ma obowiązek bronić.
+* „Sprzedawanie” zespołu bez konsultacji z delivery. Zgadzanie się na dodatkowe, nierealne terminy lub wymagania podczas lunchu z klientem, stawiające zespoły projektowe pod ścianą.
+* Brak zakorzenienia w realiach technicznych. EM, który zupełnie nie rozumie specyfiki dostarczanych usług (np. ograniczeń chmurowych), przez co staje się niewiarygodny w rozmowach z technologicznymi liderami klienta.
