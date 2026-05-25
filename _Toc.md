@@ -1,4 +1,3 @@
-```md
 # Table of Contents
 
 ## Fundamenty projektu
@@ -189,4 +188,3 @@
 - [[Technical Lead / Architect]]
 - [[UX/UI Designer]]
 - [[Vendor / Supplier]]
-```
