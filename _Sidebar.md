@@ -2,7 +2,6 @@
 - [[Home]]
 - [Pełny słownik](Slownik)
 
----
 
 ## Fundamenty projektu
 - [[Project]]
@@ -16,7 +15,6 @@
 - [[Portfolio]]
 - [[Program]]
 
----
 
 ## Zakres i wymagania
 - [[Scope]]
@@ -34,7 +32,6 @@
 - [[MVP]]
 - [[Scope Creep]]
 
----
 
 ## Planowanie i harmonogram
 - [[Roadmap]]
@@ -48,7 +45,6 @@
 - [[WBS]]
 - [[Milestone Plan]]
 
----
 
 ## Budżet i finanse
 - [Budget / BAC](Budget-BAC)
@@ -61,7 +57,6 @@
 - [CAPEX / OPEX](CAPEX-OPEX)
 - [[Burn Rate]]
 
----
 
 ## Ryzyko i problemy
 - [[Risk]]
@@ -73,7 +68,6 @@
 - [[Impediment]]
 - [[RAID Log]]
 
----
 
 ## Kontrola i raportowanie
 - [[Status Report]]
@@ -84,7 +78,6 @@
 - [[Lessons Learned Register]]
 - [[Compliance]]
 
----
 
 ## Klient i współpraca
 - [Client / Customer](Client-Customer)
@@ -97,7 +90,6 @@
 - [[Steering Committee]]
 - [[Governance Model]]
 
----
 
 ## Zakupy i kontakt z klientem
 - [[RFI]]
@@ -111,7 +103,6 @@
 - [[SLA]]
 - [[Vendor Evaluation]]
 
----
 
 ## Role
 - [[PM]]
@@ -125,7 +116,6 @@
 - [[Delivery Manager]]
 - [UX/UI Designer](UX-UI-Designer)
 
----
 
 ## Agile
 - [[DoR]]
@@ -136,7 +126,6 @@
 - [Lead Time / Cycle Time](Lead-Time-Cycle-Time)
 - [[Iteration Plan]]
 
----
 
 ## Enterprise / Governance
 - [[Executive Sponsor]]
@@ -147,7 +136,6 @@
 - [[Steering Committee]]
 - [[Governance Model]]
 
----
 
 ## A–Z
 - [Acceptance Criteria](Acceptance-Criteria)
