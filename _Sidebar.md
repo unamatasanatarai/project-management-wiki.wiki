@@ -1,5 +1,3 @@
-# PM Wiki
-
 ## Start
 - [[Home]]
 - [Pełny słownik](Slownik)
