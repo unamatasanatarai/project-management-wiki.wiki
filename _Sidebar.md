@@ -53,14 +53,14 @@
 ---
 
 ## Budżet i finanse
-- [[Budget / BAC]]
+- [Budget / BAC](Budget-BAC)
 - [[Cost Baseline]]
 - [[Financial Tracking]]
 - [[Forecast]]
 - [[ROI]]
-- [[T&M]]
+- [T&M](T-and-M)
 - [[Fixed Price]]
-- [[CAPEX / OPEX]]
+- [CAPEX / OPEX](CAPEX-OPEX)
 - [[Burn Rate]]
 
 ---
@@ -89,7 +89,7 @@
 ---
 
 ## Klient i współpraca
-- [[Client / Customer]]
+- [Client / Customer](Client-Customer)
 - [[Stakeholder]]
 - [[Sponsor]]
 - [[Kick-off Meeting]]
@@ -121,21 +121,21 @@
 - [[Scrum Master]]
 - [[BA]]
 - [[Developer]]
-- [[QA / Tester]]
+- [QA / Tester](QA-Tester)
 - [[Solution Architect]]
 - [[Engineering Manager]]
 - [[Delivery Manager]]
-- [[UX/UI Designer]]
+- [UX/UI Designer](UX-UI-Designer)
 
 ---
 
 ## Agile
 - [[DoR]]
 - [[DoD]]
-- [[Refinement / Grooming]]
+- [Refinement / Grooming](Refiniement-Grooming)
 - [[MoSCoW Prioritization]]
-- [[Burndown / Burnup Chart]]
-- [[Lead Time / Cycle Time]]
+- [Burndown / Burnup Chart](Burndown-Burnup-Chart)
+- [Lead Time / Cycle Time](Lead-Time-Cycle-Time)
 - [[Iteration Plan]]
 
 ---
