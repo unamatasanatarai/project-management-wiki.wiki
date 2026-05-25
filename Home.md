@@ -7,7 +7,7 @@ Zacznij naukę od [https://unamatasanatarai.github.io/fiszki-flashcards-project-
 ## Zacznij tutaj
 
 | Obszar | Do czego służy |
-| --- | ---: | --- |
+| --- | --- |
 | [Zakupy i kontakt z klientem](Zakupy-i-kontakt-z-klientem) | Zapytania, oferty, kontrakty, warunki handlowe i pierwsze rozmowy z klientem. |
 | [Klient i współpraca](Klient-i-wspolpraca) | Interesariusze, ład zarządczy, komunikacja, akceptacje i praktyki współpracy. |
 | [Fundamenty projektu](Fundamenty-projektu) | Podstawowe pojęcia opisujące projekty, programy, portfele, rezultaty i nadzór. |
