@@ -2,7 +2,7 @@
 
 ## Start
 - [[Home]]
-- [[Pełny słownik]]
+- [Pełny słownik](Slownik)
 
 ---
 
@@ -46,7 +46,7 @@
 - [[Critical Path]]
 - [[Dependency]]
 - [[Capacity Planning]]
-- [[Resource Planning / Allocation]]
+- [Resource Planning / Allocation](Resource-Planning-Allocation)
 - [[WBS]]
 - [[Milestone Plan]]
 
@@ -152,4 +152,4 @@
 ---
 
 ## A–Z
-- [[Pełny słownik]]
+- [Pełny słownik](Slownik)
