@@ -1,6 +1,6 @@
 # Wiki Zarządzania Projektami
 
-Jedno miejsce do nauki pojęć, definicji i praktycznego słownictwa używanego w zarządzaniu projektami. 
+![Czytaj Wiki, bądź legendą!](look-at-me.png)
 
 Zacznij naukę od [https://unamatasanatarai.github.io/fiszki-flashcards-project-management/](https://unamatasanatarai.github.io/fiszki-flashcards-project-management/) ale pamiętaj, że niektóre terminy mogą mieć różne polskie odpowiedniki, które mogą się różnić w zależności od firmy i branży.
 
