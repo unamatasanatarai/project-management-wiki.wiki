@@ -27,9 +27,25 @@ Typowe zadania w obszarze Compliance:
 
 ## Przykład z projektu
 
-Zespół tworzy aplikację fintechową do szybkich płatności. Architekt proponuje logowanie wszystkich danych przesyłanych przez użytkownika do bazy w celu ułatwienia debugowania. 
+### Sytuacja
 
-Dział Compliance blokuje to rozwiązanie podczas review: logowanie pełnych numerów kart płatniczych i kodów CVV narusza standardy PCI-DSS. Dzięki tej interwencji system zostaje przeprojektowany tak, by maskować wrażliwe dane. Firma unika kary szacowanej na setki tysięcy euro oraz potencjalnego wycieku danych.
+Program ma pięć strumieni: integracje, migrację, UX, szkolenia i compliance. Każdy raportuje inaczej, więc sponsor widzi aktywność, ale nie widzi realnego wpływu opóźnień. „Compliance” pomaga zbudować wspólny obraz stanu projektu.
+
+### Jak to wygląda w praktyce
+
+1. PMO ustala jeden rytm raportowania i wspólne progi statusu.
+2. Decyzje, akcje, ryzyka i problemy mają ownerów oraz terminy.
+3. Status pokazuje trend i wpływ, a nie tylko listę wykonanych zadań.
+4. Komitet sterujący dostaje tematy wymagające decyzji, nie kronikę pracy zespołu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło buduje wspólny obraz stanu projektu: decyzje, działania, ryzyka, problemy i odchylenia są widoczne w jednym rytmie raportowania. Sponsorzy dostają sygnał do decyzji, a nie kronikę aktywności.
+
+### Gdy tego zabraknie
+
+Bez tego projekt może świecić na zielono w raporcie, mimo że decyzje, zależności i ryzyka przesuwają termin.
+
 
 ## Gdzie to się pojawia
 

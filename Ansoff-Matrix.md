@@ -22,9 +22,25 @@ Połączenie tych dwóch wymiarów pozwala wybrać jedną z czterech strategii. 
 
 ## Przykład z projektu
 
-Firma sprzedająca oprogramowanie dla branży logistycznej osiągnęła wysoki udział w swoim obecnym rynku. Zespół strategiczny wykorzystuje Ansoff Matrix, aby ocenić kolejne kroki rozwoju.
+### Sytuacja
 
-Analiza pokazuje, że wejście do nowych krajów będzie strategią rozwoju rynku, natomiast stworzenie nowego produktu wykorzystującego sztuczną inteligencję będzie strategią rozwoju produktu. Dzięki temu zarząd może porównać poziom ryzyka i wymagane inwestycje dla obu opcji.
+Zarząd firmy usługowej rozważa zakup platformy, outsourcing procesu albo budowę własnego narzędzia. Każda opcja ma inny koszt, wpływ na ludzi, ryzyko prawne i czas wdrożenia. „Ansoff Matrix” pomaga podjąć decyzję, która nie kończy się na wyborze technologii.
+
+### Jak to wygląda w praktyce
+
+1. Zespół opisuje opcje i kryteria decyzji.
+2. Prawny lub compliance wskazuje ograniczenia i wymagane zgody.
+3. Liderzy operacyjni oceniają wpływ na proces oraz ludzi.
+4. Decyzja dostaje plan wdrożenia, mierniki i właściciela.
+
+### Co to zmienia w pracy
+
+W praktyce hasło pomaga podjąć decyzję organizacyjną z pełnym kontekstem: cel, ograniczenia prawne, wpływ na ludzi, koszt i sposób wdrożenia. Dzięki temu strategia nie kończy się na wyborze narzędzia.
+
+### Gdy tego zabraknie
+
+Bez tego organizacja może kupić narzędzie, ale nie zmienić procesu, odpowiedzialności ani sposobu mierzenia efektu.
+
 
 ## Gdzie to się pojawia
 

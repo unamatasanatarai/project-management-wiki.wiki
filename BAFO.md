@@ -27,9 +27,25 @@ Typowe zadania przy przygotowaniu BAFO:
 
 ## Przykład z projektu
 
-Firma bierze udział w przetargu na system CRM za kwotę wyjściową 1 000 000 PLN. Po prezentacjach klient wysyła zaproszenie do BAFO, sugerując, że konkurencja jest tańsza. 
+### Sytuacja
 
-Zespół analizuje ryzyka i decyduje się na obniżenie ceny do 880 000 PLN poprzez rezygnację z jednej niestandardowej integracji i zmniejszenie rezerwy na ryzyko (Contingency). Oferta zostaje wysłana. Od tego momentu cena jest zablokowana – klient albo ją przyjmuje i podpisuje umowę, albo odrzuca ofertę.
+Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „BAFO” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+
+### Jak to wygląda w praktyce
+
+1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
+2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
+3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
+4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+
+### Co to zmienia w pracy
+
+W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
+
+### Gdy tego zabraknie
+
+Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+
 
 ## Gdzie to się pojawia
 

@@ -23,11 +23,25 @@ Health Check i Audit różnią się intencją oraz sposobem prowadzenia:
 
 ## Przykład z projektu
 
-W dużym projekcie migracji danych PM od 3 miesięcy raportuje status "Zielony" (Green), opierając się na zapewnieniach liderów technicznych. 
+### Sytuacja
 
-PMO uruchamia **Health Check**. W trakcie wywiadów wychodzi na jaw, że środowisko testowe nie jest gotowe, a zespół QA ma miesięczne opóźnienie w pisaniu skryptów automatycznych. Status projektu zostaje natychmiast zmieniony na "Czerwony", a PMO pomaga przeorganizować pracę i pozyskać dodatkowych testerów. 
+Program ma pięć strumieni: integracje, migrację, UX, szkolenia i compliance. Każdy raportuje inaczej, więc sponsor widzi aktywność, ale nie widzi realnego wpływu opóźnień. „Health Check / Audit” pomaga zbudować wspólny obraz stanu projektu.
 
-Miesiąc później klient przysyła zewnętrznego **audytora**, który sprawdza, czy procedury dostępu do danych produkcyjnych są zgodne z normą ISO 27001. Audytor wykrywa, że dwóch deweloperów ma zbyt szerokie uprawnienia, wpisuje to jako krytyczną niezgodność (Non-conformance) i daje organizacji 7 dni na zablokowanie dostępów pod groźbą kar umownych.
+### Jak to wygląda w praktyce
+
+1. PMO ustala jeden rytm raportowania i wspólne progi statusu.
+2. Decyzje, akcje, ryzyka i problemy mają ownerów oraz terminy.
+3. Status pokazuje trend i wpływ, a nie tylko listę wykonanych zadań.
+4. Komitet sterujący dostaje tematy wymagające decyzji, nie kronikę pracy zespołu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło buduje wspólny obraz stanu projektu: decyzje, działania, ryzyka, problemy i odchylenia są widoczne w jednym rytmie raportowania. Sponsorzy dostają sygnał do decyzji, a nie kronikę aktywności.
+
+### Gdy tego zabraknie
+
+Bez tego projekt może świecić na zielono w raporcie, mimo że decyzje, zależności i ryzyka przesuwają termin.
+
 
 ## Gdzie to się pojawia
 

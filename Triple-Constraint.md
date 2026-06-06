@@ -29,11 +29,25 @@ W nowoczesnym delivery często dodaje się też jakość jako czwarty wymiar. Na
 
 ## Przykład z projektu
 
-Zespół ma wdrożyć MVP do końca września za 500 000 PLN. W lipcu klient prosi o dodanie integracji z dodatkowym systemem.
+### Sytuacja
 
-PM pokazuje trzy opcje: przesunąć go-live o 4 tygodnie, zwiększyć budżet i dodać ludzi, albo usunąć mniej ważną funkcję z MVP. Jeśli klient oczekuje dodatkowej integracji bez zmiany terminu i budżetu, realnym skutkiem będzie przeciążenie zespołu, mniej testów albo niedowiezienie innego elementu.
+Firma wymienia system obsługi zamówień, bo chce skrócić czas obsługi z 3 dni do 4 godzin. „Triple Constraint” pomaga połączyć codzienną pracę zespołu z celem projektu, zakresem, ograniczeniami i kryteriami sukcesu.
 
-Triple Constraint zamienia tę rozmowę z presji na zespół w decyzję biznesową.
+### Jak to wygląda w praktyce
+
+1. Sponsor potwierdza cel biznesowy i miernik sukcesu.
+2. PM opisuje zakres, ograniczenia i założenia startowe.
+3. Zespół wie, jakie deliverables są potrzebne do osiągnięcia rezultatu.
+4. Zmiany są oceniane przez wpływ na cel, nie tylko przez łatwość wykonania.
+
+### Co to zmienia w pracy
+
+W praktyce hasło łączy codzienną pracę z celem projektu: zakresem, rezultatem, granicami i kryteriami sukcesu. Dzięki temu zespół nie myli dostarczenia artefaktu z osiągnięciem wartości biznesowej.
+
+### Gdy tego zabraknie
+
+Bez tego zespół dowozi aktywności, ale nikt nie potrafi powiedzieć, czy projekt poprawił wynik biznesowy.
+
 
 ## Gdzie to się pojawia
 

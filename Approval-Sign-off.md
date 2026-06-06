@@ -27,9 +27,25 @@ Typowe kroki w procesie:
 
 ## Przykład z projektu
 
-Dostawca kończy etap analizy biznesowej i przekazuje dokument specyfikacji wymagań. PM wysyła prośbę o sign-off do Product Ownera po stronie klienta. PO odpisuje oficjalnie: „Akceptuję wersję 1.0”. 
+### Sytuacja
 
-Dwa tygodnie później prezes klienta pyta o nową funkcję, której nie ma w specyfikacji. Dzięki posiadaniu sign-offu, PM może spokojnie otworzyć proces Change Control i wycenić tę funkcję jako dodatkowo płatny Change Request (CR), zamiast robić to za darmo w ramach starego budżetu.
+W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Approval / Sign-off” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+
+### Jak to wygląda w praktyce
+
+1. PM wskazuje jednego właściciela decyzji po stronie klienta.
+2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
+3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
+4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
+
+### Gdy tego zabraknie
+
+Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+
 
 ## Gdzie to się pojawia
 

@@ -22,9 +22,25 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-Zespół przygotowuje inicjatywę związaną z obszarem: AI, Agenci i Prompting. Podczas warsztatu pojawia się pojęcie Human in the Loop, bo pomaga nazwać ważny element rozwiązania lub ryzyka. PM, lider biznesowy albo właściciel produktu zapisuje je w dokumentacji i doprecyzowuje, jak wpływa na zakres, decyzje oraz sposób mierzenia efektów.
+### Sytuacja
 
-Dzięki temu uczestnicy spotkania mają wspólny język. Łatwiej ustalić, czy temat wymaga osobnej analizy, dodatkowych danych, konsultacji technicznej, decyzji zakupowej albo testu w małej skali.
+Firma wdraża asystenta AI dla supportu. Model ma podpowiadać odpowiedzi, ale nie może sam obiecywać zwrotu pieniędzy, zmieniać statusu reklamacji ani cytować nieaktualnej procedury. „Human in the Loop” pokazuje, gdzie w rozwiązaniu jest kontrola, kontekst, test lub granica automatyzacji.
+
+### Jak to wygląda w praktyce
+
+1. Owner procesu określa, które decyzje zostają u człowieka.
+2. Zespół przygotowuje prompt, źródła kontekstu i zestaw testów jakości.
+3. Odpowiedzi modelu są logowane razem ze źródłami i poprawkami konsultanta.
+4. Ryzykowne przypadki trafiają do eksperta zamiast do automatycznej odpowiedzi.
+
+### Co to zmienia w pracy
+
+W praktyce hasło pokazuje, gdzie w rozwiązaniu AI jest kontekst, kontrola człowieka, test jakości i granica automatyzacji. To chroni przed pewnie brzmiącą odpowiedzią modelu, która nie ma oparcia w danych lub procedurze.
+
+### Gdy tego zabraknie
+
+Bez tego AI brzmi sprawnie, ale może działać poza procedurą, powielać błędy albo podejmować decyzje bez mandatu.
+
 
 ## Gdzie to się pojawia
 

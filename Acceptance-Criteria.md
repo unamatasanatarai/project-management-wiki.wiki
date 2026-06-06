@@ -30,17 +30,24 @@ Acceptance Criteria nie zastępują pełnej analizy wymagań, ale pomagają zami
 
 ## Przykład z projektu
 
-User story: „Jako klient chcę zresetować hasło, aby odzyskać dostęp do konta”.
+### Sytuacja
 
-Acceptance Criteria:
+User story brzmi: „klient może zresetować hasło”. Acceptance Criteria zamieniają to zdanie w warunki odbioru, które QA i biznes mogą sprawdzić bez domysłów.
 
-* użytkownik może poprosić o reset hasła przez email przypisany do konta,
-* link resetujący jest ważny przez 30 minut,
-* po użyciu linku drugi raz system pokazuje komunikat o nieważnym linku,
-* hasło musi spełniać politykę bezpieczeństwa,
-* po zmianie hasła użytkownik otrzymuje email potwierdzający.
+### Jak to wygląda w praktyce
 
-Bez tych kryteriów zespół mógłby zbudować tylko prosty formularz resetu i pominąć czas ważności linku, komunikaty błędów albo potwierdzenie zmiany.
+1. Link resetu wygasa po 30 minutach.
+2. Ten sam link użyty drugi raz pokazuje komunikat o nieważności.
+3. Nowe hasło musi spełniać politykę bezpieczeństwa.
+4. Po zmianie hasła użytkownik dostaje email potwierdzający.
+
+### Co to zmienia w pracy
+
+Po takim przykładzie wiadomo, gdzie kończy się luźna potrzeba klienta, a zaczyna zakres możliwy do zaprojektowania, przetestowania i odebrania. Hasło działa jak filtr na niejasności: wymusza dopisanie wyjątków, kryteriów i odpowiedzialności zanim praca trafi do developmentu.
+
+### Gdy tego zabraknie
+
+Bez tych kryteriów developer dowozi formularz, ale pomija czas ważności linku, przypadki błędów i potwierdzenie dla użytkownika.
 
 ## Gdzie to się pojawia
 

@@ -23,11 +23,25 @@ Dla dostawcy to szansa na wysokie zyski (jeśli zespół zadziała efektywnie i 
 
 ## Przykład z projektu
 
-Software house podpisuje umowę Fixed Price na budowę prostej aplikacji dla urzędu miasta za 100 000 PLN. W specyfikacji zapisano: „Logowanie za pomocą loginu i hasła”. 
+### Sytuacja
 
-W trakcie projektu urzędnicy mówią: „Chcemy jeszcze logowanie przez Węzeł Krajowy i profil zaufany”. W modelu Fixed Price PM odpowiada: „Nie ma tego w umowie. To jest nowa funkcja. Przygotuję Change Request – koszt to dodatkowe 25 000 PLN i wydłużenie projektu o 2 tygodnie. Bez podpisu aneksu tego nie dotykamy”. 
+Projekt e-commerce ma budżet bazowy 900 tys. zł, po sześciu tygodniach wydano 310 tys. zł, a klient prosi o dodatkową integrację z marketplace. „Fixed Price” pomaga policzyć, czy zmiana mieści się w planie, wymaga CR-u, obniża marżę albo przesuwa forecast końcowy.
 
-Gdyby PM uległ i zrobił to za darmo, projekt przestałby być rentowny.
+### Jak to wygląda w praktyce
+
+1. PM aktualizuje arkusz kosztów o actual cost i forecast.
+2. Delivery manager sprawdza, ile capacity zostaje do końca etapu.
+3. Account manager oddziela koszt bazowy od płatnej zmiany zakresu.
+4. Sponsor dostaje informację o wpływie na budżet zanim praca zostanie obiecana klientowi.
+
+### Co to zmienia w pracy
+
+W praktyce hasło zamienia rozmowę o pieniądzach w konkret: koszt bazowy, odchylenie, forecast, fakturę albo wpływ zmiany na marżę. Dzięki temu PM może ostrzec sponsora wcześniej, zamiast tłumaczyć przekroczenie po fakcie.
+
+### Gdy tego zabraknie
+
+Bez tego projekt może być statusowo zielony, a finansowo tracić marżę przez drobne zmiany, niedoszacowane testy i niepilnowane faktury.
+
 
 ## Gdzie to się pojawia
 

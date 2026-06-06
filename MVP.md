@@ -31,9 +31,24 @@ MVP nie zwalnia z jakości. Produkt może mieć mały zakres, ale musi działać
 
 ## Przykład z projektu
 
-Firma chce zbudować portal klienta z płatnościami, reklamacjami, historią zamówień i programem lojalnościowym. MVP zostaje ograniczone do logowania, historii zamówień i pobierania faktur, bo główne założenie brzmi: „klienci będą samodzielnie pobierać dokumenty zamiast pisać do supportu”.
+### Sytuacja
 
-Po 60 dniach zespół mierzy spadek zgłoszeń o faktury. Jeśli efekt jest widoczny, rozwija kolejne funkcje. Jeśli nie, szuka przyczyny w adopcji, UX albo komunikacji.
+Startup buduje narzędzie do automatycznego opisu faktur. MVP to nie biedna wersja pełnego produktu, tylko najmniejszy produkt sprawdzający ryzyko: czy księgowy zaufa sugestiom systemu.
+
+### Jak to wygląda w praktyce
+
+1. Powstaje upload PDF faktury.
+2. Powstaje rozpoznanie kontrahenta, kwoty i daty.
+3. Powstaje ręczna akceptacja przez użytkownika.
+4. Eksport do CSV zamiast pełnej integracji ERP.
+
+### Co to zmienia w pracy
+
+Po takim przykładzie wiadomo, gdzie kończy się luźna potrzeba klienta, a zaczyna zakres możliwy do zaprojektowania, przetestowania i odebrania. Hasło działa jak filtr na niejasności: wymusza dopisanie wyjątków, kryteriów i odpowiedzialności zanim praca trafi do developmentu.
+
+### Gdy tego zabraknie
+
+Bez MVP zespół przez pół roku buduje integracje, zanim sprawdzi, czy użytkownik w ogóle chce pracować w tym modelu.
 
 ## Gdzie to się pojawia
 

@@ -20,7 +20,25 @@ W projektach rozliczanych w modelu **Time & Materials (T&M)**, na koniec miesią
 
 ## Przykład z projektu
 
-W trakcie realizacji projektu klient prosi o nagłe dopisanie automatycznych testów bezpieczeństwa, których nie było w pierwotnym zakresie. PM ocenia, że potrzebuje Senior QA na 40 godzin. Ponieważ w umowie MSA jest zatwierdzony Rate Card, PM nie musi pytać klienta o akceptację stawki dla tej roli. Pisze krótkiego maila: „Dodatkowe testy zajmą 40h Senior QA. Zgodnie z naszą Rate Card stawka to 75 EUR/h, czyli łączny koszt to 3000 EUR. Proszę o zielone światło”. Klient odpowiada „OK”, prace ruszają tego samego dnia.
+### Sytuacja
+
+Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „Rate Card (Cennik stawek)” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+
+### Jak to wygląda w praktyce
+
+1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
+2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
+3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
+4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+
+### Co to zmienia w pracy
+
+W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
+
+### Gdy tego zabraknie
+
+Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+
 
 ## Gdzie to się pojawia
 

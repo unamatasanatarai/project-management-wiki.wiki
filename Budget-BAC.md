@@ -22,9 +22,24 @@ Podczas realizacji projektu każda roboczogodzina zalogowana przez zespół oraz
 
 ## Przykład z projektu
 
-W projekcie budowy aplikacji lojalnościowej dla stacji paliw BAC został ustalony i zatwierdzony na poziomie 500 000 PLN. 
+### Sytuacja
 
-W połowie projektu PM widzi w systemie finansowym, że wydano już 400 000 PLN, a zespół zrealizował dopiero 40% zakresu. Dzięki temu, że ma stały punkt odniesienia (BAC = 500k), PM wie, że projekt zmierza ku potężnemu bankructwu i musi natychmiast renegocjować zakres lub wdrożyć plan naprawczy, zanim skończą się pozostałe 100 000 PLN.
+Projekt modernizacji e-commerce ma zatwierdzony BAC 900 tys. zł. To jest finansowa obietnica dla sponsora: tyle ma kosztować uzgodniony zakres. Gdy po sześciu tygodniach actual cost wynosi 310 tys. zł, PM porównuje zużycie budżetu z postępem prac, a nie tylko z kalendarzem.
+
+### Jak to wygląda w praktyce
+
+1. Powstaje arkusz kontroli kosztów.
+2. Powstaje forecast EAC/ETC.
+3. Powstaje rejestr CR-ów.
+4. Powstaje porównanie plan vs actual.
+
+### Co to zmienia w pracy
+
+W praktyce hasło zamienia rozmowę o pieniądzach w konkret: koszt bazowy, odchylenie, forecast, fakturę albo wpływ zmiany na marżę. Dzięki temu PM może ostrzec sponsora wcześniej, zamiast tłumaczyć przekroczenie po fakcie.
+
+### Gdy tego zabraknie
+
+Projekt wygląda statusowo dobrze, ale marża znika w drobnych zmianach, niedoszacowanych testach i niepilnowanych fakturach.
 
 ## Gdzie to się pojawia
 

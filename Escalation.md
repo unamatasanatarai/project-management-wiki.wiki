@@ -26,9 +26,25 @@ Dobre praktyki przy przeprowadzaniu eskalacji:
 
 ## Przykład z projektu
 
-Zespół deweloperski potrzebuje dostępu do produkcyjnego API systemu bankowego, aby rozpocząć testy integracyjne. Administrator sieci po stronie klienta odmawia wydania kluczy, powołując się na wewnętrzne, niejasne procedury. PM i Tech Lead od dwóch tygodni proszą o pomoc na spotkaniach operacyjnych – bezskutecznie. Zadanie staje się blockerem.
+### Sytuacja
 
-PM decyduje się na formalną eskalację do Sponsora Projektu po stronie klienta. W mailu opisuje: brak dostępu zagraża opóźnieniem wdrożenia o 3 tygodnie (koszt: 30 000 EUR). Sponsor, dysponując odpowiednią władzą, na drugi dzień zwołuje spotkanie z szefem bezpieczeństwa IT i autoryzuje natychmiastowe wydanie dostępów. Blocker zostaje usunięty.
+W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Escalation” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+
+### Jak to wygląda w praktyce
+
+1. PM wskazuje jednego właściciela decyzji po stronie klienta.
+2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
+3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
+4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
+
+### Gdy tego zabraknie
+
+Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+
 
 ## Gdzie to się pojawia
 

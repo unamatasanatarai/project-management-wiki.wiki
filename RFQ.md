@@ -22,7 +22,25 @@ Dostawca sprawdza dostępność ludzi (Bench), weryfikuje ich dopasowanie profil
 
 ## Przykład z projektu
 
-Dyrektor delivery potrzebuje pilnie rozszerzyć zespół QA o dodatkowe moce przerobowe do wykonania regresji przed wielkim go-live. Zakres testów i skrypty są gotowe. PM wysyła RFQ do 3 partnerskich firm technologicznych, z którymi ma podpisane MSA. W treści podaje specyfikację: „Potrzebujemy 120 roboczogodzin wsparcia manual QA w lipcu”. Firma X podaje 40 EUR/h, Firma Y podaje 38 EUR/h, Firma Z podaje 45 EUR/h. PM wybiera Firmę Y, podpisuje krótkie zamówienie i tester wchodzi do projektu.
+### Sytuacja
+
+Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „RFQ (Request for Quote)” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+
+### Jak to wygląda w praktyce
+
+1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
+2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
+3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
+4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+
+### Co to zmienia w pracy
+
+W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
+
+### Gdy tego zabraknie
+
+Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+
 
 ## Gdzie to się pojawia
 

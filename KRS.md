@@ -22,9 +22,25 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-Zespół przygotowuje inicjatywę związaną z obszarem: Strategia, Zarządzanie i Prawo. Podczas warsztatu pojawia się pojęcie KRS, bo pomaga nazwać ważny element rozwiązania lub ryzyka. PM, lider biznesowy albo właściciel produktu zapisuje je w dokumentacji i doprecyzowuje, jak wpływa na zakres, decyzje oraz sposób mierzenia efektów.
+### Sytuacja
 
-Dzięki temu uczestnicy spotkania mają wspólny język. Łatwiej ustalić, czy temat wymaga osobnej analizy, dodatkowych danych, konsultacji technicznej, decyzji zakupowej albo testu w małej skali.
+Zarząd firmy usługowej rozważa zakup platformy, outsourcing procesu albo budowę własnego narzędzia. Każda opcja ma inny koszt, wpływ na ludzi, ryzyko prawne i czas wdrożenia. „KRS” pomaga podjąć decyzję, która nie kończy się na wyborze technologii.
+
+### Jak to wygląda w praktyce
+
+1. Zespół opisuje opcje i kryteria decyzji.
+2. Prawny lub compliance wskazuje ograniczenia i wymagane zgody.
+3. Liderzy operacyjni oceniają wpływ na proces oraz ludzi.
+4. Decyzja dostaje plan wdrożenia, mierniki i właściciela.
+
+### Co to zmienia w pracy
+
+W praktyce hasło pomaga podjąć decyzję organizacyjną z pełnym kontekstem: cel, ograniczenia prawne, wpływ na ludzi, koszt i sposób wdrożenia. Dzięki temu strategia nie kończy się na wyborze narzędzia.
+
+### Gdy tego zabraknie
+
+Bez tego organizacja może kupić narzędzie, ale nie zmienić procesu, odpowiedzialności ani sposobu mierzenia efektu.
+
 
 ## Gdzie to się pojawia
 

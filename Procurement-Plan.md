@@ -26,9 +26,25 @@ Dokument ten jest stale monitorowany – opóźnienie w procedurze zakupowej aut
 
 ## Przykład z projektu
 
-Projekt zakładał wdrożenie systemu lojalnościowego w sieci drogerii z twardym terminem go-live na 1 grudnia. System wymagał instalacji 200 dedykowanych terminali przy kasach. PM przypomniał sobie o zamówieniu sprzętu w połowie października. Okazało się, że czas oczekiwania na dostawę od producenta to 12 tygodni z powodu kryzysu na rynku chipów. Terminale dotarły w lutym. Projekt zaliczył katastrofalne opóźnienie, a firma zapłaciła kary umowne.
+### Sytuacja
 
-Gdyby istniał Procurement Plan: w maju PM zapisałby, że twardy termin zamówienia terminali to 1 lipca, uwzględniając 3 miesiące na produkcję i logistykę. Sprzęt leżałby w magazynie we wrześniu, gotowy do testów.
+Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „Procurement Plan” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+
+### Jak to wygląda w praktyce
+
+1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
+2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
+3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
+4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+
+### Co to zmienia w pracy
+
+W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
+
+### Gdy tego zabraknie
+
+Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+
 
 ## Gdzie to się pojawia
 

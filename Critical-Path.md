@@ -22,9 +22,25 @@ Najpierw identyfikuje się zadania, czas trwania i zależności. Potem ustala si
 
 ## Przykład z projektu
 
-Projekt wdrożenia ma zadania: konfiguracja środowiska, integracja z ERP, testy end-to-end, UAT i go-live. Testy end-to-end nie mogą ruszyć bez integracji, a UAT bez testów.
+### Sytuacja
 
-Jeśli integracja z ERP opóźnia się o tydzień, cały go-live przesuwa się o tydzień. To element ścieżki krytycznej. PM powinien eskalować integrację szybciej niż zadanie dokumentacyjne, które ma rezerwę czasową.
+Release aplikacji mobilnej musi wejść przed kampanią marketingową 1 października. Backend zależy od dostawcy płatności, QA potrzebuje regresji, a publikacja w sklepie może zająć kilka dni. „Critical Path” pokazuje, czy data jest realnym planem, czy tylko życzeniem w roadmapie.
+
+### Jak to wygląda w praktyce
+
+1. PM układa kolejność prac i zależności między zespołami.
+2. Tech lead wskazuje zadania, których nie da się prowadzić równolegle.
+3. QA rezerwuje czas na regresję i poprawki po testach.
+4. Sponsor widzi, który termin jest buforem, a który punktem bez odwrotu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło porządkuje czas: pokazuje zależności, zapas, kolejność prac i momenty, w których opóźnienie staje się widoczne. Dzięki temu plan nie jest tylko datą w prezentacji, ale narzędziem sterowania delivery.
+
+### Gdy tego zabraknie
+
+Bez tego projekt wygląda dobrze na osi czasu, ale opóźnia się przez zależności, których nikt nie nazwał na etapie planowania.
+
 
 ## Gdzie to się pojawia
 

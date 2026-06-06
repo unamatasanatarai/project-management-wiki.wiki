@@ -27,9 +27,25 @@ Prace programistyczne mogą ruszyć *dopiero po podpisaniu* SoW przez osoby upow
 
 ## Przykład z projektu
 
-Zarząd klienta ustnie potwierdził PM-owi na statusie: „Super, bierzcie się za kodowanie tego modułu faktur, budżet podpiszemy za dwa tygodnie, bo dyrektor finansowy jest na urlopie”. PM ulega presji czasu i wrzuca zespół do pracy. Po dwóch tygodniach dyrektor finansowy wraca z urlopu, kasuje budżet modułu i odmawia podpisania SoW. Firma programistyczna zostaje z przepracowanymi przez zespół 160 godzinami, których nie ma jak zafakturować, ponieważ prawnie prace nie zostały zamówione.
+### Sytuacja
 
-Prawidłowe delivery: PM twardo odmawia startu sprintu do momentu, aż system DocuSign nie zwróci w pełni podpisanego dokumentu SoW. Zespół czeka bezpiecznie na benchu lub realizuje inne zadania, a firma nie ponosi ryzyka finansowego.
+Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „SoW (Statement of Work)” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+
+### Jak to wygląda w praktyce
+
+1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
+2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
+3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
+4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+
+### Co to zmienia w pracy
+
+W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
+
+### Gdy tego zabraknie
+
+Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+
 
 ## Gdzie to się pojawia
 

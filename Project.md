@@ -34,9 +34,25 @@ Projekt nie musi być prowadzony waterfall. Może działać w Agile, hybrydowo a
 
 ## Przykład z projektu
 
-Firma chce umożliwić klientom samodzielne pobieranie faktur z portalu. To nie jest tylko zadanie dla developera. Trzeba uzgodnić wymagania z finansami, zintegrować system fakturowy, zadbać o uprawnienia, przetestować dane, przygotować komunikację do klientów i ustalić termin wdrożenia.
+### Sytuacja
 
-Ta praca staje się projektem, bo ma określony rezultat, wiele ról, zależności, ryzyka i decyzje biznesowe. PM pilnuje, żeby zespół nie tylko „coś zbudował”, ale dostarczył zmianę gotową do użycia.
+Firma wymienia system obsługi zamówień, bo chce skrócić czas obsługi z 3 dni do 4 godzin. „Project” pomaga połączyć codzienną pracę zespołu z celem projektu, zakresem, ograniczeniami i kryteriami sukcesu.
+
+### Jak to wygląda w praktyce
+
+1. Sponsor potwierdza cel biznesowy i miernik sukcesu.
+2. PM opisuje zakres, ograniczenia i założenia startowe.
+3. Zespół wie, jakie deliverables są potrzebne do osiągnięcia rezultatu.
+4. Zmiany są oceniane przez wpływ na cel, nie tylko przez łatwość wykonania.
+
+### Co to zmienia w pracy
+
+W praktyce hasło łączy codzienną pracę z celem projektu: zakresem, rezultatem, granicami i kryteriami sukcesu. Dzięki temu zespół nie myli dostarczenia artefaktu z osiągnięciem wartości biznesowej.
+
+### Gdy tego zabraknie
+
+Bez tego zespół dowozi aktywności, ale nikt nie potrafi powiedzieć, czy projekt poprawił wynik biznesowy.
+
 
 ## Gdzie to się pojawia
 

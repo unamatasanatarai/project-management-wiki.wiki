@@ -32,9 +32,24 @@ W Agile change control może być lżejszy, ale nadal istnieje. Zmiana trafia do
 
 ## Przykład z projektu
 
-Klient prosi o dodatkowy raport w projekcie fixed price. Zespół szacuje, że raport wymaga 8 dni pracy developera, 2 dni QA i zmiany w modelu danych.
+### Sytuacja
 
-Zamiast dopisać raport do sprintu, PM przygotowuje impact assessment: koszt wzrośnie o 18 000 PLN albo trzeba usunąć inny element z zakresu. Klient decyduje, czy raport jest wart tej zmiany. To jest Change Control w praktyce.
+Klient chce dodać logowanie przez SSO po zatwierdzeniu zakresu. Change Control wymusza ocenę wpływu przed obietnicą: koszt, harmonogram, bezpieczeństwo, testy i wpływ na inne funkcje.
+
+### Jak to wygląda w praktyce
+
+1. CR opisuje zmianę i uzasadnienie biznesowe.
+2. Architekt ocenia integrację z IdP i wymagania bezpieczeństwa.
+3. PM pokazuje wpływ: +12 dni pracy, +2 dni testów, przesunięcie UAT.
+4. Sponsor akceptuje zmianę albo odkłada ją do kolejnego release’u.
+
+### Co to zmienia w pracy
+
+Po takim przykładzie wiadomo, gdzie kończy się luźna potrzeba klienta, a zaczyna zakres możliwy do zaprojektowania, przetestowania i odebrania. Hasło działa jak filtr na niejasności: wymusza dopisanie wyjątków, kryteriów i odpowiedzialności zanim praca trafi do developmentu.
+
+### Gdy tego zabraknie
+
+Bez Change Control „mała zmiana” po cichu zjada rezerwę i przesuwa termin całego wdrożenia.
 
 ## Gdzie to się pojawia
 

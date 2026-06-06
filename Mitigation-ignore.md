@@ -21,11 +21,27 @@ Pojawia się ona w projektach wyłącznie jako antywzorzec (anti-pattern) wynika
 
 Ignorowanie ryzyka objawia się pustym rejestrem ryzyk ([Risk Register]) lub brakiem jego aktualizacji. Zespół widzi symptomy problemów (np. powtarzające się opóźnienia u dostawcy, konflikty w architekturze), ale PM nie podejmuje żadnych akcji, nie eskaluje tematu i nie informuje interesariuszy w raportach statusowych. Projekt jedzie na ślepo, aż do momentu katastrofy.
 
-## Przykład z projektu (Antywzorzec)
+## Przykład z projektu
 
-Projekt migracji systemu do nowej wersji frameworka. Starszy programista zgłasza PM-owi na daily, że nowy framework może nie być kompatybilny ze starym modułem raportowania finansowego, który napisał deweloper, którego nie ma już w firmie. 
+### Sytuacja
 
-PM, goniąc za bieżącym milestone'em, ignoruje to ostrzeżenie (strategia **ignore**), nie wpisuje go do rejestru i nie zleca analizy. Trzy tygodnie później, podczas wdrożenia próbnego, moduł raportowy całkowicie się wysypuje. Projekt zostaje zablokowany na 2 tygodnie, klient wstrzymuje płatności, a zespół w panice przepisuje kod po nocach.
+Migracja danych ma ruszyć w piątek, ale próbny eksport pokazuje duplikaty klientów, puste numery NIP i brak zgód marketingowych w 12% rekordów. „Mitigation: ignore” pomaga nazwać, czy to jeszcze ryzyko, już problem, blocker, czy temat do eskalacji.
+
+### Jak to wygląda w praktyce
+
+1. PM wpisuje temat do RAID logu albo risk register z konkretnym ownerem.
+2. Zespół określa wpływ na termin, koszt i jakość danych.
+3. Ustalany jest trigger eskalacji, np. próg błędnych rekordów.
+4. Plan reakcji trafia do statusu, a nie zostaje w rozmowie na Slacku.
+
+### Co to zmienia w pracy
+
+W praktyce hasło pomaga odróżnić potencjalne zagrożenie od problemu, który już boli projekt. Dobre użycie oznacza ownera, trigger eskalacji, plan reakcji i jasny wpływ na termin, koszt albo zakres.
+
+### Gdy tego zabraknie
+
+Bez tego zespół długo „monitoruje sytuację”, aż temat blokuje testy, start produkcyjny albo relację z klientem.
+
 
 ## Gdzie to się pojawia
 

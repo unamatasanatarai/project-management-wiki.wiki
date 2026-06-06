@@ -32,9 +32,25 @@ PM powinien dopilnować, żeby praca consultanta miała jasny rezultat, termin, 
 
 ## Przykład z projektu
 
-Firma planuje wdrożenie systemu CRM, ale nie ma doświadczenia w projektowaniu procesu sprzedaży B2B. Consultant prowadzi warsztaty z sales, marketingiem i obsługą klienta, mapuje obecny proces, wskazuje luki i proponuje proces docelowy.
+### Sytuacja
 
-Jeśli jego praca kończy się tylko prezentacją „best practices”, projekt niewiele zyskuje. Jeśli kończy się zatwierdzonym procesem TO-BE, listą wymagań i decyzjami o priorytetach, consultant realnie przyspiesza delivery.
+W projekcie platformy self-service jest kilkanaście osób: biznes, UX, backend, frontend, QA, architektura, security i klient. „Consultant” nie oznacza tytułu na slajdzie, tylko zestaw decyzji, odpowiedzialności i momentów, w których ta rola musi być dostępna.
+
+### Jak to wygląda w praktyce
+
+1. Rola ma przypisany obszar odpowiedzialności w RACI.
+2. Zespół wie, które decyzje ta osoba może podjąć samodzielnie.
+3. Plan uwzględnia dostępność, zastępstwo i momenty akceptacji.
+4. Eskalacje trafiają do właściciela decyzji, a nie do „całego zespołu”.
+
+### Co to zmienia w pracy
+
+W praktyce hasło zamienia stanowisko w odpowiedzialność: wiadomo, jakie decyzje należą do tej roli, kiedy jest potrzebna i gdzie kończy się jej mandat. Bez tego projekt ma ludzi, ale nie ma właścicieli decyzji.
+
+### Gdy tego zabraknie
+
+Bez tego praca wygląda na obsadzoną, ale decyzje krążą między ludźmi i blokują delivery.
+
 
 ## Gdzie to się pojawia
 

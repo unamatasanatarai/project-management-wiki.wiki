@@ -31,9 +31,25 @@ W modelu waterfall fazy często następują po sobie formalnie. W Agile fazy mog
 
 ## Przykład z projektu
 
-Projekt wdrożenia systemu HR ma fazę „Analiza i projekt rozwiązania”. Jej celem nie jest „odbycie warsztatów”, tylko przygotowanie i zatwierdzenie procesu docelowego, wymagań integracyjnych oraz listy gapów.
+### Sytuacja
 
-Faza może zostać zamknięta dopiero wtedy, gdy HR, IT i dostawca zaakceptują dokumentację. Jeśli zespół przejdzie do konfiguracji bez tej akceptacji, ryzykuje kosztowne poprawki i spory o zakres.
+Firma wymienia system obsługi zamówień, bo chce skrócić czas obsługi z 3 dni do 4 godzin. „Phase” pomaga połączyć codzienną pracę zespołu z celem projektu, zakresem, ograniczeniami i kryteriami sukcesu.
+
+### Jak to wygląda w praktyce
+
+1. Sponsor potwierdza cel biznesowy i miernik sukcesu.
+2. PM opisuje zakres, ograniczenia i założenia startowe.
+3. Zespół wie, jakie deliverables są potrzebne do osiągnięcia rezultatu.
+4. Zmiany są oceniane przez wpływ na cel, nie tylko przez łatwość wykonania.
+
+### Co to zmienia w pracy
+
+W praktyce hasło łączy codzienną pracę z celem projektu: zakresem, rezultatem, granicami i kryteriami sukcesu. Dzięki temu zespół nie myli dostarczenia artefaktu z osiągnięciem wartości biznesowej.
+
+### Gdy tego zabraknie
+
+Bez tego zespół dowozi aktywności, ale nikt nie potrafi powiedzieć, czy projekt poprawił wynik biznesowy.
+
 
 ## Gdzie to się pojawia
 

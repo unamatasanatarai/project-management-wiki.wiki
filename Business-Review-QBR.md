@@ -28,9 +28,25 @@ Typowe elementy agendy QBR:
 
 ## Przykład z projektu
 
-Dostawca realizuje dla banku 3 projekty IT. Na co dzień PM-owie kłócą się z product ownerami o detale w ticketach. Podczas QBR-u Delivery Manager pokazuje Dyrektorowi Banku wykres: dzięki nowym systemom czas procesowania wniosków kredytowych spadł o 40%, co przyniosło bankowi 2 mln PLN zysku w kwartale.
+### Sytuacja
 
-W tym samym momencie Dyrektor dzieli się planem: „W kolejnym kwartale wchodzimy w kredyty hipoteczne”. Dostawca od razu proponuje start nowego projektu analizy (Discovery Phase) i rezerwuje zasoby ludzkie, wyprzedzając konkurencję.
+W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Business Review / QBR” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+
+### Jak to wygląda w praktyce
+
+1. PM wskazuje jednego właściciela decyzji po stronie klienta.
+2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
+3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
+4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
+
+### Gdy tego zabraknie
+
+Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+
 
 ## Gdzie to się pojawia
 

@@ -26,9 +26,25 @@ Wszelkie odchylenia od Cost Baseline są natychmiast analizowane.
 
 ## Przykład z projektu
 
-PM co tydzień aktualizuje Financial Tracker projektu. W trzecim tygodniu maja zauważa, że koszt infrastruktury testowej nagle skoczył z planowanych 2 000 PLN do 15 000 PLN. 
+### Sytuacja
 
-Dzięki sprawnemu trackingowi PM natychmiast reaguje – idzie do zespołu i okazuje się, że jeden z deweloperów zostawił włączone potężne maszyny obliczeniowe AWS na weekend z powodu testów, o których zapomniał. PM wyłącza maszyny, ratując budżet kolejnych miesięcy przed całkowitym spaleniem. Gdyby tracking robił tylko raz na kwartał, firma straciłaby kilkadziesiąt tysięcy złotych.
+Projekt e-commerce ma budżet bazowy 900 tys. zł, po sześciu tygodniach wydano 310 tys. zł, a klient prosi o dodatkową integrację z marketplace. „Financial Tracking” pomaga policzyć, czy zmiana mieści się w planie, wymaga CR-u, obniża marżę albo przesuwa forecast końcowy.
+
+### Jak to wygląda w praktyce
+
+1. PM aktualizuje arkusz kosztów o actual cost i forecast.
+2. Delivery manager sprawdza, ile capacity zostaje do końca etapu.
+3. Account manager oddziela koszt bazowy od płatnej zmiany zakresu.
+4. Sponsor dostaje informację o wpływie na budżet zanim praca zostanie obiecana klientowi.
+
+### Co to zmienia w pracy
+
+W praktyce hasło zamienia rozmowę o pieniądzach w konkret: koszt bazowy, odchylenie, forecast, fakturę albo wpływ zmiany na marżę. Dzięki temu PM może ostrzec sponsora wcześniej, zamiast tłumaczyć przekroczenie po fakcie.
+
+### Gdy tego zabraknie
+
+Bez tego projekt może być statusowo zielony, a finansowo tracić marżę przez drobne zmiany, niedoszacowane testy i niepilnowane faktury.
+
 
 ## Gdzie to się pojawia
 

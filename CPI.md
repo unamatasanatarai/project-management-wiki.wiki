@@ -27,12 +27,24 @@ Interpretacja wyniku:
 
 ## Przykład z projektu
 
-PM prowadzi projekt wdrożenia platformy e-learningowej. Na dany dzień z raportów wynika:
-* Zespół wydał realnie 100 000 PLN (AC = 100k).
-* Analiza techniczna wykonanego zakresu pokazuje, że zrobiono pracę wycenioną w planie na 80 000 PLN (EV = 80k).
+### Sytuacja
 
-PM liczy: `CPI = 80 000 / 100 000 = 0.8`. 
-Mimo że zespół twierdzi, że "wszystko jest pod kontrolą", PM ma twardy dowód, że efektywność kosztowa leży. Idzie do zespołu szukać przyczyny (np. deweloperzy marnują czas na poprawianie niesprawdzonego kodu).
+Projekt zarobił wartość pracy na 400 tys. zł, ale wydał 500 tys. zł. CPI pokazuje efektywność kosztową: za każdą złotówkę zespół dostarcza mniej wartości niż planował.
+
+### Jak to wygląda w praktyce
+
+1. Powstaje arkusz kontroli kosztów.
+2. Powstaje forecast EAC/ETC.
+3. Powstaje rejestr CR-ów.
+4. Powstaje porównanie plan vs actual.
+
+### Co to zmienia w pracy
+
+W praktyce hasło zamienia rozmowę o pieniądzach w konkret: koszt bazowy, odchylenie, forecast, fakturę albo wpływ zmiany na marżę. Dzięki temu PM może ostrzec sponsora wcześniej, zamiast tłumaczyć przekroczenie po fakcie.
+
+### Gdy tego zabraknie
+
+Projekt wygląda statusowo dobrze, ale marża znika w drobnych zmianach, niedoszacowanych testach i niepilnowanych fakturach.
 
 ## Gdzie to się pojawia
 

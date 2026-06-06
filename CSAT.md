@@ -22,9 +22,25 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-Zespół przygotowuje inicjatywę związaną z obszarem: Analityka i Dane. Podczas warsztatu pojawia się pojęcie CSAT, bo pomaga nazwać ważny element rozwiązania lub ryzyka. PM, lider biznesowy albo właściciel produktu zapisuje je w dokumentacji i doprecyzowuje, jak wpływa na zakres, decyzje oraz sposób mierzenia efektów.
+### Sytuacja
 
-Dzięki temu uczestnicy spotkania mają wspólny język. Łatwiej ustalić, czy temat wymaga osobnej analizy, dodatkowych danych, konsultacji technicznej, decyzji zakupowej albo testu w małej skali.
+Zarząd patrzy na dashboard sprzedaży, ale sprzedaż liczy „aktywnego klienta” po ostatnim kontakcie, finanse po fakturze, a customer success po logowaniu do produktu. „CSAT” pomaga ustalić jedną definicję liczby i decyzję, którą ta liczba ma wspierać.
+
+### Jak to wygląda w praktyce
+
+1. Analityk zapisuje definicję metryki i źródło danych.
+2. Właściciel danych akceptuje regułę liczenia.
+3. Dashboard pokazuje trend, próg alarmowy i możliwość drill-down.
+4. Decydenci wiedzą, jaką akcję podjąć po zmianie wskaźnika.
+
+### Co to zmienia w pracy
+
+W praktyce hasło wymusza definicję liczby: źródło, sposób liczenia, częstotliwość odświeżania i decyzję, którą dana metryka ma wspierać. To oddziela dashboard użyteczny od ładnego zestawu wykresów.
+
+### Gdy tego zabraknie
+
+Bez tego każda liczba wymaga ręcznego tłumaczenia, a raport przestaje być podstawą decyzji.
+
 
 ## Gdzie to się pojawia
 

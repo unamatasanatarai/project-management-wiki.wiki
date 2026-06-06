@@ -33,9 +33,25 @@ Dobry PM nie tylko pyta „czy zadanie jest zrobione?”. Pyta też, czy projekt
 
 ## Przykład z projektu
 
-Zespół buduje portal klienta. Developerzy pracują nad funkcjami, BA doprecyzowuje wymagania, QA przygotowuje testy, a klient zgłasza nowe oczekiwania. Bez PM-a każdy obszar może działać poprawnie lokalnie, ale projekt nadal może się rozjechać.
+### Sytuacja
 
-PM zauważa, że nowe oczekiwania klienta zwiększają scope, testy UAT nie mają ownera po stronie biznesu, a integracja z CRM opóźnia się o dwa tygodnie. Przygotowuje impact assessment, eskaluje zależność i uruchamia decyzję o priorytetach. Dzięki temu projekt nie udaje zielonego statusu, tylko reaguje na fakty.
+W projekcie platformy self-service jest kilkanaście osób: biznes, UX, backend, frontend, QA, architektura, security i klient. „PM” nie oznacza tytułu na slajdzie, tylko zestaw decyzji, odpowiedzialności i momentów, w których ta rola musi być dostępna.
+
+### Jak to wygląda w praktyce
+
+1. Rola ma przypisany obszar odpowiedzialności w RACI.
+2. Zespół wie, które decyzje ta osoba może podjąć samodzielnie.
+3. Plan uwzględnia dostępność, zastępstwo i momenty akceptacji.
+4. Eskalacje trafiają do właściciela decyzji, a nie do „całego zespołu”.
+
+### Co to zmienia w pracy
+
+W praktyce hasło zamienia stanowisko w odpowiedzialność: wiadomo, jakie decyzje należą do tej roli, kiedy jest potrzebna i gdzie kończy się jej mandat. Bez tego projekt ma ludzi, ale nie ma właścicieli decyzji.
+
+### Gdy tego zabraknie
+
+Bez tego praca wygląda na obsadzoną, ale decyzje krążą między ludźmi i blokują delivery.
+
 
 ## Gdzie to się pojawia
 

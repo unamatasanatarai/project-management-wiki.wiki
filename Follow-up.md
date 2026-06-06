@@ -27,11 +27,25 @@ Dobry follow-up powinien zawierać:
 
 ## Przykład z projektu
 
-PM prowadzi trudne spotkanie architektoniczne z klientem, na którym ważą się losy integracji chmurowej. Klient po długich dyskusjach zgadza się na droższy, ale bezpieczniejszy wariant B i obiecuje, że jego zespół DevOps przygotuje środowisko do najbliższego piątku.
+### Sytuacja
 
-Zaraz po callu PM wysyła krótki Follow-up:
-*„Dziękuję za spotkanie. Podsumowanie ustaleń: 1. Wybraliśmy wariant B architektury. 2. [Owner: Jan Kowalski (Klient)] Przygotowanie środowiska DevOps – Deadline: piątek, 29.05. 3. [Owner: Anna Nowak (Wykonawca)] Start prac deweloperskich – Deadline: poniedziałek, 01.06.”*
-W czwartek Jan Kowalski widzi maila i przypomina sobie o zobowiązaniu. Środowisko powstaje na czas, projekt nie notuje opóźnienia.
+W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Follow-up” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+
+### Jak to wygląda w praktyce
+
+1. PM wskazuje jednego właściciela decyzji po stronie klienta.
+2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
+3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
+4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
+
+### Gdy tego zabraknie
+
+Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+
 
 ## Gdzie to się pojawia
 

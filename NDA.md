@@ -25,7 +25,25 @@ Dla zespołu delivery podpisane NDA oznacza twardy obowiązek przestrzegania zas
 
 ## Przykład z projektu
 
-Start-up z branży medycznej zgłasza się do software house'u z rewolucyjnym pomysłem na algorytm analizy zdjęć RTG. Przedstawiciel start-upu odmawia podania szczegółów technicznych, mówiąc ogólnikami, przez co architekci nie potrafią wyestymować pracy. PM wysyła standardowy szablon dwustronnego NDA. Obie strony podpisują dokument w systemie DocuSign. Następnego dnia start-up udostępnia pełną specyfikację, schematy baz danych i próbki kodu, co pozwala na precyzyjne przygotowanie oferty (Proposal).
+### Sytuacja
+
+Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „NDA (Non-Disclosure Agreement)” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+
+### Jak to wygląda w praktyce
+
+1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
+2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
+3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
+4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+
+### Co to zmienia w pracy
+
+W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
+
+### Gdy tego zabraknie
+
+Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+
 
 ## Gdzie to się pojawia
 

@@ -32,9 +32,25 @@ Dobre PMO nie jest tylko „biurem slajdów”. Powinno pomagać podejmować dec
 
 ## Przykład z projektu
 
-Organizacja prowadzi 40 projektów IT. Każdy PM raportuje status w innym formacie. Jeden używa RAG dla budżetu, drugi tylko dla harmonogramu, trzeci nie pokazuje ryzyk. Zarząd nie potrafi porównać projektów ani zdecydować, gdzie przesunąć ludzi.
+### Sytuacja
 
-PMO wprowadza wspólny status report, definicje RAG, miesięczny przegląd portfolio i zasady eskalacji. Po dwóch cyklach raportowania widać, że trzy projekty zależą od tego samego zespołu integracyjnego, który jest przeciążony. Decyzja o priorytetach zapada wcześniej, zanim opóźnienia trafią do klienta.
+Firma wymienia system obsługi zamówień, bo chce skrócić czas obsługi z 3 dni do 4 godzin. „PMO” pomaga połączyć codzienną pracę zespołu z celem projektu, zakresem, ograniczeniami i kryteriami sukcesu.
+
+### Jak to wygląda w praktyce
+
+1. Sponsor potwierdza cel biznesowy i miernik sukcesu.
+2. PM opisuje zakres, ograniczenia i założenia startowe.
+3. Zespół wie, jakie deliverables są potrzebne do osiągnięcia rezultatu.
+4. Zmiany są oceniane przez wpływ na cel, nie tylko przez łatwość wykonania.
+
+### Co to zmienia w pracy
+
+W praktyce hasło łączy codzienną pracę z celem projektu: zakresem, rezultatem, granicami i kryteriami sukcesu. Dzięki temu zespół nie myli dostarczenia artefaktu z osiągnięciem wartości biznesowej.
+
+### Gdy tego zabraknie
+
+Bez tego zespół dowozi aktywności, ale nikt nie potrafi powiedzieć, czy projekt poprawił wynik biznesowy.
+
 
 ## Gdzie to się pojawia
 

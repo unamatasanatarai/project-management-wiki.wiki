@@ -25,9 +25,25 @@ Często dla bezpieczeństwa klienta wprowadza się tzw. **T&M with a Cap** – c
 
 ## Przykład z projektu
 
-Software house buduje zaawansowany system logistyczny dla startupu kurierskiego w modelu T&M. W trakcie drugiego sprintu okazuje się, że zewnętrzny dostawca map drastycznie zmienił swoje API, przez co planowana integracja zajmie zespołowi dwa razy więcej czasu niż zakładano w luźnych estymatach.
+### Sytuacja
 
-W modelu T&M PM nie musi panikować ani pisać oficjalnych pism o Change Request. Idzie do klienta na Product Review, pokazuje problem i mówi: „Integracja zajmie nam dodatkowe 40 godzin deweloperskich”. Klient odpowiada: „Ok, rozumiem, to kluczowa funkcja, róbcie, zapłacę za te godziny”. Albo: „Zbyt drogo. Odetnijmy na ten moment powiadomienia SMS, żeby zrównoważyć te koszty w tym miesiącu”.
+Projekt e-commerce ma budżet bazowy 900 tys. zł, po sześciu tygodniach wydano 310 tys. zł, a klient prosi o dodatkową integrację z marketplace. „T&M” pomaga policzyć, czy zmiana mieści się w planie, wymaga CR-u, obniża marżę albo przesuwa forecast końcowy.
+
+### Jak to wygląda w praktyce
+
+1. PM aktualizuje arkusz kosztów o actual cost i forecast.
+2. Delivery manager sprawdza, ile capacity zostaje do końca etapu.
+3. Account manager oddziela koszt bazowy od płatnej zmiany zakresu.
+4. Sponsor dostaje informację o wpływie na budżet zanim praca zostanie obiecana klientowi.
+
+### Co to zmienia w pracy
+
+W praktyce hasło zamienia rozmowę o pieniądzach w konkret: koszt bazowy, odchylenie, forecast, fakturę albo wpływ zmiany na marżę. Dzięki temu PM może ostrzec sponsora wcześniej, zamiast tłumaczyć przekroczenie po fakcie.
+
+### Gdy tego zabraknie
+
+Bez tego projekt może być statusowo zielony, a finansowo tracić marżę przez drobne zmiany, niedoszacowane testy i niepilnowane faktury.
+
 
 ## Gdzie to się pojawia
 

@@ -31,7 +31,25 @@ PM wraz z zespołem pre-sales lub kluczowymi analitykami rysuje układ współrz
 
 ## Przykład z projektu
 
-PM prowadzi projekt migracji poczty firmowej do chmury. W ćwiartce „Wysoki Wpływ / Niskie Zainteresowanie” umieszcza Dyrektora Finansowego (CFO), bo projekt ma zatwierdzony budżet i CFO nie wnika w detale. W połowie projektu okazuje się, że potrzebne jest dokupienie dodatkowego pakietu bezpieczeństwa za 20 000 PLN, inaczej migracja stanie. Ponieważ PM wiedział, że CFO ma twardą władzę (Wysoki Wpływ), przygotował dla niego krótką notatkę biznesową uzasadniającą zwrot z inwestycji (ROI). CFO, traktowany z odpowiednim szacunkiem i biznesowym konkretem, podpisuje budżet bez zbędnych pytań.
+### Sytuacja
+
+W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Stakeholder Mapping (Mapowanie interesariuszy)” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+
+### Jak to wygląda w praktyce
+
+1. PM wskazuje jednego właściciela decyzji po stronie klienta.
+2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
+3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
+4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
+
+### Gdy tego zabraknie
+
+Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+
 
 ## Gdzie to się pojawia
 

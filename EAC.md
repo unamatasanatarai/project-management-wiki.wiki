@@ -22,9 +22,24 @@ Jeśli pierwotny budżet (BAC) wynosił 200 000 PLN, a nasza efektywność koszt
 
 ## Przykład z projektu
 
-W projekcie integracji systemów medycznych BAC to 1 000 000 PLN. Po 4 miesiącach z powodu problemów z dostawcą API wskaźnik CPI spadł do poziomu 0.85. 
+### Sytuacja
 
-PM przelicza EAC: `1 000 000 / 0.85 = 1 176 470 PLN`. Zamiast czekać do końca projektu, PM natychmiast idzie do sponsora z raportem: „Nasza prognoza EAC to blisko 1.18 mln PLN. Jeśli nie obetniemy zakresu fazy piątej, zabraknie nam 176k PLN. Musimy podjąć decyzję teraz”.
+Po połowie projektu wydano 520 tys. zł z budżetu 900 tys., ale ukończono tylko 42% zakresu. EAC odpowiada na pytanie sponsora: ile naprawdę będzie kosztować projekt, jeśli obecne tempo i problemy się utrzymają.
+
+### Jak to wygląda w praktyce
+
+1. Powstaje arkusz kontroli kosztów.
+2. Powstaje forecast EAC/ETC.
+3. Powstaje rejestr CR-ów.
+4. Powstaje porównanie plan vs actual.
+
+### Co to zmienia w pracy
+
+W praktyce hasło zamienia rozmowę o pieniądzach w konkret: koszt bazowy, odchylenie, forecast, fakturę albo wpływ zmiany na marżę. Dzięki temu PM może ostrzec sponsora wcześniej, zamiast tłumaczyć przekroczenie po fakcie.
+
+### Gdy tego zabraknie
+
+Projekt wygląda statusowo dobrze, ale marża znika w drobnych zmianach, niedoszacowanych testach i niepilnowanych fakturach.
 
 ## Gdzie to się pojawia
 

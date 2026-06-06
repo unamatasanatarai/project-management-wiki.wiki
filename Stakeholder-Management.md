@@ -22,9 +22,25 @@ Zarządzanie interesariuszami opiera się na 4 krokach:
 
 ## Przykład z projektu
 
-W ramach transformacji cyfrowej PM ma wdrożyć system automatyzacji procesów księgowych. Główna Główna Księgowa (Key Stakeholder) boi się, że system odbierze pracę jej zespołowi, więc na warsztatach celowo podaje błędne, skomplikowane wymagania, twierdząc, że „tego procesu nie da się zautomatyzować”. Projekt utyka.
+### Sytuacja
 
-PM aplikuje zasady Stakeholder Managementu: zaprasza Główną Księgową na spotkanie 1:1. Tłumaczy jej, że system nie zwolni ludzi, ale odciąży ich z nudnego przepisywania faktur w Excelu, dzięki czemu jej zespół zyska czas na ambitne analizy podatkowe, co podniesie prestiż jej działu w firmie. Księgowa przestaje czuć zagrożenie. Zaczyna aktywnie pomagać zespołowi deweloperskiemu, a wdrożenie kończy się sukcesem.
+W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Stakeholder Management (Zarządzanie interesariuszami)” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+
+### Jak to wygląda w praktyce
+
+1. PM wskazuje jednego właściciela decyzji po stronie klienta.
+2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
+3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
+4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
+
+### Gdy tego zabraknie
+
+Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+
 
 ## Gdzie to się pojawia
 

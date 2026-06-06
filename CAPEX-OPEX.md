@@ -24,12 +24,24 @@ PM w swoich timesheetach lub systemach finansowych (np. SAP) musi konfigurować 
 
 ## Przykład z projektu
 
-PM zarządza wdrożeniem nowego systemu CRM w korporacji ubezpieczeniowej. Budżet to 2 000 000 PLN. 
-Dział finansowy wymaga restrykcyjnego podziału:
-* Wynagrodzenie zespołu deweloperskiego za zakodowanie integracji z bazą klientów (1.5 mln PLN) PM kategoryzuje jako CAPEX.
-* Koszt zakupu rocznych licencji chmurowych Salesforce oraz praca zespołu supportu przez pierwsze 3 miesiące (500 tys. PLN) PM kategoryzuje jako OPEX.
+### Sytuacja
 
-Dzięki temu księgowość poprawnie rozlicza projekt, a firma optymalizuje swój podatek dochodowy.
+Firma kupuje system ERP i musi zdecydować, co jest inwestycją, a co kosztem operacyjnym. Licencja wdrożeniowa, konfiguracja i migracja mogą trafić do CAPEX, a utrzymanie, hosting i support do OPEX. Ten podział wpływa na budżet, księgowość i zgodę CFO.
+
+### Jak to wygląda w praktyce
+
+1. Powstaje arkusz kontroli kosztów.
+2. Powstaje forecast EAC/ETC.
+3. Powstaje rejestr CR-ów.
+4. Powstaje porównanie plan vs actual.
+
+### Co to zmienia w pracy
+
+W praktyce hasło zamienia rozmowę o pieniądzach w konkret: koszt bazowy, odchylenie, forecast, fakturę albo wpływ zmiany na marżę. Dzięki temu PM może ostrzec sponsora wcześniej, zamiast tłumaczyć przekroczenie po fakcie.
+
+### Gdy tego zabraknie
+
+Projekt wygląda statusowo dobrze, ale marża znika w drobnych zmianach, niedoszacowanych testach i niepilnowanych fakturach.
 
 ## Gdzie to się pojawia
 

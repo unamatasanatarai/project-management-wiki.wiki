@@ -31,9 +31,25 @@ Milestone nie powinien zastępować szczegółowego harmonogramu. Jest warstwą 
 
 ## Przykład z projektu
 
-Projekt migracji danych ma milestone „Migracja testowa zakończona”. Kryterium osiągnięcia: 98% rekordów przeniesionych bez błędów krytycznych, raport błędów zaakceptowany przez Data Ownera i plan poprawek dla pozostałych rekordów.
+### Sytuacja
 
-Jeśli zespół tylko uruchomił skrypt migracyjny, milestone nie jest osiągnięty. Osiągnięty jest dopiero wtedy, gdy rezultat został sprawdzony i zaakceptowany według ustalonych kryteriów.
+Firma wymienia system obsługi zamówień, bo chce skrócić czas obsługi z 3 dni do 4 godzin. „Milestone” pomaga połączyć codzienną pracę zespołu z celem projektu, zakresem, ograniczeniami i kryteriami sukcesu.
+
+### Jak to wygląda w praktyce
+
+1. Sponsor potwierdza cel biznesowy i miernik sukcesu.
+2. PM opisuje zakres, ograniczenia i założenia startowe.
+3. Zespół wie, jakie deliverables są potrzebne do osiągnięcia rezultatu.
+4. Zmiany są oceniane przez wpływ na cel, nie tylko przez łatwość wykonania.
+
+### Co to zmienia w pracy
+
+W praktyce hasło łączy codzienną pracę z celem projektu: zakresem, rezultatem, granicami i kryteriami sukcesu. Dzięki temu zespół nie myli dostarczenia artefaktu z osiągnięciem wartości biznesowej.
+
+### Gdy tego zabraknie
+
+Bez tego zespół dowozi aktywności, ale nikt nie potrafi powiedzieć, czy projekt poprawił wynik biznesowy.
+
 
 ## Gdzie to się pojawia
 

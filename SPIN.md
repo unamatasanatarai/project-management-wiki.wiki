@@ -22,9 +22,25 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-Zespół przygotowuje inicjatywę związaną z obszarem: Marketing i Reklama. Podczas warsztatu pojawia się pojęcie SPIN, bo pomaga nazwać ważny element rozwiązania lub ryzyka. PM, lider biznesowy albo właściciel produktu zapisuje je w dokumentacji i doprecyzowuje, jak wpływa na zakres, decyzje oraz sposób mierzenia efektów.
+### Sytuacja
 
-Dzięki temu uczestnicy spotkania mają wspólny język. Łatwiej ustalić, czy temat wymaga osobnej analizy, dodatkowych danych, konsultacji technicznej, decyzji zakupowej albo testu w małej skali.
+Zespół promuje aplikację finansową dla małych firm. Pierwsze reklamy mają wysoki CTR, ale leady są słabe, bo komunikat trafia do osób ciekawych tematu, a nie do właścicieli firm z realnym problemem kosztowym. „SPIN” pomaga poprawić segment, obietnicę, kreację albo CTA.
+
+### Jak to wygląda w praktyce
+
+1. Marketer zapisuje hipotezę komunikatu i grupę odbiorców.
+2. Powstają dwa warianty kreacji z różnym argumentem wartości.
+3. Landing page ma jedno główne CTA i mierzoną konwersję.
+4. Po tygodniu zespół porównuje koszt leada, jakość leadów i wpływ na sprzedaż.
+
+### Co to zmienia w pracy
+
+W praktyce hasło zamienia pomysł kreatywny w sprawdzalny element kampanii: segment, komunikat, kreację, CTA lub miernik. Dzięki temu zespół nie ocenia reklamy gustem, tylko wpływem na zachowanie odbiorcy.
+
+### Gdy tego zabraknie
+
+Bez tego kampania może generować kliknięcia, ale nie wyjaśniać wartości produktu ani nie dostarczać leadów dla sprzedaży.
+
 
 ## Gdzie to się pojawia
 

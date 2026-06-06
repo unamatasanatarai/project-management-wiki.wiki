@@ -26,9 +26,25 @@ Typowe metody i obszary Forecastingu:
 
 ## Przykład z projektu
 
-W połowie rocznego projektu migracji danych finansowych, PM analizuje stan prac. Oryginalny plan zakładał wydanie 100 000 EUR na tym etapie i zakończenie projektu w grudniu. Rzeczywisty koszt (AC) wynosi 120 000 EUR, a zespół zrealizował dopiero 40% zakresu zamiast planowanych 50%.
+### Sytuacja
 
-Zamiast raportować, że „wszystko jest pod kontrolą”, PM wylicza twardy Forecast finansowy (EAC) metodą EVM. Matematyczny model pokazuje, że przy obecnej efektywności ostateczny koszt projektu wyniesie 300 000 EUR zamiast planowanych 200 000 EUR, a opóźnienie wyniesie 2 miesiące. PM natychmiast przedstawia ten forecast komitetowi sterującemu wraz z propozycją uproszczenia procedury migracji dla starszych systemów w celu ratowania budżetu.
+Program ma pięć strumieni: integracje, migrację, UX, szkolenia i compliance. Każdy raportuje inaczej, więc sponsor widzi aktywność, ale nie widzi realnego wpływu opóźnień. „Forecast” pomaga zbudować wspólny obraz stanu projektu.
+
+### Jak to wygląda w praktyce
+
+1. PMO ustala jeden rytm raportowania i wspólne progi statusu.
+2. Decyzje, akcje, ryzyka i problemy mają ownerów oraz terminy.
+3. Status pokazuje trend i wpływ, a nie tylko listę wykonanych zadań.
+4. Komitet sterujący dostaje tematy wymagające decyzji, nie kronikę pracy zespołu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło buduje wspólny obraz stanu projektu: decyzje, działania, ryzyka, problemy i odchylenia są widoczne w jednym rytmie raportowania. Sponsorzy dostają sygnał do decyzji, a nie kronikę aktywności.
+
+### Gdy tego zabraknie
+
+Bez tego projekt może świecić na zielono w raporcie, mimo że decyzje, zależności i ryzyka przesuwają termin.
+
 
 ## Gdzie to się pojawia
 

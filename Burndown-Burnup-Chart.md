@@ -22,9 +22,25 @@ Wykresy mogą bazować na story points, liczbie zadań, godzinach albo innym mie
 
 ## Przykład z projektu
 
-Zespół ma sprint na 40 story points. Po tygodniu burndown pokazuje tylko 5 points ukończonych, a większość zadań nadal jest w toku. Scrum Master i PO widzą, że sprint jest zagrożony i rozmawiają z zespołem o blokadach oraz cięciu zakresu.
+### Sytuacja
 
-W release burnup pokazuje, że praca ukończona rośnie, ale całkowity scope rośnie jeszcze szybciej. To sygnał scope creep albo słabej kontroli backlogu.
+Release aplikacji mobilnej musi wejść przed kampanią marketingową 1 października. Backend zależy od dostawcy płatności, QA potrzebuje regresji, a publikacja w sklepie może zająć kilka dni. „Burndown / Burnup Chart” pokazuje, czy data jest realnym planem, czy tylko życzeniem w roadmapie.
+
+### Jak to wygląda w praktyce
+
+1. PM układa kolejność prac i zależności między zespołami.
+2. Tech lead wskazuje zadania, których nie da się prowadzić równolegle.
+3. QA rezerwuje czas na regresję i poprawki po testach.
+4. Sponsor widzi, który termin jest buforem, a który punktem bez odwrotu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło porządkuje czas: pokazuje zależności, zapas, kolejność prac i momenty, w których opóźnienie staje się widoczne. Dzięki temu plan nie jest tylko datą w prezentacji, ale narzędziem sterowania delivery.
+
+### Gdy tego zabraknie
+
+Bez tego projekt wygląda dobrze na osi czasu, ale opóźnia się przez zależności, których nikt nie nazwał na etapie planowania.
+
 
 ## Gdzie to się pojawia
 

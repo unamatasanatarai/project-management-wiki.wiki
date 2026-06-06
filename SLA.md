@@ -27,7 +27,25 @@ Jeśli w danym miesiącu zespół wsparcia przekroczy czas naprawy błędu P1 lu
 
 ## Przykład z projektu
 
-Software house wdrożył system bilingowy dla operatora telekomunikacyjnego i przeszedł w fazę wsparcia z podpisanym SLA. W piątek o 22:00 baza danych klienta blokuje się – system nie pozwala na procesowanie płatności użytkowników (Błąd P1). System automatycznie wysyła alert. Inżynier wsparcia, wiedząc o twardym SLA (2h na naprawę pod rygorem 10 000 EUR kary), wstaje z łóżka, loguje się do systemu i o 23:15 restartuje klaster bazy danych, przywracając działanie. SLA zostało dotrzymane, biznes klienta uratowany, firma unika kary.
+### Sytuacja
+
+Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „SLA (Service Level Agreement)” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+
+### Jak to wygląda w praktyce
+
+1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
+2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
+3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
+4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+
+### Co to zmienia w pracy
+
+W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
+
+### Gdy tego zabraknie
+
+Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+
 
 ## Gdzie to się pojawia
 

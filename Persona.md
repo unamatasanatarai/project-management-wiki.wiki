@@ -32,9 +32,25 @@ Persona powinna być używana w projektowaniu i refinement, a nie tylko wisieć 
 
 ## Przykład z projektu
 
-Zespół projektuje portal dla klientów B2B. Persona „Anna, specjalistka ds. rozliczeń” pokazuje, że użytkownik nie szuka inspiracji ani marketingu. Chce szybko pobrać faktury, sprawdzić status płatności i przekazać dokument do księgowości.
+### Sytuacja
 
-Dzięki temu zespół priorytetyzuje wyszukiwarkę faktur, eksport i jasne statusy, zamiast rozbudowanego dashboardu promocyjnego.
+Klient zamawia portal self-service i mówi: „użytkownik ma widzieć swoje dokumenty”. Dopiero po analizie wychodzi, że dla finansów są to faktury, dla prawnego umowy, a dla supportu załączniki do zgłoszeń. „Persona” pomaga przełożyć tę niejasność na zakres, który da się zaprojektować, zbudować i odebrać.
+
+### Jak to wygląda w praktyce
+
+1. BA zapisuje konkretny element backlogu zamiast ogólnej potrzeby klienta.
+2. PO dopisuje kryteria akceptacji i przypadki brzegowe.
+3. QA na tej podstawie tworzy scenariusze testowe.
+4. PM widzi, czy temat zmienia zakres release’u albo wymaga CR-u.
+
+### Co to zmienia w pracy
+
+Po takim przykładzie wiadomo, gdzie kończy się luźna potrzeba klienta, a zaczyna zakres możliwy do zaprojektowania, przetestowania i odebrania. Hasło działa jak filtr na niejasności: wymusza dopisanie wyjątków, kryteriów i odpowiedzialności zanim praca trafi do developmentu.
+
+### Gdy tego zabraknie
+
+Bez tego zespół buduje różne interpretacje tej samej potrzeby, a UAT zamienia się w listę odkrytych dopiero teraz założeń.
+
 
 ## Gdzie to się pojawia
 

@@ -26,11 +26,24 @@ Do story trzeba dopisać acceptance criteria, zależności, makiety lub reguły 
 
 ## Przykład z projektu
 
-Słaba story: „Eksport faktur”.
+### Sytuacja
 
-Lepsza story: „Jako specjalista ds. rozliczeń chcę wyeksportować listę faktur do CSV, aby zaimportować dane do systemu księgowego”.
+User story nie opisuje ekranu dla developera, tylko potrzebę użytkownika. „Jako opiekun klienta chcę widzieć przeterminowane faktury na profilu firmy, żeby nie obiecywać rabatu klientowi z zaległościami” prowadzi do zupełnie innych decyzji niż „dodać tabelkę faktur”.
 
-Ta wersja pokazuje użytkownika, cel i powód. Dzięki temu zespół może zapytać o format danych, filtry, uprawnienia i ograniczenia eksportu.
+### Jak to wygląda w praktyce
+
+1. Powstaje persona: opiekun klienta.
+2. Powstaje potrzeba: szybka ocena ryzyka rozmowy.
+3. Powstaje wartość: mniej błędnych obietnic handlowych.
+4. Kryteria: status, kwota, termin i źródło danych.
+
+### Co to zmienia w pracy
+
+Po takim przykładzie wiadomo, gdzie kończy się luźna potrzeba klienta, a zaczyna zakres możliwy do zaprojektowania, przetestowania i odebrania. Hasło działa jak filtr na niejasności: wymusza dopisanie wyjątków, kryteriów i odpowiedzialności zanim praca trafi do developmentu.
+
+### Gdy tego zabraknie
+
+Bez user story zespół implementuje pole w interfejsie, ale nie rozumie, po co ono jest i kiedy naprawdę pomaga.
 
 ## Gdzie to się pojawia
 

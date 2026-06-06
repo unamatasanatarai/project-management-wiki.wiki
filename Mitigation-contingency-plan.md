@@ -22,11 +22,25 @@ Dla kluczowych ryzyk w projekcie PM tworzy sekcję „Contingency Plan” w reje
 
 ## Przykład z projektu
 
-Podczas migracji bazy danych produkcyjnej do chmury (okno serwisowe w weekend, czas: 6 godzin) istnieje ryzyko utraty spójności danych użytkowników.
+### Sytuacja
 
-**Contingency plan:** * *Trigger:* Jeśli po 4 godzinach testy integracyjne na chmurze wykażą błędy spójności, których nie da się naprawić w 30 minut.
-* *Działanie:* PM przerywa migrację, uruchamia procedurę *rollback* (przywrócenie stanu z backupu on-premise), przełącza ruch na starą bazę danych.
-* *Konsekwencja:* Klient nie odczuje awarii w poniedziałek rano, system działa po staremu, a zespół analizuje błędy w bezpiecznym środowisku testowym.
+Migracja danych ma ruszyć w piątek, ale próbny eksport pokazuje duplikaty klientów, puste numery NIP i brak zgód marketingowych w 12% rekordów. „Mitigation: contingency plan” pomaga nazwać, czy to jeszcze ryzyko, już problem, blocker, czy temat do eskalacji.
+
+### Jak to wygląda w praktyce
+
+1. PM wpisuje temat do RAID logu albo risk register z konkretnym ownerem.
+2. Zespół określa wpływ na termin, koszt i jakość danych.
+3. Ustalany jest trigger eskalacji, np. próg błędnych rekordów.
+4. Plan reakcji trafia do statusu, a nie zostaje w rozmowie na Slacku.
+
+### Co to zmienia w pracy
+
+W praktyce hasło pomaga odróżnić potencjalne zagrożenie od problemu, który już boli projekt. Dobre użycie oznacza ownera, trigger eskalacji, plan reakcji i jasny wpływ na termin, koszt albo zakres.
+
+### Gdy tego zabraknie
+
+Bez tego zespół długo „monitoruje sytuację”, aż temat blokuje testy, start produkcyjny albo relację z klientem.
+
 
 ## Gdzie to się pojawia
 

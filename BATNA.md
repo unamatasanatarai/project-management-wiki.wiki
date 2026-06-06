@@ -22,9 +22,23 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-Zespół przygotowuje inicjatywę związaną z obszarem: Sprzedaż, Negocjacje i Customer Success. Podczas warsztatu pojawia się pojęcie BATNA, bo pomaga nazwać ważny element rozwiązania lub ryzyka. PM, lider biznesowy albo właściciel produktu zapisuje je w dokumentacji i doprecyzowuje, jak wpływa na zakres, decyzje oraz sposób mierzenia efektów.
+### Sytuacja
 
-Dzięki temu uczestnicy spotkania mają wspólny język. Łatwiej ustalić, czy temat wymaga osobnej analizy, dodatkowych danych, konsultacji technicznej, decyzji zakupowej albo testu w małej skali.
+Dostawca negocjuje obniżkę stawek z dużym klientem. BATNA to nie tupnięcie nogą, tylko policzona alternatywa: jaki projekt możemy wziąć zamiast tego kontraktu i przy jakim rabacie przestaje się opłacać zostawać.
+
+### Jak to wygląda w praktyce
+
+1. Powstaje minimalna marża to 22%.
+2. Alternatywny klient może kupić 60% capacity zespołu od kolejnego miesiąca.
+3. Poniżej ustalonej stawki dostawca ogranicza zakres wsparcia zamiast dopłacać do projektu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło przesuwa rozmowę z prezentacji funkcji na decyzję zakupową klienta: problem, wartość, decydenci, timing i ryzyko braku działania. Dzięki temu sprzedaż wie, czy prowadzi realną szansę, czy tylko miłą rozmowę.
+
+### Gdy tego zabraknie
+
+Bez BATNA zespół akceptuje złą cenę, bo boi się utraty logo, a potem finansuje klienta własną marżą.
 
 ## Gdzie to się pojawia
 

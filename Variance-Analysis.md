@@ -23,11 +23,25 @@ Gdy odchylenie przekracza zdefiniowany próg tolerancji (np. opóźnienie > 10% 
 
 ## Przykład z projektu
 
-W projekcie wdrożenia systemu HR budżet etapu projektowania wynosił 50 000 PLN, a czas trwania 4 tygodnie. Po zamknięciu etapu PM przeprowadza Variance Analysis. Dane: koszt rzeczywisty to 65 000 PLN, czas wyniósł 6 tygodni.
-* Odchylenie kosztu: +15 000 PLN (przekroczenie o 30%).
-* Odchylenie czasu: +2 tygodnie (opóźnienie o 50%).
+### Sytuacja
 
-PM szuka przyczyny źródłowej: Analityk Biznesowy spędził 2 tygodnie na dodatkowych spotkaniach, ponieważ klient nie miał wewnętrznie uzgodnionych wymagań i ciągle zmieniał zdanie. PM wyciąga wnioski na kolejny etap (Development): wprowadza twardą zasadę, że wymagania techniczne muszą być zatwierdzane przez klienta w ciągu 48 godzin, w przeciwnym razie uruchamiane jest zamrożenie prac. Dzięki analizie odchyleń PM naprawia proces, zanim ruszy kosztowna faza kodowania.
+Program ma pięć strumieni: integracje, migrację, UX, szkolenia i compliance. Każdy raportuje inaczej, więc sponsor widzi aktywność, ale nie widzi realnego wpływu opóźnień. „Variance Analysis” pomaga zbudować wspólny obraz stanu projektu.
+
+### Jak to wygląda w praktyce
+
+1. PMO ustala jeden rytm raportowania i wspólne progi statusu.
+2. Decyzje, akcje, ryzyka i problemy mają ownerów oraz terminy.
+3. Status pokazuje trend i wpływ, a nie tylko listę wykonanych zadań.
+4. Komitet sterujący dostaje tematy wymagające decyzji, nie kronikę pracy zespołu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło buduje wspólny obraz stanu projektu: decyzje, działania, ryzyka, problemy i odchylenia są widoczne w jednym rytmie raportowania. Sponsorzy dostają sygnał do decyzji, a nie kronikę aktywności.
+
+### Gdy tego zabraknie
+
+Bez tego projekt może świecić na zielono w raporcie, mimo że decyzje, zależności i ryzyka przesuwają termin.
+
 
 ## Gdzie to się pojawia
 

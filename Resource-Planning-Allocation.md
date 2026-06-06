@@ -22,9 +22,25 @@ Zasób zostaje przypisany w systemie PPM (Project Portfolio Management). Od tego
 
 ## Przykład z projektu
 
-Projekt potrzebuje audytu bezpieczeństwa przed produkcją. PM z miesięcznym wyprzedzeniem zgłasza zapotrzebowanie na architekta security na 3 konkretne dni w czerwcu. Zasób zostaje zaalokowany. 
+### Sytuacja
 
-Dzięki temu, gdy nadchodzi wyznaczony tydzień, architekt loguje się do projektu i robi audyt. Gdyby PM tego nie zaplanował i pomyślał o tym "na już", okazałoby się, że najbliższy wolny termin u speców od security jest za 6 tygodni – co zamroziłoby release projektu na półtora miesiąca.
+Release aplikacji mobilnej musi wejść przed kampanią marketingową 1 października. Backend zależy od dostawcy płatności, QA potrzebuje regresji, a publikacja w sklepie może zająć kilka dni. „Resource Planning / Allocation” pokazuje, czy data jest realnym planem, czy tylko życzeniem w roadmapie.
+
+### Jak to wygląda w praktyce
+
+1. PM układa kolejność prac i zależności między zespołami.
+2. Tech lead wskazuje zadania, których nie da się prowadzić równolegle.
+3. QA rezerwuje czas na regresję i poprawki po testach.
+4. Sponsor widzi, który termin jest buforem, a który punktem bez odwrotu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło porządkuje czas: pokazuje zależności, zapas, kolejność prac i momenty, w których opóźnienie staje się widoczne. Dzięki temu plan nie jest tylko datą w prezentacji, ale narzędziem sterowania delivery.
+
+### Gdy tego zabraknie
+
+Bez tego projekt wygląda dobrze na osi czasu, ale opóźnia się przez zależności, których nikt nie nazwał na etapie planowania.
+
 
 ## Gdzie to się pojawia
 

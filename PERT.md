@@ -31,18 +31,25 @@ Dodatkowo, obliczając odchylenie standardowe dla zadań na [Ścieżce Krytyczne
 
 ## Przykład z projektu
 
-Zespół ma zintegrować system płatności z zewnętrznym bankiem. Architekt pytany o czas realizacji mówi: „Zazwyczaj schodzi 5 dni, ale to nowy system”. 
+### Sytuacja
 
-PM uruchamia technikę PERT i prosi o szczegóły:
-* Optymistycznie ($o$): **3 dni** (jeśli dokumentacja banku jest aktualna i sandbox działa).
-* Najbardziej prawdopodobnie ($m$): **5 dni** (standardowy czas wdrożenia).
-* Pesymistycznie ($p$): **19 dni** (jeśli procedury bezpieczeństwa banku będą wymagały poprawek w kodzie i tygodniowych autoryzacji tokenów).
+Release aplikacji mobilnej musi wejść przed kampanią marketingową 1 października. Backend zależy od dostawcy płatności, QA potrzebuje regresji, a publikacja w sklepie może zająć kilka dni. „PERT (Program Evaluation and Review Technique)” pokazuje, czy data jest realnym planem, czy tylko życzeniem w roadmapie.
 
-Zwykła estymacja ekspercka wynosiłaby 5 dni (i projekt prawdopodobnie by się wyłożył). 
-Wzór PERT daje wynik: 
-$$TE = \frac{3 + (4 \times 5) + 19}{6} = \frac{42}{6} = 7 \text{ dni}$$
+### Jak to wygląda w praktyce
 
-PM wpisuje do harmonogramu 7 dni zamiast 5. Te dodatkowe 2 dni bufora wynikają bezpośrednio z matematycznego urealnienia ryzyka zaszytego w pesymistycznym scenariuszu.
+1. PM układa kolejność prac i zależności między zespołami.
+2. Tech lead wskazuje zadania, których nie da się prowadzić równolegle.
+3. QA rezerwuje czas na regresję i poprawki po testach.
+4. Sponsor widzi, który termin jest buforem, a który punktem bez odwrotu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło porządkuje czas: pokazuje zależności, zapas, kolejność prac i momenty, w których opóźnienie staje się widoczne. Dzięki temu plan nie jest tylko datą w prezentacji, ale narzędziem sterowania delivery.
+
+### Gdy tego zabraknie
+
+Bez tego projekt wygląda dobrze na osi czasu, ale opóźnia się przez zależności, których nikt nie nazwał na etapie planowania.
+
 
 ## Gdzie to się pojawia
 

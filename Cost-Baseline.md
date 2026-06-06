@@ -22,9 +22,24 @@ Po zatwierdzeniu przez sponsora linia zostaje zamrożona. Graficznie Cost Baseli
 
 ## Przykład z projektu
 
-W projekcie migracji chmurowej Cost Baseline zakładał wydanie 150 000 PLN do końca maja (z czego 50k w kwietniu na zakup subskrypcji). 
+### Sytuacja
 
-Pod koniec kwietnia PM sprawdza raport finansowy: wydano tylko 20 000 PLN. Patrząc na Cost Baseline, PM nie cieszy się z "oszczędności", ale natychmiast diagnozuje problem: „Mamy potężne opóźnienie w zakupach, zespół nie ruszył z pracą, skoro nie wydaliśmy zaplanowanej kasy. Projekt jest zagrożony”.
+Budżet 900 tys. zł zostaje rozłożony w czasie: analiza 80 tys., development 520 tys., testy 180 tys., wdrożenie 70 tys., rezerwa na znane ryzyka 50 tys. Cost baseline pozwala sprawdzić w maju, czy projekt zużywa pieniądze zgodnie z planem, a nie dopiero na końcu.
+
+### Jak to wygląda w praktyce
+
+1. Powstaje arkusz kontroli kosztów.
+2. Powstaje forecast EAC/ETC.
+3. Powstaje rejestr CR-ów.
+4. Powstaje porównanie plan vs actual.
+
+### Co to zmienia w pracy
+
+W praktyce hasło zamienia rozmowę o pieniądzach w konkret: koszt bazowy, odchylenie, forecast, fakturę albo wpływ zmiany na marżę. Dzięki temu PM może ostrzec sponsora wcześniej, zamiast tłumaczyć przekroczenie po fakcie.
+
+### Gdy tego zabraknie
+
+Projekt wygląda statusowo dobrze, ale marża znika w drobnych zmianach, niedoszacowanych testach i niepilnowanych fakturach.
 
 ## Gdzie to się pojawia
 

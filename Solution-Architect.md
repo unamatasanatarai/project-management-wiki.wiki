@@ -32,9 +32,25 @@ Dobry Solution Architect nie projektuje w izolacji. Musi rozumieć cel biznesowy
 
 ## Przykład z projektu
 
-Klient chce portal do obsługi zamówień. Z pozoru to aplikacja webowa, ale Solution Architect odkrywa potrzebę integracji z ERP, systemem płatności, hurtownią danych i usługą autoryzacji.
+### Sytuacja
 
-Architekt projektuje przepływ danych, sposób obsługi błędów integracji, wymagania bezpieczeństwa i plan środowisk. Dzięki temu zespół nie odkrywa krytycznych zależności dopiero w połowie developmentu.
+W projekcie platformy self-service jest kilkanaście osób: biznes, UX, backend, frontend, QA, architektura, security i klient. „Solution Architect” nie oznacza tytułu na slajdzie, tylko zestaw decyzji, odpowiedzialności i momentów, w których ta rola musi być dostępna.
+
+### Jak to wygląda w praktyce
+
+1. Rola ma przypisany obszar odpowiedzialności w RACI.
+2. Zespół wie, które decyzje ta osoba może podjąć samodzielnie.
+3. Plan uwzględnia dostępność, zastępstwo i momenty akceptacji.
+4. Eskalacje trafiają do właściciela decyzji, a nie do „całego zespołu”.
+
+### Co to zmienia w pracy
+
+W praktyce hasło zamienia stanowisko w odpowiedzialność: wiadomo, jakie decyzje należą do tej roli, kiedy jest potrzebna i gdzie kończy się jej mandat. Bez tego projekt ma ludzi, ale nie ma właścicieli decyzji.
+
+### Gdy tego zabraknie
+
+Bez tego praca wygląda na obsadzoną, ale decyzje krążą między ludźmi i blokują delivery.
+
 
 ## Gdzie to się pojawia
 

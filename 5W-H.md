@@ -22,9 +22,24 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-Zespół przygotowuje inicjatywę związaną z obszarem: Marketing i Reklama. Podczas warsztatu pojawia się pojęcie 5W+H, bo pomaga nazwać ważny element rozwiązania lub ryzyka. PM, lider biznesowy albo właściciel produktu zapisuje je w dokumentacji i doprecyzowuje, jak wpływa na zakres, decyzje oraz sposób mierzenia efektów.
+### Sytuacja
 
-Dzięki temu uczestnicy spotkania mają wspólny język. Łatwiej ustalić, czy temat wymaga osobnej analizy, dodatkowych danych, konsultacji technicznej, decyzji zakupowej albo testu w małej skali.
+Marketing przygotowuje kampanię webinaru dla CFO. 5W+H pilnuje, żeby brief nie był zbiorem haseł, tylko kompletną odpowiedzią: kto ma przyjść, co ma zrobić, kiedy reklama startuje, gdzie kieruje ruch, dlaczego odbiorca ma zaufać i jak mierzymy zapis.
+
+### Jak to wygląda w praktyce
+
+1. Who: CFO i Head of Finance w firmach 100-500 osób.
+2. What: zapis na webinar o kontroli kosztów IT.
+3. Why: obawa przed niekontrolowanym wzrostem subskrypcji SaaS.
+4. How: kampania LinkedIn plus follow-up mailowy z case study.
+
+### Co to zmienia w pracy
+
+W praktyce hasło zamienia pomysł kreatywny w sprawdzalny element kampanii: segment, komunikat, kreację, CTA lub miernik. Dzięki temu zespół nie ocenia reklamy gustem, tylko wpływem na zachowanie odbiorcy.
+
+### Gdy tego zabraknie
+
+Bez 5W+H powstaje ładna kreacja, ale sprzedaż dostaje leady spoza grupy docelowej.
 
 ## Gdzie to się pojawia
 

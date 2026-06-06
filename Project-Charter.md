@@ -34,9 +34,25 @@ Charter powinien być zatwierdzony przez sponsora lub właściwy organ decyzyjny
 
 ## Przykład z projektu
 
-Firma uruchamia projekt migracji systemu HR do nowej platformy. Project Charter wskazuje sponsora z HR, PM-a odpowiedzialnego za prowadzenie projektu, cel biznesowy, wstępny zakres migracji, zakładany termin przed odnowieniem licencji starego systemu i główne ryzyka dotyczące danych pracowników.
+### Sytuacja
 
-Po miesiącu dział finansów prosi o dodanie modułu budżetowania wynagrodzeń. PM sprawdza charter i widzi, że projekt dotyczy migracji HR core, a nie rozbudowy funkcji finansowych. Temat trafia do oceny jako potencjalny Change Request, zamiast automatycznie wejść do zakresu.
+Firma wymienia system obsługi zamówień, bo chce skrócić czas obsługi z 3 dni do 4 godzin. „Project Charter” pomaga połączyć codzienną pracę zespołu z celem projektu, zakresem, ograniczeniami i kryteriami sukcesu.
+
+### Jak to wygląda w praktyce
+
+1. Sponsor potwierdza cel biznesowy i miernik sukcesu.
+2. PM opisuje zakres, ograniczenia i założenia startowe.
+3. Zespół wie, jakie deliverables są potrzebne do osiągnięcia rezultatu.
+4. Zmiany są oceniane przez wpływ na cel, nie tylko przez łatwość wykonania.
+
+### Co to zmienia w pracy
+
+W praktyce hasło łączy codzienną pracę z celem projektu: zakresem, rezultatem, granicami i kryteriami sukcesu. Dzięki temu zespół nie myli dostarczenia artefaktu z osiągnięciem wartości biznesowej.
+
+### Gdy tego zabraknie
+
+Bez tego zespół dowozi aktywności, ale nikt nie potrafi powiedzieć, czy projekt poprawił wynik biznesowy.
+
 
 ## Gdzie to się pojawia
 

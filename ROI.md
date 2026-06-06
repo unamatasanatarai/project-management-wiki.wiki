@@ -23,9 +23,24 @@ Jeśli firma wydaje 100 000 PLN na automatyzację obsługi faktur, a dzięki tem
 
 ## Przykład z projektu
 
-PM prowadzi projekt wdrożenia nowego systemu B2B dla fabryki mebli. Koszt projektu (wdrożenie + licencje) to 500 000 PLN. Dział analiz biznesowych wyliczył, że system zwiększy sprzedaż i przyniesie firmie 750 000 PLN dodatkowego zysku netto w ciągu pierwszych dwóch lat.
+### Sytuacja
 
-`ROI = ((750k - 500k) / 500k) * 100% = 50%`. Zarząd patrzy na tę liczbę i daje zielone światło na start projektu. Jeśli obok leżałby wniosek o system HR z ROI na poziomie 5%, PM systemu B2B bez problemu wygrywa walkę o priorytet i finansowanie.
+Firma rozważa automatyzację obsługi reklamacji za 300 tys. zł. ROI pokazuje, czy inwestycja ma sens ekonomiczny, a nie tylko czy brzmi nowocześnie.
+
+### Jak to wygląda w praktyce
+
+1. Obecny koszt obsługi reklamacji: 90 tys. zł miesięcznie.
+2. Automatyzacja redukuje pracę ręczną o 35%.
+3. Oszczędność roczna po kosztach utrzymania: 260 tys. zł.
+4. Zwrot następuje po około 14 miesiącach.
+
+### Co to zmienia w pracy
+
+W praktyce hasło zamienia rozmowę o pieniądzach w konkret: koszt bazowy, odchylenie, forecast, fakturę albo wpływ zmiany na marżę. Dzięki temu PM może ostrzec sponsora wcześniej, zamiast tłumaczyć przekroczenie po fakcie.
+
+### Gdy tego zabraknie
+
+Bez ROI projekt AI wygrywa efektem nowości, ale przegrywa przy pierwszym cięciu budżetu.
 
 ## Gdzie to się pojawia
 

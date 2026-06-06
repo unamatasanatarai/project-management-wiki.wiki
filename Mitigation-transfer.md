@@ -23,9 +23,25 @@ Przeniesienie ryzyka prawie zawsze wiąże się z kosztem (tzw. *risk premium*) 
 
 ## Przykład z projektu
 
-Organizacja buduje system lojalnościowy dla sieci supermarketów. Istnieje duże ryzyko (prawdopodobieństwo 40%, wpływ bardzo wysoki), że autorski moduł integracji z terminalami płatniczymi POS będzie zawierał luki bezpieczeństwa podatne na ataki hakerskie i kradzież danych kart płatniczych.
+### Sytuacja
 
-PM stosuje strategię **transfer**: zamiast zlecać pisanie tego modułu własnemu zespołowi, firma kupuje gotowy, certyfikowany komponent od zewnętrznego, certyfikowanego vendora i zawiera umowę, w której vendor bierze pełną odpowiedzialność prawną i finansową za ewentualne podatności kodu. Ryzyko finansowe kar za naruszenie standardów PCI-DSS zostało przeniesione na vendora.
+Migracja danych ma ruszyć w piątek, ale próbny eksport pokazuje duplikaty klientów, puste numery NIP i brak zgód marketingowych w 12% rekordów. „Mitigation: transfer” pomaga nazwać, czy to jeszcze ryzyko, już problem, blocker, czy temat do eskalacji.
+
+### Jak to wygląda w praktyce
+
+1. PM wpisuje temat do RAID logu albo risk register z konkretnym ownerem.
+2. Zespół określa wpływ na termin, koszt i jakość danych.
+3. Ustalany jest trigger eskalacji, np. próg błędnych rekordów.
+4. Plan reakcji trafia do statusu, a nie zostaje w rozmowie na Slacku.
+
+### Co to zmienia w pracy
+
+W praktyce hasło pomaga odróżnić potencjalne zagrożenie od problemu, który już boli projekt. Dobre użycie oznacza ownera, trigger eskalacji, plan reakcji i jasny wpływ na termin, koszt albo zakres.
+
+### Gdy tego zabraknie
+
+Bez tego zespół długo „monitoruje sytuację”, aż temat blokuje testy, start produkcyjny albo relację z klientem.
+
 
 ## Gdzie to się pojawia
 

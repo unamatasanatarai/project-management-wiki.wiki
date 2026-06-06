@@ -32,9 +32,25 @@ Zespół nie staje się skuteczny automatycznie przez przypisanie ludzi w planie
 
 ## Przykład z projektu
 
-Projekt ma PM-a, BA, dwóch developerów, QA i DevOps. Formalnie to team, ale każdy pracuje w innym priorytecie, QA dostaje funkcje dopiero na końcu, a DevOps jest angażowany dzień przed wdrożeniem.
+### Sytuacja
 
-Po uporządkowaniu pracy zespół ma wspólny backlog, refinement, widoczność ryzyk technicznych i jasne kryteria gotowości. Dopiero wtedy grupa osób zaczyna działać jak zespół delivery.
+W projekcie platformy self-service jest kilkanaście osób: biznes, UX, backend, frontend, QA, architektura, security i klient. „Team” nie oznacza tytułu na slajdzie, tylko zestaw decyzji, odpowiedzialności i momentów, w których ta rola musi być dostępna.
+
+### Jak to wygląda w praktyce
+
+1. Rola ma przypisany obszar odpowiedzialności w RACI.
+2. Zespół wie, które decyzje ta osoba może podjąć samodzielnie.
+3. Plan uwzględnia dostępność, zastępstwo i momenty akceptacji.
+4. Eskalacje trafiają do właściciela decyzji, a nie do „całego zespołu”.
+
+### Co to zmienia w pracy
+
+W praktyce hasło zamienia stanowisko w odpowiedzialność: wiadomo, jakie decyzje należą do tej roli, kiedy jest potrzebna i gdzie kończy się jej mandat. Bez tego projekt ma ludzi, ale nie ma właścicieli decyzji.
+
+### Gdy tego zabraknie
+
+Bez tego praca wygląda na obsadzoną, ale decyzje krążą między ludźmi i blokują delivery.
+
 
 ## Gdzie to się pojawia
 

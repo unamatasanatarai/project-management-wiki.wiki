@@ -26,9 +26,25 @@ Zarządzanie nimi wymaga:
 
 ## Przykład z projektu
 
-Firma wdraża nowy system ERP. PM rozmawia głównie z managerami operacyjnymi hurtowni, zbierając od nich wymagania dotyczące wyglądu ekranów. Pomija Dyrektora Finansowego (CFO), uznając, że system operacyjny go nie interesuje, a poza tym CFO nie ma czasu na spotkania. 
+### Sytuacja
 
-Na dwa tygodnie przed wdrożeniem (Go-live) CFO dowiaduje się o projekcie i blokuje start, ponieważ system nie generuje raportów zgodnych z nową ustawą podatkową. Projekt zostaje opóźniony o 3 miesiące. CFO był **Key Stakeholderem**, którego zdanie i akceptacja były kluczowe, mimo że nie brał udziału w codziennych pracach.
+W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Key Stakeholder” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+
+### Jak to wygląda w praktyce
+
+1. PM wskazuje jednego właściciela decyzji po stronie klienta.
+2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
+3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
+4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
+
+### Gdy tego zabraknie
+
+Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+
 
 ## Gdzie to się pojawia
 

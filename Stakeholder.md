@@ -26,7 +26,25 @@ Zadaniem PM-a jest balansowanie między tymi sprzecznymi interesami i prowadzeni
 
 ## Przykład z projektu
 
-PM wdraża nowy system ERP w firmie produkcyjnej. Skupia się wyłącznie na relacji z Dyrektorem IT (Sponsorem). Projekt idzie świetnie, system zostaje uruchomiony na produkcji. Po tygodniu okazuje się, że pracownicy magazynu (Użytkownicy końcowi / Interesariusze) odmawiają pracy na systemie, ponieważ interfejs na skanerach kodów jest dla nich nieczytelny, co wydłuża ich pracę dwukrotnie. Związki zawodowe grożą strajkiem. System zostaje wyłączony, firma wraca do starych metod, a inwestycja zostaje zamrożona. PM poległ, bo zignorował kluczową grupę interesariuszy na etapie zbierania wymagań.
+### Sytuacja
+
+W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Stakeholder (Interesariusz)” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+
+### Jak to wygląda w praktyce
+
+1. PM wskazuje jednego właściciela decyzji po stronie klienta.
+2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
+3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
+4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
+
+### Gdy tego zabraknie
+
+Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+
 
 ## Gdzie to się pojawia
 

@@ -24,9 +24,25 @@ Model governance projektuje się przed startem prac i opisuje w dokumencie (np. 
 
 ## Przykład z projektu
 
-W międzynarodowym projekcie wdrożenia systemu logistycznego bierze udział zespół ze spółki córki w Polsce, zespół IT z centrali w Niemczech oraz zewnętrzny software house. Na początku dochodzi do paraliżu: polski biznes żąda zmian w aplikacji, programiści je wdrażają, a niemieckie IT blokuje wdrożenia produkcyjne, twierdząc, że nikt ich nie pytał o zgodę.
+### Sytuacja
 
-PM wdraża rygorystyczny Governance Model. Definiuje w nim Komitet Sterujący (reprezentanci Polski, Niemiec i wykonawcy), który jako jedyny ma prawo zatwierdzać Change Requesty. Ustanawia cotygodniowy Alignment Meeting dla liderów technicznych wszystkich stron. Od tej pory żadna zmiana nie wchodzi do backlogu bez przejścia przez oficjalną ścieżkę decyzyjną zapisaną w ładzie projektowym. Projekt odzyskuje stabilność operacyjną.
+W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Governance Model” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+
+### Jak to wygląda w praktyce
+
+1. PM wskazuje jednego właściciela decyzji po stronie klienta.
+2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
+3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
+4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
+
+### Gdy tego zabraknie
+
+Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+
 
 ## Gdzie to się pojawia
 

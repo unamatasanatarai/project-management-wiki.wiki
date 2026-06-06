@@ -25,9 +25,25 @@ Struktura profesjonalnego status reportu:
 
 ## Przykład z projektu
 
-PM wysyła co tydzień maila na 5 stron A4, gdzie szczegółowo opisuje dyskusje techniczne programistów, wymienia 40 zamkniętych podzadań w Jirze i żali się na trudności z kodem. Klient przestał to czytać po drugim tygodniu. Gdy w projekcie pojawia się realne opóźnienie, klient jest wściekły i twierdzi, że o niczym nie wiedział, mimo że informacja była ukryta na 4 stronie maila.
+### Sytuacja
 
-Prawidłowe delivery: PM wdraża ustrukturyzowany szablon. Raport zaczyna się od dużego żółtego kwadratu (RAG: Amber) i sekcji: *„Kluczowy problem: Brak decyzji klienta w kwestii designu ekranu płatności (Opóźnienie: 4 dni). Wpływ: Zagrożony kamień milowy M2”*. Klient otwiera dokument na telefonie, widzi żółty kolor, czyta pierwsze dwa zdania i natychmiast podejmuje decyzję o zatwierdzeniu designu.
+Program ma pięć strumieni: integracje, migrację, UX, szkolenia i compliance. Każdy raportuje inaczej, więc sponsor widzi aktywność, ale nie widzi realnego wpływu opóźnień. „Status Report” pomaga zbudować wspólny obraz stanu projektu.
+
+### Jak to wygląda w praktyce
+
+1. PMO ustala jeden rytm raportowania i wspólne progi statusu.
+2. Decyzje, akcje, ryzyka i problemy mają ownerów oraz terminy.
+3. Status pokazuje trend i wpływ, a nie tylko listę wykonanych zadań.
+4. Komitet sterujący dostaje tematy wymagające decyzji, nie kronikę pracy zespołu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło buduje wspólny obraz stanu projektu: decyzje, działania, ryzyka, problemy i odchylenia są widoczne w jednym rytmie raportowania. Sponsorzy dostają sygnał do decyzji, a nie kronikę aktywności.
+
+### Gdy tego zabraknie
+
+Bez tego projekt może świecić na zielono w raporcie, mimo że decyzje, zależności i ryzyka przesuwają termin.
+
 
 ## Gdzie to się pojawia
 

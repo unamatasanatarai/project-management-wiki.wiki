@@ -31,11 +31,25 @@ Gdy constraint wpływa na delivery, PM powinien pokazać konsekwencję. Przykła
 
 ## Przykład z projektu
 
-Zespół buduje integrację z systemem płatności. Klient mówi, że produkcyjny go-live musi nastąpić przed Black Friday, bo wtedy startuje kampania sprzedażowa. Termin jest constraintem.
+### Sytuacja
 
-W trakcie prac biznes prosi o dodatkowy moduł raportowy. PM nie traktuje tego jako zwykłego dopisania zadania. Pokazuje, że przy stałym terminie są trzy opcje: przesunąć moduł raportowy po go-live, zwiększyć zespół albo ograniczyć testy, co podnosi ryzyko awarii.
+Firma wymienia system obsługi zamówień, bo chce skrócić czas obsługi z 3 dni do 4 godzin. „Constraint” pomaga połączyć codzienną pracę zespołu z celem projektu, zakresem, ograniczeniami i kryteriami sukcesu.
 
-Constraint pomaga więc przenieść rozmowę z „czy możecie to jeszcze dorobić?” na „który parametr projektu świadomie zmieniamy?”.
+### Jak to wygląda w praktyce
+
+1. Sponsor potwierdza cel biznesowy i miernik sukcesu.
+2. PM opisuje zakres, ograniczenia i założenia startowe.
+3. Zespół wie, jakie deliverables są potrzebne do osiągnięcia rezultatu.
+4. Zmiany są oceniane przez wpływ na cel, nie tylko przez łatwość wykonania.
+
+### Co to zmienia w pracy
+
+W praktyce hasło łączy codzienną pracę z celem projektu: zakresem, rezultatem, granicami i kryteriami sukcesu. Dzięki temu zespół nie myli dostarczenia artefaktu z osiągnięciem wartości biznesowej.
+
+### Gdy tego zabraknie
+
+Bez tego zespół dowozi aktywności, ale nikt nie potrafi powiedzieć, czy projekt poprawił wynik biznesowy.
+
 
 ## Gdzie to się pojawia
 

@@ -27,9 +27,25 @@ Kluczowe zasady Expectation Managementu:
 
 ## Przykład z projektu
 
-Podczas Kick-offu projektu budowy aplikacji lojalnościowej, klient rzuca luźną uwagę: „Fajnie by było, gdyby system działał też bez dostępu do internetu”. PM nie ignoruje tej uwagi, ani nie potakuje milcząco.
+### Sytuacja
 
-Natychmiast reaguje: „Obsługa trybu offline wymaga zupełnie innej architektury bazy danych i podwoiłaby koszty projektu. Zgodnie z podpisanym kontraktem, nasza aplikacja będzie wymagała stabilnego połączenia z siecią. Czy chcą Państwo uruchomić proces Change Request w celu wyceny trybu offline, czy zostajemy przy obecnych założeniach?”. Klient wycofuje się z pomysłu. Oczekiwania zostały wyrównane na samym starcie, zapobiegając rozczarowaniu przy odbiorach końcowych.
+W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Expectation Management” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+
+### Jak to wygląda w praktyce
+
+1. PM wskazuje jednego właściciela decyzji po stronie klienta.
+2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
+3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
+4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
+
+### Gdy tego zabraknie
+
+Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+
 
 ## Gdzie to się pojawia
 

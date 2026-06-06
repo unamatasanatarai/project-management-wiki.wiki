@@ -31,9 +31,23 @@ Backlog nie powinien rosnąć bez końca. Stare, nieaktualne lub niskowartościo
 
 ## Przykład z projektu
 
-Zespół produktowy ma backlog z 300 elementami. Interesariusze ciągle dopisują nowe pomysły, a zespół nie wie, co jest naprawdę ważne. Sprint planning trwa długo, bo połowa zadań nie ma kontekstu ani kryteriów akceptacji.
+### Sytuacja
 
-PO porządkuje backlog: grupuje elementy w epiki, usuwa duplikaty, oznacza priorytety i przygotowuje top 20 tematów do refinement. Zespół odzyskuje jasność, a PM widzi realny zakres najbliższych prac.
+W projekcie portalu klienta backlog jest jedyną kolejką pracy, a nie koszem na wszystkie życzenia. Trafiają tam błędy, user stories, usprawnienia i długi techniczne, ale każdy element musi mieć wartość, priorytet i właściciela.
+
+### Jak to wygląda w praktyce
+
+1. PO odrzuca wpis „poprawić dashboard” i rozbija go na konkretne potrzeby użytkownika.
+2. Bug produkcyjny ma wyższy priorytet niż kosmetyczna zmiana etykiety.
+3. Element bez kryteriów akceptacji nie wchodzi do sprint planningu.
+
+### Co to zmienia w pracy
+
+Po takim przykładzie wiadomo, gdzie kończy się luźna potrzeba klienta, a zaczyna zakres możliwy do zaprojektowania, przetestowania i odebrania. Hasło działa jak filtr na niejasności: wymusza dopisanie wyjątków, kryteriów i odpowiedzialności zanim praca trafi do developmentu.
+
+### Gdy tego zabraknie
+
+Bez higieny backlogu zespół pracuje nad tym, kto najgłośniej poprosi, a nie nad największą wartością.
 
 ## Gdzie to się pojawia
 

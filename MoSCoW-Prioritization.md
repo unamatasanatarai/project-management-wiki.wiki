@@ -27,14 +27,24 @@ Najtrudniejsze jest uczciwe użycie Must-have. Jeśli większość wymagań traf
 
 ## Przykład z projektu
 
-Zespół buduje MVP portalu klienta.
+### Sytuacja
 
-* Must-have: logowanie, lista zamówień, pobieranie faktur.
-* Should-have: powiadomienia email o nowej fakturze.
-* Could-have: personalizacja widoku dashboardu.
-* Won't-have: program lojalnościowy i płatności online w pierwszym wydaniu.
+Przy MVP sklepu B2B klient chce wszystko: rabaty, płatności, rekomendacje, panel zwrotów i raporty. MoSCoW pozwala oddzielić funkcje konieczne do startu od tych, które są tylko wygodne.
 
-Dzięki temu interesariusze widzą, co jest konieczne do startu, a co może poczekać.
+### Jak to wygląda w praktyce
+
+1. Must: logowanie, katalog, koszyk, zamówienie i status płatności.
+2. Should: historia zamówień i podstawowe rabaty.
+3. Could: rekomendacje produktów.
+4. Won’t now: automatyczne zwroty w pierwszym release’ie.
+
+### Co to zmienia w pracy
+
+Po takim przykładzie wiadomo, gdzie kończy się luźna potrzeba klienta, a zaczyna zakres możliwy do zaprojektowania, przetestowania i odebrania. Hasło działa jak filtr na niejasności: wymusza dopisanie wyjątków, kryteriów i odpowiedzialności zanim praca trafi do developmentu.
+
+### Gdy tego zabraknie
+
+Bez MoSCoW MVP puchnie do pełnego produktu, a termin startu traci sens.
 
 ## Gdzie to się pojawia
 

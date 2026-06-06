@@ -33,13 +33,25 @@ W trakcie kwartału zespół na cotygodniowych statusach (Check-ins) ocenia pewn
 
 ## Przykład z projektu
 
-Firma softwarehouse chce poprawić rentowność projektów. Zamiast nakazać PM-om „pracować ciężej”, zarząd ogłasza OKR na Q2:
-* **Objective:** Podnieść efektywność finansową delivery na projektach Fixed-Price.
-* **KR 1:** Zmniejszyć średnie odchylenie budżetowe (Budget Variance) z 15% do poniżej 5%.
-* **KR 2:** Zredukować niezafakturowane nadgodziny zespołu (Unbillable hours) o 50%.
-* **KR 3:** Uzyskać 100% podpisanych SoW przed formalnym startem prac deweloperskich.
+### Sytuacja
 
-PM-owie natychmiast zmieniają priorytety: zamiast pozwalać klientowi na wrzucanie niekontrolowanego scope (Scope Creep), zaczynają twardo stosować Change Control, bo wiedzą, że bezpośrednio wpływa to na KR 1 i KR 2.
+Program ma pięć strumieni: integracje, migrację, UX, szkolenia i compliance. Każdy raportuje inaczej, więc sponsor widzi aktywność, ale nie widzi realnego wpływu opóźnień. „OKR (Objectives and Key Results)” pomaga zbudować wspólny obraz stanu projektu.
+
+### Jak to wygląda w praktyce
+
+1. PMO ustala jeden rytm raportowania i wspólne progi statusu.
+2. Decyzje, akcje, ryzyka i problemy mają ownerów oraz terminy.
+3. Status pokazuje trend i wpływ, a nie tylko listę wykonanych zadań.
+4. Komitet sterujący dostaje tematy wymagające decyzji, nie kronikę pracy zespołu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło buduje wspólny obraz stanu projektu: decyzje, działania, ryzyka, problemy i odchylenia są widoczne w jednym rytmie raportowania. Sponsorzy dostają sygnał do decyzji, a nie kronikę aktywności.
+
+### Gdy tego zabraknie
+
+Bez tego projekt może świecić na zielono w raporcie, mimo że decyzje, zależności i ryzyka przesuwają termin.
+
 
 ## Gdzie to się pojawia
 

@@ -22,9 +22,25 @@ Na podstawie tych danych produkty trafiają do jednej z czterech kategorii. Każ
 
 ## Przykład z projektu
 
-Firma technologiczna posiada kilka produktów SaaS. Jeden z nich szybko zdobywa klientów na rosnącym rynku, dlatego zostaje zakwalifikowany jako Gwiazda. Inny generuje stabilne przychody od wielu lat i trafia do kategorii Dojna Krowa.
+### Sytuacja
 
-Dzięki analizie zarząd decyduje o zwiększeniu inwestycji w pierwszy produkt i ograniczeniu nakładów na rozwiązania, które nie wykazują perspektyw dalszego wzrostu.
+Zarząd firmy usługowej rozważa zakup platformy, outsourcing procesu albo budowę własnego narzędzia. Każda opcja ma inny koszt, wpływ na ludzi, ryzyko prawne i czas wdrożenia. „BCG Matrix” pomaga podjąć decyzję, która nie kończy się na wyborze technologii.
+
+### Jak to wygląda w praktyce
+
+1. Zespół opisuje opcje i kryteria decyzji.
+2. Prawny lub compliance wskazuje ograniczenia i wymagane zgody.
+3. Liderzy operacyjni oceniają wpływ na proces oraz ludzi.
+4. Decyzja dostaje plan wdrożenia, mierniki i właściciela.
+
+### Co to zmienia w pracy
+
+W praktyce hasło pomaga podjąć decyzję organizacyjną z pełnym kontekstem: cel, ograniczenia prawne, wpływ na ludzi, koszt i sposób wdrożenia. Dzięki temu strategia nie kończy się na wyborze narzędzia.
+
+### Gdy tego zabraknie
+
+Bez tego organizacja może kupić narzędzie, ale nie zmienić procesu, odpowiedzialności ani sposobu mierzenia efektu.
+
 
 ## Gdzie to się pojawia
 

@@ -28,9 +28,25 @@ Typowe zadania przy prowadzeniu Action / Decision Loga:
 
 ## Przykład z projektu
 
-Podczas warsztatów architektury klient decyduje, że system nie będzie wspierał logowania przez Facebooka, a jedynie przez Azure AD. Miesiąc później biznes po stronie klienta pyta, dlaczego ta funkcja nie jest wdrażana i zaczyna eskalować problem.
+### Sytuacja
 
-PM wyciąga Decision Log, gdzie czarno na białym stoi wpis z datą, nazwiskiem sponsora, który podjął decyzję, oraz uzasadnieniem: „Cięcie kosztów i brak zgody działu bezpieczeństwa”. Temat zostaje zamknięty w 5 minut, bez szukania winnych i marnowania czasu na maile.
+Program ma pięć strumieni: integracje, migrację, UX, szkolenia i compliance. Każdy raportuje inaczej, więc sponsor widzi aktywność, ale nie widzi realnego wpływu opóźnień. „Action / Decision Log” pomaga zbudować wspólny obraz stanu projektu.
+
+### Jak to wygląda w praktyce
+
+1. PMO ustala jeden rytm raportowania i wspólne progi statusu.
+2. Decyzje, akcje, ryzyka i problemy mają ownerów oraz terminy.
+3. Status pokazuje trend i wpływ, a nie tylko listę wykonanych zadań.
+4. Komitet sterujący dostaje tematy wymagające decyzji, nie kronikę pracy zespołu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło buduje wspólny obraz stanu projektu: decyzje, działania, ryzyka, problemy i odchylenia są widoczne w jednym rytmie raportowania. Sponsorzy dostają sygnał do decyzji, a nie kronikę aktywności.
+
+### Gdy tego zabraknie
+
+Bez tego projekt może świecić na zielono w raporcie, mimo że decyzje, zależności i ryzyka przesuwają termin.
+
 
 ## Gdzie to się pojawia
 

@@ -22,16 +22,26 @@ Zasada operacyjna WBS to **Reguła 100%**: suma pracy na niższych poziomach mus
 
 ## Przykład z projektu
 
-PM buduje z zespołem sklep internetowy. Drzewo WBS wygląda następująco:
-1. Sklep E-commerce (Projekt)
-   * 1.1 Moduł Katalogu Produktów (Produkt)
-     * 1.1.1 Baza danych produktów (Pakiet prac)
-     * 1.1.2 Wyszukiwarka i filtry (Pakiet prac)
-   * 1.2 Koszyk i Płatności (Produkt)
-     * 1.2.1 Integracja z PayU (Pakiet prac)
-     * 1.2.2 Moduł kodów rabatowych (Pakiet prac)
+### Sytuacja
 
-Podczas wyceny programiści wyceniają wyłącznie pakiety prac z najniższego rzędu (np. 1.2.1 i 1.2.2). Ich suma daje precyzyjny budżet i czas potrzebny na cały moduł 1.2.
+Przy wdrożeniu hurtowni danych WBS rozbija projekt na produkty pracy, a nie luźne aktywności. Dzięki temu wiadomo, co musi powstać, zanim ktoś zacznie estymować czas i koszt.
+
+### Jak to wygląda w praktyce
+
+1. Powstaje 1. Analiza źródeł danych.
+2. Powstaje 2. Model danych.
+3. Powstaje 3. Pipeline ETL.
+4. Powstaje 4. Dashboard sprzedaży.
+5. Powstaje 5. Testy jakości danych.
+6. Powstaje 6. Dokumentacja i przekazanie utrzymaniu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło porządkuje czas: pokazuje zależności, zapas, kolejność prac i momenty, w których opóźnienie staje się widoczne. Dzięki temu plan nie jest tylko datą w prezentacji, ale narzędziem sterowania delivery.
+
+### Gdy tego zabraknie
+
+Bez WBS estymacja opiera się na ogólnym „zrobimy raportowanie”, więc pomija testy, dokumentację i zależności od właścicieli danych.
 
 ## Gdzie to się pojawia
 

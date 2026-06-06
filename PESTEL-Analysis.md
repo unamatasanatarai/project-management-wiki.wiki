@@ -22,9 +22,25 @@ Wyniki analizy są następnie wykorzystywane podczas planowania strategii, zarz�
 
 ## Przykład z projektu
 
-Firma planuje wdrożenie nowej platformy e-commerce na kilku rynkach europejskich. Przed rozpoczęciem inwestycji przeprowadza analizę PESTEL.
+### Sytuacja
 
-Zespół identyfikuje nowe regulacje dotyczące ochrony danych, rosnące koszty energii, zmieniające się zachowania konsumentów oraz rozwój technologii AI. Dzięki temu organizacja może lepiej zaplanować budżet, harmonogram i działania ograniczające ryzyko.
+Zarząd firmy usługowej rozważa zakup platformy, outsourcing procesu albo budowę własnego narzędzia. Każda opcja ma inny koszt, wpływ na ludzi, ryzyko prawne i czas wdrożenia. „PESTEL Analysis” pomaga podjąć decyzję, która nie kończy się na wyborze technologii.
+
+### Jak to wygląda w praktyce
+
+1. Zespół opisuje opcje i kryteria decyzji.
+2. Prawny lub compliance wskazuje ograniczenia i wymagane zgody.
+3. Liderzy operacyjni oceniają wpływ na proces oraz ludzi.
+4. Decyzja dostaje plan wdrożenia, mierniki i właściciela.
+
+### Co to zmienia w pracy
+
+W praktyce hasło pomaga podjąć decyzję organizacyjną z pełnym kontekstem: cel, ograniczenia prawne, wpływ na ludzi, koszt i sposób wdrożenia. Dzięki temu strategia nie kończy się na wyborze narzędzia.
+
+### Gdy tego zabraknie
+
+Bez tego organizacja może kupić narzędzie, ale nie zmienić procesu, odpowiedzialności ani sposobu mierzenia efektu.
+
 
 ## Gdzie to się pojawia
 

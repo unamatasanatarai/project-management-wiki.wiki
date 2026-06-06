@@ -30,9 +30,25 @@ Dependency bez ownera jest tylko nadzieją, że ktoś coś dowiezie.
 
 ## Przykład z projektu
 
-Zespół aplikacji mobilnej ma rozpocząć testy płatności, ale czeka na środowisko sandbox od vendora płatniczego. Bez sandboxa QA nie może wykonać testów, a release jest zagrożony.
+### Sytuacja
 
-PM wpisuje dependency do RAID logu, ustala ownera po stronie vendora i ścieżkę eskalacji. Dzięki temu zależność jest zarządzana, a nie odkryta dopiero przed release.
+Release aplikacji mobilnej musi wejść przed kampanią marketingową 1 października. Backend zależy od dostawcy płatności, QA potrzebuje regresji, a publikacja w sklepie może zająć kilka dni. „Dependency” pokazuje, czy data jest realnym planem, czy tylko życzeniem w roadmapie.
+
+### Jak to wygląda w praktyce
+
+1. PM układa kolejność prac i zależności między zespołami.
+2. Tech lead wskazuje zadania, których nie da się prowadzić równolegle.
+3. QA rezerwuje czas na regresję i poprawki po testach.
+4. Sponsor widzi, który termin jest buforem, a który punktem bez odwrotu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło porządkuje czas: pokazuje zależności, zapas, kolejność prac i momenty, w których opóźnienie staje się widoczne. Dzięki temu plan nie jest tylko datą w prezentacji, ale narzędziem sterowania delivery.
+
+### Gdy tego zabraknie
+
+Bez tego projekt wygląda dobrze na osi czasu, ale opóźnia się przez zależności, których nikt nie nazwał na etapie planowania.
+
 
 ## Gdzie to się pojawia
 

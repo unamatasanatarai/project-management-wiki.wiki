@@ -39,11 +39,25 @@ Po starcie projektu business case nie powinien znikać. PM i sponsor wracają do
 
 ## Przykład z projektu
 
-Firma rozważa wdrożenie systemu do automatyzacji obsługi reklamacji. Business case pokazuje, że obecnie obsługa jednej reklamacji kosztuje średnio 42 PLN, a miesięcznie wpływa 18 000 spraw.
+### Sytuacja
 
-Proponowane rozwiązanie kosztuje 1,2 mln PLN i ma obniżyć koszt obsługi o 20% po 6 miesiącach od wdrożenia. Dokument pokazuje też ryzyka: niska adopcja przez konsultantów, integracja ze starym CRM i konieczność szkoleń.
+Firma wymienia system obsługi zamówień, bo chce skrócić czas obsługi z 3 dni do 4 godzin. „Business Case” pomaga połączyć codzienną pracę zespołu z celem projektu, zakresem, ograniczeniami i kryteriami sukcesu.
 
-Decyzja nie brzmi „czy system jest nowoczesny?”. Decyzja brzmi: „czy przewidywana oszczędność i poprawa jakości uzasadniają koszt, ryzyko i zaangażowanie zespołów?”.
+### Jak to wygląda w praktyce
+
+1. Sponsor potwierdza cel biznesowy i miernik sukcesu.
+2. PM opisuje zakres, ograniczenia i założenia startowe.
+3. Zespół wie, jakie deliverables są potrzebne do osiągnięcia rezultatu.
+4. Zmiany są oceniane przez wpływ na cel, nie tylko przez łatwość wykonania.
+
+### Co to zmienia w pracy
+
+W praktyce hasło łączy codzienną pracę z celem projektu: zakresem, rezultatem, granicami i kryteriami sukcesu. Dzięki temu zespół nie myli dostarczenia artefaktu z osiągnięciem wartości biznesowej.
+
+### Gdy tego zabraknie
+
+Bez tego zespół dowozi aktywności, ale nikt nie potrafi powiedzieć, czy projekt poprawił wynik biznesowy.
+
 
 ## Gdzie to się pojawia
 

@@ -21,9 +21,25 @@ Te modele rozliczeń istnieją po to, aby uprościć finanse i planowanie operac
 
 ## Przykład z projektu
 
-PM zarządza utrzymaniem (maintenance) dużego portalu e-commerce po wdrożeniu. Klient podpisał umowę na **Retainer** w wysokości 20 000 PLN miesięcznie za 50 godzin pracy programistów na wypadek błędów. W listopadzie portal działał idealnie – zespół spędził tylko 5 godzin na drobnych poprawkach. Klient i tak płaci pełne 20 000 PLN, bo deweloperzy siedzieli na stanowiskach i czekali na zgłoszenia.
+### Sytuacja
 
-Jednocześnie na rozwój nowych funkcji produktowych wdrożono model **Unit Rate**: stała stawka 2 000 PLN za wdrożenie jednej gotowej paczki językowej (lokalizacja). Gdy klient prosi o dodanie języka hiszpańskiego i włoskiego, PM natychmiast kalkuluje koszt: 4 000 PLN.
+Projekt e-commerce ma budżet bazowy 900 tys. zł, po sześciu tygodniach wydano 310 tys. zł, a klient prosi o dodatkową integrację z marketplace. „Retainer / Unit Rate” pomaga policzyć, czy zmiana mieści się w planie, wymaga CR-u, obniża marżę albo przesuwa forecast końcowy.
+
+### Jak to wygląda w praktyce
+
+1. PM aktualizuje arkusz kosztów o actual cost i forecast.
+2. Delivery manager sprawdza, ile capacity zostaje do końca etapu.
+3. Account manager oddziela koszt bazowy od płatnej zmiany zakresu.
+4. Sponsor dostaje informację o wpływie na budżet zanim praca zostanie obiecana klientowi.
+
+### Co to zmienia w pracy
+
+W praktyce hasło zamienia rozmowę o pieniądzach w konkret: koszt bazowy, odchylenie, forecast, fakturę albo wpływ zmiany na marżę. Dzięki temu PM może ostrzec sponsora wcześniej, zamiast tłumaczyć przekroczenie po fakcie.
+
+### Gdy tego zabraknie
+
+Bez tego projekt może być statusowo zielony, a finansowo tracić marżę przez drobne zmiany, niedoszacowane testy i niepilnowane faktury.
+
 
 ## Gdzie to się pojawia
 

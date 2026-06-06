@@ -22,9 +22,25 @@ W Agile capacity może być liczone na sprint. W projektach waterfall lub hybryd
 
 ## Przykład z projektu
 
-Zespół ma 5 osób, ale w kolejnym sprincie jedna osoba jest na urlopie, jedna ma 50% alokacji na support, a QA przez dwa dni wspiera UAT innego projektu. Nominalnie zespół ma 10 osobotygodni. Realnie ma około 7.
+### Sytuacja
 
-Jeśli planning pominie tę różnicę, sprint będzie wyglądał na opóźniony, choć problemem był nierealny plan.
+Release aplikacji mobilnej musi wejść przed kampanią marketingową 1 października. Backend zależy od dostawcy płatności, QA potrzebuje regresji, a publikacja w sklepie może zająć kilka dni. „Capacity Planning” pokazuje, czy data jest realnym planem, czy tylko życzeniem w roadmapie.
+
+### Jak to wygląda w praktyce
+
+1. PM układa kolejność prac i zależności między zespołami.
+2. Tech lead wskazuje zadania, których nie da się prowadzić równolegle.
+3. QA rezerwuje czas na regresję i poprawki po testach.
+4. Sponsor widzi, który termin jest buforem, a który punktem bez odwrotu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło porządkuje czas: pokazuje zależności, zapas, kolejność prac i momenty, w których opóźnienie staje się widoczne. Dzięki temu plan nie jest tylko datą w prezentacji, ale narzędziem sterowania delivery.
+
+### Gdy tego zabraknie
+
+Bez tego projekt wygląda dobrze na osi czasu, ale opóźnia się przez zależności, których nikt nie nazwał na etapie planowania.
+
 
 ## Gdzie to się pojawia
 

@@ -32,9 +32,25 @@ Team Lead nie powinien być jedyną osobą, która wszystko wie i wszystko zatwi
 
 ## Przykład z projektu
 
-Zespół ma problem z kończeniem zadań w sprincie. Team Lead widzi, że developerzy zaczynają zbyt wiele tematów naraz, a QA dostaje wszystko pod koniec sprintu. Ustala z zespołem limit pracy w toku, wcześniejsze review i lepszy podział zadań.
+### Sytuacja
 
-PM widzi poprawę w harmonogramie, ale realna zmiana dzieje się w codziennym sposobie pracy zespołu.
+W projekcie platformy self-service jest kilkanaście osób: biznes, UX, backend, frontend, QA, architektura, security i klient. „Team Lead” nie oznacza tytułu na slajdzie, tylko zestaw decyzji, odpowiedzialności i momentów, w których ta rola musi być dostępna.
+
+### Jak to wygląda w praktyce
+
+1. Rola ma przypisany obszar odpowiedzialności w RACI.
+2. Zespół wie, które decyzje ta osoba może podjąć samodzielnie.
+3. Plan uwzględnia dostępność, zastępstwo i momenty akceptacji.
+4. Eskalacje trafiają do właściciela decyzji, a nie do „całego zespołu”.
+
+### Co to zmienia w pracy
+
+W praktyce hasło zamienia stanowisko w odpowiedzialność: wiadomo, jakie decyzje należą do tej roli, kiedy jest potrzebna i gdzie kończy się jej mandat. Bez tego projekt ma ludzi, ale nie ma właścicieli decyzji.
+
+### Gdy tego zabraknie
+
+Bez tego praca wygląda na obsadzoną, ale decyzje krążą między ludźmi i blokują delivery.
+
 
 ## Gdzie to się pojawia
 

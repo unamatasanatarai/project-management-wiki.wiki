@@ -27,9 +27,25 @@ Typowe zadania Customer Success Managera:
 
 ## Przykład z projektu
 
-Firma IT wdrożyła u klienta zaawansowany system CRM. Po miesiącu od wdrożenia dane pokazują, że tylko 15% handlowców loguje się do platformy, a reszta nadal używa arkuszy Excel. Project Manager zakończył pracę, bo system działa technicznie bez zarzutu. 
+### Sytuacja
 
-Wtedy do akcji wchodzi CSM. Organizuje warsztaty z liderami zespołów sprzedażowych, identyfikuje barierę (zbyt skomplikowany formularz dodawania leada) i upraszcza proces szkoleniowy. Przygotowuje mini-przewodnik i uruchamia wewnętrzny konkurs dla handlowców. Po dwóch miesiącach adopcja skacze do 85%, a klient decyduje się na dokupienie licencji dla kolejnego działu.
+W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „CSM” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+
+### Jak to wygląda w praktyce
+
+1. PM wskazuje jednego właściciela decyzji po stronie klienta.
+2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
+3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
+4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
+
+### Gdy tego zabraknie
+
+Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+
 
 ## Gdzie to się pojawia
 

@@ -27,9 +27,25 @@ Typowe kroki w procesie CR:
 
 ## Przykład z projektu
 
-W trakcie budowy portalu rekrutacyjnego klient prosi o dodanie integracji z systemem SAP, o której nie było mowy w umowie. PM nie mówi „nie”, ani nie każe programistom od razu pisać kodu. Wystawia dokument CR.
+### Sytuacja
 
-Architekt i PM wyceniają pracę: integracja wymaga 120 dodatkowych godzin deweloperskich, kosztuje 15 000 EUR i przesunie wdrożenie o 2 tygodnie. Klient dostaje te dane. Rozumie konsekwencje, podpisuje dokument CR, zgadza się na wyższy koszt i późniejszy termin. Projekt zachowuje stabilność finansową i procesową.
+W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „CR” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+
+### Jak to wygląda w praktyce
+
+1. PM wskazuje jednego właściciela decyzji po stronie klienta.
+2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
+3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
+4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
+
+### Gdy tego zabraknie
+
+Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+
 
 ## Gdzie to się pojawia
 

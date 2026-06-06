@@ -22,9 +22,25 @@ Float może zostać zużyty przez opóźnienia. Gdy rezerwa się skończy, zadan
 
 ## Przykład z projektu
 
-Dokumentacja użytkownika ma być gotowa do końca miesiąca, ale szkolenia zaczynają się dopiero 10 dni później. Zadanie ma pewną rezerwę.
+### Sytuacja
 
-Integracja z systemem płatności musi zakończyć się przed testami end-to-end, które startują następnego dnia. To zadanie nie ma float. Opóźnienie integracji opóźni testy i release.
+Release aplikacji mobilnej musi wejść przed kampanią marketingową 1 października. Backend zależy od dostawcy płatności, QA potrzebuje regresji, a publikacja w sklepie może zająć kilka dni. „Float / Slack” pokazuje, czy data jest realnym planem, czy tylko życzeniem w roadmapie.
+
+### Jak to wygląda w praktyce
+
+1. PM układa kolejność prac i zależności między zespołami.
+2. Tech lead wskazuje zadania, których nie da się prowadzić równolegle.
+3. QA rezerwuje czas na regresję i poprawki po testach.
+4. Sponsor widzi, który termin jest buforem, a który punktem bez odwrotu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło porządkuje czas: pokazuje zależności, zapas, kolejność prac i momenty, w których opóźnienie staje się widoczne. Dzięki temu plan nie jest tylko datą w prezentacji, ale narzędziem sterowania delivery.
+
+### Gdy tego zabraknie
+
+Bez tego projekt wygląda dobrze na osi czasu, ale opóźnia się przez zależności, których nikt nie nazwał na etapie planowania.
+
 
 ## Gdzie to się pojawia
 

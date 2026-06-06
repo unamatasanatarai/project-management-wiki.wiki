@@ -27,9 +27,25 @@ Typowe obszary definiowane przez Commercials:
 
 ## Przykład z projektu
 
-Firma podpisuje umowę na wdrożenie systemu ERP. W sekcji Commercials ustalono model rozliczeń jako T&M ze stawką 150 EUR/h dla starszego programisty, płatne miesięcznie z terminem płatności 45 dni. Dodatkowo wpisano sztywny budżet maksymalny (Cap) na poziomie 500 000 EUR.
+### Sytuacja
 
-PM monitoruje zużycie budżetu (Burn Rate). Widząc, że po 3 miesiącach zespół wydał już 350 000 EUR, a zakres jest zrobiony w połowie, PM wie, że przy obecnym tempie uderzy w ustalony Cap handlowy. Natychmiast uruchamia proces zarządzania zmianą, zanim firma zacznie dopłacać do projektu z własnej kieszeni.
+Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „Commercials” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+
+### Jak to wygląda w praktyce
+
+1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
+2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
+3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
+4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+
+### Co to zmienia w pracy
+
+W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
+
+### Gdy tego zabraknie
+
+Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+
 
 ## Gdzie to się pojawia
 

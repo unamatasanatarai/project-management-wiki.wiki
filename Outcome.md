@@ -29,11 +29,25 @@ Outcome wymaga pomiaru. Jeśli nie da się wskazać metryki lub obserwowalnej zm
 
 ## Przykład z projektu
 
-Zespół produktowy chce dodać czat w aplikacji. Sam czat jest feature'em, nie outcome'em.
+### Sytuacja
 
-Po rozmowie z supportem okazuje się, że prawdziwy outcome to „zmniejszyć liczbę porzuconych wniosków kredytowych na etapie uzupełniania danych”. Czat może być jednym z rozwiązań, ale alternatywnie problem może rozwiązać lepsza walidacja formularza, podpowiedzi w interfejsie albo uproszczenie procesu.
+Firma wymienia system obsługi zamówień, bo chce skrócić czas obsługi z 3 dni do 4 godzin. „Outcome” pomaga połączyć codzienną pracę zespołu z celem projektu, zakresem, ograniczeniami i kryteriami sukcesu.
 
-Skupienie na outcome chroni zespół przed przywiązaniem się do pierwszego pomysłu na funkcję.
+### Jak to wygląda w praktyce
+
+1. Sponsor potwierdza cel biznesowy i miernik sukcesu.
+2. PM opisuje zakres, ograniczenia i założenia startowe.
+3. Zespół wie, jakie deliverables są potrzebne do osiągnięcia rezultatu.
+4. Zmiany są oceniane przez wpływ na cel, nie tylko przez łatwość wykonania.
+
+### Co to zmienia w pracy
+
+W praktyce hasło łączy codzienną pracę z celem projektu: zakresem, rezultatem, granicami i kryteriami sukcesu. Dzięki temu zespół nie myli dostarczenia artefaktu z osiągnięciem wartości biznesowej.
+
+### Gdy tego zabraknie
+
+Bez tego zespół dowozi aktywności, ale nikt nie potrafi powiedzieć, czy projekt poprawił wynik biznesowy.
+
 
 ## Gdzie to się pojawia
 

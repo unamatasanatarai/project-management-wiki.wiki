@@ -27,9 +27,25 @@ Typowe obszary weryfikacji Due Diligence:
 
 ## Przykład z projektu
 
-Firma produktowa planuje przejąć mniejszy startup technologiczny, który stworzył innowacyjny moduł AI. Handlowcy startupu zapewniają, że technologia jest gotowa do natychmiastowego wdrożenia globalnego.
+### Sytuacja
 
-Kupujący uruchamia proces Tech Due Diligence. Architekt oprogramowania analizuje kod i odkrywa, że kluczowy algorytm opiera się na bibliotece open-source z restrykcyjną licencją GPL, która uniemożliwia komercyjną sprzedaż bez upublicznienia reszty kodu firmy. Ponadto system nie zachowuje standardów bezpieczeństwa danych. Dzięki DD firma renegocjuje cenę zakupu, obniżając ją o 60% i zabezpiecza w budżecie środki na przepisanie wadliwych modułów.
+Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „Due Diligence” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+
+### Jak to wygląda w praktyce
+
+1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
+2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
+3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
+4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+
+### Co to zmienia w pracy
+
+W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
+
+### Gdy tego zabraknie
+
+Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+
 
 ## Gdzie to się pojawia
 

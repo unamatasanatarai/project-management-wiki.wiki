@@ -32,9 +32,25 @@ Dobry Portfolio Manager nie tylko agreguje statusy. Pomaga podejmować trudne de
 
 ## Przykład z projektu
 
-Firma ma pięć dużych inicjatyw, ale tylko jeden zespół data engineering. Wszystkie projekty deklarują wysoki priorytet. Portfolio Manager porównuje wartość biznesową, deadline'y regulacyjne i ryzyka.
+### Sytuacja
 
-Okazuje się, że projekt compliance musi wejść pierwszy, projekt raportowy może poczekać, a projekt eksperymentalny powinien zostać ograniczony do discovery. Dzięki temu organizacja nie przeciąża jednego zespołu i nie udaje, że wszystko da się zrobić równolegle.
+W projekcie platformy self-service jest kilkanaście osób: biznes, UX, backend, frontend, QA, architektura, security i klient. „Portfolio Manager” nie oznacza tytułu na slajdzie, tylko zestaw decyzji, odpowiedzialności i momentów, w których ta rola musi być dostępna.
+
+### Jak to wygląda w praktyce
+
+1. Rola ma przypisany obszar odpowiedzialności w RACI.
+2. Zespół wie, które decyzje ta osoba może podjąć samodzielnie.
+3. Plan uwzględnia dostępność, zastępstwo i momenty akceptacji.
+4. Eskalacje trafiają do właściciela decyzji, a nie do „całego zespołu”.
+
+### Co to zmienia w pracy
+
+W praktyce hasło zamienia stanowisko w odpowiedzialność: wiadomo, jakie decyzje należą do tej roli, kiedy jest potrzebna i gdzie kończy się jej mandat. Bez tego projekt ma ludzi, ale nie ma właścicieli decyzji.
+
+### Gdy tego zabraknie
+
+Bez tego praca wygląda na obsadzoną, ale decyzje krążą między ludźmi i blokują delivery.
+
 
 ## Gdzie to się pojawia
 

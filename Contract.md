@@ -28,9 +28,25 @@ Typowe sekcje kontraktu kluczowe dla PM-a:
 
 ## Przykład z projektu
 
-W trakcie wdrożenia systemu e-commerce klient z powodu wewnętrznych problemów decyduje o wstrzymaniu prac na 2 miesiące. Jednocześnie żąda, aby zespół deweloperski czekał w pełnej gotowości i nie przechodził do innych zadań, nie oferując za to zapłaty.
+### Sytuacja
 
-PM otwiera kontrakt (SoW) i wskazuje paragraf dotyczący przestojów z winy klienta (Client Delay Clause). Zgodnie z umową, klient musi pokryć 50% kosztów utrzymania zablokowanego zespołu w czasie przestoju. Klient, widząc zapis prawny, zgadza się na opłacenie faktury postojowej.
+Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „Contract” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+
+### Jak to wygląda w praktyce
+
+1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
+2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
+3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
+4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+
+### Co to zmienia w pracy
+
+W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
+
+### Gdy tego zabraknie
+
+Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+
 
 ## Gdzie to się pojawia
 

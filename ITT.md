@@ -25,9 +25,25 @@ Proces ITT jest silnie sformalizowany i dzieli się na etapy:
 
 ## Przykład z projektu
 
-Bank chce wymienić system do obsługi wniosków kredytowych. Dział Procurement wysyła do 4 software house'ów dokument ITT o objętości 150 stron. Dokument zawiera dokładną architekturę techniczną, wymagania bezpieczeństwa, wzór umowy (MSA) oraz arkusz Excela do wyceny (Rate Card). 
+### Sytuacja
 
-Zespół pre-sales w software house musi wypełnić każdą komórkę Excela, dostarczyć CV architektów spełniających warunek 10 lat doświadczenia oraz podpisać oświadczenie o braku zaległości podatkowych. Złożenie oferty minionej sekundy po wyznaczonym terminie skutkowałoby odrzuceniem oferty wartej 2 miliony euro.
+Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „ITT” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+
+### Jak to wygląda w praktyce
+
+1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
+2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
+3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
+4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+
+### Co to zmienia w pracy
+
+W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
+
+### Gdy tego zabraknie
+
+Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+
 
 ## Gdzie to się pojawia
 

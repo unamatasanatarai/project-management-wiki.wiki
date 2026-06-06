@@ -22,9 +22,24 @@ W delivery projektowym KPI mierzy się w cyklach (tygodniowych, sprintowych, mie
 
 ## Przykład z projektu
 
-Firma utrzymuje platformę e-commerce dla klienta enterprise. W umowie SLA zdefiniowano kluczowe KPI dotyczące jakości wsparcia technicznego: **"Czas rozwiązania błędów krytycznych (P1) musi być krótszy niż 2 godziny w 95% przypadków w skali miesiąca"**. 
+### Sytuacja
 
-W maju system analityczny wykazuje, że wskaźnik ten wyniósł 88% z powodu braku dostępności deweloperów na dyżurach nocnych. PM widzi niespełnione KPI na dashboardzie i natychmiast wprowadza zmiany w grafiku deweloperów oraz automatyczne powiadomienia SMS o nowych błędach P1, aby w czerwcu wskaźnik wrócił do normy.
+Support chce poprawić jakość obsługi. KPI nie jest dowolną liczbą w dashboardzie, tylko wskaźnikiem, który mówi, czy proces idzie w dobrą stronę.
+
+### Jak to wygląda w praktyce
+
+1. First Response Time poniżej 2 godzin.
+2. Powstaje cSAT powyżej 4,5/5.
+3. Udział zgłoszeń rozwiązanych przy pierwszym kontakcie powyżej 70%.
+4. Liczba eskalacji technicznych spada miesiąc do miesiąca.
+
+### Co to zmienia w pracy
+
+W praktyce hasło buduje wspólny obraz stanu projektu: decyzje, działania, ryzyka, problemy i odchylenia są widoczne w jednym rytmie raportowania. Sponsorzy dostają sygnał do decyzji, a nie kronikę aktywności.
+
+### Gdy tego zabraknie
+
+Bez KPI manager widzi dużo aktywności, ale nie wie, czy klient faktycznie dostaje lepszą obsługę.
 
 ## Gdzie to się pojawia
 

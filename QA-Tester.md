@@ -33,9 +33,25 @@ Dobry QA angażuje się wcześnie. Jeśli tester widzi wymaganie dopiero po impl
 
 ## Przykład z projektu
 
-Zespół wdraża funkcję zmiany adresu dostawy. Developer sprawdził scenariusz podstawowy: użytkownik zmienia adres i zapisuje formularz. QA testuje też adres zagraniczny, brak kodu pocztowego, anulowanie zmiany, uprawnienia użytkownika, synchronizację z ERP i ponowne wysłanie powiadomienia.
+### Sytuacja
 
-Dzięki temu zespół wykrywa problem z integracją, który w produkcji powodowałby błędne wysyłki i reklamacje.
+W projekcie platformy self-service jest kilkanaście osób: biznes, UX, backend, frontend, QA, architektura, security i klient. „QA / Tester” nie oznacza tytułu na slajdzie, tylko zestaw decyzji, odpowiedzialności i momentów, w których ta rola musi być dostępna.
+
+### Jak to wygląda w praktyce
+
+1. Rola ma przypisany obszar odpowiedzialności w RACI.
+2. Zespół wie, które decyzje ta osoba może podjąć samodzielnie.
+3. Plan uwzględnia dostępność, zastępstwo i momenty akceptacji.
+4. Eskalacje trafiają do właściciela decyzji, a nie do „całego zespołu”.
+
+### Co to zmienia w pracy
+
+W praktyce hasło zamienia stanowisko w odpowiedzialność: wiadomo, jakie decyzje należą do tej roli, kiedy jest potrzebna i gdzie kończy się jej mandat. Bez tego projekt ma ludzi, ale nie ma właścicieli decyzji.
+
+### Gdy tego zabraknie
+
+Bez tego praca wygląda na obsadzoną, ale decyzje krążą między ludźmi i blokują delivery.
+
 
 ## Gdzie to się pojawia
 

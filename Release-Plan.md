@@ -22,13 +22,25 @@ Na podstawie velocity zespołu szacuje się, w której iteracji dany zakres zost
 
 ## Przykład z projektu
 
-Zespół rozwija aplikację bankową. Release Plan zakłada wdrożenie wersji 2.0 (zawierającej kredyty gotówkowe) na 15 listopada. 
-Dzięki temu planowi:
-* Marketing wie, że kampanię reklamową ma odpalić 16 listopada.
-* Dział Ops i Support planują dodatkowe dyżury na infolinii w dniach 15-18 listopada.
-* Zespół QA wie, że testy regresji całego systemu muszą zamknąć do 10 listopada.
+### Sytuacja
 
-Gdyby planu nie było, development skończyłby pracę, a kod leżałby miesiącami, bo biznes nie byłby gotowy na obsługę nowych klientów.
+Release aplikacji mobilnej musi wejść przed kampanią marketingową 1 października. Backend zależy od dostawcy płatności, QA potrzebuje regresji, a publikacja w sklepie może zająć kilka dni. „Release Plan” pokazuje, czy data jest realnym planem, czy tylko życzeniem w roadmapie.
+
+### Jak to wygląda w praktyce
+
+1. PM układa kolejność prac i zależności między zespołami.
+2. Tech lead wskazuje zadania, których nie da się prowadzić równolegle.
+3. QA rezerwuje czas na regresję i poprawki po testach.
+4. Sponsor widzi, który termin jest buforem, a który punktem bez odwrotu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło porządkuje czas: pokazuje zależności, zapas, kolejność prac i momenty, w których opóźnienie staje się widoczne. Dzięki temu plan nie jest tylko datą w prezentacji, ale narzędziem sterowania delivery.
+
+### Gdy tego zabraknie
+
+Bez tego projekt wygląda dobrze na osi czasu, ale opóźnia się przez zależności, których nikt nie nazwał na etapie planowania.
+
 
 ## Gdzie to się pojawia
 

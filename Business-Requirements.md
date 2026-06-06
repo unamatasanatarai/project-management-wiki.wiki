@@ -30,9 +30,25 @@ Z tych wymagań dopiero wynikają funkcje systemu, procesy, integracje i raporty
 
 ## Przykład z projektu
 
-Biznes mówi: „Potrzebujemy dashboardu dla managerów”. BA pyta, jaką decyzję managerowie mają podejmować na podstawie dashboardu. Okazuje się, że problemem jest zbyt późne wykrywanie przekroczeń budżetu projektów.
+### Sytuacja
 
-Business requirement brzmi: „Managerowie muszą wykrywać ryzyko przekroczenia budżetu najpóźniej w połowie miesiąca”. Dopiero z tego wynikają wymagania funkcjonalne: wskaźniki, filtry, alerty, źródła danych i role dostępu.
+Klient zamawia portal self-service i mówi: „użytkownik ma widzieć swoje dokumenty”. Dopiero po analizie wychodzi, że dla finansów są to faktury, dla prawnego umowy, a dla supportu załączniki do zgłoszeń. „Business Requirements” pomaga przełożyć tę niejasność na zakres, który da się zaprojektować, zbudować i odebrać.
+
+### Jak to wygląda w praktyce
+
+1. BA zapisuje konkretny element backlogu zamiast ogólnej potrzeby klienta.
+2. PO dopisuje kryteria akceptacji i przypadki brzegowe.
+3. QA na tej podstawie tworzy scenariusze testowe.
+4. PM widzi, czy temat zmienia zakres release’u albo wymaga CR-u.
+
+### Co to zmienia w pracy
+
+Po takim przykładzie wiadomo, gdzie kończy się luźna potrzeba klienta, a zaczyna zakres możliwy do zaprojektowania, przetestowania i odebrania. Hasło działa jak filtr na niejasności: wymusza dopisanie wyjątków, kryteriów i odpowiedzialności zanim praca trafi do developmentu.
+
+### Gdy tego zabraknie
+
+Bez tego zespół buduje różne interpretacje tej samej potrzeby, a UAT zamienia się w listę odkrytych dopiero teraz założeń.
+
 
 ## Gdzie to się pojawia
 

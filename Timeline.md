@@ -22,13 +22,25 @@ Często tworzy się go ręcznie w PowerPoint, Miro lub dedykowanych narzędziach
 
 ## Przykład z projektu
 
-PM przygotowuje prezentację na Kick-off projektu budowy nowej aplikacji mobilnej dla sieci drogerii. Zamiast pokazywać system Jira, wrzuca na slajd prosty Timeline:
-* Maj: Warsztaty i makiety
-* Czerwiec - Sierpień: Development wersji MVP
-* Wrzesień: Testy i poprawki
-* 1 Października: Oficjalny start w sklepach Google/Apple (Launch)
+### Sytuacja
 
-Klient od razu rozumie ramy czasowe projektu, a PM unika pytań o techniczne szczegóły konfiguracji baz danych na pierwszym spotkaniu.
+Release aplikacji mobilnej musi wejść przed kampanią marketingową 1 października. Backend zależy od dostawcy płatności, QA potrzebuje regresji, a publikacja w sklepie może zająć kilka dni. „Timeline” pokazuje, czy data jest realnym planem, czy tylko życzeniem w roadmapie.
+
+### Jak to wygląda w praktyce
+
+1. PM układa kolejność prac i zależności między zespołami.
+2. Tech lead wskazuje zadania, których nie da się prowadzić równolegle.
+3. QA rezerwuje czas na regresję i poprawki po testach.
+4. Sponsor widzi, który termin jest buforem, a który punktem bez odwrotu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło porządkuje czas: pokazuje zależności, zapas, kolejność prac i momenty, w których opóźnienie staje się widoczne. Dzięki temu plan nie jest tylko datą w prezentacji, ale narzędziem sterowania delivery.
+
+### Gdy tego zabraknie
+
+Bez tego projekt wygląda dobrze na osi czasu, ale opóźnia się przez zależności, których nikt nie nazwał na etapie planowania.
+
 
 ## Gdzie to się pojawia
 

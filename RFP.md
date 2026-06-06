@@ -22,7 +22,25 @@ PM wraz z architektem rozbijają RFP na czynniki pierwsze, szukając ryzyk i nie
 
 ## Przykład z projektu
 
-Firma ubezpieczeniowa chce wymienić stary system core'owy na nowoczesną architekturę chmurową. Przygotowuje RFP o objętości 150 stron, gdzie precyzuje parametry wydajnościowe (system musi obsłużyć 10 000 zapytań na sekundę) oraz zgodność z normami KNF. Wysyła dokument do 4 wyselekcjonowanych software house'ów. Każda z firm analizuje te same dane i składa swój Proposal. Klient porównuje odpowiedzi w tabeli: Firma C zaproponowała najlepszą architekturę i zdobyła najwięcej punktów w kryterium technicznym, wygrywając kontrakt.
+### Sytuacja
+
+Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „RFP (Request for Proposal)” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+
+### Jak to wygląda w praktyce
+
+1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
+2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
+3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
+4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+
+### Co to zmienia w pracy
+
+W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
+
+### Gdy tego zabraknie
+
+Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+
 
 ## Gdzie to się pojawia
 

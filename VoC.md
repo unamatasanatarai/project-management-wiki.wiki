@@ -22,9 +22,25 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-Zespół przygotowuje inicjatywę związaną z obszarem: Sprzedaż, Negocjacje i Customer Success. Podczas warsztatu pojawia się pojęcie VoC, bo pomaga nazwać ważny element rozwiązania lub ryzyka. PM, lider biznesowy albo właściciel produktu zapisuje je w dokumentacji i doprecyzowuje, jak wpływa na zakres, decyzje oraz sposób mierzenia efektów.
+### Sytuacja
 
-Dzięki temu uczestnicy spotkania mają wspólny język. Łatwiej ustalić, czy temat wymaga osobnej analizy, dodatkowych danych, konsultacji technicznej, decyzji zakupowej albo testu w małej skali.
+Firma sprzedaje platformę SaaS do sieci usługowej. Użytkownicy chcą krótszej obsługi zgłoszeń, CFO pyta o zwrot z inwestycji, IT wymaga SSO, a COO będzie podpisywał umowę. „VoC” pomaga prowadzić sprzedaż przez realny proces decyzyjny, nie przez samo demo produktu.
+
+### Jak to wygląda w praktyce
+
+1. Handlowiec mapuje decydentów, kryteria wyboru i ryzyka zakupu.
+2. Pre-sales wiąże funkcje produktu z problemem klienta.
+3. Customer success sprawdza, czy obietnice da się utrzymać po wdrożeniu.
+4. Następny krok ma właściciela, datę i oczekiwany rezultat.
+
+### Co to zmienia w pracy
+
+W praktyce hasło przesuwa rozmowę z prezentacji funkcji na decyzję zakupową klienta: problem, wartość, decydenci, timing i ryzyko braku działania. Dzięki temu sprzedaż wie, czy prowadzi realną szansę, czy tylko miłą rozmowę.
+
+### Gdy tego zabraknie
+
+Bez tego rozmowa schodzi na funkcje produktu, a nie na problem, budżet, ryzyko decyzji i realną ścieżkę zakupu.
+
 
 ## Gdzie to się pojawia
 

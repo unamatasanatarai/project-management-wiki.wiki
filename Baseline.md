@@ -29,15 +29,25 @@ Baseline nie oznacza, że plan nigdy się nie zmienia. Oznacza, że zmiana musi 
 
 ## Przykład z projektu
 
-Projekt wdrożenia portalu klienta ma zatwierdzony baseline:
+### Sytuacja
 
-* zakres: logowanie, profil klienta, historia zamówień,
-* termin go-live: 30 września,
-* budżet: 420 000 PLN.
+Firma wymienia system obsługi zamówień, bo chce skrócić czas obsługi z 3 dni do 4 godzin. „Baseline” pomaga połączyć codzienną pracę zespołu z celem projektu, zakresem, ograniczeniami i kryteriami sukcesu.
 
-W sierpniu klient prosi o dodanie programu lojalnościowego. Zespół szacuje, że to dodatkowe 6 tygodni pracy i 90 000 PLN kosztu.
+### Jak to wygląda w praktyce
 
-Jeśli PM ma baseline, może przygotować Change Request i pokazać konkretny wpływ: nowy scope przesuwa go-live na listopad albo wymaga zwiększenia zespołu. Jeśli baseline nie istnieje, klient może traktować nową funkcję jako „część projektu”, a zespół zaczyna dowozić więcej pracy w tym samym czasie i budżecie.
+1. Sponsor potwierdza cel biznesowy i miernik sukcesu.
+2. PM opisuje zakres, ograniczenia i założenia startowe.
+3. Zespół wie, jakie deliverables są potrzebne do osiągnięcia rezultatu.
+4. Zmiany są oceniane przez wpływ na cel, nie tylko przez łatwość wykonania.
+
+### Co to zmienia w pracy
+
+W praktyce hasło łączy codzienną pracę z celem projektu: zakresem, rezultatem, granicami i kryteriami sukcesu. Dzięki temu zespół nie myli dostarczenia artefaktu z osiągnięciem wartości biznesowej.
+
+### Gdy tego zabraknie
+
+Bez tego zespół dowozi aktywności, ale nikt nie potrafi powiedzieć, czy projekt poprawił wynik biznesowy.
+
 
 ## Gdzie to się pojawia
 

@@ -30,10 +30,25 @@ Mając te dane, PM oblicza kluczowe odchylenia:
 
 ## Przykład z projektu
 
-PM prowadzi projekt wdrożenia infrastruktury sieciowej o całkowitym budżecie 100 000 EUR. Po dwóch miesiącach z księgowości przychodzi raport: wydano dokładnie 50 000 EUR. Zarząd jest spokojny, bo wydatki są idealnie równe planowi (AC = PV = 50 000 EUR).
+### Sytuacja
 
-PM dokonuje analizy EVM. Sprawdza postęp prac inżynieryjnych i okazuje się, że gotowa jest dopiero 1/4 zaplanowanej sieci. Wylicza **EV = 25% z 100 000 EUR = 25 000 EUR**.
-Wynik: CPI = 25 000 / 50 000 = 0.5. Projekt dramatycznie przepala budżet – dowiezienie połowy planowanego zakresu kosztowało dwa razy więcej niż zakładano. PM natychmiast zgłasza alert do PMO i uruchamia audyt wydajności podwykonawców.
+Program ma pięć strumieni: integracje, migrację, UX, szkolenia i compliance. Każdy raportuje inaczej, więc sponsor widzi aktywność, ale nie widzi realnego wpływu opóźnień. „EV / PV / AC” pomaga zbudować wspólny obraz stanu projektu.
+
+### Jak to wygląda w praktyce
+
+1. PMO ustala jeden rytm raportowania i wspólne progi statusu.
+2. Decyzje, akcje, ryzyka i problemy mają ownerów oraz terminy.
+3. Status pokazuje trend i wpływ, a nie tylko listę wykonanych zadań.
+4. Komitet sterujący dostaje tematy wymagające decyzji, nie kronikę pracy zespołu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło buduje wspólny obraz stanu projektu: decyzje, działania, ryzyka, problemy i odchylenia są widoczne w jednym rytmie raportowania. Sponsorzy dostają sygnał do decyzji, a nie kronikę aktywności.
+
+### Gdy tego zabraknie
+
+Bez tego projekt może świecić na zielono w raporcie, mimo że decyzje, zależności i ryzyka przesuwają termin.
+
 
 ## Gdzie to się pojawia
 

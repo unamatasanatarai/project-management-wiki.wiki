@@ -26,11 +26,25 @@ Dobry objective pomaga potem zdefiniować success criteria, KPI, zakres MVP i pr
 
 ## Przykład z projektu
 
-Zespół buduje aplikację do umawiania wizyt serwisowych. Początkowo objective brzmi: „Stworzyć aplikację mobilną dla klientów”. To prowadzi do dyskusji o ekranach, funkcjach i technologii, ale nie mówi, po co aplikacja powstaje.
+### Sytuacja
 
-Po doprecyzowaniu objective brzmi: „Zmniejszyć liczbę telefonów do call center przez umożliwienie klientom samodzielnej rezerwacji i zmiany terminu wizyty”.
+Firma wymienia system obsługi zamówień, bo chce skrócić czas obsługi z 3 dni do 4 godzin. „Objective” pomaga połączyć codzienną pracę zespołu z celem projektu, zakresem, ograniczeniami i kryteriami sukcesu.
 
-Ta zmiana wpływa na decyzje. Priorytet dostaje rezerwacja i zmiana terminu, a nie rozbudowany profil użytkownika czy sekcja promocyjna.
+### Jak to wygląda w praktyce
+
+1. Sponsor potwierdza cel biznesowy i miernik sukcesu.
+2. PM opisuje zakres, ograniczenia i założenia startowe.
+3. Zespół wie, jakie deliverables są potrzebne do osiągnięcia rezultatu.
+4. Zmiany są oceniane przez wpływ na cel, nie tylko przez łatwość wykonania.
+
+### Co to zmienia w pracy
+
+W praktyce hasło łączy codzienną pracę z celem projektu: zakresem, rezultatem, granicami i kryteriami sukcesu. Dzięki temu zespół nie myli dostarczenia artefaktu z osiągnięciem wartości biznesowej.
+
+### Gdy tego zabraknie
+
+Bez tego zespół dowozi aktywności, ale nikt nie potrafi powiedzieć, czy projekt poprawił wynik biznesowy.
+
 
 ## Gdzie to się pojawia
 

@@ -22,9 +22,25 @@ Delegowanie nie oznacza „zapomnienia o temacie”. W praktyce PM:
 
 ## Przykład z projektu
 
-Podczas budowy aplikacji medycznej PM identyfikuje ryzyko: system może nie spełniać rygorystycznych wymogów prawnych dotyczących przetwarzania danych wrażliwych (ustawa o ochronie danych / RODO), co grozi gigantycznymi karami dla klienta.
+### Sytuacja
 
-Zespół deweloperski nie ma kompetencji prawnych. PM stosuje strategię **delegate**: przekazuje ryzyko do dedykowanego działu Compliance & Legal w organizacji klienta. Dział prawny staje się właścicielem ryzyka, przeprowadza audyt wymagań i dostarcza deweloperom precyzyjne wytyczne, które zespół musi po prostu wdrożyć.
+Migracja danych ma ruszyć w piątek, ale próbny eksport pokazuje duplikaty klientów, puste numery NIP i brak zgód marketingowych w 12% rekordów. „Mitigation: delegate” pomaga nazwać, czy to jeszcze ryzyko, już problem, blocker, czy temat do eskalacji.
+
+### Jak to wygląda w praktyce
+
+1. PM wpisuje temat do RAID logu albo risk register z konkretnym ownerem.
+2. Zespół określa wpływ na termin, koszt i jakość danych.
+3. Ustalany jest trigger eskalacji, np. próg błędnych rekordów.
+4. Plan reakcji trafia do statusu, a nie zostaje w rozmowie na Slacku.
+
+### Co to zmienia w pracy
+
+W praktyce hasło pomaga odróżnić potencjalne zagrożenie od problemu, który już boli projekt. Dobre użycie oznacza ownera, trigger eskalacji, plan reakcji i jasny wpływ na termin, koszt albo zakres.
+
+### Gdy tego zabraknie
+
+Bez tego zespół długo „monitoruje sytuację”, aż temat blokuje testy, start produkcyjny albo relację z klientem.
+
 
 ## Gdzie to się pojawia
 

@@ -33,9 +33,25 @@ DoD może różnić się między zespołami, ale nie powinno być ukryte ani neg
 
 ## Przykład z projektu
 
-Developer kończy funkcję eksportu raportu i mówi, że zadanie jest gotowe. Według DoD zespołu wymagane są jeszcze code review, test regresji i aktualizacja dokumentacji API.
+### Sytuacja
 
-Zadanie nie trafia do „Done”, dopóki te elementy nie są spełnione. Dzięki temu sprint nie pokazuje fałszywego postępu, a QA i support nie dostają niedokończonej pracy.
+Klient zamawia portal self-service i mówi: „użytkownik ma widzieć swoje dokumenty”. Dopiero po analizie wychodzi, że dla finansów są to faktury, dla prawnego umowy, a dla supportu załączniki do zgłoszeń. „DoD” pomaga przełożyć tę niejasność na zakres, który da się zaprojektować, zbudować i odebrać.
+
+### Jak to wygląda w praktyce
+
+1. BA zapisuje konkretny element backlogu zamiast ogólnej potrzeby klienta.
+2. PO dopisuje kryteria akceptacji i przypadki brzegowe.
+3. QA na tej podstawie tworzy scenariusze testowe.
+4. PM widzi, czy temat zmienia zakres release’u albo wymaga CR-u.
+
+### Co to zmienia w pracy
+
+Po takim przykładzie wiadomo, gdzie kończy się luźna potrzeba klienta, a zaczyna zakres możliwy do zaprojektowania, przetestowania i odebrania. Hasło działa jak filtr na niejasności: wymusza dopisanie wyjątków, kryteriów i odpowiedzialności zanim praca trafi do developmentu.
+
+### Gdy tego zabraknie
+
+Bez tego zespół buduje różne interpretacje tej samej potrzeby, a UAT zamienia się w listę odkrytych dopiero teraz założeń.
+
 
 ## Gdzie to się pojawia
 

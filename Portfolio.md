@@ -31,11 +31,25 @@ Portfolio wymaga aktualnych danych. Jeśli statusy, budżety i ryzyka są niepor
 
 ## Przykład z projektu
 
-Firma ma jednocześnie projekt migracji do chmury, wdrożenie nowego CRM, aplikację mobilną i program redukcji kosztów operacyjnych. Każdy projekt ma dobry business case, ale wszystkie potrzebują tych samych architektów i zespołu security.
+### Sytuacja
 
-Na poziomie portfolio zarząd decyduje, że migracja do chmury i redukcja kosztów mają priorytet, bo wpływają na roczny plan finansowy. CRM zostaje przesunięty o kwartał, a aplikacja mobilna ograniczona do MVP.
+Firma wymienia system obsługi zamówień, bo chce skrócić czas obsługi z 3 dni do 4 godzin. „Portfolio” pomaga połączyć codzienną pracę zespołu z celem projektu, zakresem, ograniczeniami i kryteriami sukcesu.
 
-To nie jest porażka pojedynczego PM-a. To decyzja portfelowa o najlepszym użyciu ograniczonych zasobów.
+### Jak to wygląda w praktyce
+
+1. Sponsor potwierdza cel biznesowy i miernik sukcesu.
+2. PM opisuje zakres, ograniczenia i założenia startowe.
+3. Zespół wie, jakie deliverables są potrzebne do osiągnięcia rezultatu.
+4. Zmiany są oceniane przez wpływ na cel, nie tylko przez łatwość wykonania.
+
+### Co to zmienia w pracy
+
+W praktyce hasło łączy codzienną pracę z celem projektu: zakresem, rezultatem, granicami i kryteriami sukcesu. Dzięki temu zespół nie myli dostarczenia artefaktu z osiągnięciem wartości biznesowej.
+
+### Gdy tego zabraknie
+
+Bez tego zespół dowozi aktywności, ale nikt nie potrafi powiedzieć, czy projekt poprawił wynik biznesowy.
+
 
 ## Gdzie to się pojawia
 

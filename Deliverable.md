@@ -30,11 +30,25 @@ W projektach fixed price deliverables często są powiązane z płatnościami i 
 
 ## Przykład z projektu
 
-Zespół BA ma przygotować dokument wymagań dla modułu fakturowania. Samo zdanie „analiza fakturowania” nie jest deliverable, bo nie wiadomo, co ma być na końcu.
+### Sytuacja
 
-Lepszy deliverable: „Dokument wymagań dla modułu fakturowania zawierający proces docelowy, reguły walidacji, integracje z ERP, wyjątki procesu i kryteria akceptacji, zatwierdzony przez Finance Managera”.
+Firma wymienia system obsługi zamówień, bo chce skrócić czas obsługi z 3 dni do 4 godzin. „Deliverable” pomaga połączyć codzienną pracę zespołu z celem projektu, zakresem, ograniczeniami i kryteriami sukcesu.
 
-Dzięki temu zespół wie, co przygotować, klient wie, co odbiera, a PM może monitorować postęp bez zgadywania.
+### Jak to wygląda w praktyce
+
+1. Sponsor potwierdza cel biznesowy i miernik sukcesu.
+2. PM opisuje zakres, ograniczenia i założenia startowe.
+3. Zespół wie, jakie deliverables są potrzebne do osiągnięcia rezultatu.
+4. Zmiany są oceniane przez wpływ na cel, nie tylko przez łatwość wykonania.
+
+### Co to zmienia w pracy
+
+W praktyce hasło łączy codzienną pracę z celem projektu: zakresem, rezultatem, granicami i kryteriami sukcesu. Dzięki temu zespół nie myli dostarczenia artefaktu z osiągnięciem wartości biznesowej.
+
+### Gdy tego zabraknie
+
+Bez tego zespół dowozi aktywności, ale nikt nie potrafi powiedzieć, czy projekt poprawił wynik biznesowy.
+
 
 ## Gdzie to się pojawia
 

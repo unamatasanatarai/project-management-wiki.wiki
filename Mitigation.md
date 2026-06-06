@@ -30,9 +30,25 @@ Skuteczna mitygacja musi kosztować mniej niż potencjalne straty wywołane prze
 
 ## Przykład z projektu
 
-Projekt zakłada integrację z zewnętrznym API dostarczanym przez klienta. Istnieje duże ryzyko, że dokumentacja API okaże się niekompletna lub środowisko testowe będzie niestabilne, co opóźni start developmentu o 3 tygodnie.
+### Sytuacja
 
-Działanie mitygacyjne (strategia **Reduce**): PM umawia 3-dniowy warsztat techniczny z deweloperami klienta na miesiąc przed planowaną integracją w celu wykonania tzw. *spike'a technologicznego* (próbnego połączenia). Jeśli pojawią się błędy, zostaną wykryte i naprawione przed oficjalnym startem prac zespołu, eliminując ryzyko przestoju.
+Migracja danych ma ruszyć w piątek, ale próbny eksport pokazuje duplikaty klientów, puste numery NIP i brak zgód marketingowych w 12% rekordów. „Mitigation” pomaga nazwać, czy to jeszcze ryzyko, już problem, blocker, czy temat do eskalacji.
+
+### Jak to wygląda w praktyce
+
+1. PM wpisuje temat do RAID logu albo risk register z konkretnym ownerem.
+2. Zespół określa wpływ na termin, koszt i jakość danych.
+3. Ustalany jest trigger eskalacji, np. próg błędnych rekordów.
+4. Plan reakcji trafia do statusu, a nie zostaje w rozmowie na Slacku.
+
+### Co to zmienia w pracy
+
+W praktyce hasło pomaga odróżnić potencjalne zagrożenie od problemu, który już boli projekt. Dobre użycie oznacza ownera, trigger eskalacji, plan reakcji i jasny wpływ na termin, koszt albo zakres.
+
+### Gdy tego zabraknie
+
+Bez tego zespół długo „monitoruje sytuację”, aż temat blokuje testy, start produkcyjny albo relację z klientem.
+
 
 ## Gdzie to się pojawia
 

@@ -32,9 +32,25 @@ Dobry BA nie przepisuje wypowiedzi biznesu jeden do jednego. Sprawdza spójnoś�
 
 ## Przykład z projektu
 
-Biznes mówi: „Potrzebujemy raportu sprzedaży dla managerów”. Bez BA zespół może zbudować tabelę z kilkoma kolumnami i dopiero po wdrożeniu usłyszeć, że brakuje filtrów, walut, poziomów dostępu i danych historycznych.
+### Sytuacja
 
-BA prowadzi warsztat i doprecyzowuje: kto używa raportu, jakie decyzje podejmuje, jakie dane są potrzebne, jak często raport ma się odświeżać, skąd pochodzą dane i jakie są wyjątki. Dopiero wtedy powstaje wymaganie, które da się estymować i testować.
+W projekcie platformy self-service jest kilkanaście osób: biznes, UX, backend, frontend, QA, architektura, security i klient. „BA” nie oznacza tytułu na slajdzie, tylko zestaw decyzji, odpowiedzialności i momentów, w których ta rola musi być dostępna.
+
+### Jak to wygląda w praktyce
+
+1. Rola ma przypisany obszar odpowiedzialności w RACI.
+2. Zespół wie, które decyzje ta osoba może podjąć samodzielnie.
+3. Plan uwzględnia dostępność, zastępstwo i momenty akceptacji.
+4. Eskalacje trafiają do właściciela decyzji, a nie do „całego zespołu”.
+
+### Co to zmienia w pracy
+
+W praktyce hasło zamienia stanowisko w odpowiedzialność: wiadomo, jakie decyzje należą do tej roli, kiedy jest potrzebna i gdzie kończy się jej mandat. Bez tego projekt ma ludzi, ale nie ma właścicieli decyzji.
+
+### Gdy tego zabraknie
+
+Bez tego praca wygląda na obsadzoną, ale decyzje krążą między ludźmi i blokują delivery.
+
 
 ## Gdzie to się pojawia
 

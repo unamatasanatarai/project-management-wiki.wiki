@@ -25,12 +25,25 @@ Wpis w rejestrze nie może być ogólny. Musi zawierać:
 
 ## Przykład z projektu
 
-W trakcie integracji z zewnętrznym systemem logistycznym dostawca API bez zapowiedzi zmienił środowisko testowe, co zablokowało pracę deweloperów na 2 tygodnie i kosztowało projekt 10 tys. euro straconego czasu. Zespół po zażegnaniu kryzysu zgłosił wniosek do rejestru.
+### Sytuacja
 
-Wpis w Lessons Learned Register:
-* **Sytuacja:** Zewnętrzny dostawca zmienił konfigurację API bez uprzedzenia zespołu.
-* **Wniosek:** Kontrakty z zewnętrznymi dostawcami muszą zawierać zapis o konieczności powiadomienia o zmianach technicznych z 14-dniowym wyprzedzeniem.
-* **Rekomendacja dla nowych projektów:** Przed podpisaniem umowy z podwykonawcą X upewnij się, że załącznik techniczny (SLA/SoW) zawiera sztywne procedury zarządzania zmianą w środowiskach testowych.
+Program ma pięć strumieni: integracje, migrację, UX, szkolenia i compliance. Każdy raportuje inaczej, więc sponsor widzi aktywność, ale nie widzi realnego wpływu opóźnień. „Lessons Learned Register” pomaga zbudować wspólny obraz stanu projektu.
+
+### Jak to wygląda w praktyce
+
+1. PMO ustala jeden rytm raportowania i wspólne progi statusu.
+2. Decyzje, akcje, ryzyka i problemy mają ownerów oraz terminy.
+3. Status pokazuje trend i wpływ, a nie tylko listę wykonanych zadań.
+4. Komitet sterujący dostaje tematy wymagające decyzji, nie kronikę pracy zespołu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło buduje wspólny obraz stanu projektu: decyzje, działania, ryzyka, problemy i odchylenia są widoczne w jednym rytmie raportowania. Sponsorzy dostają sygnał do decyzji, a nie kronikę aktywności.
+
+### Gdy tego zabraknie
+
+Bez tego projekt może świecić na zielono w raporcie, mimo że decyzje, zależności i ryzyka przesuwają termin.
+
 
 ## Gdzie to się pojawia
 

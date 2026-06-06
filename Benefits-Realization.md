@@ -30,11 +30,25 @@ Jeśli korzyści nie są mierzone, organizacja nie wie, które projekty naprawd�
 
 ## Przykład z projektu
 
-Firma uruchamia portal samoobsługowy dla klientów. W business case zapisano, że portal ma zmniejszyć liczbę zgłoszeń do call center o 25% w ciągu 3 miesięcy od wdrożenia.
+### Sytuacja
 
-Projekt kończy się zgodnie z harmonogramem. Po go-live zespół mierzy liczbę zgłoszeń i widzi spadek tylko o 8%. Technicznie projekt został dostarczony, ale zakładana korzyść nie została osiągnięta.
+Firma wymienia system obsługi zamówień, bo chce skrócić czas obsługi z 3 dni do 4 godzin. „Benefits Realization” pomaga połączyć codzienną pracę zespołu z celem projektu, zakresem, ograniczeniami i kryteriami sukcesu.
 
-Dzięki Benefits Realization można zadać właściwe pytania: czy klienci wiedzą o portalu, czy najczęstsze sprawy da się tam załatwić, czy UX nie blokuje użycia, czy potrzebna jest kampania adopcyjna. Bez tego organizacja uznałaby projekt za zamknięty, mimo że problem biznesowy nadal istnieje.
+### Jak to wygląda w praktyce
+
+1. Sponsor potwierdza cel biznesowy i miernik sukcesu.
+2. PM opisuje zakres, ograniczenia i założenia startowe.
+3. Zespół wie, jakie deliverables są potrzebne do osiągnięcia rezultatu.
+4. Zmiany są oceniane przez wpływ na cel, nie tylko przez łatwość wykonania.
+
+### Co to zmienia w pracy
+
+W praktyce hasło łączy codzienną pracę z celem projektu: zakresem, rezultatem, granicami i kryteriami sukcesu. Dzięki temu zespół nie myli dostarczenia artefaktu z osiągnięciem wartości biznesowej.
+
+### Gdy tego zabraknie
+
+Bez tego zespół dowozi aktywności, ale nikt nie potrafi powiedzieć, czy projekt poprawił wynik biznesowy.
+
 
 ## Gdzie to się pojawia
 

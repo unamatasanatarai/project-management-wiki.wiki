@@ -22,9 +22,24 @@ Mając tę wiedzę i budżet całkowity, PM wylicza Runway: `Pozostały budżet 
 
 ## Przykład z projektu
 
-PM prowadzi projekt R&D budowy algorytmu AI z budżetem 600 000 PLN. Zespół składa się z 5 drogich inżynierów. Burn Rate wynosi 150 000 PLN miesięcznie. 
+### Sytuacja
 
-Po dwóch miesiącach prac PM widzi, że technologia okazała się trudniejsza i zespół potrzebuje dodatkowych 4 miesięcy zamiast planowanych 2. PM szybko kalkuluje: „Mój Burn Rate to 150k. Zostało mi 300k, czyli mam kasę tylko na 2 miesiące. Muszę natychmiast eskalować do sponsora o dotację albo zredukować zespół o połowę, żeby obniżyć Burn Rate i zyskać na czasie”.
+Zespół startupu wydaje 180 tys. zł miesięcznie na development, chmurę i support. Burn rate mówi, ile czasu firma ma do kolejnej rundy finansowania albo do momentu, gdy produkt zacznie zarabiać.
+
+### Jak to wygląda w praktyce
+
+1. Powstaje arkusz kontroli kosztów.
+2. Powstaje forecast EAC/ETC.
+3. Powstaje rejestr CR-ów.
+4. Powstaje porównanie plan vs actual.
+
+### Co to zmienia w pracy
+
+W praktyce hasło zamienia rozmowę o pieniądzach w konkret: koszt bazowy, odchylenie, forecast, fakturę albo wpływ zmiany na marżę. Dzięki temu PM może ostrzec sponsora wcześniej, zamiast tłumaczyć przekroczenie po fakcie.
+
+### Gdy tego zabraknie
+
+Projekt wygląda statusowo dobrze, ale marża znika w drobnych zmianach, niedoszacowanych testach i niepilnowanych fakturach.
 
 ## Gdzie to się pojawia
 

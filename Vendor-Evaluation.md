@@ -24,7 +24,25 @@ Proces ten dzieli się na dwa etapy:
 
 ## Przykład z projektu
 
-PM prowadzi projekt budowy platformy e-commerce i musi zlecić stworzenie modułu rekomendacji zewnętrznej firmie AI. Zamiast wybrać „znajomych znajomego”, PM uruchamia proces Vendor Evaluation. Rozsyła zapytanie do 3 firm i ocenia je w tabeli. Firma A jest najtańsza, ale ma fatalne opinie rynkowe i brak certyfikatów bezpieczeństwa. Firma B ma średnią cenę, doskonałe Case Studies z branży retail i wysoki poziom dojrzałości procesowej. Wybór pada na Firmę B. W trakcie projektu partner dowozi kod bez opóźnień, idealnie zintegrowany z systemem.
+### Sytuacja
+
+Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „Vendor Evaluation (Ocena dostawców)” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+
+### Jak to wygląda w praktyce
+
+1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
+2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
+3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
+4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+
+### Co to zmienia w pracy
+
+W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
+
+### Gdy tego zabraknie
+
+Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+
 
 ## Gdzie to się pojawia
 

@@ -28,15 +28,25 @@ W skład TCO wchodzą:
 
 ## Przykład z projektu
 
-Firma chce wdrożyć system CRM dla 200 handlowców. Architekt i PM rozważają dwie opcje:
-1. **Opcja A (Własny dewelopment):** Napisanie dedykowanego CRM od zera. Koszt wdrożenia: 300 000 PLN. Koszt utrzymania serwerów i małego zespołu supportu: 40 000 PLN rocznie.
-2. **Opcja B (Gotowy SaaS):** Zakup licencji znanej platformy chmurowej. Koszt konfiguracji i wdrożenia: 50 000 PLN. Koszt licencji: 100 000 PLN rocznie.
+### Sytuacja
 
-Patrząc tylko na koszt wdrożenia (rok 0), opcja B wydaje się 6 razy tańsza. PM liczy jednak TCO w perspektywie 5 lat:
-* **TCO Opcji A:** `300k + (5 * 40k) = 500 000 PLN`
-* **TCO Opcji B:** `50k + (5 * 100k) = 550 000 PLN`
+Projekt e-commerce ma budżet bazowy 900 tys. zł, po sześciu tygodniach wydano 310 tys. zł, a klient prosi o dodatkową integrację z marketplace. „TCO” pomaga policzyć, czy zmiana mieści się w planie, wymaga CR-u, obniża marżę albo przesuwa forecast końcowy.
 
-Dzięki analizie TCO biznes widzi, że w długim terminie własne rozwiązanie będzie tańsze i bardziej opłacalne, mimo wyższego kosztu na starcie.
+### Jak to wygląda w praktyce
+
+1. PM aktualizuje arkusz kosztów o actual cost i forecast.
+2. Delivery manager sprawdza, ile capacity zostaje do końca etapu.
+3. Account manager oddziela koszt bazowy od płatnej zmiany zakresu.
+4. Sponsor dostaje informację o wpływie na budżet zanim praca zostanie obiecana klientowi.
+
+### Co to zmienia w pracy
+
+W praktyce hasło zamienia rozmowę o pieniądzach w konkret: koszt bazowy, odchylenie, forecast, fakturę albo wpływ zmiany na marżę. Dzięki temu PM może ostrzec sponsora wcześniej, zamiast tłumaczyć przekroczenie po fakcie.
+
+### Gdy tego zabraknie
+
+Bez tego projekt może być statusowo zielony, a finansowo tracić marżę przez drobne zmiany, niedoszacowane testy i niepilnowane faktury.
+
 
 ## Gdzie to się pojawia
 

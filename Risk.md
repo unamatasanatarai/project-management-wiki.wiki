@@ -27,14 +27,25 @@ Ryzyko, które się zmaterializowało, automatycznie zamyka się w rejestrze ryz
 
 ## Przykład z projektu
 
-Zły opis ryzyka: *„Dostawca może się spóźnić.”* (Brak konkretu, nie da się podjąć decyzji).
+### Sytuacja
 
-Dobry opis ryzyka według standardu:
-* **Przyczyna:** Z powodu braku rąk do pracy u dostawcy modułu logistycznego,
-* **Zdarzenie:** może dojść do opóźnienia w dostarczeniu specyfikacji produkcyjnej o 2 tygodnie,
-* **Skutek:** co doprowadzi do przesunięcia startu testów akceptacyjnych (UAT) i zagrozi końcowej dacie wdrożenia systemu.
+Migracja danych ma ruszyć w piątek, ale próbny eksport pokazuje duplikaty klientów, puste numery NIP i brak zgód marketingowych w 12% rekordów. „Risk” pomaga nazwać, czy to jeszcze ryzyko, już problem, blocker, czy temat do eskalacji.
 
-Mając tak opisane ryzyko, PM może wyliczyć stratę i wdrożyć np. strategię [Mitigation: reduce].
+### Jak to wygląda w praktyce
+
+1. PM wpisuje temat do RAID logu albo risk register z konkretnym ownerem.
+2. Zespół określa wpływ na termin, koszt i jakość danych.
+3. Ustalany jest trigger eskalacji, np. próg błędnych rekordów.
+4. Plan reakcji trafia do statusu, a nie zostaje w rozmowie na Slacku.
+
+### Co to zmienia w pracy
+
+W praktyce hasło pomaga odróżnić potencjalne zagrożenie od problemu, który już boli projekt. Dobre użycie oznacza ownera, trigger eskalacji, plan reakcji i jasny wpływ na termin, koszt albo zakres.
+
+### Gdy tego zabraknie
+
+Bez tego zespół długo „monitoruje sytuację”, aż temat blokuje testy, start produkcyjny albo relację z klientem.
+
 
 ## Gdzie to się pojawia
 

@@ -22,9 +22,25 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-Zespół przygotowuje inicjatywę związaną z obszarem: Technologie, Integracje i IT. Podczas warsztatu pojawia się pojęcie VPC, bo pomaga nazwać ważny element rozwiązania lub ryzyka. PM, lider biznesowy albo właściciel produktu zapisuje je w dokumentacji i doprecyzowuje, jak wpływa na zakres, decyzje oraz sposób mierzenia efektów.
+### Sytuacja
 
-Dzięki temu uczestnicy spotkania mają wspólny język. Łatwiej ustalić, czy temat wymaga osobnej analizy, dodatkowych danych, konsultacji technicznej, decyzji zakupowej albo testu w małej skali.
+Portal klienta ma wysłać zamówienie do ERP, pobrać status płatności i pokazać klientowi numer przesyłki. Na demo wszystko można zasymulować, ale produkcja wymaga formatów danych, obsługi błędów, limitów i monitoringu. „VPC” pokazuje, który element techniczny trzeba doprecyzować.
+
+### Jak to wygląda w praktyce
+
+1. Architekt zapisuje kontrakt techniczny albo diagram przepływu danych.
+2. Developerzy uzgadniają formaty, kody błędów i retry.
+3. QA testuje przypadki brzegowe, a nie tylko ścieżkę szczęśliwą.
+4. DevOps dodaje monitoring, logi i alerty dla produkcji.
+
+### Co to zmienia w pracy
+
+W praktyce hasło przekłada technologię na kontrakt pracy: dane wejściowe, format, błędy, limity, bezpieczeństwo i odpowiedzialność systemów. Dzięki temu rozwiązanie jest możliwe do utrzymania, a nie tylko do pokazania w demo.
+
+### Gdy tego zabraknie
+
+Bez tego integracja działa w prezentacji, ale na produkcji zaczyna gubić dane, ukrywać błędy albo wymagać ręcznego ratowania.
+
 
 ## Gdzie to się pojawia
 

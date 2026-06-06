@@ -26,9 +26,25 @@ Typowe dobre praktyki przy tworzeniu dashboardów:
 
 ## Przykład z projektu
 
-PM prowadzi duży projekt migracji. Zamiast pisać codziennie maile do zarządu, konfiguruje dashboard w Jirze. Na panelu umieszcza trzy widgety: wykres spalania zadań, liczbę krytycznych błędów blokujących wdrożenie oraz licznik dni do najbliższego kamienia milowego.
+### Sytuacja
 
-Podczas porannej kawy Sponsor projektu widzi na dashboardzie, że słupek krytycznych błędów urósł z 2 do 15, a kolor wskaźnika zmienił się na czerwony. Wie, że musi natychmiast wesprzeć PM-a w alokacji dodatkowych testerów, zanim opóźnienie uderzy w harmonogram.
+Program ma pięć strumieni: integracje, migrację, UX, szkolenia i compliance. Każdy raportuje inaczej, więc sponsor widzi aktywność, ale nie widzi realnego wpływu opóźnień. „Dashboard” pomaga zbudować wspólny obraz stanu projektu.
+
+### Jak to wygląda w praktyce
+
+1. PMO ustala jeden rytm raportowania i wspólne progi statusu.
+2. Decyzje, akcje, ryzyka i problemy mają ownerów oraz terminy.
+3. Status pokazuje trend i wpływ, a nie tylko listę wykonanych zadań.
+4. Komitet sterujący dostaje tematy wymagające decyzji, nie kronikę pracy zespołu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło buduje wspólny obraz stanu projektu: decyzje, działania, ryzyka, problemy i odchylenia są widoczne w jednym rytmie raportowania. Sponsorzy dostają sygnał do decyzji, a nie kronikę aktywności.
+
+### Gdy tego zabraknie
+
+Bez tego projekt może świecić na zielono w raporcie, mimo że decyzje, zależności i ryzyka przesuwają termin.
+
 
 ## Gdzie to się pojawia
 

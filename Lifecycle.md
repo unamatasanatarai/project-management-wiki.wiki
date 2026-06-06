@@ -31,9 +31,25 @@ Wybór lifecycle powinien zależeć od rodzaju pracy. Jeśli wymagania są stabi
 
 ## Przykład z projektu
 
-Bank wdraża zmianę wymaganą przez regulatora. Deadline jest stały, zakres jest formalny, a audyt wymaga dokumentacji. Lifecycle projektu obejmuje analizę regulacji, projekt rozwiązania, implementację, testy UAT, sign-off compliance i produkcyjne wdrożenie.
+### Sytuacja
 
-Ten sam bank rozwija aplikację mobilną dla klientów. Tam lifecycle jest bardziej iteracyjny: discovery, MVP, kolejne releasy i pomiar adopcji. Próba prowadzenia obu inicjatyw identycznie kończy się albo nadmiarem formalności, albo brakiem kontroli.
+Firma wymienia system obsługi zamówień, bo chce skrócić czas obsługi z 3 dni do 4 godzin. „Lifecycle” pomaga połączyć codzienną pracę zespołu z celem projektu, zakresem, ograniczeniami i kryteriami sukcesu.
+
+### Jak to wygląda w praktyce
+
+1. Sponsor potwierdza cel biznesowy i miernik sukcesu.
+2. PM opisuje zakres, ograniczenia i założenia startowe.
+3. Zespół wie, jakie deliverables są potrzebne do osiągnięcia rezultatu.
+4. Zmiany są oceniane przez wpływ na cel, nie tylko przez łatwość wykonania.
+
+### Co to zmienia w pracy
+
+W praktyce hasło łączy codzienną pracę z celem projektu: zakresem, rezultatem, granicami i kryteriami sukcesu. Dzięki temu zespół nie myli dostarczenia artefaktu z osiągnięciem wartości biznesowej.
+
+### Gdy tego zabraknie
+
+Bez tego zespół dowozi aktywności, ale nikt nie potrafi powiedzieć, czy projekt poprawił wynik biznesowy.
+
 
 ## Gdzie to się pojawia
 

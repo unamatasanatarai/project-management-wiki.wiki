@@ -24,9 +24,25 @@ Standardowy przebieg komitetu:
 
 ## Przykład z projektu
 
-Projekt budowy aplikacji bankowej zalicza opóźnienie z powodu awarii serwerów po stronie klienta. Aby uratować termin, PM potrzebuje dokupić licencje na gotowy komponent za 50 000 EUR. PM zgłasza to do PO klienta, ale ten mówi, że nie ma takich uprawnień finansowych. Temat wisi 3 tygodnie. 
+### Sytuacja
 
-Na najbliższym Komitecie Sterującym PM prezentuje slajd: „Opóźnienie infrastruktury: ryzyko przesunięcia go-live o 2 miesiące (strata marketingowa 1 mln EUR). Rozwiązanie: Zakup komponentu X za 50k EUR – termin zostanie utrzymany”. Obecny na spotkaniu Sponsor (Wiceprezes Banku) uderza ręką w stół, zatwierdza wydatek 50k z rezerwy strategicznej i podpisuje decyzję w systemie. Projekt zostaje uratowany w 15 minut.
+W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Steering Committee (Komitet Sterujący)” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+
+### Jak to wygląda w praktyce
+
+1. PM wskazuje jednego właściciela decyzji po stronie klienta.
+2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
+3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
+4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
+
+### Gdy tego zabraknie
+
+Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+
 
 ## Gdzie to się pojawia
 

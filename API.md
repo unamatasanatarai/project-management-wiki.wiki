@@ -22,9 +22,23 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-Zespół przygotowuje inicjatywę związaną z obszarem: Technologie, Integracje i IT. Podczas warsztatu pojawia się pojęcie API, bo pomaga nazwać ważny element rozwiązania lub ryzyka. PM, lider biznesowy albo właściciel produktu zapisuje je w dokumentacji i doprecyzowuje, jak wpływa na zakres, decyzje oraz sposób mierzenia efektów.
+### Sytuacja
 
-Dzięki temu uczestnicy spotkania mają wspólny język. Łatwiej ustalić, czy temat wymaga osobnej analizy, dodatkowych danych, konsultacji technicznej, decyzji zakupowej albo testu w małej skali.
+Portal klienta ma pokazywać status faktury pobrany z systemu finansowego. API nie oznacza tu „jakoś się połączymy”, tylko konkretny kontrakt: endpoint, format danych, autoryzację, limity, obsługę błędów i właściciela po obu stronach.
+
+### Jak to wygląda w praktyce
+
+1. Endpoint `GET /invoices/{id}/status` zwraca `paid`, `overdue` albo `pending`.
+2. 401 oznacza problem autoryzacji, 404 brak faktury, 429 przekroczony limit zapytań.
+3. OpenAPI trafia do repozytorium, a QA buduje testy kontraktowe.
+
+### Co to zmienia w pracy
+
+W praktyce hasło przekłada technologię na kontrakt pracy: dane wejściowe, format, błędy, limity, bezpieczeństwo i odpowiedzialność systemów. Dzięki temu rozwiązanie jest możliwe do utrzymania, a nie tylko do pokazania w demo.
+
+### Gdy tego zabraknie
+
+Bez dobrze opisanego API frontend pokazuje puste statusy, support dostaje zgłoszenia, a zespoły przerzucają się winą.
 
 ## Gdzie to się pojawia
 

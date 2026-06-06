@@ -22,9 +22,25 @@ Po spotkaniu nie wysyła się wielostronicowego MoM – wystarczy krótka notatk
 
 ## Przykład z projektu
 
-PM prowadzi projekt i komunikuje się z Product Ownerem klienta wyłącznie drogą mailową oraz na oficjalnym statusie w piątki. W poniedziałek zespół deweloperski napotyka niejasność w specyfikacji logowania. PM pisze maila. PO ma skrzynkę zawaloną 200 innymi wiadomościami i nie odpowiada przez 3 dni. Zespół deweloperski nudzi się lub robi zadanie „na wyczucie”. W piątek okazuje się, że zrobili to źle – kod ląduje w koszu, sprint jest zmarnowany.
+### Sytuacja
 
-W prawidłowym scenariuszu: PM ma ustawiony codzienny, 15-minutowy Touchpoint z PO o godzinie 14:00. O 14:05 PM udostępnia ekran, pokazuje problem, PO mówi: „Róbcie opcję B, potwierdzę to z biznesem”. O 14:15 zespół ma zielone światło, praca idzie płynnie, brak strat capacity.
+W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Touchpoint (Punkt styku / Krótki status)” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+
+### Jak to wygląda w praktyce
+
+1. PM wskazuje jednego właściciela decyzji po stronie klienta.
+2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
+3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
+4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
+
+### Gdy tego zabraknie
+
+Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+
 
 ## Gdzie to się pojawia
 

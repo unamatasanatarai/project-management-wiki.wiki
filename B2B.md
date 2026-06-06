@@ -22,9 +22,24 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-Zespół przygotowuje inicjatywę związaną z obszarem: Sprzedaż, Negocjacje i Customer Success. Podczas warsztatu pojawia się pojęcie B2B, bo pomaga nazwać ważny element rozwiązania lub ryzyka. PM, lider biznesowy albo właściciel produktu zapisuje je w dokumentacji i doprecyzowuje, jak wpływa na zakres, decyzje oraz sposób mierzenia efektów.
+### Sytuacja
 
-Dzięki temu uczestnicy spotkania mają wspólny język. Łatwiej ustalić, czy temat wymaga osobnej analizy, dodatkowych danych, konsultacji technicznej, decyzji zakupowej albo testu w małej skali.
+Dostawca sprzedaje platformę workflow do firmy produkcyjnej. Użytkownicy chcą mniej ręcznej pracy, dyrektor operacyjny oczekuje skrócenia czasu obsługi zamówień, CFO pilnuje budżetu, a IT sprawdza bezpieczeństwo integracji. To jest praktyka B2B: decyzja nie należy do jednej osoby i rzadko opiera się na impulsie.
+
+### Jak to wygląda w praktyce
+
+1. Powstaje mapa decydentów.
+2. Powstaje notatka discovery.
+3. Powstaje plan następnego kroku.
+4. Powstaje argumentacja wartości biznesowej.
+
+### Co to zmienia w pracy
+
+W praktyce hasło przesuwa rozmowę z prezentacji funkcji na decyzję zakupową klienta: problem, wartość, decydenci, timing i ryzyko braku działania. Dzięki temu sprzedaż wie, czy prowadzi realną szansę, czy tylko miłą rozmowę.
+
+### Gdy tego zabraknie
+
+Rozmowa schodzi na funkcje produktu, a nie na problem, budżet, ryzyko decyzji i realną ścieżkę zakupu.
 
 ## Gdzie to się pojawia
 

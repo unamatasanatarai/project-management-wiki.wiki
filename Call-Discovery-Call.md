@@ -27,9 +27,25 @@ Typowe działania w ramach Discovery Call:
 
 ## Przykład z projektu
 
-Klient wysyła zapytanie o „stworzenie prostej aplikacji mobilnej dla kurierów”. Podczas Discovery Call PM i Architekt zaczynają drążyć temat integracji. Okazuje się, że aplikacja musi działać w trybie offline w piwnicach i synchronizować dane z 20-letnim, nienaprawialnym systemem core'owym klienta.
+### Sytuacja
 
-Dzięki tej rozmowie zespół wie, że projekt jest obarczony gigantycznym ryzykiem technologicznym. Zamiast wyceniać „prostą aplikację” na 100 tys. PLN, dostawca proponuje w pierwszej kolejności płatną fazę Discovery za 30 tys. PLN w celu zbadania systemów klienta.
+Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „Call / Discovery Call” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+
+### Jak to wygląda w praktyce
+
+1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
+2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
+3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
+4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+
+### Co to zmienia w pracy
+
+W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
+
+### Gdy tego zabraknie
+
+Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+
 
 ## Gdzie to się pojawia
 

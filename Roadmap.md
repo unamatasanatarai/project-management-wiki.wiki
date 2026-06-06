@@ -22,9 +22,25 @@ W miarę upływu czasu i zbierania feedbacku z rynku, roadmapa podlega regularne
 
 ## Przykład z projektu
 
-Klient enterprise żąda natychmiastowego dorzucenia zaawansowanego modułu raportowego. PM wyciąga roadmapę produktu i pokazuje: „W tym kwartale (Now) kończymy migrację chmurową, która zapobiegnie padom systemu. W kolejnym (Next) robimy bezpieczną autoryzację. Raporty mamy zaplanowane na koniec roku (Later)”.
+### Sytuacja
 
-Klient widzi sensowną sekwencję technologiczną, rozumie, że jego potrzeba jest zaopiekowana, i nie wymusza destrukcyjnej zmiany priorytetów.
+Release aplikacji mobilnej musi wejść przed kampanią marketingową 1 października. Backend zależy od dostawcy płatności, QA potrzebuje regresji, a publikacja w sklepie może zająć kilka dni. „Roadmap” pokazuje, czy data jest realnym planem, czy tylko życzeniem w roadmapie.
+
+### Jak to wygląda w praktyce
+
+1. PM układa kolejność prac i zależności między zespołami.
+2. Tech lead wskazuje zadania, których nie da się prowadzić równolegle.
+3. QA rezerwuje czas na regresję i poprawki po testach.
+4. Sponsor widzi, który termin jest buforem, a który punktem bez odwrotu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło porządkuje czas: pokazuje zależności, zapas, kolejność prac i momenty, w których opóźnienie staje się widoczne. Dzięki temu plan nie jest tylko datą w prezentacji, ale narzędziem sterowania delivery.
+
+### Gdy tego zabraknie
+
+Bez tego projekt wygląda dobrze na osi czasu, ale opóźnia się przez zależności, których nikt nie nazwał na etapie planowania.
+
 
 ## Gdzie to się pojawia
 

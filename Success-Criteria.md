@@ -30,16 +30,25 @@ Nie każde kryterium musi być finansowe. Ważne, żeby było możliwe do sprawd
 
 ## Przykład z projektu
 
-Zespół wdraża nowy system zgłoszeń wewnętrznych. Bez success criteria projekt mógłby zostać uznany za sukces po samym wdrożeniu narzędzia.
+### Sytuacja
 
-Po doprecyzowaniu kryteria sukcesu brzmią:
+Firma wymienia system obsługi zamówień, bo chce skrócić czas obsługi z 3 dni do 4 godzin. „Success Criteria” pomaga połączyć codzienną pracę zespołu z celem projektu, zakresem, ograniczeniami i kryteriami sukcesu.
 
-* system działa produkcyjnie do 1 czerwca,
-* 90% zgłoszeń IT trafia przez nowy formularz po 30 dniach,
-* średni czas klasyfikacji zgłoszenia spada o 40%,
-* użytkownicy oceniają nowy proces minimum 4/5 w ankiecie po wdrożeniu.
+### Jak to wygląda w praktyce
 
-Dzięki temu wiadomo, że sukces zależy nie tylko od instalacji narzędzia, ale też od adopcji i poprawy procesu.
+1. Sponsor potwierdza cel biznesowy i miernik sukcesu.
+2. PM opisuje zakres, ograniczenia i założenia startowe.
+3. Zespół wie, jakie deliverables są potrzebne do osiągnięcia rezultatu.
+4. Zmiany są oceniane przez wpływ na cel, nie tylko przez łatwość wykonania.
+
+### Co to zmienia w pracy
+
+W praktyce hasło łączy codzienną pracę z celem projektu: zakresem, rezultatem, granicami i kryteriami sukcesu. Dzięki temu zespół nie myli dostarczenia artefaktu z osiągnięciem wartości biznesowej.
+
+### Gdy tego zabraknie
+
+Bez tego zespół dowozi aktywności, ale nikt nie potrafi powiedzieć, czy projekt poprawił wynik biznesowy.
+
 
 ## Gdzie to się pojawia
 

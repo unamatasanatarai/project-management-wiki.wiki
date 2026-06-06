@@ -22,9 +22,25 @@ Każda akceptacja ryzyka, zwłaszcza o średnim lub wysokim wpływie, musi być 
 
 ## Przykład z projektu
 
-Projekt e-commerce ma sztywną datę wdrożenia przed Black Friday. Istnieje ryzyko (prawdopodobieństwo 5%, wpływ niski), że w nocy podczas wdrożenia jeden z trzech systemów analitycznych dostawcy zewnętrznego nie prześle danych marketingowych w czasie rzeczywistym. 
+### Sytuacja
 
-Koszt wykupienia dedykowanego wsparcia inżynierskiego u dostawcy na tę jedną noc wynosi 10 000 EUR. PM w porozumieniu z klientem decyduje się na strategię **accept** – jeśli dane nie spłyną od razu, zostaną zaimportowane ręcznie następnego dnia rano. Koszt mitygacji jest niewspółmiernie wysoki do biznesowego wpływu usterki.
+Migracja danych ma ruszyć w piątek, ale próbny eksport pokazuje duplikaty klientów, puste numery NIP i brak zgód marketingowych w 12% rekordów. „Mitigation: accept” pomaga nazwać, czy to jeszcze ryzyko, już problem, blocker, czy temat do eskalacji.
+
+### Jak to wygląda w praktyce
+
+1. PM wpisuje temat do RAID logu albo risk register z konkretnym ownerem.
+2. Zespół określa wpływ na termin, koszt i jakość danych.
+3. Ustalany jest trigger eskalacji, np. próg błędnych rekordów.
+4. Plan reakcji trafia do statusu, a nie zostaje w rozmowie na Slacku.
+
+### Co to zmienia w pracy
+
+W praktyce hasło pomaga odróżnić potencjalne zagrożenie od problemu, który już boli projekt. Dobre użycie oznacza ownera, trigger eskalacji, plan reakcji i jasny wpływ na termin, koszt albo zakres.
+
+### Gdy tego zabraknie
+
+Bez tego zespół długo „monitoruje sytuację”, aż temat blokuje testy, start produkcyjny albo relację z klientem.
+
 
 ## Gdzie to się pojawia
 

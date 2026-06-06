@@ -27,7 +27,25 @@ Kryteria oceny są jawne. Komisja przetargowa przyznaje punkty, a wygrywa ten, k
 
 ## Przykład z projektu
 
-Urząd Miasta ogłasza przetarg (Tender) na system zarządzania kartami miejskimi o wartości 10 mln PLN. Firma IT decyduje się na start (Bid). Zespół pre-sales przez miesiąc analizuje dokumentację i przygotowuje ofertę. Podczas pakowania plików na platformę urzędu okazuje się, że jeden z dokumentów ZUS nie ma aktualnego podpisu elektronicznego członka zarządu. Oferta zostaje złożona na 3 minuty przed końcem terminu. Komisja odrzuca ofertę w pierwszym etapie ze względów formalnych. Miesiąc pracy zespołu inżynieryjnego ląduje w koszu z powodu błędu administracyjnego.
+### Sytuacja
+
+Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „Tender / Bid (Przetarg / Oferta przetargowa)” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+
+### Jak to wygląda w praktyce
+
+1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
+2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
+3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
+4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+
+### Co to zmienia w pracy
+
+W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
+
+### Gdy tego zabraknie
+
+Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+
 
 ## Gdzie to się pojawia
 

@@ -25,9 +25,25 @@ Kluczowe elementy udanego warsztatu:
 
 ## Przykład z projektu
 
-Klient chce zbudować skomplikowany portal pacjenta dla sieci klinik medycznych. BA próbuje zbierać wymagania tradycyjnie: wysyła ankiety i rozmawia osobno z lekarzami, osobno z rejestracją, osobno z IT. Po 1.5 miesiąca specyfikacja ma 200 stron, jest niespójna, a IT twierdzi, że połowy rzeczy nie da się zrobić. Projekt stoi w miejscu.
+### Sytuacja
 
-PM zmienia podejście i organizuje 3-dniowy Workshop innowacyjny (User Story Mapping). Zaprasza w jedno miejsce (lub na platformę online) przedstawiciela lekarzy, szefową rejestracji, architekta IT oraz projektanta UX. Wspólnie, za pomocą kolorowych karteczek, przechodzą ścieżkę pacjenta krok po kroku. IT na bieżąco koryguje pomysły biznesu, a UX rysuje szkice na żywo. Po 3 dniach zespół wychodzi z gotowym, zatwierdzonym i realnym technicznie backlogiem na pierwsze 3 sprinty. Oszczędność czasu: minimum 2 miesiące.
+W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Workshop (Warsztaty projektowe)” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+
+### Jak to wygląda w praktyce
+
+1. PM wskazuje jednego właściciela decyzji po stronie klienta.
+2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
+3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
+4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
+
+### Gdy tego zabraknie
+
+Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+
 
 ## Gdzie to się pojawia
 

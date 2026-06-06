@@ -28,9 +28,25 @@ Typowe kroki przy obsłudze blockera:
 
 ## Przykład z projektu
 
-Developer ma wdrożyć system płatności w aplikacji, ale zewnętrzny bank nie dostarczył produkcyjnych kluczy dostępu (API keys), mimo że termin minął 3 dni temu. Zadanie staje się blockerem – programista nie może kontynuować prac i nie ma zadań zastępczych.
+### Sytuacja
 
-PM natychmiast flaguje zadanie jako blocked. Nie pisze maila, tylko dzwoni bezpośrednio do Account Managera po stronie banku, a równolegle eskaluje temat do sponsora projektu u klienta. Klucze trafiają na skrzynkę w ciągu dwóch godzin, a programista wraca do kodowania.
+Migracja danych ma ruszyć w piątek, ale próbny eksport pokazuje duplikaty klientów, puste numery NIP i brak zgód marketingowych w 12% rekordów. „Blocker” pomaga nazwać, czy to jeszcze ryzyko, już problem, blocker, czy temat do eskalacji.
+
+### Jak to wygląda w praktyce
+
+1. PM wpisuje temat do RAID logu albo risk register z konkretnym ownerem.
+2. Zespół określa wpływ na termin, koszt i jakość danych.
+3. Ustalany jest trigger eskalacji, np. próg błędnych rekordów.
+4. Plan reakcji trafia do statusu, a nie zostaje w rozmowie na Slacku.
+
+### Co to zmienia w pracy
+
+W praktyce hasło pomaga odróżnić potencjalne zagrożenie od problemu, który już boli projekt. Dobre użycie oznacza ownera, trigger eskalacji, plan reakcji i jasny wpływ na termin, koszt albo zakres.
+
+### Gdy tego zabraknie
+
+Bez tego zespół długo „monitoruje sytuację”, aż temat blokuje testy, start produkcyjny albo relację z klientem.
+
 
 ## Gdzie to się pojawia
 

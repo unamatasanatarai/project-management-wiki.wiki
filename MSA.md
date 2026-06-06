@@ -24,9 +24,25 @@ Gdy MSA wchodzi w życie, staje się „parasolem”. Kiedy klient potrzebuje ze
 
 ## Przykład z projektu
 
-Software house wygrał przetarg na budowę modułu logistycznego dla sieci handlowej. Negocjacje MSA trwały 4 miesiące ze względu na spory o limity odpowiedzialności za awarie. Umowę w końcu podpisano. Po pół roku klient zachwycony wynikami prosi o pilne dorzucenie drugiego zespołu do budowy aplikacji mobilnej, która musi ruszyć przed Black Friday. 
+### Sytuacja
 
-Dzięki istnieniu MSA, PM przygotowuje proste SoW opisujące wyłącznie zakres aplikacji mobilnej, liczbę ludzi i stawkę. Dokument zostaje podpisany w 48 godzin, a zespół rusza z pracą w poniedziałek. Gdyby nie było MSA, ponowne negocjacje zapisów prawnych trwałyby do zimy, a klient straciłby okno rynkowe.
+Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „MSA (Master Services Agreement)” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+
+### Jak to wygląda w praktyce
+
+1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
+2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
+3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
+4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+
+### Co to zmienia w pracy
+
+W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
+
+### Gdy tego zabraknie
+
+Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+
 
 ## Gdzie to się pojawia
 

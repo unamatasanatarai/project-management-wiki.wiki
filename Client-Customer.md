@@ -27,9 +27,25 @@ Typowe zasady współpracy z Klientem:
 
 ## Przykład z projektu
 
-Software house buduje system rezerwacyjny. Klientem jest duża sieć hoteli. W trakcie prac dyrektor ds. marketingu klienta żąda dodania zaawansowanego modułu lojalnościowego, twierdząc, że to kluczowa funkcja. 
+### Sytuacja
 
-PM analizuje strukturę i sprawdza Project Charter. Okazuje się, że sponsorem finansowym projektu jest Dyrektor Operacyjny, dla którego priorytetem jest szybkość działania systemu, a budżet jest sztywny. PM odmawia wdrożenia zmiany w ramach obecnego sprintu i kieruje dyrektora marketingu do sponsora w celu zatwierdzenia Change Requestu. Projekt unika niekontrolowanego rozrostu zakresu (Scope Creep).
+W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Client / Customer” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+
+### Jak to wygląda w praktyce
+
+1. PM wskazuje jednego właściciela decyzji po stronie klienta.
+2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
+3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
+4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
+
+### Gdy tego zabraknie
+
+Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+
 
 ## Gdzie to się pojawia
 

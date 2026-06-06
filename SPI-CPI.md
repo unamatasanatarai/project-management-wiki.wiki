@@ -31,12 +31,25 @@ Wskaźniki te służą bezpośrednio do prognozowania ostatecznego kosztu projek
 
 ## Przykład z projektu
 
-PM raportuje do PMO, że „w projekcie są drobne wyzwania, ale ogólnie jest OK”. PMO wymaga twardych danych EVM. PM podstawia liczby z systemu finansowego i Jiry:
-* PV = 100 000 PLN, AC = 110 000 PLN, EV = 80 000 PLN.
-* **CPI** = 80k / 110k = **0.72**
-* **SPI** = 80k / 100k = **0.80**
+### Sytuacja
 
-Gdy dyrektor widzi raport z CPI 0.72 i SPI 0.80, natychmiast wzywa PM-a na spotkanie. Nie ma dyskusji o „wyzwaniach” – wskaźniki jasno pokazują, że projekt drastycznie przepala budżet i generuje duże opóźnienie. PM musi wdrożyć twardy plan naprawczy: zredukować liczbę ludzi (żeby poprawić CPI) lub ciąć zakres (żeby ratować SPI).
+Program ma pięć strumieni: integracje, migrację, UX, szkolenia i compliance. Każdy raportuje inaczej, więc sponsor widzi aktywność, ale nie widzi realnego wpływu opóźnień. „SPI / CPI (Wskaźniki efektywności EVM)” pomaga zbudować wspólny obraz stanu projektu.
+
+### Jak to wygląda w praktyce
+
+1. PMO ustala jeden rytm raportowania i wspólne progi statusu.
+2. Decyzje, akcje, ryzyka i problemy mają ownerów oraz terminy.
+3. Status pokazuje trend i wpływ, a nie tylko listę wykonanych zadań.
+4. Komitet sterujący dostaje tematy wymagające decyzji, nie kronikę pracy zespołu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło buduje wspólny obraz stanu projektu: decyzje, działania, ryzyka, problemy i odchylenia są widoczne w jednym rytmie raportowania. Sponsorzy dostają sygnał do decyzji, a nie kronikę aktywności.
+
+### Gdy tego zabraknie
+
+Bez tego projekt może świecić na zielono w raporcie, mimo że decyzje, zależności i ryzyka przesuwają termin.
+
 
 ## Gdzie to się pojawia
 

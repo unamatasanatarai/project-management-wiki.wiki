@@ -21,12 +21,25 @@ Dla PM-a to kluczowe narzędzie do zachowania spokoju i stabilności – rezerwy
 
 ## Przykład z projektu
 
-PM wycenia projekt wdrożenia portalu B2B na 300 000 PLN. 
-Konfiguruje rezerwy:
-* Dodaje 15 000 PLN do Contingency Reserve na wypadek, gdyby opóźniły się dostawy makiet od zewnętrznej agencji (znane ryzyko).
-* Sponsor dokłada 30 000 PLN jako Management Reserve (na wypadek globalnego kryzysu lub nagłej zmiany strategii firmy).
+### Sytuacja
 
-W 3. miesiącu agencja spóźnia się z makietami. PM uruchamia 10 000 PLN z Contingency Reserve, opłaca nadgodziny swoich deweloperów i ratuje termin. Robi to sam, bez eskalacji, bo to budżet operacyjny na znane ryzyka.
+Projekt e-commerce ma budżet bazowy 900 tys. zł, po sześciu tygodniach wydano 310 tys. zł, a klient prosi o dodatkową integrację z marketplace. „Contingency / Management Reserve” pomaga policzyć, czy zmiana mieści się w planie, wymaga CR-u, obniża marżę albo przesuwa forecast końcowy.
+
+### Jak to wygląda w praktyce
+
+1. PM aktualizuje arkusz kosztów o actual cost i forecast.
+2. Delivery manager sprawdza, ile capacity zostaje do końca etapu.
+3. Account manager oddziela koszt bazowy od płatnej zmiany zakresu.
+4. Sponsor dostaje informację o wpływie na budżet zanim praca zostanie obiecana klientowi.
+
+### Co to zmienia w pracy
+
+W praktyce hasło zamienia rozmowę o pieniądzach w konkret: koszt bazowy, odchylenie, forecast, fakturę albo wpływ zmiany na marżę. Dzięki temu PM może ostrzec sponsora wcześniej, zamiast tłumaczyć przekroczenie po fakcie.
+
+### Gdy tego zabraknie
+
+Bez tego projekt może być statusowo zielony, a finansowo tracić marżę przez drobne zmiany, niedoszacowane testy i niepilnowane faktury.
+
 
 ## Gdzie to się pojawia
 

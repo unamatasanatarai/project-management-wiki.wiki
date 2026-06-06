@@ -26,9 +26,25 @@ Proces krok po kroku:
 
 ## Przykład z projektu
 
-Handlowiec bez wsparcia inżynierów sprzedał klientowi „prostą aplikację uber-like dla kurierów” za stałą kwotę (Fixed Price) 50 000 PLN z terminem 2 miesięcy. Projekt trafia do delivery. Architekt łapie się za głowę: aplikacja wymaga zaawansowanej geolokalizacji w czasie rzeczywistym, integracji z 4 systemami magazynowymi klienta oraz obsługi offline. Realny koszt to 200 000 PLN i 6 miesięcy pracy. Projekt od pierwszego dnia generuje olbrzymią stratę i konflikt z klientem.
+### Sytuacja
 
-W prawidłowym scenariuszu pre-sales: architekt bierze udział w rozmowach, identyfikuje trudne integracje, wycenia projekt na 220 000 PLN. Firma składa realistyczną ofertę. Klient ją akceptuje, a zespół delivery dostaje budżet i czas dopasowany do realiów.
+Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „Pre-sales” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+
+### Jak to wygląda w praktyce
+
+1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
+2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
+3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
+4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+
+### Co to zmienia w pracy
+
+W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
+
+### Gdy tego zabraknie
+
+Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+
 
 ## Gdzie to się pojawia
 

@@ -27,10 +27,25 @@ Interpretacja wyniku:
 
 ## Przykład z projektu
 
-PM zarządza projektem migracji danych do nowej chmury. Pierwotny budżet projektu to 200 000 PLN (BAC). Z powodu niskiej wydajności zespołu i problemów z czyszczeniem danych system wyliczył nową prognozę kosztu końcowego na poziomie 260 000 PLN (EAC).
+### Sytuacja
 
-PM kalkuluje: `VAC = 200 000 - 260 000 = -60 000 PLN`. 
-Mając tę twardą liczbę, PM natychmiast zgłasza status czerwony (RED) w raportach i idzie do Sponsora: „Nasz wskaźnik VAC wynosi -60k PLN. Jeśli nie zmniejszymy zakresu o fazę analityczną, na koniec zabraknie nam dokładnie tyle gotówki”.
+Projekt e-commerce ma budżet bazowy 900 tys. zł, po sześciu tygodniach wydano 310 tys. zł, a klient prosi o dodatkową integrację z marketplace. „VAC” pomaga policzyć, czy zmiana mieści się w planie, wymaga CR-u, obniża marżę albo przesuwa forecast końcowy.
+
+### Jak to wygląda w praktyce
+
+1. PM aktualizuje arkusz kosztów o actual cost i forecast.
+2. Delivery manager sprawdza, ile capacity zostaje do końca etapu.
+3. Account manager oddziela koszt bazowy od płatnej zmiany zakresu.
+4. Sponsor dostaje informację o wpływie na budżet zanim praca zostanie obiecana klientowi.
+
+### Co to zmienia w pracy
+
+W praktyce hasło zamienia rozmowę o pieniądzach w konkret: koszt bazowy, odchylenie, forecast, fakturę albo wpływ zmiany na marżę. Dzięki temu PM może ostrzec sponsora wcześniej, zamiast tłumaczyć przekroczenie po fakcie.
+
+### Gdy tego zabraknie
+
+Bez tego projekt może być statusowo zielony, a finansowo tracić marżę przez drobne zmiany, niedoszacowane testy i niepilnowane faktury.
+
 
 ## Gdzie to się pojawia
 

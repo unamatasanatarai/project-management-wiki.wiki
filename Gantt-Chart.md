@@ -22,9 +22,25 @@ PM regularnie aktualizuje stan zadań. Jeśli rzeczywisty czas pracy różni si�
 
 ## Przykład z projektu
 
-W projekcie migracji danych PM zaplanował „Testy wydajnościowe” zaraz po „Konfiguracji środowiska”. Na wykresie Gantta te zadania są połączone relacją. 
+### Sytuacja
 
-Konfiguracja opóźnia się o 4 dni. PM wprowadza to do systemu – pasek konfiguracji się wydłuża, a połączony z nim pasek testów automatycznie przesuwa się w prawo, wchodząc na weekend. PM od razu widzi konflikt (brak obsady w weekend) i natychmiast podejmuje decyzję o relokacji bazy danych na inne dni, zanim doszło do przestoju zespołu.
+Release aplikacji mobilnej musi wejść przed kampanią marketingową 1 października. Backend zależy od dostawcy płatności, QA potrzebuje regresji, a publikacja w sklepie może zająć kilka dni. „Gantt Chart” pokazuje, czy data jest realnym planem, czy tylko życzeniem w roadmapie.
+
+### Jak to wygląda w praktyce
+
+1. PM układa kolejność prac i zależności między zespołami.
+2. Tech lead wskazuje zadania, których nie da się prowadzić równolegle.
+3. QA rezerwuje czas na regresję i poprawki po testach.
+4. Sponsor widzi, który termin jest buforem, a który punktem bez odwrotu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło porządkuje czas: pokazuje zależności, zapas, kolejność prac i momenty, w których opóźnienie staje się widoczne. Dzięki temu plan nie jest tylko datą w prezentacji, ale narzędziem sterowania delivery.
+
+### Gdy tego zabraknie
+
+Bez tego projekt wygląda dobrze na osi czasu, ale opóźnia się przez zależności, których nikt nie nazwał na etapie planowania.
+
 
 ## Gdzie to się pojawia
 

@@ -22,9 +22,25 @@ Dane pobiera się bezpośrednio z zalogowanych przez pracowników timesheetów (
 
 ## Przykład z projektu
 
-Dyrektor finansowy analizuje koszty działu designu. Okazuje się, że zespół 5 designerów ma średnią utylizację na poziomie 40% w ciągu ostatnich dwóch miesięcy. Oznacza to, że przez większość czasu nie mieli przypisanych zadań od klientów, za które firma mogłaby wystawić faktury. 
+### Sytuacja
 
-Dzięki tej informacji PMO podejmuje natychmiastową decyzję: wstrzymujemy planowaną rekrutację nowego designera i przesuwamy wolnych ludzi do wsparcia działu pre-sales, aby pomogli zdobyć nowe kontrakty.
+Release aplikacji mobilnej musi wejść przed kampanią marketingową 1 października. Backend zależy od dostawcy płatności, QA potrzebuje regresji, a publikacja w sklepie może zająć kilka dni. „Utilization” pokazuje, czy data jest realnym planem, czy tylko życzeniem w roadmapie.
+
+### Jak to wygląda w praktyce
+
+1. PM układa kolejność prac i zależności między zespołami.
+2. Tech lead wskazuje zadania, których nie da się prowadzić równolegle.
+3. QA rezerwuje czas na regresję i poprawki po testach.
+4. Sponsor widzi, który termin jest buforem, a który punktem bez odwrotu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło porządkuje czas: pokazuje zależności, zapas, kolejność prac i momenty, w których opóźnienie staje się widoczne. Dzięki temu plan nie jest tylko datą w prezentacji, ale narzędziem sterowania delivery.
+
+### Gdy tego zabraknie
+
+Bez tego projekt wygląda dobrze na osi czasu, ale opóźnia się przez zależności, których nikt nie nazwał na etapie planowania.
+
 
 ## Gdzie to się pojawia
 

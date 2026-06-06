@@ -27,9 +27,25 @@ Typowa struktura Escalation Path w projektach Enterprise:
 
 ## Przykład z projektu
 
-W projekcie integracji systemów kurierskich, Tech Lead wykonawcy oraz Architekt klienta nie mogą dojść do porozumienia w kwestii wyboru protokołu bezpieczeństwa. Dyskusja w komentarzach do ticketów trwa od tygodnia i zaczyna zagrażać startowi sprintu.
+### Sytuacja
 
-PM otwiera dokument Governance i powołuje się na Escalation Path. Ponieważ problem nie został rozwiązany na Poziomie 1, PM formalnie przenosi go na Poziom 2 i zwołuje spotkanie ze swoim odpowiednikiem oraz Product Ownerem. Jeśli na tym poziomie nie udałoby się wypracować kompromisu w 48h, temat automatycznie trafiłby na Poziom 3 do Delivery Managera. Dzięki procedurze problem zostaje rozwiązany w 2 dni bez eskalacji politycznej na poziom zarządu.
+W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Escalation Path” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+
+### Jak to wygląda w praktyce
+
+1. PM wskazuje jednego właściciela decyzji po stronie klienta.
+2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
+3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
+4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
+
+### Gdy tego zabraknie
+
+Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+
 
 ## Gdzie to się pojawia
 

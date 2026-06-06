@@ -33,9 +33,24 @@ PM przegląda i aktualizuje Risk Register minimum raz na dwa tygodnie (lub w cyk
 
 ## Przykład z projektu
 
-Podczas audytu projektu przez [PMO] okazało się, że projekt ma status żółty, ale nikt nie potrafi precyzyjnie wyjaśnić dlaczego. PM wprowadza ustrukturyzowany Risk Register w Confluence. 
+### Sytuacja
 
-Po warsztatach z liderami technicznymi w tabeli ląduje 8 konkretnych ryzyk związanych z wydajnością bazy danych i brakiem dostępności architekta po stronie klienta. Każde ryzyko dostaje swojego właściciela. Podczas najbliższego komitetu sterującego PM pokazuje rejestr, dzięki czemu klient natychmiast rozumie powagę sytuacji i oddelegowuje architekta na 50% etatu do projektu. Status wraca do normy.
+Podczas migracji danych risk register zawiera wpis „duplikaty klientów uniemożliwią poprawne naliczenie rabatów”. To nie jest lista strachów, tylko narzędzie zarządzania: ryzyko ma prawdopodobieństwo, wpływ, ownera, reakcję i datę przeglądu.
+
+### Jak to wygląda w praktyce
+
+1. Ownerem jest BA danych, nie „zespół”.
+2. Reakcja: profilowanie danych przed migracją próbną.
+3. Trigger eskalacji: ponad 3% rekordów bez jednoznacznego identyfikatora.
+4. Status wraca co tydzień do raportu programu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło pomaga odróżnić potencjalne zagrożenie od problemu, który już boli projekt. Dobre użycie oznacza ownera, trigger eskalacji, plan reakcji i jasny wpływ na termin, koszt albo zakres.
+
+### Gdy tego zabraknie
+
+Bez risk register ryzyka są pamiętane w głowach ludzi, aż stają się kosztownymi problemami.
 
 ## Gdzie to się pojawia
 

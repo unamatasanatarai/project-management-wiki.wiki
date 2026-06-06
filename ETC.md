@@ -22,10 +22,24 @@ Istnieją dwie główne metody wyliczania ETC:
 
 ## Przykład z projektu
 
-W projekcie budowy portalu finansowego wydano już 300 000 PLN (AC). Projekt jest opóźniony. Klient pyta: „Ile jeszcze kasy muszę przygotować?”. 
-PM robi oddolny przegląd pozostałego backlogu: zostało 5 user stories, co przełoży się na 2 miesiące pracy zespołu deweloperskiego (koszt: 80 000 PLN) + audyt bezpieczeństwa (20 000 PLN). 
+### Sytuacja
 
-PM raportuje: „Nasze ETC na dzisiaj to 100 000 PLN”. Klient wie, że całkowity koszt wyniesie 400k (EAC), ale do zamknięcia tematu potrzebuje wyłożyć jeszcze równe 100k.
+Projekt wydał już 520 tys. zł, ale do zrobienia zostały testy integracyjne, poprawki po UAT i wdrożenie produkcyjne. ETC liczy koszt pozostałej pracy, bez mieszania go z pieniędzmi już wydanymi.
+
+### Jak to wygląda w praktyce
+
+1. Powstaje arkusz kontroli kosztów.
+2. Powstaje forecast EAC/ETC.
+3. Powstaje rejestr CR-ów.
+4. Powstaje porównanie plan vs actual.
+
+### Co to zmienia w pracy
+
+W praktyce hasło zamienia rozmowę o pieniądzach w konkret: koszt bazowy, odchylenie, forecast, fakturę albo wpływ zmiany na marżę. Dzięki temu PM może ostrzec sponsora wcześniej, zamiast tłumaczyć przekroczenie po fakcie.
+
+### Gdy tego zabraknie
+
+Projekt wygląda statusowo dobrze, ale marża znika w drobnych zmianach, niedoszacowanych testach i niepilnowanych fakturach.
 
 ## Gdzie to się pojawia
 

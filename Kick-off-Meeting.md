@@ -29,9 +29,25 @@ Spotkanie kończy się sesją pytań i odpowiedzi oraz rozesłaniem podsumowania
 
 ## Przykład z projektu
 
-Firma software'owa wygrała przetarg na budowę portalu e-commerce dla sieci handlowej. Zamiast od razu ruszać z pracami, PM organizuje dwugodzinny Kick-off Meeting. Na spotkaniu obecni są deweloperzy, architekci, Product Owner ze strony klienta oraz Sponsor. 
+### Sytuacja
 
-PM przechodzi przez prezentację, pokazując m.in. slajd "Out of Scope" — jasno zaznacza, że aplikacja mobilna nie jest częścią tego etapu projektu. Sponsor klienta kiwa głową, potwierdzając, że to temat na przyszły rok. Architekci wymieniają się kontaktami, a deweloperzy dowiadują się, że ich codziennym kontaktem do wymagań jest przypisany PO. Zamiast chaosu, projekt rusza w atmosferze jasnych zasad.
+W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Kick-off Meeting” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+
+### Jak to wygląda w praktyce
+
+1. PM wskazuje jednego właściciela decyzji po stronie klienta.
+2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
+3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
+4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
+
+### Gdy tego zabraknie
+
+Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+
 
 ## Gdzie to się pojawia
 

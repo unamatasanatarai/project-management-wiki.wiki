@@ -22,9 +22,24 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-Zespół przygotowuje inicjatywę związaną z obszarem: Sprzedaż, Negocjacje i Customer Success. Podczas warsztatu pojawia się pojęcie BANT, bo pomaga nazwać ważny element rozwiązania lub ryzyka. PM, lider biznesowy albo właściciel produktu zapisuje je w dokumentacji i doprecyzowuje, jak wpływa na zakres, decyzje oraz sposób mierzenia efektów.
+### Sytuacja
 
-Dzięki temu uczestnicy spotkania mają wspólny język. Łatwiej ustalić, czy temat wymaga osobnej analizy, dodatkowych danych, konsultacji technicznej, decyzji zakupowej albo testu w małej skali.
+Handlowiec rozmawia z managerem operacji, który bardzo chce wdrożyć chatbot. BANT pomaga sprawdzić, czy to realna szansa sprzedażowa: czy jest budżet, kto ma authority, jaka jest potrzeba i kiedy decyzja może zapaść.
+
+### Jak to wygląda w praktyce
+
+1. Budget: środki są w budżecie Q3, nie „może kiedyś”.
+2. Authority: finalnie podpisuje COO, więc trzeba go włączyć.
+3. Need: zespół supportu ma 18% wzrost zgłoszeń miesiąc do miesiąca.
+4. Timing: wdrożenie musi ruszyć przed sezonem sprzedażowym.
+
+### Co to zmienia w pracy
+
+W praktyce hasło przesuwa rozmowę z prezentacji funkcji na decyzję zakupową klienta: problem, wartość, decydenci, timing i ryzyko braku działania. Dzięki temu sprzedaż wie, czy prowadzi realną szansę, czy tylko miłą rozmowę.
+
+### Gdy tego zabraknie
+
+Bez BANT sprzedaż robi demo dla entuzjasty bez budżetu i traci miesiąc pipeline’u.
 
 ## Gdzie to się pojawia
 

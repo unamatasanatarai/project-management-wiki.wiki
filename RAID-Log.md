@@ -30,10 +30,25 @@ Narzędzie to otwiera się na każdym tygodniowym statusie z klientem oraz na we
 
 ## Przykład z projektu
 
-PM prowadzi wdrożenie aplikacji mobilnej. W trakcie projektu identyfikuje, że Apple może długo procesować weryfikację konta deweloperskiego (Ryzyko), zespół marketingu klienta musi dostarczyć grafiki do 10 maja (Zależność), a biblioteka do płatności nagle przestała wspierać nową wersję iOS (Issue).
+### Sytuacja
 
-Jeśli PM trzyma to w głowie lub w luźnych mailach – tematy zginą. Apple odrzuci aplikację, marketingu nikt nie przypilnuje, a programiści utkną z płatnościami.
-Jeśli PM prowadzi RAID Log: co tydzień przypomina klientowi: „Mamy w logu zależność D2: czekamy na grafiki do 10 maja, jeśli ich nie będzie, przesuwamy testy”. Klient czuje twarde ramy operacyjne i dowozi grafiki na czas. Ryzyko z Apple zostaje zminimalizowane, bo konto zostaje założone miesiąc wcześniej (akcja mitigacyjna).
+Program ma pięć strumieni: integracje, migrację, UX, szkolenia i compliance. Każdy raportuje inaczej, więc sponsor widzi aktywność, ale nie widzi realnego wpływu opóźnień. „RAID Log” pomaga zbudować wspólny obraz stanu projektu.
+
+### Jak to wygląda w praktyce
+
+1. PMO ustala jeden rytm raportowania i wspólne progi statusu.
+2. Decyzje, akcje, ryzyka i problemy mają ownerów oraz terminy.
+3. Status pokazuje trend i wpływ, a nie tylko listę wykonanych zadań.
+4. Komitet sterujący dostaje tematy wymagające decyzji, nie kronikę pracy zespołu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło buduje wspólny obraz stanu projektu: decyzje, działania, ryzyka, problemy i odchylenia są widoczne w jednym rytmie raportowania. Sponsorzy dostają sygnał do decyzji, a nie kronikę aktywności.
+
+### Gdy tego zabraknie
+
+Bez tego projekt może świecić na zielono w raporcie, mimo że decyzje, zależności i ryzyka przesuwają termin.
+
 
 ## Gdzie to się pojawia
 

@@ -33,9 +33,25 @@ Dobry PM nie zakłada, że vendor „po prostu dowiezie”. Vendor wymaga takiej
 
 ## Przykład z projektu
 
-Projekt wdraża platformę e-commerce, a płatności dostarcza zewnętrzny vendor. Zespół zależy od dokumentacji API, środowiska testowego i wsparcia przy certyfikacji.
+### Sytuacja
 
-Jeśli PM nie zarządza vendorem, integracja może utknąć przez brak odpowiedzi, niedostępne środowisko albo niejasne SLA. Jeśli zależność jest widoczna w planie, PM może wcześniej ustalić kontakty, terminy, escalation path i kryteria odbioru.
+W projekcie platformy self-service jest kilkanaście osób: biznes, UX, backend, frontend, QA, architektura, security i klient. „Vendor / Supplier” nie oznacza tytułu na slajdzie, tylko zestaw decyzji, odpowiedzialności i momentów, w których ta rola musi być dostępna.
+
+### Jak to wygląda w praktyce
+
+1. Rola ma przypisany obszar odpowiedzialności w RACI.
+2. Zespół wie, które decyzje ta osoba może podjąć samodzielnie.
+3. Plan uwzględnia dostępność, zastępstwo i momenty akceptacji.
+4. Eskalacje trafiają do właściciela decyzji, a nie do „całego zespołu”.
+
+### Co to zmienia w pracy
+
+W praktyce hasło zamienia stanowisko w odpowiedzialność: wiadomo, jakie decyzje należą do tej roli, kiedy jest potrzebna i gdzie kończy się jej mandat. Bez tego projekt ma ludzi, ale nie ma właścicieli decyzji.
+
+### Gdy tego zabraknie
+
+Bez tego praca wygląda na obsadzoną, ale decyzje krążą między ludźmi i blokują delivery.
+
 
 ## Gdzie to się pojawia
 

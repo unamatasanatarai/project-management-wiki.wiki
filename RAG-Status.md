@@ -22,9 +22,23 @@ Aby RAG spełniał swoją rolę, kolory nie mogą być przyznawane „na wyczuci
 
 ## Przykład z projektu
 
-PM prowadzi wdrożenie e-sklepu. W połowie projektu okazuje się, że kluczowy integrator ma 3 tygodnie opóźnienia. PM boi się reakcji zarządu, więc w raporcie ustawia status na Zielony, dodając w opisie drobnym drukiem: „występują drobne wyzwania z integracją”. Zarząd ignoruje raport. Miesiąc przed go-live projekt wybucha, bo opóźnienia nie da się już ukryć. Go-live zostaje przesunięty, firma traci wizerunek.
+### Sytuacja
 
-Prawidłowe delivery: PM natychmiast zmienia RAG na **Amber** i zgłasza to w raporcie, opisując plan: „Integrator ma obsuwę, reorganizujemy pracę, żeby zacząć testy innych modułów”. Dwa tygodnie później integrator całkowicie zawiesza prace. PM zmienia status na **Red**. Dyrektor widzi czerwień na liście projektów, wchodzi na spotkanie, dzwoni do zarządu integratora i wymusza powrót do pracy lub podejmuje decyzję o zmianie dostawcy.
+Status projektu nie jest nastrojem PM-a. RAG pokazuje zdrowie projektu według ustalonych progów: termin, budżet, zakres, ryzyka i decyzje klienta.
+
+### Jak to wygląda w praktyce
+
+1. Green: brak odchyleń większych niż 5%.
+2. Amber: opóźnienie 1-2 tygodnie lub otwarta decyzja blokująca następny etap.
+3. Red: brak właściciela krytycznej decyzji albo forecast przekracza budżet o 15%.
+
+### Co to zmienia w pracy
+
+W praktyce hasło buduje wspólny obraz stanu projektu: decyzje, działania, ryzyka, problemy i odchylenia są widoczne w jednym rytmie raportowania. Sponsorzy dostają sygnał do decyzji, a nie kronikę aktywności.
+
+### Gdy tego zabraknie
+
+Bez progów RAG projekt bywa zielony aż do dnia, w którym nagle nie da się go dowieźć.
 
 ## Gdzie to się pojawia
 

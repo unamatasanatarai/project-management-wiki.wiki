@@ -24,9 +24,25 @@ Dla PM-a brak aktualnego PO to czerwona flaga – oznacza ryzyko, że zespół d
 
 ## Przykład z projektu
 
-PM prowadzi projekt wdrożenia hurtowni danych dla banku. Wartość etapu testów to 50 000 PLN. PM zapomniał przypomnieć klientowi o wystawieniu PO na ten etap, ale zespół zaczął i skończył testy w terminie.
+### Sytuacja
 
-Pod koniec miesiąca PM chce wystawić fakturę. Klient mówi: „Super robota, dawaj fakturę”. Jednak po tygodniu faktura wraca odrzucona przez automatyczny system banku z błędem: „Brak powiązanego i zatwierdzonego numeru PO”. PM musi teraz czekać 3 tygodnie na przejście wewnętrznej machiny biurokratycznej banku, żeby wygenerować PO wstecz, co drastycznie opóźnia wpływ gotówki na konto jego firmy.
+Projekt e-commerce ma budżet bazowy 900 tys. zł, po sześciu tygodniach wydano 310 tys. zł, a klient prosi o dodatkową integrację z marketplace. „Invoice / PO” pomaga policzyć, czy zmiana mieści się w planie, wymaga CR-u, obniża marżę albo przesuwa forecast końcowy.
+
+### Jak to wygląda w praktyce
+
+1. PM aktualizuje arkusz kosztów o actual cost i forecast.
+2. Delivery manager sprawdza, ile capacity zostaje do końca etapu.
+3. Account manager oddziela koszt bazowy od płatnej zmiany zakresu.
+4. Sponsor dostaje informację o wpływie na budżet zanim praca zostanie obiecana klientowi.
+
+### Co to zmienia w pracy
+
+W praktyce hasło zamienia rozmowę o pieniądzach w konkret: koszt bazowy, odchylenie, forecast, fakturę albo wpływ zmiany na marżę. Dzięki temu PM może ostrzec sponsora wcześniej, zamiast tłumaczyć przekroczenie po fakcie.
+
+### Gdy tego zabraknie
+
+Bez tego projekt może być statusowo zielony, a finansowo tracić marżę przez drobne zmiany, niedoszacowane testy i niepilnowane faktury.
+
 
 ## Gdzie to się pojawia
 

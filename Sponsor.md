@@ -22,7 +22,25 @@ Relacja z nim opiera się na twardych konkretach – Sponsor oczekuje od PM-a ja
 
 ## Przykład z projektu
 
-PM buduje system CRM dla banku. W połowie projektu dyrektor departamentu bezpieczeństwa (Key Stakeholder) twardo blokuje wdrożenie, żądając dodatkowych, skomplikowanych audytów, które potrwają 3 miesiące i zniszczą harmonogram. PM próbuje negocjować, ale jest ignorowany przez dyrektora security. PM eskaluje temat do Sponsora Projektu (Członka Zarządu ds. Operacji). Sponsor zwołuje spotkanie, wzywa dyrektora security i mówi: „Ten projekt to nasz priorytet strategiczny na ten rok. Audyt zrobimy w fazie post-go-live, a teraz proszę o warunkową zgodę na wdrożenie”. Blokada znika w jeden dzień dzięki sile politycznej Sponsora.
+### Sytuacja
+
+W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Sponsor (Project Sponsor / Executive Sponsor)” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+
+### Jak to wygląda w praktyce
+
+1. PM wskazuje jednego właściciela decyzji po stronie klienta.
+2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
+3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
+4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
+
+### Gdy tego zabraknie
+
+Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+
 
 ## Gdzie to się pojawia
 

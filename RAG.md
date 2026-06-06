@@ -22,9 +22,24 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-Zespół przygotowuje inicjatywę związaną z obszarem: Technologie, Integracje i IT. Podczas warsztatu pojawia się pojęcie RAG, bo pomaga nazwać ważny element rozwiązania lub ryzyka. PM, lider biznesowy albo właściciel produktu zapisuje je w dokumentacji i doprecyzowuje, jak wpływa na zakres, decyzje oraz sposób mierzenia efektów.
+### Sytuacja
 
-Dzięki temu uczestnicy spotkania mają wspólny język. Łatwiej ustalić, czy temat wymaga osobnej analizy, dodatkowych danych, konsultacji technicznej, decyzji zakupowej albo testu w małej skali.
+Firma wdraża asystenta dla konsultantów supportu. Klient pyta: „czy mogę anulować zamówienie po wysyłce?”. Bez RAG model może odpowiedzieć z pamięci treningowej albo ogólnej wiedzy. Z RAG najpierw pobiera aktualny fragment regulaminu, procedury zwrotów i status zamówienia, a dopiero potem układa odpowiedź.
+
+### Jak to wygląda w praktyce
+
+1. Baza wiedzy jest podzielona na krótkie fragmenty z metadanymi: produkt, kraj, data obowiązywania i właściciel treści.
+2. Zapytanie użytkownika uruchamia wyszukiwanie semantyczne, które zwraca 3-5 najbardziej trafnych fragmentów.
+3. Prompt wymaga cytowania źródła i zakazuje odpowiedzi, jeśli znaleziony kontekst nie zawiera reguły dla danego przypadku.
+4. QA testuje pytania graniczne: zwrot po wysyłce, produkt cyfrowy, zamówienie firmowe i wyjątek dla programu lojalnościowego.
+
+### Co to zmienia w pracy
+
+RAG przenosi ciężar z „model coś wie” na „model korzysta z kontrolowanego źródła”. Dzięki temu owner bazy wiedzy może poprawić procedurę, QA może odtworzyć odpowiedź, a konsultant widzi, na jakim fragmencie dokumentu opiera się sugestia.
+
+### Gdy tego zabraknie
+
+Asystent brzmi pewnie, ale miesza stare i nowe zasady zwrotów. Support traci zaufanie do narzędzia, a klient dostaje odpowiedź, której firma nie może potem obronić regulaminem.
 
 ## Gdzie to się pojawia
 

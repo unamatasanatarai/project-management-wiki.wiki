@@ -28,9 +28,25 @@ Typowe zadania Engagement Managera:
 
 ## Przykład z projektu
 
-Firma IT realizuje dla banku transformację cyfrową składającą się z pięciu projektów zarządzanych przez różnych PM-ów. W jednym z projektów dochodzi do krytycznego opóźnienia, co wywołuje furię po stronie dyrektora banku. Dyrektor grozi zerwaniem całego kontraktu i nałożeniem kar.
+### Sytuacja
 
-Engagement Manager wkracza do akcji. Odbywa bezpośrednie spotkanie ze sponsorem po stronie banku, zdejmując emocje z dyskusji. EM proponuje plan naprawczy (Recovery Plan), realokuje budżet między pozostałymi, stabilnymi projektami i osobiście renegocjuje warunki odbioru opóźnionego etapu. Dzięki temu relacja zostaje uratowana, PM-owie mogą wrócić do pracy w spokojnych warunkach, a firma unika kar umownych.
+W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Engagement Manager” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+
+### Jak to wygląda w praktyce
+
+1. PM wskazuje jednego właściciela decyzji po stronie klienta.
+2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
+3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
+4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+
+### Co to zmienia w pracy
+
+W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
+
+### Gdy tego zabraknie
+
+Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+
 
 ## Gdzie to się pojawia
 
