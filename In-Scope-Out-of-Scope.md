@@ -16,19 +16,13 @@ Dla PM-a to narzędzie ochrony budżetu, harmonogramu i zespołu przed domyślny
 
 ## Jak to działa w praktyce
 
-Granice zakresu powinny być ustalone na początku projektu i aktualizowane przez change control. Warto zapisywać je konkretnie, nie ogólnie.
+W praktyce zarządzanie In/Out of Scope to najważniejszy oręż w arsenale PM-a przeciwko wykrwawieniu budżetu (Scope Creep). Bez spisanej na twardo listy "czego na pewno nie robimy", biznes zakłada, że dostanie "wszystko", co tylko przyjdzie mu do głowy w trakcie projektu.
 
-Dobry zapis:
+Działanie dzieli się na trzy kroki:
 
-* In Scope: integracja z systemem ERP dla faktur sprzedażowych.
-* Out of Scope: integracja z modułem magazynowym ERP i fakturami zakupowymi.
-
-Słaby zapis:
-
-* In Scope: integracja z ERP.
-* Out of Scope: inne integracje.
-
-Out of Scope nie oznacza, że temat nigdy nie zostanie zrobiony. Oznacza, że nie należy do tego zakresu, budżetu lub etapu.
+1. **Definicja Osi (In-Scope):** Wypisujemy bardzo precyzyjnie funkcje, które zespół ma zbudować (np. "Rejestracja użytkownika adresem e-mail i hasłem").
+2. **Definicja Granicy (Out-of-Scope):** Wypisujemy powiązane funkcje, za które klient NIE ZAPŁACIŁ (np. "Out of scope: Logowanie przez konta społecznościowe Google/Facebook, przypominanie hasła SMSem"). Im więcej wyłączeń, tym projekt jest bezpieczniejszy prawnie.
+3. **Obrona Linii:** Gdy w połowie miesiąca przychodzi Klient prosząc o "szybką możliwość logowania przez Facebooka", PM nie odmawia złośliwie. Pokazuje punkt w kontrakcie (Out-of-Scope) i inicjuje płatną zmianę "Change Request".
 
 ## Przykład z projektu
 
@@ -54,20 +48,11 @@ Out of Scope nie oznacza, że temat nigdy nie zostanie zrobiony. Oznacza, że ni
 2. Definiowanie "Szarych stref" na etapie Discovery. Na warsztatach PM zadaje pytania prowokujące biznes do ujawnienia ukrytych pragnień. Np. "Widzę w zakresie Raport. Czy ten Raport będzie wysyłany automatycznie na maila prezesa w niedzielę w nocy?". Jeśli odpowiedź brzmi "O, to by było świetne!", a tego nie wyceniono, PM natychmiast odsyła ten pomysł do koszyka "Out-of-Scope" dla fazy pierwszej.
 3. Zasada "To jest MVP". Przy budowaniu innowacyjnych produktów, lista "Out of Scope" dla Pierwszej Wersji (MVP) zazwyczaj jest trzykrotnie dłuższa niż "In Scope". PM nie mówi biznesowi: "Nie zrobimy tego". Mówi: "To jest świetny pomysł, ale wrzucamy go do Backlogu na Fazę 2 (Out-of-Scope dla tej umowy). Najpierw skupmy się na szkielecie". To łagodzi negocjacje.
 
-
 ## Gdzie to się pojawia
 
-In Scope / Out of Scope pojawia się w:
-
-* scope statement,
-* SoW,
-* project charter,
-* backlogu wysokiego poziomu,
-* change control,
-* kickoffie,
-* rozmowach z klientem o oczekiwaniach.
-
-W codziennej pracy PM używa tej sekcji, gdy pojawia się pytanie: „czy to jest część projektu?”.
+* Przy podpisywaniu kontraktów i SOW (Statement of Work), stanowiąc prawną "Tarczę" zamykającą ramy obowiązków dostawcy.
+* Na warsztatach typu "Discovery", jako mechanizm odkładania fajnych, ale drogich pomysłów do szuflady "Faza 2".
+* Podczas komitetów sterujących (SteerCo), gdy trzeba przypomnieć Sponsowi, dlaczego moduł AI nie został dowieziony na produkcję ("Zgodnie z dokumentacją było to wyłączone z prac ze względu na budżet").
 
 ## Powiązania
 

@@ -14,12 +14,13 @@ Analiza odchyleń istnieje po to, by wyłapać dryfowanie projektu (Project Drif
 
 ## Jak to działa w praktyce
 
-PM w cyklach miesięcznych lub dwutygodniowych zestawia dane:
-1. **Odchylenie harmonogramu (Schedule Variance):** Porównanie realnych dat zamknięcia etapów z planem bazowym. Jeśli kamień milowy spóźnia się o 5 dni, sprawdzamy czy leży na ścieżce krytycznej.
-2. **Odchylenie budżetu (Cost Variance):** Porównanie realnych kosztów (AC) z budżetem przypisanym do wykonanej pracy (EV).
-3. **Odchylenie zakresu (Scope Variance):** Weryfikacja liczby zgłoszonych i wdrożonych poprawek (Change Requests) ponad zakontraktowany Baseline.
+W praktyce Variance Analysis to "Wykrywacz Kłamstw Projektowych". Służy do zniszczenia subiektywnych opinii typu "Robota idzie całkiem dobrze", poprzez brutalne odjęcie stanu Rzeczywistego od Zabetonowanego Planu Bazowego.
 
-Gdy odchylenie przekracza zdefiniowany próg tolerancji (np. opóźnienie > 10% czasu trwania etapu), PM nie tylko odnotowuje fakt, ale przeprowadza analizę przyczyn (Root Cause Analysis) i dopisuje działanie naprawcze.
+Działanie dzieli się na trzy kroki:
+
+1. **Zamrożenie Cienia (Set Baseline):** PM w programie narzędziowym fizycznie zamraża obraz planu z dnia startu, tworząc nienaruszalny punkt odniesienia (np. Budżet miał zjeść 10 000 PLN).
+2. **Odczyt Rzeczywistości (Actuals Recording):** Zebranie twardych danych z placu boju (Zamiast 10 tysięcy, systemy zarejestrowały przepalenie 15 000 PLN z powodu błędu integracji API).
+3. **Pomiary i Analiza Zła (Variance Calculation & Root Cause):** Wyliczenie różnicy (-5 000 PLN ujemnej wariancji) i natychmiastowe przypisanie do tej liczby diagnozy: "Straciliśmy te 5 tysięcy, bo musieliśmy wziąć droższego dostawcę, wdrażamy plan cięcia kosztów w modułach UX". Pusta wariancja bez przyczyn to śmieć.
 
 ## Przykład z projektu
 
@@ -47,10 +48,9 @@ Gdy odchylenie przekracza zdefiniowany próg tolerancji (np. opóźnienie > 10% 
 
 ## Gdzie to się pojawia
 
-* Podsumowania etapów projektowych (Post-Phase Reviews),
-* Przygotowanie wsadów do Status Reportów i komitetów sterujących,
-* Retrospektywy procesowe (szukanie wąskich gardeł w delivery),
-* Rozliczanie efektywności vendorów i podwykonawców.
+* Na agresywnych zderzeniach (Steering Committee) z Zarządem, gdzie wskaźnik Czerwonej Wariancji (-20 Dni Czasu) staje się argumentem za ścięciem wymogów aplikacji lub wrzuceniem dodatkowych milionów na najęcie podwykonawców awaryjnych.
+* W procesach audytowych działu PMO (Project Management Office), który skanuje dziesiątki projektów firmy, filtrując portfel metodą "Zarządzania przez Wyjątki" (Management by Exception) – by interweniować tylko tam, gdzie metryki odchyliły się o więcej niż tolerowane 5%.
+* Na umowach Fixed Price, decydując o drastycznym nakładaniu Kar Umownych (SLA Penalties) na zewnętrznych Software House'ach, na podstawie udowodnionej negatywnej wariancji ich terminowości w cyklach miesięcznych.
 
 ## Powiązania
 
@@ -60,6 +60,6 @@ Gdy odchylenie przekracza zdefiniowany próg tolerancji (np. opóźnienie > 10% 
 
 ## Typowe błędy / nieporozumienia
 
-* **Analiza bez wniosków operacyjnych:** Ograniczenie się do stwierdzenia faktu: „mamy 20 000 PLN straty” i brak analizy, dlaczego tak się stało oraz jak temu zapobiec w przyszłości. Taka analiza jest stratą czasu.
-* **Ukrywanie odchyleń poprzez ciągłe „resetowanie” planu (Re-baselining):** Zmienianie planu bazowego za każdym razem, gdy projekt zalicza obsuwę, aby w tabelkach odchylenia zawsze wynosiły zero. Linia bazowa może być zmieniona tylko w drodze formalnego, uzasadnionego procesu CC (Change Control).
-* **Zbyt ciasne progi tolerancji:** Reagowanie paniką i eskalacją na odchylenie kosztu rzędu 0.5% w dynamicznym projekcie IT. Delivery wymaga elastyczności – progi tolerancji powinny być dopasowane do stopnia ryzyka projektu (np. +/- 5% zielone, 5-15% żółte, >15% czerwone).
+* **Zacieranie Śladów Przestępstwa (Gumowy Baseline).** Kryminalne przesuwanie Daty Planowanej (Baseline'u) z tygodnia na tydzień w taki sposób, by ukryć opóźnienia zespołu przed Sponsorem (Sztuczne zerowanie wariancji na zielono), niszcząc całkowicie sens istnienia narzędzi kontrolnych.
+* **Raportowanie bez Diagnozy (Stwierdzanie Zgonu).** PM, który z dumą wysyła raport: "Opóźniamy się o 100 dni", ale nie dostarcza ułamka tekstu o tym DLACZEGO (Root Cause) oraz JAKIE JEST DZIAŁANIE NAPRAWCZE (Corrective Action). Wariancja ma wywołać leczenie, a nie użalanie się nad błędem.
+* **Panika na Pojedynczych Dolarach (Brak Tolerancji).** Nękanie Zarządu e-mailami z wariancją rzędu 1 dnia spóźnienia i ubytku 100 złotych w wielomilionowym, trudnym technicznie wdrożeniu. Niedoświadczony PM ignoruje ustalenie "Progów Tolerancji" (Tolerances), gdzie np. do kwoty ujemnych -20 tysięcy PM radzi sobie sam, a odzywa się dopiero po przekroczeniu tej czerwonej linii.

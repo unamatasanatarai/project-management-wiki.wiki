@@ -16,14 +16,13 @@ Ludzie mają naturalną tendencję do dopowiadania sobie optymistycznych scenari
 
 ## Jak to działa w praktyce
 
-Zarządzanie oczekiwaniami to nie jednorazowe działanie, ale ciągła higiena komunikacyjna prowadzona przez PM-a od pierwszego spotkania do zamknięcia projektu.
+W praktyce Zarządzanie Oczekiwaniami to codzienna, brutalna walka o urealnienie wyobrażeń klienta z inżynieryjnymi i budżetowymi prawami fizyki. Dba o to, by to, co Klient wziął za oczywistość, nie zniszczyło odbioru projektu po miesiącach pracy.
 
-Kluczowe zasady Expectation Managementu:
+Działanie dzieli się na trzy kroki:
 
-* **Mów otwarcie, czego NIE ma w zakresie (Out of Scope):** precyzyjne definiowanie granic projektu na piśmie jest ważniejsze niż opisywanie tego, co w nim jest,
-* **Wczesne komunikowanie problemów:** stosuj zasadę *bad news travels fast*. Klient łatwiej zaakceptuje informację o opóźnieniu przekazaną z miesięcznym wyprzedzeniem niż w dniu planowanego wdrożenia,
-* **Wizualizacja i prototypy:** zamiast pokazywać klientowi 100-stronicową specyfikację tekstową, pokazuj makiety (wireframes) i wersje demonstracyjne. Ludzie nie rozumieją dokumentów technicznych tak samo jak inżynierowie,
-* **Zarządzanie obietnicami:** nigdy nie obiecuj terminów ani funkcji „na oko” pod presją klienta na spotkaniu. Zawsze bierz czas na techniczną weryfikację.
+1. **Ustalanie Anty-Zakresu (Out of Scope):** PM w każdym dokumencie spędza tyle samo czasu na definiowanie tego, co "nie zostanie zrobione", tłumiąc "milczące założenia" (Silent Assumptions) wyobraźni klienta.
+2. **Technika Under-promise, Over-deliver:** Zamiast zgadzać się pod presją na zrobienie raportu do piątku, PM obiecuje dostawę na poniedziałek, a dostarczając w piątek buduje autorytet "wybawcy".
+3. **Pielęgnowanie Konfliktu na Starcie:** PM wymusza niewygodną rozmowę (np. "Ten bot nie zastąpi wam ludzi") na spotkaniu Kick-off, znosząc jednorazowy gniew, by uniknąć wojny nuklearnej podczas oddawania całego projektu do testów UAT.
 
 ## Przykład z projektu
 
@@ -47,17 +46,11 @@ Kluczowe zasady Expectation Managementu:
 2. Unikanie heroizmu. Najgorszy nawyk początkujących PM-ów: chcąc zadowolić klienta mówią: "Jasne, spróbujemy to dla państwa zrobić w ten weekend". Jeśli się uda – klient pomyśli "aha, czyli pracują dla mnie w weekendy". Jeśli się nie uda – klient pomyśli "obiecali i dowieźli bubla". Lepiej powiedzieć: "Rozumiem ważność, ale zrobimy to profesjonalnie we wtorek".
 3. Ciągła aktualizacja Statusu (Bad news early). Gdy PM widzi po 2 sprintach, że projekt ma miesiąc opóźnienia, nie próbuje "nadgonić" tego pracą po nocach, ukrywając problem aż do UAT. Oznajmia trudną prawdę natychmiast. Ludzie potrafią przełknąć złą wiadomość podaną w poniedziałek i przygotować plan B, ale wpadają w furię, gdy dostają ją w piątek po południu.
 
-
 ## Gdzie to się pojawia
 
-Expectation Management pojawia się w:
-
-* fazie Discovery i zbieraniu wymagań,
-* planach komunikacji (Communication Plan) oraz szablonach raportów statusowych,
-* przeglądach sprintów (Sprint Reviews / Demos), gdzie klient widzi realny postęp,
-* procesie zarządzania zakresem i obsługi wniosków o zmianę (Change Requests).
-
-PM poświęca znaczną część swojej energii na psychologiczne prowadzenie klienta przez projekt, dbając o to, by rzeczywistość projektowa nigdy nie rozjechała się z wyobrażeniami biznesu.
+* Podczas obrony szacunków (Estimates) u Sponsora wymuszającego "obiecanie dostawy" na określoną datę.
+* Na Demówkach w Scrumie (Sprint Review), by fizycznie konfrontować marzenia klienta z pracującym kodem najszybciej jak to możliwe.
+* Na pierwszych slajdach dokumentacji wymagań w sekcji "Wykluczenia z zakresu" (Explicit Exclusions).
 
 ## Powiązania
 

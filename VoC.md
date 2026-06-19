@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się VoC. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce VoC (Voice of Customer) to "Radar Niezadowolenia". Służy do uciszania dyrektorów i programistów wewnątrz firmy, opierając priorytety tworzenia funkcji wyłącznie na brutalnych statystykach płynących wprost z narzekań od żywych użytkowników.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy VoC staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Budowa Siatki Podsłuchu (Feedback Capture):** Wpięcie w kod aplikacji modułów ankietowych (np. Net Promoter Score - NPS), śledzenie komentarzy w AppStore oraz czytanie zgłoszeń wpadających bezpośrednio z Helpdesku / Supportu IT.
+2. **Ekstrakcja Bólu (Data Aggregation):** Zamiast czytać luźne e-maile, analityk kategoryzuje problemy w systemie. System wskazuje: "70% głosów negatywnych w tym tygodniu to wolne ładowanie się ekranu głównego". 
+3. **Korekta Kursu Projektu (Actionable Shift):** PM na spotkaniu uderza w stół raportem VoC, anulując plany stworzenia nowego algorytmu AI, i zmusza 10 inżynierów do 2-tygodniowej walki o uratowanie optymalizacji bazy danych zgodnie z "Głosem Klienta".
 
 ## Przykład z projektu
 
@@ -47,10 +51,9 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Na twardych "Planowaniach Sprintów" (Sprint Planning), jako ostateczny argument decydujący, że Bug zgłoszony przez "Głos Klientów" na Produkcji jest tysiąc razy ważniejszy niż nowa funkcja, którą chce dodać właściciel startupu.
+* W narzędziach typu Jira Service Desk lub Zendesk, gdzie skargi klientów lądują u programistów w formie technicznego zgłoszenia (Ticket) wymagającego priorytetyzacji (SLA).
+* Podczas oceny pracy Product Ownerów, gdzie głównym wskaźnikiem jest podniesienie lojalności w narzędziach badających opinię rynku (Customer Satisfaction Score / CSAT).
 
 ## Powiązania
 
@@ -63,6 +66,6 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Typowe błędy / nieporozumienia
 
-* **Używanie skrótu bez wspólnej definicji.** Ten sam termin może znaczyć coś innego dla sprzedaży, IT, marketingu i zarządu, dlatego warto dopisać roboczą interpretację w dokumentacji projektu.
-* **Traktowanie pojęcia jako celu samego w sobie.** VoC ma pomagać w decyzjach lub pracy operacyjnej, a nie zastępować analizę problemu, danych i odpowiedzialności.
-* **Brak przełożenia na działanie.** Jeśli po użyciu pojęcia nie wiadomo, kto co robi dalej, termin nie spełnił swojej funkcji.
+* **Słuchanie Wyłącznie Hejterów z Ekstremum.** Opieranie zmian w architekturze dla miliona użytkowników na podstawie agresywnego maila od jednego wściekłego klienta, ignorując statystyczną "Milczącą większość", co prowadzi do budowania oprogramowania typu "Frankenstein".
+* **Czarna Dziura na Raporty (Zbieranie dla Zbierania).** Kupienie drogich narzędzi do ankietowania, tworzenie pięknych pulpitów z wykresami VoC, z którymi absolutnie żaden zespół deweloperski nigdy nic nie robi – inżynierowie dalej programują swoje, ignorując głosy użytkowników.
+* **Głos Zarządu Zamiast Głosu Klienta (HiPPO).** Przerywanie analizy wskaźników VoC, ponieważ najwyżej opłacana osoba w pokoju wiceprezesów (Highest Paid Person's Opinion) powiedziała: "Wydaje mi się, że klienci będą woleli funkcję XYZ", kompletnie ignorując twarde dane z rynku.

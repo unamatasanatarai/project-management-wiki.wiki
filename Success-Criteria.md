@@ -16,17 +16,13 @@ Dla PM-a kryteria sukcesu są punktem odniesienia w planowaniu, raportowaniu i z
 
 ## Jak to działa w praktyce
 
-Success Criteria powinny być ustalone na początku projektu, najlepiej w business case, project charter albo podczas kickoffu. Powinny być konkretne i sprawdzalne.
+W praktyce Success Criteria to "Linia Mety z Celownikiem". Jeśli inżynierowie klepią kod "żeby był fajny", a PM pilnuje godzin w Excelu, projekt z definicji jest patologiczny. Wszyscy muszą patrzeć na jeden i ten sam licznik biznesowy z boku boiska.
 
-Przykłady:
+Działanie dzieli się na trzy kroki:
 
-* go-live do 30 września bez defektów krytycznych,
-* budżet końcowy nie przekracza zatwierdzonego BAC o więcej niż 5%,
-* 80% użytkowników aktywnie korzysta z nowego procesu po 60 dniach,
-* czas obsługi sprawy spada z 4 dni do 2 dni,
-* NPS klienta po wdrożeniu rośnie o 10 punktów.
-
-Nie każde kryterium musi być finansowe. Ważne, żeby było możliwe do sprawdzenia i miało właściciela.
+1. **Zamiana Poezji na Matematykę (Quantification):** Kiedy Sponsor żąda "lepszej obsługi w nowej aplikacji", PM rzuca na stół liczydło i nakazuje zapisać to jako: "Spadek odrzuceń formularza logowania o 45%".
+2. **Wpięcie w Silnik Decyzyjny (Trade-off Baseline):** Kiedy pod koniec projektu psuje się serwer graficzny (Zagrożenie), PM pyta: "Czy naprawa tego błędu jest wymagana, by osiągnąć cel +45% konwersji? Nie? To ignorujemy błąd i tniemy zakres by wyrobić się w dacie".
+3. **Bezduszna Weryfikacja (Post-Implementation Review):** Po trzech miesiącach od udostępnienia serwera publicznie, PM wyciąga pierwotny kontrakt i mierzy zyski: "Mieliśmy wygenerować 1M zł, jest 900k. Kto poprawia system a kto płaci kary?".
 
 ## Przykład z projektu
 
@@ -55,17 +51,9 @@ Nie każde kryterium musi być finansowe. Ważne, żeby było możliwe do sprawd
 
 ## Gdzie to się pojawia
 
-Success Criteria pojawiają się w:
-
-* business case,
-* project charter,
-* kickoffie,
-* planie benefits realization,
-* status reportach,
-* zamknięciu projektu,
-* rozmowach ze sponsorem i klientem.
-
-W codziennej pracy PM używa ich do sprawdzania, czy projekt nadal zmierza do wyniku, który został uzgodniony na starcie.
+* Przy negocjowaniu złośliwych Zleceń (Statement of Work), by odciąć się od uznaniowych "Mi się nie podoba" i wstawić twarde metryki wydajności bazy danych.
+* W Kartach Projektu (Project Charter), jako ostateczny bezpiecznik chroniący wykonawcę, gdy po 6 miesiącach wizja Sponsora w naturalny sposób ewoluuje w absurdalne rejony (Scope Creep).
+* Na przeglądach post-wdrożeniowych (Lessons Learned / Post-Mortem), brutalnie weryfikując czy budżet spalony na inżynierię oprogramowania faktycznie ulepszył parametry firmy.
 
 ## Powiązania
 
@@ -78,11 +66,9 @@ W codziennej pracy PM używa ich do sprawdzania, czy projekt nadal zmierza do wy
 
 ## Typowe błędy / nieporozumienia
 
-* Kryteria sukcesu bez metryk. „Klient jest zadowolony” wymaga sposobu pomiaru albo konkretnego warunku.
-* Ustalanie kryteriów po zakończeniu projektu. To pozwala dopasować ocenę do wyniku zamiast ocenić projekt uczciwie.
-* Skupienie wyłącznie na czasie i budżecie. Projekt może być na czas i w budżecie, ale nie dać wartości.
-* Za dużo kryteriów. Jeśli wszystko jest krytyczne, trudno zarządzać priorytetami.
-* Brak właściciela pomiaru. Ktoś musi dostarczyć dane po wdrożeniu.
+* **Metryki-Duchy.** Zapisanie jako kryterium hasła "Zwiększenie innowacyjności zespołu", którego nie da się zmierzyć i przez które nikt nie wie jak odebrać wykonane zadanie z czystym sumieniem.
+* **Sukces Operacyjny zamiast Biznesowego.** Uznanie, że system odniósł "Sukces" tylko dlatego, że został dostarczony w terminie (Menedżerski sukces), ignorując kompletnie fakt, że nikt go nie używa i nie przyniósł złotówki zysku.
+* **Skręcanie w Środku Drogi.** Rozpoczęcie projektu na budowę "Taniego rozwiązania" i nagła ewaluacja jego finału pod kątem "Niewystarczającej szybkości działania" (zmiana Kryteriów Sukcesu w locie).
 
 ## Różnica między success criteria a acceptance criteria
 

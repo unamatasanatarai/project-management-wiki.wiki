@@ -16,20 +16,13 @@ Dla PM-a Engineering Manager jest partnerem w rozmowach o capacity, ryzykach zes
 
 ## Jak to działa w praktyce
 
-Zakres Engineering Managera zależy od organizacji. Czasem jest przełożonym developerów, czasem odpowiada za kilka zespołów, a czasem łączy people management z odpowiedzialnością za delivery.
+W praktyce Engineering Manager to "HR z twardymi kompetencjami technicznymi". Uwalnia on Project Managerów od rekrutacji, zwolnień i oceny technicznej zespołu, skupiając się na budowie maszynki, z której PM jedynie "wypożycza" zasoby.
 
-Typowe zadania:
+Działanie dzieli się na trzy kroki:
 
-* rozwój i feedback dla inżynierów,
-* rekrutacja i onboarding,
-* planowanie kompetencji w zespole,
-* usuwanie przeszkód organizacyjnych,
-* dbanie o zdrowe obciążenie ludzi,
-* współpraca z PM, PO i Delivery Managerem,
-* wspieranie standardów technicznych,
-* eskalowanie ryzyk związanych z zespołem.
-
-Engineering Manager powinien rozumieć delivery, ale nie musi być osobą, która układa backlog lub prowadzi status projektu.
+1. **Rekrutacja i Budowa Kompetencji:** EM identyfikuje luki w wiedzy na poziomie działu i rekrutuje odpowiednich inżynierów, by byli gotowi, gdy PM ich zażąda.
+2. **Mentoring i Ścieżki Kariery (1:1):** EM systematycznie ocenia jakość pracy programistów, wyznacza im cele rozwojowe (niezwiązane z bieżącym kodem) i zapobiega ich wypaleniu zawodowemu.
+3. **Balansowanie Matrycy (Weto Techniczne):** Jeśli PM ciśnie zespół na 12-godzinne nadgodziny, by dowieźć Sprint, EM interweniuje jako "związek zawodowy inżynierów", wetując takie działanie w obronie zdrowia zespołu i jakości architektury.
 
 ## Przykład z projektu
 
@@ -54,20 +47,11 @@ Engineering Manager powinien rozumieć delivery, ale nie musi być osobą, któr
 2. Skupienie na rekrutacji i onboardingu (People Management). Głównym zadaniem EM-a nie jest kodowanie. Jest to rola organizacyjna: projektowanie ścieżek karier (Career Paths), prowadzanie rozmów 1:1 z pracownikami oraz zatrudnianie właściwych talentów.
 3. Wymuszanie standardów inżynieryjnych (Engineering Excellence). EM dba o to, by wszystkie zespoły w firmie korzystały z tych samych standardów CI/CD, pisania testów czy robienia Code Review, unikając powstawania "dzikiego zachodu" w kodzie każdego z zespołów.
 
-
 ## Gdzie to się pojawia
 
-Engineering Manager pojawia się w:
-
-* planowaniu zespołów i capacity,
-* rekrutacji i onboardingu,
-* rozmowach o przeciążeniu,
-* eskalacjach dotyczących ludzi i kompetencji,
-* zmianach organizacyjnych,
-* przeglądach jakości engineeringu,
-* planowaniu długoterminowej architektury zespołów.
-
-W codziennej pracy PM powinien angażować Engineering Managera, gdy problem dotyczy ludzi, kompetencji, obciążenia lub organizacji zespołu, a nie tylko konkretnego taska.
+* Spotkania planistyczne działów IT (Capacity Planning), decydujące ilu ludzi wynajmiemy do jakiego projektu.
+* Roczne oceny pracowników (Performance Reviews) oraz decyzje o podwyżkach.
+* Konflikty "Delivery vs Jakość", gdy PM chce zaciągnąć techniczny dług, a inżynierowie żądają refaktoryzacji.
 
 ## Powiązania
 

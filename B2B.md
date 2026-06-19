@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się B2B. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce model B2B zmusza PM-a do zarządzania całym komitetem zakupowym (zamiast pojedynczym klientem), gdzie każda osoba ma inne interesy i obawy.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy B2B staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Mapowanie Decydentów:** Identyfikacja wszystkich kluczowych "aktorów" po stronie klienta (np. CFO patrzy na koszty, IT na bezpieczeństwo, a Dział Prawny na kary umowne).
+2. **Kalkulacja Wartości (ROI):** Zespół dostawcy przestaje mówić o "fajnych funkcjach", a zaczyna udowadniać twardy zwrot z inwestycji (np. "Ten system skróci czas fakturowania o 40 godzin miesięcznie").
+3. **Zabezpieczenie kontraktu (SLA):** Ustalenie z klientem sztywnych parametrów utrzymania systemu po wdrożeniu, włącznie z procedurami reagowania na awarie i karami umownymi.
 
 ## Przykład z projektu
 
@@ -43,22 +47,21 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Negocjacje dużych umów wdrożeniowych (ERP, CRM) dla korporacji.
+* Fazy testów bezpieczeństwa i compliance (Security Audits), wymagane przed podpisaniem umowy.
+* Cykliczne spotkania przeglądowe dla kluczowych klientów (QBR - Quarterly Business Review).
 
 ## Powiązania
 
-* [B2C](B2C) - powiązane pojęcie z tego samego obszaru: Sprzedaż, Negocjacje i Customer Success.
-* [BANT](BANT) - powiązane pojęcie z tego samego obszaru: Sprzedaż, Negocjacje i Customer Success.
-* [MEDDIC](MEDDIC) - powiązane pojęcie z tego samego obszaru: Sprzedaż, Negocjacje i Customer Success.
-* [BATNA](BATNA) - powiązane pojęcie z tego samego obszaru: Sprzedaż, Negocjacje i Customer Success.
-* [KPI](KPI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
-* [ROI](ROI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
+* [B2C](B2C)
+* [BANT](BANT)
+* [MEDDIC](MEDDIC)
+* [BATNA](BATNA)
+* [KPI](KPI)
+* [ROI](ROI)
 
 ## Typowe błędy / nieporozumienia
 
-* **Używanie skrótu bez wspólnej definicji.** Ten sam termin może znaczyć coś innego dla sprzedaży, IT, marketingu i zarządu, dlatego warto dopisać roboczą interpretację w dokumentacji projektu.
-* **Traktowanie pojęcia jako celu samego w sobie.** B2B ma pomagać w decyzjach lub pracy operacyjnej, a nie zastępować analizę problemu, danych i odpowiedzialności.
-* **Brak przełożenia na działanie.** Jeśli po użyciu pojęcia nie wiadomo, kto co robi dalej, termin nie spełnił swojej funkcji.
+* **Pominięcie ukrytego decydenta.** Uzyskanie entuzjastycznej zgody od dyrektora marketingu na nowe narzędzie, które po 3 miesiącach prac zostaje zablokowane przez wewnętrzny dział Security, ponieważ nikt nie zapytał ich o zdanie na etapie analizy.
+* **Sprzedawanie "emocjami".** Próba używania chwytliwych, startupowych haseł reklamowych w ofertach dla działów finansowych, które oczekują twardych arkuszy kalkulacyjnych z wyliczonym zwrotem z inwestycji (ROI).
+* **Traktowanie go-live jako końca pracy.** Błędne założenie, że po wdrożeniu można zostawić klienta B2B samego. Relacje biznesowe w tym modelu trwają latami i opierają się na ciągłym wsparciu i umowach utrzymaniowych (SLA).

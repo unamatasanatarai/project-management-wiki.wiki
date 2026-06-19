@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się GIGO. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce GIGO to pancerz ochronny inżyniera danych oraz analityka. Mówi twardo Sponsorowi: "Nasz kod jest świetny, problem w tym, że każesz nam liczyć zysk w oparciu o wadliwego Excela, którego nam dostarczasz, więc generujesz sobie kłamstwa". 
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy GIGO staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Wykrycie Śmieci ("Garbage In"):** PM diagnozuje, że "biznes wcale nie wpisuje danych uczciwie". Użytkownicy używają spacji zamiast liter, fałszywych adresów email, zepsutych baz z literówkami.
+2. **Katalizator Zepsucia:** Program/Model nie ma empatii. Otrzymuje miliardy ułomnych znaków, po czym mieli je z największą możliwą dokładnością w skomplikowanym algorytmie uczenia maszynowego lub dashboardach Business Intelligence.
+3. **Efekt ("Garbage Out"):** Wyplute na tacy wykresy raportowe dla prezesa wyglądają niesamowicie profesjonalnie, ale podejmują on kluczowe decyzje biznesowe na podstawie matematycznych błędów i wirtualnej, wyssanej z palca logiki. 
 
 ## Przykład z projektu
 
@@ -44,13 +48,11 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Budowanie procesów "Wymuszonej Poprawności" w UI. Aby nie wpuścić "Śmieci" ("Garbage In") z winy użytkownika (Literówki, błędy formatu), projektuje się interfejs front-end w taki sposób, aby ograniczyć używanie otwartych pól tekstowych (Free-text fields). PM wymusza na analitykach (UX) zmianę z wpisywania dat ręcznie, na wybór daty ze sztywnego kalendarza ("Date picker"), by zapewnić identyczny format trafiający do bazy.
 3. Testy UAT w projektach AI na "Brudnych Danych". Testerzy kochają pisać proste scenariusze. PM nakazuje w testach nakarmienie systemu z AI prawdziwymi, nieposortowanymi i zepsutymi danymi z produkcji ("Brudnymi"). Skoro zjawisko "GIGO" zawsze wystąpi, rolą systemu nie jest po prostu go nie przyjąć, lecz w cywilizowany sposób obsłużyć błąd (np. rzucając odpowiedni, zrozumiały komunikat Exception do operatora z prośbą o poprawę pola X).
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* W procesach Data Engineeringu i Data Cleansing (oczyszczanie danych), żeby postawić twarde bramki dla psujących format użytkowników (tzw. Walidacja formatów formularza).
+* Przy uruchamianiu "sztucznej inteligencji" i agentów (LLM) z "promptami" na brudnych zestawach wiedzy, co prowadzi do drastycznych halucynacji bota dla klienta końcowego.
+* Przy wszelkich migracjach starych systemów IT do nowych, tzw. procesy ETL, gdzie stare bazy pełne są wieloletniego bałaganu.
 
 ## Powiązania
 

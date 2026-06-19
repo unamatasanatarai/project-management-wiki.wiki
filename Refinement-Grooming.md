@@ -16,19 +16,13 @@ Dla PO i BA refinement jest miejscem dojrzewania backlogu. Dla PM-a zmniejsza ry
 
 ## Jak to działa w praktyce
 
-W refinement uczestniczą zwykle PO, BA, developerzy, QA, czasem UX, architekt lub SME. Zespół omawia elementy, doprecyzowuje pytania i ustala, co trzeba zrobić, żeby element spełniał DoR.
+W praktyce Refinement to "Szorstki Audyt Oczekiwań Biznesowych". Spotkanie, podczas którego inżynierowie brutalnie prześwietlają marzenia Product Ownera przed rozpoczęciem pracy, chroniąc firmę przed niedokończonymi funkcjonalnościami.
 
-Podczas refinementu:
+Działanie dzieli się na trzy kroki:
 
-* wyjaśnia się cel elementu,
-* dopisuje acceptance criteria,
-* dzieli duże tematy,
-* identyfikuje zależności,
-* omawia ryzyka techniczne,
-* szacuje effort,
-* ustala otwarte pytania i ownerów.
-
-Refinement nie jest spotkaniem do realizacji pracy. To przygotowanie pracy, żeby późniejsza realizacja była płynniejsza.
+1. **Prezentacja Mglistej Wizji (Backlog Elicitation):** Product Owner wyświetla bilet z nową funkcjonalnością (często tylko opis z jednym zdaniem). Tłumaczy dlaczego klient tego chce.
+2. **Krojenie Słonia (Decomposition & Probing):** Zespół technologiczny uderza w bilet setkami technicznych pytań ("Skąd te dane?", "Co, gdy serwer padnie?", "Jaki tu będzie layout ekranu?"). Potężne zadania (Epiki) cięte są na malutkie, jednodniowe kawałeczki.
+3. **Pieczęć Gotowości (Definition of Ready Check):** Każdy pocięty kawałek musi zostać obłożony sztywnymi, testowalnymi Kryteriami Akceptacji oraz Estymatą w Story Pointach. Jeśli zadanie przeżyło - uzyskuje pieczątkę "Ready for Sprint". Jeśli po spotkaniu wciąż są braki, wraca do szafy jako "Niejasne".
 
 ## Przykład z projektu
 
@@ -62,17 +56,9 @@ Refinement nie jest spotkaniem do realizacji pracy. To przygotowanie pracy, żeb
 
 ## Gdzie to się pojawia
 
-Refinement pojawia się w:
-
-* Scrum i Agile,
-* pracy z Product Backlogiem,
-* przygotowaniu sprintu,
-* analizie user stories,
-* dekompozycji epiców,
-* estymacji,
-* sprawdzaniu DoR.
-
-W codziennej pracy refinement jest rytmem utrzymania backlogu w stanie gotowym do decyzji i realizacji.
+* Jako rytualne (cykliczne) spotkanie w środku każdego sprintu zespołów zwinnych (Agile/Scrum).
+* Podczas budowy planów długoterminowych (PI Planning / Release Planning), gdy Zarząd wymaga szybkich wycen od zespołu (T-shirt Sizing).
+* W działach Analizy Biznesowej, gdzie analitycy przedkładają deweloperom wypracowane schematy architektoniczne do ostatecznego zatwierdzenia.
 
 ## Powiązania
 

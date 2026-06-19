@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się SWOT. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce SWOT jest potężnym "Kubełkiem Zimnej Wody". Menedżer używa go po to, by uspokoić nagły entuzjazm zarządu przed zainwestowaniem miliarda w modne, nowe rozwiązanie, albo strach przed porażką.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy SWOT staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Ocena Terenu Własnego (Strengths / Weaknesses):** Zespół szczerze opisuje na tablicy brutalną diagnozę wnętrza własnej firmy na ten moment: na co mamy kompetencje, budżet i siły (S), a w czym zżera nas dług technologiczny i bałagan kompetencyjny (W).
+2. **Ocena Sytuacji Rynkowej (Opportunities / Threats):** Wrzucenie na stół wydarzeń od nas absolutnie niezależnych: zmian w europejskim prawie podatkowym (O/T), nagłego wybuchu wojny w rejonie fabryki, nowej fali dotacji z rządu (O).
+3. **Zderzenie Diagnoz (TOWS Actionables):** Zebranie wygenerowanych danych i podjęcie twardej decyzji o tym czy inwestujemy (używając naszych dobrych inżynierów do przejęcia rządowych przetargów), czy "zwijamy oddział" chroniąc się przed potężną falą ryzyka.
 
 ## Przykład z projektu
 
@@ -48,10 +52,9 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Przy wielkich restrukturyzacjach korporacyjnych i "Piwotach" operacyjnych firmy próbującej przetrwać na rynku.
+* Podczas analiz biznesowych, gdy prezesi narzucają nowy język kodowania jako dogmat – jako argument do ostudzenia emocji na warsztatach projektowych.
+* W procesach zarządzania potężnym Ryzykiem (Risk Management) przy wieloletnich programach dostarczających kluczowe usługi dla rządu.
 
 ## Powiązania
 

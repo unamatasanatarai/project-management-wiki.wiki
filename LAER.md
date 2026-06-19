@@ -16,9 +16,14 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się LAER. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce LAER to profesjonalny "defibrylator" do ugaszania złości Klienta. Inżynierowie mają tendencję do przeskakiwania z "Klient mówi o problemie" do "Tłumaczymy dlaczego nie ma racji". LAER wymusza pauzę na pochłonięcie emocji, bo "fakty techniczne" nie zadziałają na "emocjonalnie wściekłego" inwestora.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy LAER staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na cztery twarde kroki:
+
+1. **L (Listen - Słuchaj):** Zamilcz. Nie przerywaj. Daj Klientowi wylać całe "wiaderko frustracji" do ostatniej kropli.
+2. **A (Acknowledge - Uznaj):** Powiedz "Rozumiem Pana złość. Opóźnienia uderzają w Państwa plany rynkowe". Nie przyznajesz się do winy technicznej, po prostu uznajesz jego prawo do bycia złym. To chłodzi emocje o 80%.
+3. **E (Explore - Zbadaj):** Zadaj techniczne pytania. "Żeby móc to teraz szybko załatać, proszę powiedzieć, czy system pada tylko w Safari, czy również w Chrome?".
+4. **R (Respond - Odpowiedz):** Dopiero gdy logika wróciła na stół, daj merytoryczną propozycję rozwiązania lub odeprzyj atak.
 
 ## Przykład z projektu
 
@@ -44,13 +49,11 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Zbijanie obiekcji zespołu (Team Objections). LAER to nie tylko technika na klientów, ale genialne narzędzie dla Scrum Mastera czy PM-a do radzenia sobie z oporem zespołu. Kiedy tester mówi "Nie będę robił automatyzacji, to bez sensu", SM nie odpowiada "Musisz, takie są standardy". SM wchodzi w LAER: Słucha narzekań, uznaje trudność zadania, eksploruje ("Czego konkretnie brakuje ci w tym frameworku?"), po czym wspólnie z programistą budują nowy plan działania.
 3. Eskalacja problemu do rdzenia obawy (The Root Fear). Bardzo często w fazie E (Explore), PM dowiaduje się, że obiekcja klienta w ogóle nie dotyczy technologii. Klient krzyczy, że projekt ma opóźnienia, ale po pogłębieniu (Explore) okazuje się, że boi się zwolnienia z pracy, bo nie ma co pokazać na zarządzie. Wtedy Response PM-a będzie brzmiał: "Zostawmy na chwilę architekturę. Wygeneruję Panu na jutro piękny Raport Statusowy dla Zarządu, który ochroni Pana pozycję". To jest poziom ekspercki w używaniu LAER.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Podczas obronnych spotkań "Steering Committee", gdy projekt przekracza budżet i uderza w sufit eskalacji (Escalation).
+* W działach Customer Success przy rozładowywaniu złości klientów chcących zerwać umowę SLA z powodu licznych awarii produkcyjnych.
+* W relacjach PM-a z zespołem programistycznym (np. podczas buntu zespołu deweloperskiego na rygorystyczne wymagania wprowadzane przez PM-a).
 
 ## Powiązania
 

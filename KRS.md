@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się KRS. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce sprawdzenie kontrahenta w KRS to absolutne "Must-Have" przed wysłaniem komukolwiek zaliczki lub zaproszeniem na przetarg. Traktuje się go jako "wykrywacz kłamstw" biznesu, zapobiegając podpisywaniu kontraktów przez "Zastępców Dyrektora", którzy w świetle prawa dla rejestru nie istnieją.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy KRS staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Identyfikacja:** Na podstawie NIP pobiera się cyfrowy odpis.
+2. **Sposób Reprezentacji:** Sprawdza się sekcję "Kto może zawrzeć umowę?". Zwykle brzmi to: "dwóch członków zarządu działających łącznie" – jeśli PM dostanie umowę z podpisem tylko jednej osoby, umowa nie ma mocy wiążącej i trzeba odesłać dokumenty.
+3. **Weryfikacja Kapitałowa:** Weryfikacja działu 4 KRS ujawnia zaległości skarbowe i celne, dając natychmiastowe sygnały o możliwym upadku dostawcy w najbliższym czasie.
 
 ## Przykład z projektu
 
@@ -45,13 +49,11 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Rozumienie konsekwencji "Spółki z ograniczoną odpowiedzialnością" (Sp. z o.o.). Powszechny mit: spółka odpowiada całym swoim majątkiem. Niestety, często tym majątkiem na papierze (w KRS) jest tylko kapitał zakładowy. W wielu przypadkach, jeśli spółka upadnie w trakcie projektu, PM będzie miał możliwość wyegzekwowania w sądzie zaledwie symbolicznych "5 tysięcy PLN", nawet jeśli klient zapłacił w fakturach miliony. Dlatego dział Procurement często odrzuca małe firmy do wielkich przetargów.
 3. Rejestr Beneficjentów Rzeczywistych (UBO / AML). Choć KRS pokazuje zarząd, wiele regulacji (np. przy finansach, kryptowalutach czy przetargach Unii Europejskiej) wymusza od PM-a lub działu prawnego weryfikację, kto faktycznie (jako osoba fizyczna) posiada akcje/udziały firmy (np. by unikać prania brudnych pieniędzy lub finansowania terroryzmu z powodu powiązań kapitałowych z podmiotami objęymi sankcjami). Sprawdzanie KRS to dla korporacji absolutny krok numer jeden w relacjach B2B.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* W dziale Procurement podczas etapu Onboardingu Dostawcy (tzw. KYV - Know Your Vendor).
+* W dziale Prawnym przy analizie podpisywanych na wielkie sumy Master Service Agreements (MSA) oraz Umów o Zachowaniu Poufności (NDA).
+* Podczas przejęć (M&A - Mergers and Acquisitions) jako część dogłębnej analizy due diligence kupowanej struktury.
 
 ## Powiązania
 

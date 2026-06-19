@@ -16,9 +16,13 @@ Dla PM-a i zespołu to podstawa transparentności – pozwala uniknąć sytuacji
 
 ## Jak to działa w praktyce
 
-W narzędziach takich jak Jira czy Azure DevOps, wymaganie (np. User Story) jest rozbijane na Taski techniczne. Te z kolei, jeśli są zbyt złożone lub wymagają pracy kilku specjalistów, dzieli się na Subtaski.
+W praktyce to praca inżynieryjna "Rozbijania Głazu na Żwir". Kiedy wymóg systemu (Story) brzmi potężnie (np. "System Fakturowania"), programiści muszą pociąć go rąbiąc na techniczne kawałki (Taski) w wielkościach nadających się do przerobienia na taśmie deweloperskiej.
 
-Zasada operacyjna mówi, że pojedynczy Task nie powinien przekraczać 1-2 dni pracy (8-16h). Jeśli estymata jest większa, zadanie trzeba bezwzględnie pociąć na mniejsze elementy, aż staną się one zero-jedynkowe: zrobione lub niezrobione.
+Działanie dzieli się na trzy kroki:
+
+1. **Destrukcja Obiektu Biznesowego:** Przerobienie wielkiego epickiego żądania prezesa ("Użytkownik płaci blikiem") na hermetyczny **Task** z perspektywy oprogramowania ("Integracja API Blik - część Backend").
+2. **Rozpylenie do Atomów (Subtasking):** Czasami Task lądujący w skrzynce programisty ciągle jest zbyt mętny (np. ponad 40 godzin); programista z własnej chęci odpala mu "Dzieci" (**Subtaski**): "Napisać bazę", "Zakodować walidację", "Stworzyć testy integracyjne".
+3. **Burn-down i Domknięcie Zera:** Każdy pracownik odpowiedzialny jest za swój atom (Subtask), a PM z uśmiechem i spokojem przygląda się, jak powolne palenie mniejszych klocków doprowadza w sposób naturalny do zielonego napisu "Done" na wielkim i ciężkim Głazie na górze hierarchii (Zasada zero-jedynkowa).
 
 ## Przykład z projektu
 
@@ -50,9 +54,9 @@ Zasada operacyjna mówi, że pojedynczy Task nie powinien przekraczać 1-2 dni p
 
 ## Gdzie to się pojawia
 
-* Codzienne planowanie operacyjne i tablice Kanban/Scrum (Jira, Trello).
-* Daily Standupy (zespół mówi o statusach konkretnych tasków).
-* Estymowanie pracochłonności wewnątrz zespołu inżynieryjnego.
+* Na twardych bitwach zespołu podczas (Sprint Planningu), gdzie zmusza się inżynierów do udowodnienia, że zaprezentowany im Głaz warty urobku został pocięty na fizyczne zadania gotowe do podziału po osobach.
+* Co rano na "Daily Standupie", w którym programista fizycznie przesuwa w Jirze konkretną, pojedynczą naklejkę Subtaska, pokazując że coś realnie przeprocesował z ToDo na Done.
+* Podczas procesu wycen (Estimation Session) – gdzie rozbijanie abstrakcyjnych bajek na małe kawałki inżynierii pozwala z w miarę bliską rzeczywistości dokładnością obliczyć zapotrzebowanie godzinowe.
 
 ## Powiązania
 
@@ -62,9 +66,9 @@ Zasada operacyjna mówi, że pojedynczy Task nie powinien przekraczać 1-2 dni p
 
 ## Typowe błędy / nieporozumienia
 
-* **Zbyt głęboka mikrodekompozycja.** Tworzenie subtasków na 15 minut pracy typu „Włączenie komputera”, „Napisanie maila”. Powoduje to potężny narzut biurokratyczny (overhead) i wściekłość zespołu, który spędza więcej czasu na klikaniu w Jirze niż na kodowaniu.
-* **Brak przypisanego właściciela.** Task przypisany do „Zespołu” zamiast do konkretnej osoby zazwyczaj nie zostaje zrobiony przez nikogo.
-* **Wielkie taski-potwory.** Zadanie „Development systemu” z estymatą 80 godzin, które blokuje tablicę i uniemożliwia jakąkolwiek ocenę realnego stopnia zaawansowania prac.
+* **Taski-Potwory (Black Holes).** Trzymanie w Sprint-Backlogu gigantycznego zadania o nazwie "Kodowanie" oszacowanego na okrągłe 80 godzin, powodując zawał serca u SM-a, ponieważ widzi on jeden wielki element w kolumnie "W Pracy" przez 2 tygodnie, nie znając absolutnie realnego postępu w jego głębi.
+* **Zarządzanie Zbiorowe (Rozmycie Win).** Przypisywanie czterech różnych programistów do jednej "kartki", co przy wystąpieniu defektu wywołuje efekt psychologicznego palcowania na korytarzu ("Myślałem, że Maciek to wgra"). Zasadą twardą jest: Jeden Inżynier, Jeden Subtask.
+* **Duszna Biurokracja.** Przecięcie worka z piaskiem i żądanie zakładania cyfrowych mikro-tasków w Jirze dla absurdalnie drobnych zdarzeń poniżej jednej godziny (np. "Wysłać kod dostępu na Slacku"), przez co inżynier przepala cenniejsze zasoby klikając system śledzenia, niż wytwarzając wartość.
 
 ## Różnica między Taskiem a User Story
 

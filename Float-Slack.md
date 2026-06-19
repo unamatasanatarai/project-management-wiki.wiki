@@ -16,9 +16,13 @@ Dzięki temu PM lepiej zarządza priorytetami, ryzykiem i działaniami naprawczy
 
 ## Jak to działa w praktyce
 
-Float wynika z zależności i dat w harmonogramie. Jeśli zadanie może skończyć się trzy dni później bez wpływu na dalsze prace, ma trzy dni float.
+W praktyce Float to ukryty amortyzator, dzięki któremu PM nie wpada w panikę za każdym razem, gdy deweloper zachoruje na grypę. Pokazuje on czarno na białym, czy to poślizgnięcie zawali cały projekt, czy nikogo na końcu nie zaboli.
 
-Float może zostać zużyty przez opóźnienia. Gdy rezerwa się skończy, zadanie może wejść na ścieżkę krytyczną.
+Działanie dzieli się na trzy kroki:
+
+1. **Ślepe Określenie Zależności (Sequencing):** Najpierw PM łączy w harmonogramie, że fundamenty robimy przed dachem, ale elektrykę i hydraulikę można kłaść w różnym, elastycznym czasie przed wylaniem wylewki.
+2. **Kalkulacja Luźnych Terminów (Total vs Free Float):** Program komputerowy wylicza margines błędu. Pokazuje, że hydraulikę musimy mieć "w tym tygodniu", ale nie ma znaczenia, czy skończy we wtorek, czy w piątek - projekt na końcu się nie zawali (czyli mamy 3 dni "Floatu").
+3. **Gra o Zasoby (Resource Leveling):** Gdy u hydraulików ktoś zachoruje na krytycznej ścieżce, PM z premedytacją zabiera ludzi z innej ekipy (mającej wysoki "Float") i "opóźnia" tamte, niegroźne zadania, by uratować główny cel.
 
 ## Przykład z projektu
 
@@ -48,16 +52,9 @@ Float może zostać zużyty przez opóźnienia. Gdy rezerwa się skończy, zadan
 
 ## Gdzie to się pojawia
 
-Float / Slack pojawia się w:
-
-* harmonogramie,
-* critical path analysis,
-* Gantt chart,
-* planowaniu działań naprawczych,
-* status reportach,
-* zarządzaniu ryzykiem opóźnień.
-
-W codziennej pracy pomaga odpowiedzieć: „czy to opóźnienie naprawdę przesuwa projekt?”.
+* Wyliczane automatycznie przy użyciu zaawansowanych programów do harmonogramowania, takich jak Microsoft Project czy Primavera.
+* Zastawianie "Pułapek Parkinsona", kiedy PM ukrywa prawdziwy Float przed zespołem po to, by nie rozciągali swojej pracy sztucznie.
+* W procesach równania zasobów (Resource Leveling) przy przenoszeniu ludzi między różnymi aktywnościami, żeby uratować Ścieżkę Krytyczną.
 
 ## Powiązania
 

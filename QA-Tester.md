@@ -16,20 +16,13 @@ Dla PM-a QA jest źródłem informacji o realnej gotowości deliverable. Zielony
 
 ## Jak to działa w praktyce
 
-QA pracuje z wymaganiami, acceptance criteria, user stories, przypadkami testowymi i defektami. Współpracuje z BA, PO, developerami, DevOps i użytkownikami w UAT.
+W praktyce rola QA (Quality Assurance) nie polega na "ślepym klikaniu" po skończonej pracy, ale na byciu Inżynierem Jakości, weryfikującym odporność systemu na uszkodzenia od pierwszego dnia.
 
-Typowe zadania:
+Działanie dzieli się na trzy kroki:
 
-* przygotowanie strategii lub planu testów,
-* analiza acceptance criteria,
-* projektowanie przypadków testowych,
-* testy manualne i automatyczne,
-* testy regresji,
-* zgłaszanie i retest defektów,
-* wsparcie UAT,
-* raportowanie jakości i ryzyk testowych.
-
-Dobry QA angażuje się wcześnie. Jeśli tester widzi wymaganie dopiero po implementacji, wiele błędów jest już droższych do naprawy.
+1. **Testowanie Wymagań (Shift-Left Testing):** QA czyta surowe wymagania biznesowe i bezlitośnie zadaje pytania, wyłapując w nich luki logiczne (Edge Cases), zanim programista napisze linijkę kodu.
+2. **Projektowanie Siatki Zabezpieczeń (Test Design):** Inżynier koduje testy automatyczne (Auto-Tests) powtarzające się w nocy, aby zapobiec usterkom wywołanym wdrożeniami na starych modułach (Testy Regresji).
+3. **Prawo Blokady Wdrożenia (Gatekeeping):** Na końcu procesu, to QA ma "Czerwony Przycisk". Jeśli oceni błąd jako krytyczny (Blocker), fizycznie blokuje wydanie produktu (Release) na Produkcję, wymuszając naprawę pomimo płaczu biznesu.
 
 ## Przykład z projektu
 

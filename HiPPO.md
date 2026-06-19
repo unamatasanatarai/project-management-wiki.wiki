@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się HiPPO. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce HiPPO to toksyczna metoda zarządzania, gdzie Zarząd uważa, że ponieważ więcej zarabia, to ma "lepszy gust" od zespołu inżynierów. PM używa tego terminu, aby przestrzec Sponsora przed wydawaniem budżetu na "widzimisię" zamiast na funkcje potwierdzone danymi.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy HiPPO staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Zderzenie z Autorytetem:** Zespół przynosi na spotkanie rzetelną wycenę ryzyk oraz estymacje ("Potrzebujemy 6 miesięcy").
+2. **Wejście "Grubej Ryby" (HiPPO):** Wchodzi dyrektor i z pominięciem jakiejkolwiek analizy oznajmia "Nie, zrobimy to w 3 miesiące, tak mi podpowiada doświadczenie".
+3. **Kataklizm lub Obrona:** Zespół albo się poddaje (tworząc tzw. Death March) albo PM wyciąga argumenty mierzalne (A/B testing, metryki ROI), które zmuszają "HiPPO" do wycofania swojej opinii ze względu na twarde dane.
 
 ## Przykład z projektu
 
@@ -43,13 +47,11 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Bezpieczeństwo psychologiczne zespołu (Psychological Safety). Jeśli w firmie panuje groza i PM wie, że sprzeciw na spotkaniu grozi zwolnieniem, to firma jest skazana na porażki rynkowe. Zadaniem PM-a jako "Servant Leadera" jest czasem zbudowanie tarczy (Heat Shield) i przyjęcie na siebie gniewu "HiPPO", broniąc logiki projektowej swoich inżynierów.
 3. Narzucanie "Dowodu Biznesowego" (Business Case). Gdy najdroższa osoba na spotkaniu rzuca pomysł "Budujemy aplikację na Apple Watch", PM natychmiast odpala standardową procedurę: wpisuje to do backlogu z dopiskiem "Oczekuje na zatwierdzenie ROI". Żaden projekt, nawet zrodzony w głowie CEO, nie powinien ominąć kalkulatora opłacalności finansowej.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* W anty-wzorcach wytwarzania oprogramowania, podczas podejmowania arbitralnych, niczym nie podpartych decyzji dotyczących kształtu UX/UI ("Bo prezesowi się tak podoba").
+* W kulturze tzw. "Psychological Safety", podczas dyskusji dlaczego inżynierowie z obawy przed gniewem góry milczą na spotkaniach.
+* Przy "Estymacjach od góry do dołu" (Top-Down Estimations), gdy narzuca się nierealne terminy pomimo sprzeciwu osób merytorycznych z delivery.
 
 ## Powiązania
 

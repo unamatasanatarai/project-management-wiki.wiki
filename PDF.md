@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się PDF. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce PDF w ujęciu inżynieryjnym służy jako "zamrażarka" wiedzy, zdejmując z komunikacji ryzyko "rozjechanych fontów" i błędów ludzkich podczas edycji dokumentów na linii firma-klient.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy PDF staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Przejście przez Wirtualną Drukarkę (Flattening):** System (np. biblioteka mPDF/FPDF) bierze kod HTML faktury i generuje płaski, nienaruszalny odlew ułożenia tabel (tzw. Fixed-layout).
+2. **Dodanie Certyfikatu (Digital Signing):** Do wygenerowanego pliku "wstrzykiwany" jest certyfikat (Klucz prywatny), uniemożliwiający podmianę ani jednej cyfry bez złamania autentyczności pieczęci (tzw. Dokument Zaufany).
+3. **Automatyczna Dystrybucja (API Delivery):** Wyprodukowany plik zostaje np. natychmiast wrzucony do maila klienta, gwarantując, że bez względu na wiek jego komputera czy model telefonu – faktura wyświetli się ze 100% zgodnością formatowania.
 
 ## Przykład z projektu
 
@@ -44,13 +48,11 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Integracja PDF w systemach (Automatyzacja procesów). PM odpowiadający za produkty e-commerce nie może wymagać ręcznego "zapisywania jako PDF" przy każdej fakturze przez księgową. Musi wdrożyć API usługi generującej te pliki w locie (np. integracja FPDF, wkhtmltopdf). Celem jest natychmiastowe wypchnięcie mailem "zamrożonej", legalnej faktury jako dowodu zakupu bez interwencji człowieka w sekundę po przejściu bramki płatniczej.
 3. Świadomość Pułapki "Zeskanowanego Obrazka". Kiedy PM wdraża cyfryzację obiegu (np. systemy OCR - Optical Character Recognition), musi rozumieć różnicę między "Prawdziwym PDF", który ma w sobie zaszytą cyfrową warstwę tekstową (można zaznaczyć w nim słowo myszką), a "Płaskim PDF", który jest tylko kontenerem na zwykły plik graficzny (zdjęcie jpg wklejone do PDF, bo ktoś zrobił skan starym urządzeniem na korytarzu). Jeżeli PM zaplanuje wdrożenie robota (RPA) czytającego dane z faktur PDF, a od dostawców będą przychodzić w formacie skanu (obrazek zamiast tekstu), cały projekt automatyzacji wywróci się na pierwszym teście integracyjnym, ponieważ robot nie będzie w stanie skopiować tekstu ze zdjęcia.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* W systemach fakturowania i E-commerce, zrzucających potężne ilości paragonów i rachunków do maili klientów po uiszczeniu płatności online.
+* W elektronicznym obiegu dokumentów (DMS) przed złożeniem formalnego podpisu kwalifikowanego przez Prezesa.
+* Przy oddawaniu skostniałych i sztywnych specyfikacji technicznych z wymogami prawnymi od zewnętrznych vendorów.
 
 ## Powiązania
 

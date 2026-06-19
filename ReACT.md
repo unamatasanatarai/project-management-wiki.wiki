@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się ReACT. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce ReACT przekształca "głuchą i ślepą" encyklopedię AI w autonomicznego robota, który potrafi klikać po Twoich bazach danych i wyciągać dla Ciebie informacje na żywo.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy ReACT staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Konstrukcja Pętli (Reason-Act-Observe):** Model LLM uruchamia mechanizm "Myślenia na Głos". Najpierw analizuje polecenie (Reason), następnie stwierdza, że mu czegoś brakuje, po czym decyduje się wykonać wywołanie narzędzia (Act).
+2. **Wywołanie Narzędzia (Tool Calling / Function Calling):** AI bez wiedzy użytkownika uruchamia tzw. "Wtyczkę" – dzwoni pod wewnętrzne API firmy, pyta serwer zewnętrzny (np. o pogodę), lub wpisuje hasło w prawdziwą przeglądarkę internetową.
+3. **Odbiór i Synteza (Observation):** Gdy do sztucznej inteligencji powraca z internetu ściana czystego kodu z danymi (Wynik akcji API), AI tłumaczy to na język ludzki i wysyła użytkownikowi gotową odpowiedź zwrotną.
 
 ## Przykład z projektu
 
@@ -50,10 +54,9 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* W potężnych frameworkach do budowania aplikacji agentowych (np. LangChain, LlamaIndex, AutoGPT).
+* W pracy programistów AI podczas uzbrajania botów obsługi klienta w uprawnienia do "Modyfikacji systemów CRM".
+* W systemach cyberbezpieczeństwa, gdzie agenci ReACT sami patrolują logi sieci i zamykają podatne porty firewalli.
 
 ## Powiązania
 

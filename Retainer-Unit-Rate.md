@@ -16,8 +16,13 @@ Te modele rozliczeń istnieją po to, aby uprościć finanse i planowanie operac
 
 ## Jak to działa w praktyce
 
-* **W modelu Retainer:** Klient płaci np. 30 000 PLN co miesiąc za zagwarantowanie 80 godzin pracy zespołu deweloperskiego. Jeśli w danym miesiącu klient zleci zadania tylko na 40 godzin, niewykorzystany czas najczęściej przepada (płaci za gotowość).
-* **W modelu Unit Rate:** Umawiamy się, że przygotowanie jednego prostego widoku aplikacji (ekranu) kosztuje zawsze 1 500 PLN. Jeśli w danym sprincie biznes wrzuci do zrobienia 10 ekranów, PM bez zbędnych estymacji po prostu mnoży: `10 * 1 500 PLN = 15 000 PLN` do rozliczenia.
+W praktyce oba modele to próba obrony przed biurokracją negocjowania mikroskopijnych zadań w codziennej współpracy dwóch potężnych firm.
+
+Działanie dzieli się na trzy kroki (Na przykładzie Retainer):
+
+1. **Zadeklarowanie Przepustowości (Capacity Lock):** Wyznaczenie np. 50 godzin stałego, sztywnego wsparcia na miesiąc w zamian za rabat ze strony dostawcy.
+2. **Ignorowanie Wykorzystania do Limitu (Use-or-Lose):** Płacisz przelew abonamentowy co miesiąc, niezależnie od faktu, czy zadzwoniłeś z prośbą do programisty z 50 pytaniami, czy nie wezwałeś go ani razu. Płacisz za "Spokój ducha i pierwszeństwo reakcji".
+3. **Taryfikator Skrajny (Overage Billing Unit Rate):** Aktywacja mechanizmu w cenniku (Unit Rate), który włącza się z automatu za np. każdą dodatkową przepracowaną i udokumentowaną godzinę powyżej granicy "51".
 
 ## Przykład z projektu
 

@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się NLP. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce technologia NLP w IT przestaje reagować na sztywne "Słowa kluczowe", a zaczyna rozumieć intencję człowieka. Pozwala zautomatyzować setki tysięcy ludzkich tekstów, maili i notatek w ułamku sekundy.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy NLP staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Analiza Intencji (Intent Recognition):** NLP rozkłada zdanie klienta na wektory. Zamiast szukać słowa "Reklamacja", odczytuje cel komunikatu (np. ze zdania "Rozwalił mi się kabel" system wie, że chodzi o Dział Napraw).
+2. **Rozpoznawanie Encji (Entity Extraction):** System wyciąga matematycznie najważniejsze daty, nazwiska, numery telefonów czy kwoty z surowego bloku tekstu bez ładu i składu (np. maile).
+3. **Sterowanie Przepływem (Automated Routing):** Po analizie sentymentu (np. "Wściekły klient") algorytm na produkcji automatycznie nadaje etykietę "Wysoki Priorytet" biletowi na supporcie w Jirze, kompletnie omijając pracę ręcznej segregacji przez ludzkiego menedżera.
 
 ## Przykład z projektu
 
@@ -44,13 +48,11 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Zrozumienie intencji vs Wykrywanie słów (Keyword vs Intent). PM musi być edukatorem dla swojego sponsora (np. Dyrektora Call Center). Dyrektor często myśli, że kupuje drogiego Chatbota, który zaledwie szuka słów kluczowych "faktura". Dobry PM tłumaczy siłę modelu NLP (NLU - Natural Language Understanding): "Nasz system połączy na infolinii osobę, która pyta 'Dlaczego zeszło mi więcej z konta za chleb?' mimo że w jej zdaniu nie padły słowa Reklamacja ani Płatność. NLP z mapy wektorów wyciąga cel (intencję) wypowiedzi, radząc sobie z sarkazmem, potoczyzmami i literówkami klientów, co na zawsze eliminuje problemy skryptów opartych na drzewkach decyzyjnych".
 3. Granica automatyzacji i twardy Fallback do człowieka (Human-in-the-loop). Sztuczna Inteligencja ma tendencję do "Halucynacji" (wymądrzania się i zmyślania odpowiedzi, w celu ugodzenia rozmówcy) oraz do drastycznego spadku zaufania do swoich analiz w przypadku niszowych zapytań (np. "Chciałbym ożenić się z waszym paczkomatem"). Dobry PM projektując architekturę wykorzystującą NLP (Boty głosowe na infoliniach, segregacja maili, czat na stronie) zawsze wpisuje twardy węzeł decyzyjny przed wyjściem na świat: "Jeśli współczynnik pewności NLP (Confidence Score) wynosi poniżej 85%, natychmiast przekaż rozmowę do najżywszego, prawdziwego Konsultanta". NLP nie powinno stanowić taniego zamiennika jakości, lecz jej wsparcie (Augmentation).
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Przy budowie potężnych Chatbotów i Botów Voice-owych dla działów obsługi klienta ucinających koszty tzw. "Linii Pierwszego Kontaktu" (Tier 1 Support).
+* W platformach automatyzacji (np. do obróbki masowej ilości zapytań e-mail i zrzucania ich do sformatowanych tabelek bazy danych).
+* Podczas wdrażania rozwiązań Analityki Sentymentu na rynkach e-commerce - gdzie narzędzie w tle skanuje tysiące opinii Google wychwytując ogniska wściekłości użytkowników, zanim zaleją one Internet.
 
 ## Powiązania
 

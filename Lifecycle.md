@@ -16,18 +16,13 @@ Dla PM-a lifecycle jest mapą zarządzania projektem. Pokazuje, kiedy potrzebne 
 
 ## Jak to działa w praktyce
 
-Lifecycle dzieli pracę na logiczne etapy. W prostym projekcie mogą to być: inicjacja, analiza, projektowanie, development, testy, wdrożenie i zamknięcie. W Agile lifecycle może obejmować discovery, refinement, sprinty, release i continuous improvement.
+W praktyce PM zarządza Cyklem Projektu, czyli dopilnowuje by praca miała jasny Start (pieniądze odblokowane), Twardy Koniec (budżet spalony) oraz Etapy Pomiędzy (Gdzie decyduje zarząd). Cykl nadaje matematyczny rytm dla spotkań decyzyjnych. Kiedy do gry wchodzi "Cykl Produktu", nie ma to końca – produkt trwa tak długo, aż firma nie zbankrutuje lub go nie zastąpi.
 
-W praktyce lifecycle wpływa na:
+Działanie dzieli się na trzy kroki:
 
-* sposób planowania i estymacji,
-* poziom formalnej dokumentacji,
-* częstotliwość akceptacji,
-* role zaangażowane w decyzje,
-* zarządzanie ryzykiem i zmianą,
-* raportowanie postępu.
-
-Wybór lifecycle powinien zależeć od rodzaju pracy. Jeśli wymagania są stabilne i istnieją mocne wymagania compliance, sensowny może być model fazowy. Jeśli produkt wymaga uczenia się na feedbacku użytkowników, lepiej działa podejście iteracyjne.
+1. **Inicjacja (Start):** Określenie celu, zorganizowanie finansowania i wyznaczenie ram czasowych, czyli cykl budzi się do życia i dostaje dyrektorski podpis na karcie ułaskawiającej z rąk zarządu.
+2. **Kolejne Fazy (Milestones):** Rozpoczęcie fazy budowy oprogramowania, która regularnie podlega kontroli. Tu Lifecycle dba, by co miesiąc pojawiały się namacalne dostawy przyrostowe i regularne "Status Deck'i".
+3. **Zamknięcie (Project Closure) i Operacje (Maintenance):** Po dostawie kodu na produkcję budżet projektowy zostaje zamrożony, a ludzie wyparowują na inne inicjatywy. Utrzymanie staje się problemem działu Operations (BAU – Business As Usual), zaczynając swój odrębny i żmudny Cykl Produktu.
 
 ## Przykład z projektu
 
@@ -52,19 +47,11 @@ Wybór lifecycle powinien zależeć od rodzaju pracy. Jeśli wymagania są stabi
 2. Koniec prac deweloperskich to nie koniec projektu (Handover/Transition). Częsty błąd to zamknięcie projektu w momencie wrzucenia kodu na produkcję. Każdy klasyczny cykl ma fazę Transition (Przekazanie). Kod musi "Osiąść". Użytkownicy muszą zostać przeszkoleni z nowego logowania, a inżynierowie z DevOps muszą zatwierdzić, że system robi kopie zapasowe. Pominięcie tej fazy i ucieczka do kolejnego projektu skończy się lawiną maili wsparcia kierowaną prywatnie do programistów, zamiast do helpdesku.
 3. Decyzje typu Go/No-Go (Tollgates/Stage Gates). PM dzieląc cykl życia projektu na klasyczne fazy (Inicjacja, Planowanie, Egzekucja, Kontrola, Zamknięcie) uzyskuje niezwykle potężne narzędzie: tzw. "Bramki". Zarząd na końcu fazy planowania musi usiąść i przegłosować formalnie decyzję: "Mamy w Excelu harmonogram, to będzie kosztować 3 miliony. Wchodzimy w to?". Brak przejścia przez taką sformalizowaną bramkę cyklu skończy się spaleniem pieniędzy na projekty poboczne, których nikt nie traktuje poważnie.
 
-
 ## Gdzie to się pojawia
 
-Lifecycle pojawia się w:
-
-* doborze metodyki prowadzenia projektu,
-* project charter i governance model,
-* planowaniu faz, stage gate i milestone'ów,
-* rozmowach o dokumentacji, akceptacjach i raportowaniu,
-* ustalaniu ról PM, PO, BA, architekta i zespołu delivery,
-* decyzjach, czy projekt prowadzić waterfall, Agile czy hybrydowo.
-
-W codziennej pracy lifecycle pomaga odpowiedzieć: „na jakim etapie jesteśmy i jaka decyzja jest teraz potrzebna?”.
+* Przy przełączaniu strumieni finansowania z portfeli CAPEX (Pieniądze projektowe) na konta operacyjne OPEX (Pieniądze na bieżące utrzymanie).
+* W metodologiach takich jak PRINCE2 i klasycznym PMI, gdzie każdy z etapów Lifecycle wymaga ustrukturyzowanych, gigantycznych dokumentacji "Gate Reviews".
+* W procesach DevOps, gdzie cały Lifecycle CI/CD zautomatyzowano tak by wdrażać kod i testy non-stop w pętli wielokrotnie na dzień.
 
 ## Powiązania
 

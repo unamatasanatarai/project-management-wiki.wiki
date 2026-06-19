@@ -16,15 +16,13 @@ Sponsor Executive to „właściciel biznesowy” sukcesu. To on odpowiada przed
 
 ## Jak to działa w praktyce
 
-Executive Sponsor nie zarządza projektem na poziomie mikro – nie interesują go codzienne zadania ani pojedyncze bugi. Pojawia się na kluczowych spotkaniach oraz w momentach zwrotnych.
+W praktyce Executive Sponsor to twój taran polityczny. Nie sprawdza kodu i nie czyta maili statusowych. Rozbija ściany, w które ty jako PM uderzasz głową, nie mając formalnej władzy nad innymi dyrektorami w firmie.
 
-Typowe zadania Executive Sponsora:
+Działanie dzieli się na trzy kroki:
 
-* zatwierdzanie Karty Projektu (Project Charter), ostatecznego budżetu oraz celów strategicznych,
-* zapewnianie i obrona zasobów (ludzkich i finansowych) dla projektu przed zakusami innych managerów,
-* przewodniczenie posiedzeniom Komitetu Sterującego (Steering Committee),
-* podejmowanie ostatecznych decyzji w kwestiach eskalowanych, wykraczających poza uprawnienia PM-a,
-* promowanie projektu wewnątrz organizacji (internal marketing) i budowanie zaangażowania wśród innych liderów biznesowych.
+1. **Udzielenie Mandatu (Karta Projektu):** Sponsor kładzie własny kapitał (Budżet) i oficjalnie wyznacza Cię na PM-a, wysyłając sygnał: "Ten PM pracuje dla mnie, róbcie to, o co was prosi".
+2. **Cisza Radiowa na Co Dzień:** Sponsor znika z horyzontu operacyjnego. Zarządzanie codziennymi awariami to Twój problem. PM chroni Sponsora przed szumem informacyjnym.
+3. **Uderzenie Z Góry (Eskalacja):** Gdy inny Dyrektor w firmie blokuje wdrożenie (np. ignorując PM-a), PM wysyła krótkiego SMS-a (tzw. "Gotowca") do Sponsora. Sponsor dzwoni bezpośrednio do równego sobie Dyrektora i brutalnie odblokowuje projekt w 5 minut.
 
 ## Przykład z projektu
 
@@ -49,17 +47,11 @@ Typowe zadania Executive Sponsora:
 2. Eskalowanie z kulturą ("Gotowiec dla Prezesa"). Executive Sponsorzy mają 5 minut czasu na twój projekt w skali tygodnia. Kiedy PM potrzebuje interwencji, nie wysyła długiego maila z problemem. Wysyła krótkiego SMSa/Maila: "Potrzebuję Twojego nacisku na Dyrektora X, bo blokuje nam start. Poniżej wklejam gotowego maila, proszę po prostu wyślij to do niego ze swojej skrzynki".
 3. Chronienie wizerunku (Face-saving). Dobry Executive Sponsor pozwala "Zwlewać złą krew" na siebie. Gdy wchodzi trudna zmiana w procedurach, PM mówi do zespołu: "Rozumiem wasz ból, ale to jest decyzja Zarządu (Executive Sponsora), musimy to wdrożyć". To zdejmuje z PM-a część nienawiści organizacyjnej.
 
-
 ## Gdzie to się pojawia
 
-Executive Sponsor pojawia się w:
-
-* procesie inicjacji projektu (podpis pod Project Charter),
-* strukturach ładu projektowego (Governance) jako przewodniczący Komitetu Sterującego,
-* najwyższych punktach ścieżek eskalacji (Escalation Path),
-* prezentacjach podsumowujących realizację celów biznesowych po zakończeniu wdrożenia.
-
-Project Manager buduje z Executive Sponsorem relację opartą na absolutnym zaufaniu i transparentności. PM dba o to, by Sponsor nigdy nie został zaskoczony złą wiadomością na forum publicznym.
+* Dokument autoryzujący projekt (Project Charter) jako osoba, której budżet zostaje realnie uszczuplony (Skin in the Game).
+* Okresowe, krótkie przeglądy z zarządem (Steering Committee), gdzie Sponsor pełni rolę "sędziego ostatecznego".
+* Najwyższy szczebel Matrycy Eskalacji (Escalation Path), gdy spór dotyczy strategicznych opóźnień lub utraty milionowych zwrotów.
 
 ## Powiązania
 

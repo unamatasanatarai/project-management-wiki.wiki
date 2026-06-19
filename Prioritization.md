@@ -16,20 +16,13 @@ Dla PM-a i PO priorytetyzacja jest sposobem ochrony czasu, budżetu i celu. Poma
 
 ## Jak to działa w praktyce
 
-Priorytetyzacja może być prosta lub formalna. Ważne, żeby kryteria były jawne. Można użyć MoSCoW, WSJF, RICE, impact / effort albo własnego scoringu.
+W praktyce Priorytetyzacja uwalnia przepustowość zespołu (Capacity) zatrzymując mechanizm "Rozpoczynania wszystkiego na raz i nie kończenia niczego".
 
-Typowe kryteria:
+Działanie dzieli się na trzy kroki:
 
-* wartość biznesowa,
-* wpływ na użytkownika,
-* koszt lub effort,
-* ryzyko,
-* deadline,
-* zależności,
-* zgodność ze strategią,
-* wpływ na przychód, koszt lub compliance.
-
-Priorytety trzeba aktualizować. To, co było najważniejsze miesiąc temu, może stracić sens po zmianie rynku, budżetu lub ryzyka.
+1. **Wdrożenie Modelu Oceniającego (Scoring Mechanism):** PM wdraża np. macierz RICE lub WSJF (Weighted Shortest Job First). Zmusza interesariuszy do wklepywania "Korzyści" i "Kosztów" każdego zgłoszenia do pliku z bezlitosnym algorytmem matematycznym.
+2. **Cięcie na Tablicy (Hard Trade-offs):** Kiedy zadanie dyrektora spadnie z wynikiem na 15 miejsce w Backlogu z powodów matematycznych, PM blokuje mu możliwość wymuszenia "ręcznego wepchnięcia" z pozycji siły. 
+3. **Ekskluzywne Blokowanie Limitu (WIP Limits):** Oczyszczona góra zadań jest chroniona w procesie. Do maszyny inżynieryjnej na dany tydzień wpuszczanych jest zaledwie np. 5 elementów oznaczonych jako 100% priorytetu, gwarantując ich całkowite dokończenie na piątek.
 
 ## Przykład z projektu
 

@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się WIZJA. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce WIZJA (Wyzwanie, Informacja, Zespół, Jak wdrożyć, Analiza) to "Filtr AI-Hype'u". Służy do zablokowania szalonych pomysłów zarządu ("Zróbmy po prostu ChatGPT do naszej bazy"), wymuszając chłodną inżynierię wymagań przed wydaniem miliona dolarów na sztuczną inteligencję, która będzie halucynować w kontaktach z klientem.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy WIZJA staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Walidacja Problemu i Danych (W & I):** Ustalenie co faktycznie naprawiamy (Wyzwanie) i brutalne sprawdzenie bazy danych. Jeśli dokumentacja firmy leży rozproszona w skanach i na dyskach PDF, to żaden system AI na świecie z tym nie zadziała; wdrażanie staje w miejscu na wielki projekt sprzątania danych.
+2. **Architektura Zamknięta (Z & J):** Ustalenie z zespołem, że aplikacja będzie działać tylko z "Human in the loop" (Operator musi kliknąć Wyślij, AI tylko podpowiada). Wybranie modelu (np. na Azure) z twardą zaporą RAG (Retrieval-Augmented Generation), zapobiegającą uczeniu zewnętrznych serwerów tajemnic firmy.
+3. **Mierzenie ROI (Analiza):** Określenie matematycznych KPI: "Po 30 dniach używania tego MVP, system musi odpowiadać na zapytania klienta 3 razy szybciej niż junior". Brak wyliczenia ROI wyrzuca narzędzie do kosza (Jako drogą zabawkę).
 
 ## Przykład z projektu
 
@@ -51,10 +55,9 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* W salach konferencyjnych podczas nacisków akcjonariuszy, by użyć słowa "AI" w sprawozdaniu rocznym firmy, dając Chief Innovation Officerowi narzędzie uziemiające te wizje do technicznego, kosztownego rygoru.
+* W projektowaniu Architektury Systemów Wewnętrznych (Chatboty ubezpieczeniowe), gdzie trzeba zbudować szczelny wektorowy przepływ dokumentacji na architekturze RAG zamiast pisać na ślepo skrypty API do OpenAI.
+* Przy walidacji bezpieczeństwa (SecOps), by uniknąć sytuacji wycieku tajnego kodu źródłowego na serwery zewnętrznych gigantów poprzez zautomatyzowane asystenty (Copiloty).
 
 ## Powiązania
 
@@ -67,6 +70,6 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Typowe błędy / nieporozumienia
 
-* **Używanie skrótu bez wspólnej definicji.** Ten sam termin może znaczyć coś innego dla sprzedaży, IT, marketingu i zarządu, dlatego warto dopisać roboczą interpretację w dokumentacji projektu.
-* **Traktowanie pojęcia jako celu samego w sobie.** WIZJA ma pomagać w decyzjach lub pracy operacyjnej, a nie zastępować analizę problemu, danych i odpowiedzialności.
-* **Brak przełożenia na działanie.** Jeśli po użyciu pojęcia nie wiadomo, kto co robi dalej, termin nie spełnił swojej funkcji.
+* **AI Szukające Problemu (Hype Driven Development).** Ignorowanie pierwszego etapu (Wyzwanie) i budowanie chatbota ze zintegrowanym modelem językowym za setki tysięcy tylko po to, by go mieć. Rozwiązuje on zadanie, które wcześniej wymagało 3 kliknięć w formularz (Systemy tradycyjne są tu zawsze tańsze i szybsze).
+* **Mit Wszechwiedzącej Wyroczni (Otwarty LLM).** Wrzucenie modelu bez procedury uziemiającej (RAG - ograniczenia wiedzy tylko do bazy korporacyjnej), skutkujące tym, że wasz chatbot na stronie sprzedaje nowy samochód za dolara, bo uwierzył we wkręcający go prompt od złośliwego klienta na Twitterze (Brak zabezpieczenia granic).
+* **Zaskoczenie Halucynacjami (Brak Human in the Loop).** Całkowite odpięcie operatorów i pozwolenie AI na autonomiczne załatwianie operacji w systemach księgowych, bez uświadomienia zarządowi fundamentalnego faktu: Sieci Generatywne zawsze matematycznie produkują pewien ułamek kłamstw dla wygody konwersacji (Tzw. Halucynacje).

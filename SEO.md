@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się SEO. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce SEO (szczególnie to techniczne) jest matematycznym dostrajaniem prędkości serwerów i struktury kodu aplikacji, w celu zdobycia punktów zaufania u maszyn weryfikujących Google (Botów).
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy SEO staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Optymalizacja Pod Bota (Crawling & Indexing):** Architektura portalu jest tak pisana, by zautomatyzowane skanery nie grzęzły w zawiłym kodzie JavaScript, a otrzymały piękną, czystą mapę podstron w HTML i XML.
+2. **Eliminacja Błędów Technicznych (Technical Optimization):** Błyskawiczne naprawianie potężnych "spadków mocy" serwera, dbanie o to by grafiki miały kilka kilobajtów, a portal ładował się dla maszyny testującej w mniej niż milisekundy (Core Web Vitals).
+3. **Architektura Treści (Semantic HTML):** Pilnowanie, by każda wypisywana w serwisie informacja posługiwała się twardymi znacznikami strukturalnymi (nagłówki H1, parametry metadanych), udowadniając robotom z chirurgiczną precyzją, do jakiej branży portal przynależy.
 
 ## Przykład z projektu
 
@@ -49,10 +53,9 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Przy projektowaniu wczesnych faz architektury portali (Technical SEO i szybkości Server-Side Rendering w Next.js/Nuxt.js).
+* W migracjach domenowych, w momentach potężnych przepisań starych systemów na nowe bazy i zmienianiu struktury tysięcy adresów URL.
+* Na testach wydajnościowych obciążeń aplikacji z perspektywy stabilności interfejsu (Core Web Vitals i opóźnień).
 
 ## Powiązania
 

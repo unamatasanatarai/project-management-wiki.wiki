@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się DELTA. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce DELTA to inżynieryjny szablon, który zmusza ludzi do przestania rozmawiania z AI jak z człowiekiem ("napisz mi fajnego maila"), a wymusza pisanie ustrukturyzowanych, bezpiecznych poleceń, które system przetworzy zawsze tak samo.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy DELTA staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Ustrukturyzowanie Kontekstu (Data & Exact Task):** Najpierw wrzuca się suche dane biznesowe (Data) i mówi AI bezlitośnie krótko, co ma z tym zrobić (Exact Task), odrzucając uprzejmości.
+2. **Nałożenie Więzów (Limits & Tone):** Użytkownik określa twarde ograniczenia (Limits: "Nie używaj słów zagranicznych, nie wymyślaj danych") oraz narzuca ton głosu (Tone: "Styl oficjalny, prawniczy"). To zatrzymuje halucynacje.
+3. **Wymuszenie Formatu Zwracania (Action):** Prompt musi kończyć się sprecyzowanym oczekiwaniem wyjścia (Action: "Zwróć odpowiedź w formacie tabeli Markdown", "Wygeneruj plik JSON"). Bez tego nie da się połączyć AI z innymi narzędziami w procesie.
 
 ## Przykład z projektu
 
@@ -45,22 +49,20 @@ PM tłumaczy ten skrótowiec i wymusza na zespole tworzenie zapytań o stałym s
 2. Traktowanie struktury DELTA jako narzędzia szkoleniowego dla organizacji. PM buduje z niego szablony w Wiki projektowym i zmusza analityków (BA) oraz handlowców, by nie zgłaszali "błędów w AI", dopóki nie przepuszczą swojego pytania przez ten framework.
 3. Ustanowienie "Action" (Formatowania) jako punktu styku z innymi systemami. PM upewnia się, że nakazanie AI sformatowania outputu do formatu JSON lub struktury Markdown pozwala zautomatyzować wklejenie tych danych przez skrypty dalej (np. prosto do bazy danych CRM).
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Tworzenie bibliotek promptów (Prompt Libraries) dla całej organizacji w celu ich standaryzacji.
+* Budowanie "ukrytych promptów systemowych" (System Prompts) na zapleczu botów obsługi klienta.
+* Szkolenia zespołu (Upskilling) z technik podstawowej interakcji z Modelami Językowymi (LLM).
 
 ## Powiązania
 
-* [C2PA](C2PA) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [Kwantyzacja](Kwantyzacja) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [Context docs](Context-docs) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [AI slop](AI-slop) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [KPI](KPI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
-* [ROI](ROI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
+* [C2PA](C2PA)
+* [Kwantyzacja](Kwantyzacja)
+* [Context docs](Context-docs)
+* [AI slop](AI-slop)
+* [KPI](KPI)
+* [ROI](ROI)
 
 ## Typowe błędy / nieporozumienia
 

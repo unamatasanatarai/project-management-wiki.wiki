@@ -16,18 +16,13 @@ Dla managementu portfolio jest mechanizmem wyboru: co finansujemy, co zatrzymuje
 
 ## Jak to działa w praktyce
 
-Zarządzanie portfolio obejmuje regularny przegląd wszystkich istotnych inicjatyw. Organizacja porównuje je według wartości biznesowej, kosztu, ryzyka, zgodności ze strategią, dostępności zasobów i zależności.
+W praktyce Portfolio funkcjonuje jako korporacyjny "Rozdzielacz Wody". W czasie suszy kieruje strumień finansowy tylko do kluczowych gałęzi, odcinając zasilanie od tych słabiej rokujących.
 
-Typowe decyzje portfolio:
+Działanie dzieli się na trzy kroki:
 
-* uruchomić lub odrzucić nowy projekt,
-* zwiększyć lub zmniejszyć finansowanie,
-* przesunąć ludzi między projektami,
-* zatrzymać inicjatywę o niskiej wartości,
-* zmienić priorytety kwartalne,
-* rozwiązać konflikt o kluczowe kompetencje.
-
-Portfolio wymaga aktualnych danych. Jeśli statusy, budżety i ryzyka są nieporównywalne, decyzje portfolio stają się polityką zamiast zarządzaniem.
+1. **Mapowanie Terytorium (Inventory):** Zebranie 100% projektów w firmie (od małych apek, po budowę hali) w jednym rejestrze. Kładzie to kres ukrytym "Inicjatywom Szefa".
+2. **Kwantyfikacja Inwestycyjna (Scoring):** Przypisanie każdemu projektowi twardej wartości ROI i zgodności ze strategią (Strategic Fit).
+3. **Cykl Decyzyjny (Portfolio Board):** Co kwartał zarząd wchodzi z gilotyną. Najsłabiej punktujące projekty są zamrażane lub zabijane, a z ich zwolnionych budżetów dotuje się zwycięskie inicjatywy na szczycie Portfolio.
 
 ## Przykład z projektu
 

@@ -16,20 +16,13 @@ Dla PM-a i PO designer pomaga ograniczyć ryzyko budowania niewłaściwego rozwi
 
 ## Jak to działa w praktyce
 
-Designer pracuje z użytkownikami, PO, BA, developerami i QA. Projektuje user flow, makiety, prototypy, komponenty UI i zachowania ekranów. Może też prowadzić badania, testy użyteczności i analizę feedbacku.
+W praktyce UX/UI Designer to "Tłumacz z Człowieka na Maszynę". Zamiast pozwalać programistom budować potężne logicznie bazy danych z nieużywalnymi przyciskami wielkości mrówki, przejmuje wizję systemu i narzuca ergonomię, na której klient się nie potknie.
 
-Typowe zadania:
+Działanie dzieli się na trzy kroki:
 
-* analiza potrzeb użytkowników,
-* projektowanie user journey,
-* tworzenie wireframes i prototypów,
-* projektowanie interfejsu,
-* praca z design systemem,
-* testy użyteczności,
-* wsparcie developerów przy implementacji UI,
-* review zgodności z projektem.
-
-Dobry UX/UI Designer nie projektuje tylko „ładnych ekranów”. Projektuje decyzje użytkownika, przepływ informacji i sposób wykonania zadania.
+1. **Mapowanie Bólu (UX Research/Flow):** Designer ignoruje kolory. Idzie do użytkownika, analizuje jego problemy i rysuje czarno-białe ścieżki przejścia przez aplikację (Wireframes), udowadniając logikę (np. "Przycisk KUP TU musi być przed formularzem").
+2. **Kapsułkowanie Kolorem (UI Design):** Gdy logiczna ścieżka (Szkielet) zostanie zatwierdzona, Designer nakłada na nią warstwę wizualną. Implementuje typografię, psychologię barw (Czerwony=Błąd) i siatki pikseli (Grid System), czyniąc oprogramowanie przyjemnym dla oka.
+3. **Standaryzacja w Kodzie (Design System):** By powstrzymać programistów przed programowaniem 15 różnych "niebieskich przycisków", dostarcza im jedną Księgę Znaków (Design System / UI Kit), wymuszając absolutną spójność wielkości marginesów w całym kodzie aplikacji.
 
 ## Przykład z projektu
 
@@ -58,17 +51,9 @@ Dobry UX/UI Designer nie projektuje tylko „ładnych ekranów”. Projektuje de
 
 ## Gdzie to się pojawia
 
-UX/UI Designer pojawia się w:
-
-* discovery produktu,
-* projektowaniu user journey,
-* tworzeniu MVP,
-* refinement funkcji,
-* prototypowaniu,
-* testach użyteczności,
-* review implementacji UI.
-
-W codziennej pracy designer powinien być angażowany przed developmentem, gdy decyzje o przepływie użytkownika są jeszcze tanie do zmiany.
+* Podczas brutalnej fazy Zderzenia (Discovery), tworząc makiety wyrzucane na rynek (Klikalne Prototypy np. w Figma), by zbadać, czy ktokolwiek zapłaci za ten pomysł przed wydaniem miliona dolarów na programistów backendu.
+* Na bezwzględnych przeglądach wdrożeniowych (Design Review / QA UI), gdzie Designer z linijką sprawdza, czy front-endowiec "nie zepsuł" idealnych zaokrągleń rogów (border-radius) przy implementacji kodu, generując tickety z błędami wizualnymi.
+* W cyklicznym refactoringu starego oprogramowania, analizując nagrania z map ciepła (Hotjar/CrazyEgg), udowadniając Zarządowi na wideo, w którym konkretnym ułamku sekundy klienci porzucają koszyk ze złością (Friction Points).
 
 ## Powiązania
 
@@ -81,11 +66,9 @@ W codziennej pracy designer powinien być angażowany przed developmentem, gdy d
 
 ## Typowe błędy / nieporozumienia
 
-* UX/UI jako dekoracja na końcu. Użyteczność trzeba projektować przed implementacją.
-* Projektowanie bez użytkowników. Opinie zespołu nie zastępują realnego kontekstu użycia.
-* Brak stanów błędów i edge case'ów. Interfejs musi obsługiwać też sytuacje nieidealne.
-* Makiety bez decyzji procesowych. Ładny ekran nie rozwiąże niejasnego procesu.
-* Brak współpracy z developerami. Projekt musi być możliwy do wdrożenia w ramach technicznych i czasowych.
+* **Dekorator zamiast Architekta (Lipstick on a Pig).** Zatrudnianie UX Designera dopiero na sam koniec budowania wielkiej aplikacji w fazie testów, z poleceniem "Zrób, żeby to ładnie wyglądało", podczas gdy fundamentalny przepływ danych w kodzie i procesie jest z natury całkowicie nieintuicyjny dla klienta.
+* **Malowanie Krawędzi Sukcesu (Happy Path Only).** Zaprojektowanie pięknej, płynnej makiety idealnego zakupu, z zupełnym i bezczelnym zapomnieniem o narysowaniu ekranów Błędów, Loaderów (Stan ładowania bazy), Braku Zasięgu Internetu czy Pustych Skrzynek, powodując panikę u kodujących programistów.
+* **Kosmiczne Rozwiązania za Miliony.** Projektowanie zapierających dech w piersiach, obracających się trójwymiarowych animacji i interfejsów jako propozycja (UI), które są technicznie niemożliwe do wydajnego zakodowania przez Front-Endowców w budżecie mniejszym niż milion dolarów (Brak świadomości technologicznego długu tworzonych wizji).
 
 ## Różnica między UX a UI
 

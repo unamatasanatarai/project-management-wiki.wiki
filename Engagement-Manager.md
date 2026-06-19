@@ -16,15 +16,13 @@ Podczas gdy Project Manager pilnuje harmonogramu i ticketów w konkretnym projek
 
 ## Jak to działa w praktyce
 
-Engagement Manager działa na styku biznesu i operacji. Jest kluczowym partnerem dla klienta na poziomie dyrektorskim (Sponsorzy, Executive Stakeholders) oraz mentorem i wsparciem dla podległych Project Managerów.
+W praktyce Engagement Manager to "ubezpieczenie polityczne" i zderzak pomiędzy chłodnym podejściem zespołu IT (Delivery), a biznesowymi emocjami zarządu po stronie Klienta (Stakeholders). Pilnuje, żeby inżynierowie nie obrazili Sponsora, a Sponsor nie zamęczył inżynierów.
 
-Typowe zadania Engagement Managera:
+Działanie dzieli się na trzy kroki:
 
-* nadzór nad uruchomieniem współpracy (onboarding klienta, uzgodnienie Governance Model),
-* monitorowanie rentowności i marży finansowej na koncie klienta,
-* pełnienie roli najwyższego punktu eskalacji operacyjnej przed zaangażowaniem zarządu,
-* regularne badanie satysfakcji klienta i dbanie o wysoki wskaźnik retencji (zatrzymania kontraktu),
-* koordynowanie procesów renegocjacji umów, stawek oraz rozszerzania zespołów.
+1. **Ustawienie Systemu Rządów (Governance Setup):** Na start EM twardo narzuca ramy współpracy – od poziomu operacyjnych statusów po QBR (Kwartalne Przeglądy z Zarządem). Organizuje kto, kiedy i o co ma prawo się kłócić na piśmie.
+2. **Aktywne Łagodzenie Pożarów (De-escalation):** Jeśli PM ugrzęźnie na przepychance mailowej o drobny paragraf zakresu, EM pociąga za sznurki i załatwia kompromis na nieformalnym obiedzie lub wideorozmowie z Dyrektorem ds. Klienta, omijając tryby biurokracji.
+3. **Generowanie Wartości w Tle (Farming):** Podczas gdy PM dowozi bieżący pożar (zamyka system), EM słucha potrzeb klienta i inicjuje pomysł, żeby oprócz wdrożonego ERP, dosprzedać Klientowi integrację z danymi w chmurze (Upselling i dbanie o P&L klienta).
 
 ## Przykład z projektu
 
@@ -49,17 +47,11 @@ Typowe zadania Engagement Managera:
 2. Eskalacja omija projekt. Gdy na poziomie PM-PM dochodzi do klinczu (tzw. deadlock), Engagement Manager bierze telefon i dzwoni do swojego odpowiednika (np. członka zarządu klienta). Omijają operacyjny poziom, co pozwala szybko odblokować projekt od góry.
 3. Rozszerzanie kontraktu (Upselling). Kiedy projekt ma się dobrze, to EM (a nie PM) wyczuwa szansę u klienta i mówi: "Słuchaj, wdrożyliśmy wam fajny moduł HR, a jak radzicie sobie z logistyką? Mamy gotowe rozwiązanie". EM odpowiada za wzrost wartości klienta (Customer Lifetime Value).
 
-
 ## Gdzie to się pojawia
 
-Engagement Manager pojawia się w:
-
-* dużych firmach doradczych (consulting), globalnych agencjach i software house'ach obsługujących klientów enterprise,
-* strukturach Governance dużych programów i transformacji biznesowych,
-* cyklicznych przeglądach strategicznych (Steering Committee, QBR),
-* fazach transformacji sprzedaży w delivery (Handover ze sprzedaży do operacji).
-
-Dla PM-a Engagement Manager to tarcza ochronna i doradca. PM raportuje do EM-a ryzyka, które mogą wpłynąć na ogólną relację z klientem lub rentowność kontraktu.
+* Spotkania rad nadzorczych nadzorujących wielkie, globalne portfele projektowe (Steering Committees).
+* Cykliczne procesy kontroli marży oraz obrony kosztów na dedykowanym rachunku strat i zysków u klienta (QBR).
+* Sytuacje zakładania tzw. 'War-room' podczas utraty relacji zaufania biznesowego przez Project Managera (Eskalacje poziomu 3).
 
 ## Powiązania
 

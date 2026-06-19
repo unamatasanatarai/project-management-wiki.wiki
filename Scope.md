@@ -16,19 +16,13 @@ Dla PM-a scope jest podstawą planowania czasu, kosztów, zasobów, ryzyk i chan
 
 ## Jak to działa w praktyce
 
-Scope powinien być opisany na tyle konkretnie, żeby dało się odróżnić pracę w zakresie od pracy poza zakresem. Może obejmować funkcje, procesy, integracje, dokumentację, migracje danych, testy, szkolenia i wdrożenie.
+W praktyce Scope to "Kordon Graniczny". Wszelka praca deweloperska mieszcząca się w opisie wewnątrz kordonu jest opłacona. Wszelka praca o centymetr za kordonem jest traktowana jako osobny, płatny aneks projektowy.
 
-Dobry opis scope zawiera:
+Działanie dzieli się na trzy kroki:
 
-* elementy in scope,
-* elementy out of scope,
-* deliverables,
-* założenia,
-* ograniczenia,
-* kryteria akceptacji,
-* zależności.
-
-Scope może się zmieniać, ale zmiana powinna być świadoma i zatwierdzona.
+1. **Wylistowanie Deklaracji Włączeń (Inclusions):** Bezkompromisowe i bardzo chirurgiczne wymienienie co będzie oddane (np. zamiast "Sklep internetowy", wpisuje się "3 podstrony - Koszyk, Logowanie i Regulamin zintegrowane w Next.js").
+2. **Definiowanie Wykluczeń (Exclusions):** Kluczowa i najpotężniejsza broń Menedżera Projektu. Twarde wypisanie na umowie tego, czego zespół w 100% nie dotyka (np. "Przeniesienie waszych zdjęć do nowego systemu jest Out of Scope").
+3. **Zamrożenie Ramy (Scope Baselining):** Odebranie podpisów od dyrektorów firmy na tak zbudowanym dokumencie, stającym się Prawem Projektowym. Odtąd wejście w obszar "Wykluczeń" wymaga oficjalnej procedury zmiany kontroli (Change Control).
 
 ## Przykład z projektu
 
@@ -57,18 +51,9 @@ Scope może się zmieniać, ale zmiana powinna być świadoma i zatwierdzona.
 
 ## Gdzie to się pojawia
 
-Scope pojawia się w:
-
-* project charter,
-* SoW,
-* backlogu,
-* harmonogramie,
-* estymacji,
-* change control,
-* status reportach,
-* odbiorze projektu.
-
-W codziennej pracy scope pomaga odpowiedzieć: „czy ta praca należy do projektu?”.
+* Przy podpisywaniu dokumentu zlecenia wykonawczego (Statement of Work - SoW), na styku działów prawnych, handlowych i produkcyjnych.
+* Jako fundament przy wycenie projektów (Estimation), uświadamiając zespołowi jak ogromną rzeczą jest dodanie integracji z "Jeszcze jednym bankiem".
+* W codziennych bitwach PM-a z klientem zgłaszającym Błędy (Bug Reports), odrzucając te, które de facto są "Prośbą o nową funkcjonalność" (Feature Request), której Scope nigdy nie obejmował.
 
 ## Powiązania
 
@@ -81,11 +66,9 @@ W codziennej pracy scope pomaga odpowiedzieć: „czy ta praca należy do projek
 
 ## Typowe błędy / nieporozumienia
 
-* Scope opisany tylko ogólnie. „Wdrożenie CRM” nie wystarcza bez granic i deliverables.
-* Brak out of scope. To zostawia miejsce na domysły.
-* Traktowanie scope jako stałego mimo zmian biznesowych. Zmiany są możliwe, ale wymagają decyzji.
-* Dopisywanie małych rzeczy bez analizy. Małe zmiany sumują się w duży problem.
-* Brak powiązania z akceptacją. Zakres musi dać się odebrać.
+* **Zakres Abstrakcyjny.** Zapisanie wymagań jako "Stworzymy innowacyjny serwis", z czego prawnik w sądzie i programista przy kodzie nie zrozumieją kompletnie nic.
+* **Brak Wykluczeń (Out-of-Scope).** Zapomnienie o dopisaniu tego, czego na 100% NIE robimy, co otwiera pole do naciągania agencji na darmową pracę "bo przecież to było domyślne".
+* **Kryteria Widma.** Rozpisanie pięknych celów, ale niewpisanie metryk, kiedy zadanie uważamy technicznie za zakończone (Definition of Done), przez co odbiory ciągną się w nieskończoność.
 
 ## Różnica między scope a requirements
 

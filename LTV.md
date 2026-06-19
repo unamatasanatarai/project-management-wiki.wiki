@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się LTV. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce wskaźnik LTV (Lifetime Value) pozwala firmom kupować klientów "na kredyt". Jeśli firma wie z matematyki, że przeciętny klient na dłuższą metę zapłaci 5000 złotych, to w dziale marketingu można uruchomić budżet i wydać na jego kliknięcie 2000 złotych, nawet jeśli pierwszy opłacony abonament będzie kosztował zaledwie stówę.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy LTV staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Szacowanie Trwałości (Lifespan):** Analityk danych wyciąga średnią długość życia subskrypcji. Po ilu miesiącach klient kasuje konto w aplikacji (Churn)? "Zwykle po 24 miesiącach".
+2. **Szacowanie Przychodu Z Klienta:** Firma bada, ile przeciętnie zostawia u nas miesięcznie. "Kupuje abonament za 50 zł, ale co drugi dokupuje paczkę diamentów za 10 zł. Średnio to 55 zł miesięcznie".
+3. **Wyliczenie (LTV = Wartość x Czas):** LTV tego produktu wynosi: 55 zł x 24 miesiące = 1320 zł.
 
 ## Przykład z projektu
 
@@ -43,13 +47,11 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Zwiększanie LTV a nie obniżanie CAC. Zespoły często skupiają się na cięciu kosztów (np. taniej produkować reklamę, zatrudniać tańszych programistów). Lepszy PM skupi się na podnoszeniu LTV. Inicjuje projekty tzw. "Up-sellingu" (sprzedawania droższych pakietów) i ulepszania UX, aby zmniejszyć irytację klienta i tym samym zmniejszyć Churn (wskaźnik odejść). Utrzymanie lojalnego klienta przez miesiąc dłużej dramatycznie podnosi jego LTV.
 3. Ostrożne estymowanie LTV bez danych. W nowych projektach start-upowych "Lifetime Value" jest wróżeniem z fusów. Sponsorzy często mówią "Zakładamy, że klient zostanie z nami 5 lat, więc LTV to 6000 zł". Dobry PM kwestionuje takie założenia, dopóki z analityki (np. Mixpanel) nie spłyną twarde dane kohortowe pokazujące, jak szybko po instalacji aplikacji nowi użytkownicy zapominają o jej istnieniu i ją kasują.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* W zarządzie (C-Level) przy decydowaniu, jak bardzo można "przepalić" pieniądze inwestorów (VC) na kupno ruchu w sieci w fazie wzrostu startupu.
+* W narzędziach analitycznych jak Mixpanel czy Amplitude przy analizie rentowności projektów cyfrowych.
+* Jako fundament wycen całych spółek, gdzie wartość firmy to de facto suma LTV wszystkich jej aktualnych i przyszłych klientów.
 
 ## Powiązania
 

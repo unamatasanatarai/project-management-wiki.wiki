@@ -16,18 +16,13 @@ Dla PM-a milestone jest miejscem, w którym można sprawdzić postęp, ryzyka i 
 
 ## Jak to działa w praktyce
 
-Milestone powinien być opisany jako osiągnięty stan, nie jako aktywność. Dobry milestone brzmi: „UAT zakończony i zaakceptowany”, „Architektura zatwierdzona”, „Go-live wykonany”, „Zakres MVP zamrożony”.
+W praktyce Milestone to twardy punkt, do którego biegną wszystkie zależności harmonogramu. Osiągnięcie Milestone'a uwalnia projekt do następnej dużej fazy działania, a często powiązane jest z wyzwoleniem kolejnej płatności.
 
-W praktyce milestone ma:
+Działanie dzieli się na trzy kroki:
 
-* nazwę,
-* datę planowaną,
-* kryterium osiągnięcia,
-* ownera lub odpowiedzialny obszar,
-* zależności,
-* status, np. on track, at risk, delayed.
-
-Milestone nie powinien zastępować szczegółowego harmonogramu. Jest warstwą kontrolną nad planem, szczególnie przy raportowaniu do osób, które nie potrzebują widzieć każdego taska.
+1. **Ustalenie Binarnych Granic (Zero-Duration):** Milestone definiuje się na osi jako znacznik czasu równy ZERO dni pracy.
+2. **Podpięcie Pod Decyzje Biznesowe (Go/No-Go):** Punkt kontrolny wymaga fizycznego podpisu zarządu, aby przepuścić ruch dalej i uruchomić kolejne wydatkowanie z budżetu.
+3. **Wyliczanie Ryzyk na Głównym Harmonogramie:** Wszelkie opóźnienia deweloperskie uderzające w harmonogram muszą ostatecznie wpływać na datę kluczowego Milestone'a, by dać PM-owi dowód dla dyrekcji ("Jesteśmy na żółto/czerwono z Kamieniem #3").
 
 ## Przykład z projektu
 
@@ -53,20 +48,11 @@ Milestone nie powinien zastępować szczegółowego harmonogramu. Jest warstwą 
 2. Zrozumiałość dla Biznesu (Business Language). Gdy PM prezentuje sponsorom harmonogram za pomocą Milestone'ów, musi używać języka, który oni rozumieją. Nazwanie punktu "Zakończenie refaktoringu bazy SQL i migracji na Postgres" interesuje tylko IT. Dla biznesu ten sam Kamień Milowy powinien brzmieć: "System gotowy do obsługi 100 000 jednoczesnych użytkowników bez awarii serwera (Milestone 3)". Dzięki temu biznes wie, co w ogóle finansuje, a prezes i dyrektor nie przysypiają na spotkaniach Komitetu Sterującego.
 3. Powiązanie z decyzyjnością (Stage-Gates). W zaawansowanym zarządzaniu projektami Kamień Milowy pełni funkcję tzw. "Stage-Gate" (bramki etapowej) w modelu Go/No-Go. Oznacza to, że po dotarciu do tego punktu w osi czasu cała produkcja "Zatrzymuje się na twardo" i zarząd siada przy stole podejmując decyzję: "Włożyliśmy już w projekt milion, dotarliśmy do Kamienia nr 2. Analityka pokazuje, że rynek nam uciekł. Projekt traci sens biznesowy". Milestone chroni organizację przed ślepym podążaniem za zaplanowanym harmonogramem tylko dlatego, że "tak było w planie".
 
-
 ## Gdzie to się pojawia
 
-Milestones pojawiają się w:
-
-* milestone planie,
-* harmonogramie projektu,
-* status reportach,
-* steering committee,
-* stage gate,
-* planie wdrożenia,
-* kontrakcie lub SoW, jeśli płatności są powiązane z etapami.
-
-W codziennej pracy PM używa milestone'ów do rozmowy o tym, czy projekt osiąga istotne punkty, a nie tylko czy zespół jest zajęty.
+* Przy fakturowaniu podwykonawców, stanowiąc żelazną barierę przed wyciekiem gotówki, póki klient nie odklika zielonego "Zatwierdzono".
+* Przy projektach unijnych lub z dofinansowaniem od rządów, gdzie udowodnienie zrealizowania Kamieni Milowych jest wymogiem spłaty grantów.
+* Na pierwszych stronach każdego Status Reportu wysyłanego do Sponsorów Biznesowych Projektu.
 
 ## Powiązania
 

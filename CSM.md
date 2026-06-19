@@ -16,14 +16,13 @@ Podczas gdy PM skupia się na dowożeniu projektu w terminie, a Account Manager 
 
 ## Jak to działa w praktyce
 
-CSM wkracza do akcji najczęściej pod koniec fazy wdrożeniowej lub tuż po uruchomieniu produkcyjnym (Go-Live) i prowadzi klienta przez cały cykl życia produktu.
+W praktyce Customer Success Manager jest "adwokatem klienta" po podpisaniu umowy. Jego celem nie jest wciskanie nowych licencji (to robi Sales), ani dowożenie kodu (to robi PM), tylko pomoc w tym, by klient wyciągnął realną wartość z zakupionego oprogramowania.
 
-Typowe zadania Customer Success Managera:
-* prowadzenie procesu onboardingu i szkoleń dla użytkowników końcowych klienta,
-* monitorowanie wskaźników zdrowia klienta (Health Score) na podstawie realnego użycia systemu (Product Adoption),
-* regularne spotkania z klientem w celu omawiania sukcesów i zbierania feedbacku produktowego,
-* proaktywne diagnozowanie barier w korzystaniu z systemu i proponowanie rozwiązań,
-* współpraca z działem Product Managementu w celu przekazywania głosu klienta (Voice of the Customer) do roadmapy produktu.
+Działanie dzieli się na trzy kroki:
+
+1. **Przejęcie Projektu (Handover):** Kiedy IT kończy wdrażać system (Go-Live), PM robi transfer wiedzy do CSM-a (jakie były wyzwania, jakich modułów klient boi się najbardziej).
+2. **Onboarding i Edukacja:** CSM dzwoni do użytkowników biznesowych u klienta (nie do dyrektorów, ale do ludzi klikających w system) i prowadzi krótkie szkolenia adopcyjne "jak wygenerować ten ważny dla Was raport".
+3. **Analiza Zdrowia (Health Check):** Co miesiąc CSM loguje się do statystyk platformy i widzi: "Kupili licencje dla 500 osób, a loguje się tylko 20". Dzwoni więc do klienta i planuje wspólną strategię ratunkową (zapobieganie Churnowi).
 
 ## Przykład z projektu
 
@@ -46,27 +45,21 @@ Typowe zadania Customer Success Managera:
 2. Nie mylenie CSM-a ze Wsparciem Technicznym (Support). Support rozwiązuje problem "nie mogę się zalogować" (reaktywność). CSM rozwiązuje problem "loguję się, ale ten system nie ułatwia mi pracy" (proaktywność).
 3. Ścisła współpraca z CSM na etapie zamykania projektu (Project Closure). To CSM będzie "właścicielem" projektu z perspektywy operacyjnej, więc musi zaakceptować jakość oddawanego kodu.
 
-
 ## Gdzie to się pojawia
 
-CSM pojawi się w:
-* firmach produktowych SaaS (Software as a Service) i organizacjach usługowych ukierunkowanych na długofalowe partnerstwo,
-* fazach powdrożeniowych (Hypercare / Maintenance),
-* procesach analizy satysfakcji klienta (NPS/CSAT),
-* strategiach zapobiegania utracie klientów (Churn Mitigation).
-
-PM współpracuje z CSM-em w fazie zamykania projektu (Handover), przekazując mu wiedzę o specyfice wdrożonego rozwiązania i kluczowych osobach po stronie klienta.
+* Firmy sprzedające oprogramowanie w modelu subskrypcyjnym (SaaS).
+* Faza "Hypercare" tuż po wdrożeniu skomplikowanego systemu klasy Enterprise.
+* Plany ratunkowe dla kluczowych klientów (Key Accounts), których wskaźniki użycia lecą w dół.
 
 ## Powiązania
 
-* [Account Manager](Account-Manager) – CSM ściśle z nim współpracuje; CSM dba o satysfakcję i adopcję, co przygotowuje grunt dla AM-a do odnowienia umowy lub up-sellingu.
-* [Client / Customer](Client-Customer) – główny podmiot opieki CSM-a, reprezentowany na poziomie użytkowników operacyjnych i biznesu.
-* [MVP](MVP) – CSM pomaga zebrać feedback od pierwszych użytkowników MVP, co decyduje o kierunku dalszego rozwoju produktu.
-* [Onboarding](Onboarding) – kluczowy proces prowadzony przez CSM na starcie życia klienta z nowym systemem.
+* [Account Manager](Account-Manager)
+* [Churn](Churn)
+* [SaaS](SaaS)
+* [ROI](ROI)
 
 ## Typowe błędy / nieporozumienia
 
-* Mylenie CSM-a ze wsparciem technicznym (Helpdesk / Support). CSM nie jest od naprawiania niedziałających guzików i resetowania haseł. Support działa reaktywnie (gdy coś się zepsuje), CSM działa proaktywnie (uczy, jak wyciągać większą wartość z działającego systemu).
-* Reaktywne działanie. Odzywanie się do klienta dopiero miesiąc przed wygaśnięciem umowy z pytaniem, czy przedłuża subskrypcję. Jeśli klient był niezadowolony przez cały rok, na ratowanie relacji jest już za późno.
-* Brak znajomości biznesu klienta. Doradzanie klientowi bez zrozumienia, jak zarabia jego firma. CSM musi rozmawiać językiem celów biznesowych klienta, a nie tylko funkcjonalności systemu.
-* Brak twardych metryk adopcji. Opieranie oceny zdrowia klienta na subiektywnym odczuciu („wydaje mi się, że są zadowoleni”), zamiast na analizie realnych danych telemetrycznych z systemu.
+* **Mylenie CSM ze Wsparciem Technicznym (Helpdesk).** Klienci zgłaszają CSM-owi awarię drukarki lub niedziałający login. CSM zaczyna działać reaktywnie (gasić pożary), zamiast uczyć klienta proaktywnego wykorzystywania narzędzia.
+* **Wchodzenie w drogę Sprzedaży (Sales Clash).** CSM zauważa, że klient potrzebuje nowego modułu i bez poinformowania Account Managera wysyła mu cennik, co prowadzi do wojny o prowizję i niespójnego przekazu przed klientem.
+* **Ignorowanie twardych danych telemetrycznych.** CSM bazuje na tym, że "dyrektor klienta go lubi i uśmiecha się na spotkaniach", ignorując fakt, że statystyki logowań użytkowników spadły o 80%. Gdy przychodzi czas przedłużenia umowy, dyrektor uśmiecha się i rezygnuje z usług (tzw. Watermelon Status - z wierzchu zielono, w środku czerwono).

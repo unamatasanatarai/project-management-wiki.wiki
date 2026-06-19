@@ -16,9 +16,13 @@ Dla sponsora i klienta to gwarancja, że pierwotne ustalenia są mierzalne, a dl
 
 ## Jak to działa w praktyce
 
-Gdy harmonogram (np. wykres Gantta lub lista kamieni milowych) zostanie zaakceptowany przez klienta i sponsora, PM klika w programie (np. MS Project, Jira Advanced Roadmaps) przycisk „Set Baseline”. System zapisuje wtedy kopie wszystkich planowanych dat.
+W praktyce Schedule Baseline to "Zabetonowana Obietnica". PM zdejmuje ze stołu wszelkie potajemne próby renegocjacji dat przez "rozmywanie harmonogramu", zmuszając firmę do przyznania się do błędów czasowych na wczesnym etapie (Variance).
 
-Podczas trwania projektu, gdy rzeczywiste zadania zaczynają się rozjeżdżać, system rysuje na wykresie dwa paski: pierwotny (szary/Baseline) i aktualny (kolorowy). Różnica między nimi to odchylenie (Variance), które raportuje się do komitetu sterującego.
+Działanie dzieli się na trzy kroki:
+
+1. **Zamrożenie Planu w Systemie (Baselining):** Na starcie projektu, PM zapisuje wypracowany z zespołem plik Excela lub Ganta pod konkretną nazwą (albo klika opcję "Set Baseline"). Odtąd dokument ten traktuje się z mocą wyroku prawnego – nikt nie ma prawa go zmienić bez zgody rady nadzorczej (Steering Committee).
+2. **Pływanie Realnego Harmonogramu (Drifting):** Tworzy się osobną roboczą kopię bieżącego harmonogramu. Kiedy inżynier choruje, PM ma pełne prawo przesuwać terminy w tym bieżącym pliku i aktualizować pracę (Agile/Flexible Scheduling).
+3. **Analiza Odchyleń i Kary (Variance Review):** Co tydzień nakłada się bieżący (opóźniony) harmonogram na pierwotny zamrożony obraz Baseline. Różnica wygenerowanych dni uderza do Zarządu jako twardy wskaźnik katastrofy lub rewelacyjnych postępów.
 
 ## Przykład z projektu
 

@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się ERS. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce ERS chroni e-commerce przed zjawiskiem "kupowania przychodów". Zamiast cieszyć się z wysokiego ROAS (Return on Ad Spend), PM wymusza liczenie ERS, bo ERS rozmawia twardym językiem o ucinaniu zysku firmy, a nie wirtualnym zwrotem z reklamy.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy ERS staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Mapowanie Twardej Marży:** Zespół analityczny zderza koszty reklamy z faktycznymi kosztami i prowizjami, a nie z przychodem brutto. Ustalają, ile realnego tłuszczu (zysku) można bezpiecznie pożreć.
+2. **Zdefiniowanie Granicy Bólu (Threshold):** Na podstawie marżowości, PM nakłada kaganiec, określając maksymalny akceptowalny pułap ERS, np. do 12%. Jak ERS wynosi 15% – to znaczy że firma pali pieniędzmi w piecu, udając sukces przychodowy.
+3. **Agresywna Kontrola Ścieżek (Dynamic Bidding):** PM na żywo (często na bieżących, dziennych dashboardach) wycina te kampanie lub segmenty reklam, w których ERS jest za wysoki, pompując agresywnie tamte kampanie, gdzie ERS jest poniżej "granicy bólu".
 
 ## Przykład z projektu
 
@@ -43,25 +47,23 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Automatyzacja wyłączania strat. W dynamicznych projektach e-commerce raport ERS nie może być robiony w Excelu raz w miesiącu. Musi być częścią Dashboardu odświeżanego codziennie, z podpiętymi alertami na kanałach Slack/Teams.
 3. Obliczanie ERS dla różnych kanałów. Zespół musi wiedzieć, że ERS dla kanału "Influencerzy" wynosi 25% (strata), a dla "Newslettera" tylko 2% (czysty zysk). PM przesuwa pieniądze tam, gdzie ERS jest najniższy.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Analiza opłacalności w dynamicznym e-commerce i wycena kampanii PPC/Performance.
+* Dyskusje marżowe pomiędzy Zarządem a Dyrektorem Marketingu na koniec Q4 (np. po Black Friday).
+* Bieżąca korekta planów budżetowych projektów w fazie mocnej skalowalności (Scale-up).
 
 ## Powiązania
 
-* [CSAT](CSAT) - powiązane pojęcie z tego samego obszaru: Analityka i Dane.
-* [LTV](LTV) - powiązane pojęcie z tego samego obszaru: Analityka i Dane.
-* [OCR](OCR) - powiązane pojęcie z tego samego obszaru: Analityka i Dane.
-* [GCP](GCP) - powiązane pojęcie z tego samego obszaru: Analityka i Dane.
-* [KPI](KPI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
-* [ROI](ROI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
+* [CSAT](CSAT)
+* [LTV](LTV)
+* [OCR](OCR)
+* [GCP](GCP)
+* [KPI](KPI)
+* [ROI](ROI)
 
 ## Typowe błędy / nieporozumienia
 
-* **Używanie skrótu bez wspólnej definicji.** Ten sam termin może znaczyć coś innego dla sprzedaży, IT, marketingu i zarządu, dlatego warto dopisać roboczą interpretację w dokumentacji projektu.
-* **Traktowanie pojęcia jako celu samego w sobie.** ERS ma pomagać w decyzjach lub pracy operacyjnej, a nie zastępować analizę problemu, danych i odpowiedzialności.
-* **Brak przełożenia na działanie.** Jeśli po użyciu pojęcia nie wiadomo, kto co robi dalej, termin nie spełnił swojej funkcji.
+* **Kierowanie się wyłącznie przychodem (ROAS).** Firma świętuje wielki sukces sprzedażowy z reklam, nie widząc (bez wskaźnika ERS), że wszystkie te zyski ledwo pokryły wysokie opłaty marketingowe i w efekcie wygenerowały ujemne przepływy dla firmy.
+* **Liczenie na jednej liczbie w firmach o wielu produktach.** Ustawienie uśrednionego ERS np. 15% na cały sklep, kiedy produkt "A" ma bardzo małą marżę, a "B" wielką marżę, co doprowadza do fałszywych odcięć.
+* **Liczenie raz na miesiąc w excelu.** Brak wpięcia tego wskaźnika na automatyczny pulpit (Dashboard) sprawia, że spadek konwersji przez 3 dni puszcza połowę marży z dymem bez wiedzy PM-a.

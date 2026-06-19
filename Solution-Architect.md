@@ -16,19 +16,13 @@ Dla PM-a Solution Architect jest kluczowy przy estymacji, identyfikacji ryzyk te
 
 ## Jak to działa w praktyce
 
-Solution Architect pracuje z BA, PM, developerami, DevOps, security, Enterprise Architectem i interesariuszami biznesowymi. Przygotowuje projekt rozwiązania, opis integracji, decyzje technologiczne i ograniczenia.
+W praktyce Architekt Rozwiązania jest jak "Urbanista" w wielkim projekcie budowlanym. Nie muruje ścian (tym zajmują się programiści i Architekci Oprogramowania), ale dba o to, by 10 wielkich budynków IT stworzyło w firmie funkcjonalne miasto z wodociągami.
 
-Typowe zadania:
+Działanie dzieli się na trzy kroki:
 
-* projektowanie architektury rozwiązania,
-* analiza wymagań technicznych i niefunkcjonalnych,
-* wybór wzorców integracyjnych,
-* identyfikacja ryzyk technicznych,
-* wsparcie estymacji,
-* uzgodnienia z Enterprise Architectem i security,
-* review implementacji pod kątem zgodności z koncepcją.
-
-Dobry Solution Architect nie projektuje w izolacji. Musi rozumieć cel biznesowy, ograniczenia projektu i realne możliwości zespołu.
+1. **Rozbiórka Procesu Biznesowego (Decomposition):** Architekt schodzi do piwnicy korporacyjnej, oglądając jak stare oprogramowanie klienta oddycha, po czym konfrontuje marzenia Zarządu o potężnych aplikacjach AI z brutalnymi limitami posiadanych na firmowych dyskach serwerów bazodanowych.
+2. **Projekcja Szkieletu (High-Level Design):** Tworzenie żelaznego, zabetonowanego zestawu dokumentów inżynieryjnych, decydując centralnie, że nowa aplikacja korzysta tylko z AWS, jej wiadomości idą przez Kafkę, a stare systemy odpytywane są formatem REST.
+3. **Dyktatura Kompatybilności (Implementation Governance):** Podczas gdy 4 odrębne zespoły klepią kod źródłowy, SA stale kontroluje ramy na styku (Integracjach). Wymusza dyscyplinę na programistach by kod nie odbiegł od założeń przepustowości dla milionów klientów w docelowej instalacji.
 
 ## Przykład z projektu
 
@@ -57,17 +51,9 @@ Dobry Solution Architect nie projektuje w izolacji. Musi rozumieć cel biznesowy
 
 ## Gdzie to się pojawia
 
-Solution Architect pojawia się w:
-
-* discovery technicznym,
-* projektowaniu rozwiązania,
-* estymacji złożonych inicjatyw,
-* projektach integracyjnych,
-* review architektury,
-* rozmowach o security i NFR,
-* przygotowaniu SoW lub proposal.
-
-W codziennej pracy PM powinien angażować Solution Architecta wcześnie, gdy decyzje techniczne wpływają na koszt, zakres, termin lub ryzyko.
+* Na etapie Fazy Odkrywania (Discovery / Pre-sales), budując kosztorysy serwerowe i licencyjne zanim klient podpisze cokolwiek.
+* Podczas gigantycznych katastrof produkcyjnych (Severity 1 Outages), służąc jako najwyższa instancja decyzyjna w zakresie tego, który komponent sieci padł.
+* Przy zatwierdzaniu Wymagań Niefunkcjonalnych (NFRs) np. nakazując prawnikom i PM-owi wpisanie w kontrakt klauzuli o "Maksymalnej wydajności do 10,000 użytkowników, powyżej której serwery mogą legalnie zwolnić".
 
 ## Powiązania
 
@@ -80,11 +66,9 @@ W codziennej pracy PM powinien angażować Solution Architecta wcześnie, gdy de
 
 ## Typowe błędy / nieporozumienia
 
-* Architektura bez kontekstu biznesowego. Rozwiązanie może być technicznie poprawne, ale za drogie lub nieadekwatne.
-* Włączenie architekta za późno. Wtedy kluczowe decyzje są już podjęte bez analizy konsekwencji.
-* Dokumentacja bez decyzji. Diagramy są użyteczne tylko wtedy, gdy pomagają zespołowi budować i utrzymywać system.
-* Ignorowanie NFR. Wydajność, bezpieczeństwo i dostępność trzeba projektować, nie doklejać na końcu.
-* Mylenie Solution Architecta z Enterprise Architectem. Jeden projektuje konkretne rozwiązanie, drugi pilnuje spójności całej organizacji.
+* **Sztuka dla Sztuki (Overengineering).** Projektowanie kosmicznego, najnowszego rozwiązania z użyciem wielkich silników AI i Blockchaina do małej bazy danych u fryzjera, przepalając gigantyczny budżet startowy klienta.
+* **Ignorowanie Granic Maszyn (NFRs).** Wykonanie wspaniałej logiki procesowej, zupełnie pomijając uwarunkowania fizyczne sprzętu (np. system padnie przy 5 logowaniach na sekundę).
+* **Wieżowiec z Kości Słoniowej.** Architekt malujący piękne i drogie diagramy z dala od brudu produkcyjnego i nigdy nie rozmawiający z programistami klepiącymi na co dzień bazę, z której oprogramowanie powstaje.
 
 ## Różnica między Solution Architect a Technical Lead
 

@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się CARE. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce CARE to technika sprzedażowa (Social Selling), odrzucająca dzwonienie "na zimno" z ofertą. Zamiast tego handlowiec buduje autorytet eksperta, rozwiązując problemy w sieci (np. na LinkedIn), by docelowo to klient zapytał go o wycenę.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy CARE staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Nawiązanie Relacji (Connect & Answer):** Account Manager obserwuje posty Dyrektorów IT. Gdy któryś narzeka na migrację do chmury, AM nie wysyła oferty, tylko merytoryczny komentarz lub darmowy poradnik (Answer).
+2. **Budowa Zaufania (Respect):** Handlowiec szanuje czas klienta. Nie stosuje agresywnego "pushu", jeśli klient nie wykazuje inicjatywy. Celem jest zakotwiczenie się w świadomości jako ekspert (Top of Mind).
+3. **Pielęgnowanie Leada (Engage):** AM cyklicznie publikuje case studies (często przygotowane przez PM-ów) na swoim profilu. Kiedy u klienta pojawia się budżet i projekt, klient podświadomie zgłasza się do tego eksperta, a nie do konkurencji.
 
 ## Przykład z projektu
 
@@ -45,25 +49,22 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Chronienie eksperckiego czasu zespołu technicznego — dopóki metoda "CARE" nie wygeneruje oficjalnego leada z budżetem (zakwalifikowanego w BANT), nie marnujemy godzin architektów na przedsprzedaż.
 3. Budowanie spójności komunikacji między tym, jak firma "sprzedaje wiedzę" w Internecie, a tym jak prowadzi potem faktyczne spotkania inicjujące projekt.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Działania przedsprzedażowe B2B (Pre-sales) przed pojawieniem się formalnego przetargu (RFP).
+* Współpraca działów marketingu, sprzedaży i delivery przy tworzeniu merytorycznych Case Studies.
+* Sesje szkoleniowe dla zespołów handlowych (Sales Enablement) z obszaru Social Selling.
 
 ## Powiązania
 
-* [B2B](B2B) - powiązane pojęcie z tego samego obszaru: Sprzedaż, Negocjacje i Customer Success.
-* [B2C](B2C) - powiązane pojęcie z tego samego obszaru: Sprzedaż, Negocjacje i Customer Success.
-* [BANT](BANT) - powiązane pojęcie z tego samego obszaru: Sprzedaż, Negocjacje i Customer Success.
-* [MEDDIC](MEDDIC) - powiązane pojęcie z tego samego obszaru: Sprzedaż, Negocjacje i Customer Success.
-* [KPI](KPI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
-* [ROI](ROI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
+* [B2B](B2B)
+* [B2C](B2C)
+* [BANT](BANT)
+* [MEDDIC](MEDDIC)
+* [Pre-sales](Pre-sales)
 
 ## Typowe błędy / nieporozumienia
 
-* **Używanie skrótu bez wspólnej definicji.** Ten sam termin może znaczyć coś innego dla sprzedaży, IT, marketingu i zarządu, dlatego warto dopisać roboczą interpretację w dokumentacji projektu.
-* **Traktowanie pojęcia jako celu samego w sobie.** CARE ma pomagać w decyzjach lub pracy operacyjnej, a nie zastępować analizę problemu, danych i odpowiedzialności.
-* **Brak przełożenia na działanie.** Jeśli po użyciu pojęcia nie wiadomo, kto co robi dalej, termin nie spełnił swojej funkcji.
+* **Używanie CARE jako wymówki dla braku wyników.** Sytuacja, w której handlowiec miesiącami pisze komentarze na LinkedIn ("Angażuję się"), ignorując twarde domykanie sprzedaży z zakwalifikowanymi leadami (BANT).
+* **Oferowanie zbyt szybkiej sprzedaży na siłę.** Wejście w tryb "Answer" (odpowiadanie na post), tylko po to, by w drugim zdaniu wcisnąć link do kalendarza z tekstem "kup nasz produkt", co natychmiast pali relację.
+* **Marnowanie czasu inżynierów (Delivery).** Wciąganie Architektów i PM-ów w nieskończone darmowe konsultacje z "potencjalnymi" klientami w Internecie, które nie mają żadnego budżetu i nie przeszły kwalifikacji.

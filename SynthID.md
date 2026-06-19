@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się SynthID. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce SynthID to "Niewidzialny Barwnik" wlewany na poziomie matematycznym (pikselowym/fonicznym) w materiały generowane przez sztuczną inteligencję (Sztuczne Zdjęcia, Wideo z Sora, Głos z ElevenLabs). 
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy SynthID staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Osadzenie Barwnika w Rdzeniu (Embedding):** Kiedy model AI (np. Imagen) generuje twarz, w fazie tworzenia obrazu zaszumia poszczególne piksele według ukrytego matematycznego klucza, niezauważalnie dla ludzkiego oka.
+2. **Próba Przetrwania Zniszczenia (Robustness):** Materiał z wtopionym "Szumem" jest publikowany w sieci. Ktoś robi mu print screena, nakłada filtry Instagrama, kompresuje do gorszej jakości JPEG.
+3. **Skaner Autentyczności (Detection):** Systemy weryfikacyjne "patrzą" na skompresowany i pocięty obraz i przez odwrotny algorytm z całkowitą pewnością odnajdują w nim oryginalne układy ziaren z SynthID, jednoznacznie kategoryzując plik jako produkt sztuczny.
 
 ## Przykład z projektu
 
@@ -47,10 +51,9 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Przy narzucaniu rygorystycznych Wymagań Architektonicznych (Non-Functional Requirements) dla wielkich wdrożeń AI w bankach i systemach medialnych podlegających prawu prasowemu.
+* Podczas paniki prawnej w korporacji przy walce z Deepfake'ami, by bezspornie oddzielić prawdziwe zdjęcia wykonane przez pracowników od materiałów wyplutych z farm serwerowych LLM.
+* W integracjach z międzynarodowymi bazami śledzenia zaufania do treści (np. standardy C2PA).
 
 ## Powiązania
 
@@ -63,6 +66,6 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Typowe błędy / nieporozumienia
 
-* **Używanie skrótu bez wspólnej definicji.** Ten sam termin może znaczyć coś innego dla sprzedaży, IT, marketingu i zarządu, dlatego warto dopisać roboczą interpretację w dokumentacji projektu.
-* **Traktowanie pojęcia jako celu samego w sobie.** SynthID ma pomagać w decyzjach lub pracy operacyjnej, a nie zastępować analizę problemu, danych i odpowiedzialności.
-* **Brak przełożenia na działanie.** Jeśli po użyciu pojęcia nie wiadomo, kto co robi dalej, termin nie spełnił swojej funkcji.
+* **Poleganie na Teksowych Metadanych (EXIF).** Naiwne przekonanie inżynierów, że wpisanie w pliku "Author: ChatGPT" rozwiązuje problem certyfikacji, co mija się z prawdą bo uczeń szkoły usuwa EXIF w 5 sekund, podczas gdy SynthID osadzone jest w obrazie fizycznie.
+* **Płatne Znakowanie Zewnętrzne.** Próba nakładania znaków wodnych na gotowe grafiki z zewnątrz zamiast wykorzystania modeli "Out of the box", które generują ukryty szum sprzętowo na etapie tworzenia.
+* **Lęk przed Utratą Jakości.** Błędne założenie sponsorów projektów, że nałożenie "Kryptograficznego szumu" brzydko obniży jakość i ostrość wygenerowanych obrazków reklamowych (technologia ta celuje tylko w piksele nienaruszające percepcji siatkówki).

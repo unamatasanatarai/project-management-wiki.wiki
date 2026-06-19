@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się TMS. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce TMS to "Cyfrowy Mózg Dyspozytora". Zamiast trzymać plany transportu na magnesach i kartkach, cały proces ulega automatyzacji: od wyceny spalania ropy po układanie towaru w naczepie 3D.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy TMS staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Połykanie Zleceń (Ingestion):** Integracja TMS z giełdami i systemami sklepowymi (np. Magento/ERP), skąd system zasysa surowe zapotrzebowania na dostawę tysięcy palet mrożonek z punktu A do B.
+2. **Kalkulacja Optymalna (Route Engine):** Obliczenie przez inżynieryjne algorytmy planów przewozu na styk z uwzględnieniem ograniczeń tonażu naczep, stref zakazów, cen ropy i czasu prawnego pracy kierowcy.
+3. **Mitygacja Próżni (Cross-docking & Empty Miles):** Dobieranie zleceń automatycznie (z rynku i z własnych zasobów) tak, by minimalizować tzw. Puste Przebiegi; kierowca po wyrzuceniu towaru nie wraca na pusto, tylko system od razu wysyła mu koordynaty ładunku powrotnego, windując marżę firmy transportowej.
 
 ## Przykład z projektu
 
@@ -47,10 +51,9 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Przy wielomilionowych wdrożeniach cyfrowych w centrach logistycznych e-commerce, gdzie integracja hurtowni (WMS), księgowości (ERP) i transportu (TMS) tworzy bezawaryjny kręgosłup biznesowy.
+* W procesach audytu (Cost Cutting), gdzie dyrektor logistyki próbuje ściąć 15% marży spedycyjnej wymieniając archaiczną pracę ludzkich dyspozytorów na maszynę.
+* Na skomplikowanych testach API na styku z zewnętrznymi giełdami transportowymi i telematyką z ciężarówek (moduły GPS).
 
 ## Powiązania
 
@@ -63,6 +66,6 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Typowe błędy / nieporozumienia
 
-* **Używanie skrótu bez wspólnej definicji.** Ten sam termin może znaczyć coś innego dla sprzedaży, IT, marketingu i zarządu, dlatego warto dopisać roboczą interpretację w dokumentacji projektu.
-* **Traktowanie pojęcia jako celu samego w sobie.** TMS ma pomagać w decyzjach lub pracy operacyjnej, a nie zastępować analizę problemu, danych i odpowiedzialności.
-* **Brak przełożenia na działanie.** Jeśli po użyciu pojęcia nie wiadomo, kto co robi dalej, termin nie spełnił swojej funkcji.
+* **System-Silos (Brak Integracji).** Uruchomienie "Wyspy" TMS bez wpięcia do systemu magazynowego (WMS), przez co TMS planuje perfekcyjną trasę na wywóz palet z fabryki, nie wiedząc, że tych palet fizycznie nie ma jeszcze w magazynie.
+* **Sabotaż Załogi.** Siłowe instalowanie oprogramowania dyspozytorom z 30-letnim stażem za pomocą chłodnych dokumentacji w PDF (Zarządzanie Zmianą), co powoduje złośliwe udowadnianie przez ludzi omyłkowości systemu i potajemne powroty do papierowych zeszytów.
+* **Błędne Parametry Fizyczne.** Wlanie "Słabych Danych" (Bad Data In) – np. ustawienie w bazie wagi naczepy z błędem w gramaturze, co na dystansie 1000 zleceń skutkuje paraliżem ułożenia towaru w chłodni z powodu fikcyjnych limitów wagi.

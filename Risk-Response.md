@@ -14,16 +14,13 @@ Risk Response istnieje po to, aby przełożyć teoretyczną wiedzę o ryzykach n
 
 ## Jak to działa w praktyce
 
-Po zidentyfikowaniu i wycenie ryzyka w [Risk Register], PM wraz z kluczowymi osobami decyzyjnymi wybiera jedną z uznanych w standardach branżowych (np. PMI, PRINCE2) strategii Risk Response:
+W praktyce Risk Response to przymusowa, twarda decyzja. Odbiera ona zarządowi prawo do powiedzenia "zobaczymy co będzie" na rzecz formalnej, opisanej strategii.
 
-Dla negatywnych zagrożeń (Threats):
-* **Avoid (Unikanie):** Całkowita eliminacja ryzyka poprzez zmianę planu/zakresu.
-* **Reduce / Mitigate (Redukcja):** Obniżenie prawdopodobieństwa lub wpływu.
-* **Transfer (Przeniesienie):** Przerzucenie skutków finansowych na stronę trzecią.
-* **Delegate (Delegowanie):** Przekazanie opieki nad ryzykiem odpowiedniemu ekspertowi.
-* **Accept (Akceptacja):** Świadoma zgoda na wystąpienie ryzyka bez działań zapobiegawczych.
+Działanie dzieli się na trzy kroki:
 
-Dla pozytywnych szans (Opportunities) stosuje się strategie odwrócone (np. *Exploit* – wykorzystaj, *Enhance* – zwiększ szansę, *Share* – podziel się zyskiem). Wybrana strategia determinuje dalsze zadania zespołu wpisywane do backlogu.
+1. **Analiza Zagrożenia z Rejestru (Risk Triggering):** Po znalezieniu problemu, ustala się, że uderzy on z konkretną mocą. PM wykłada karty na stół podczas spotkania zarządu.
+2. **Wybór Oficjalnego Wariantu (Strategy Selection):** Sponsor projektu musi oficjalnie zdecydować się na konkretny wariant z tabeli PMI (np. Unikanie, Transfer ubezpieczeniowy, Mitygacja lub Akceptacja zaniechania działań).
+3. **Konwersja Decyzji na Zadania (Actionable Fallout):** Jeśli wybrano wariant "Mitygacji" - na tablicę zespołu technicznego natychmiast wrzucany jest bilet (np. zakup i instalacja certyfikatów bezpieczeństwa), który staje się normalnym kosztem projektowym.
 
 ## Przykład z projektu
 

@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się CRM. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce CRM to "cyfrowa pamięć" firmy. Chroni organizację przed sytuacją, w której kluczowy handlowiec zwalnia się i zabiera bazę klientów w excelu (lub w swojej głowie) do konkurencji.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy CRM staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Zapisanie Leada (Szansy):** Po targach handlowiec wprowadza do CRM wizytówkę klienta z szacowanym budżetem i notatką ("Są zainteresowani wdrożeniem na Q3").
+2. **Budowa Historii (Timeline):** Każdy e-mail, wykonany telefon i wysłana oferta zostają trwale podpięte pod profil tego klienta (Log Activity). Inny pracownik może przejąć leada z pełnym kontekstem.
+3. **Zarządzanie Lejkiem (Pipeline):** CRM agreguje szanse od wszystkich handlowców i generuje zarządowi raport predykcyjny: "Mamy w lejku 5 milionów zł, przy naszej skuteczności (conversion rate) zarobimy w tym kwartale ok. 1 miliona".
 
 ## Przykład z projektu
 
@@ -41,25 +45,23 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Budowanie silnych kryteriów wejścia (Mandatory Fields). Nie pozwalamy handlowcom zapisać szansy (Leada) w systemie bez uzupełnienia np. wartości budżetu, co wymusza jakość danych.
 3. Czyszczenie systemu (Data Hygiene). Wdrożenie reguły, która wyrzuca z głównego raportu wszystkie sprzedaże, które wiszą tam bez zmiany statusu od ponad 6 miesięcy, zaburzając widoczność prognoz (Pipeline).
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Zarządzanie zespołami sprzedażowymi B2B oraz B2C (Sales Management).
+* Projekty wdrożeniowe systemów klasy Enterprise (np. Salesforce, HubSpot, Microsoft Dynamics).
+* Obsługa i wsparcie posprzedażowe klienta (Customer Success / Helpdesk).
+* Kampanie Marketing Automation zintegrowane z danymi z CRM.
 
 ## Powiązania
 
-* [B2B](B2B) - powiązane pojęcie z tego samego obszaru: Sprzedaż, Negocjacje i Customer Success.
-* [B2C](B2C) - powiązane pojęcie z tego samego obszaru: Sprzedaż, Negocjacje i Customer Success.
-* [BANT](BANT) - powiązane pojęcie z tego samego obszaru: Sprzedaż, Negocjacje i Customer Success.
-* [MEDDIC](MEDDIC) - powiązane pojęcie z tego samego obszaru: Sprzedaż, Negocjacje i Customer Success.
-* [KPI](KPI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
-* [ROI](ROI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
+* [B2B](B2B)
+* [B2C](B2C)
+* [BANT](BANT)
+* [MEDDIC](MEDDIC)
+* [Lead](Lead)
 
 ## Typowe błędy / nieporozumienia
 
-* **Używanie skrótu bez wspólnej definicji.** Ten sam termin może znaczyć coś innego dla sprzedaży, IT, marketingu i zarządu, dlatego warto dopisać roboczą interpretację w dokumentacji projektu.
-* **Traktowanie pojęcia jako celu samego w sobie.** CRM ma pomagać w decyzjach lub pracy operacyjnej, a nie zastępować analizę problemu, danych i odpowiedzialności.
-* **Brak przełożenia na działanie.** Jeśli po użyciu pojęcia nie wiadomo, kto co robi dalej, termin nie spełnił swojej funkcji.
+* **Traktowanie CRM jako systemu kontroli (Wielki Brat).** Wdrażanie systemu w atmosferze mikrozarządzania (wymuszanie notatek co 5 minut), co kończy się buntem działu handlowego i wrzucaniem do systemu fałszywych lub szczątkowych danych "na odczepnego".
+* **Śmietnik Danych (Garbage In, Garbage Out).** Pozwalanie na trzymanie w lejku sprzedażowym szans, z którymi nikt nie rozmawiał od roku, co pompuje fałszywe nadzieje w zarządczych raportach finansowych.
+* **Brak integracji z narzędziami komunikacyjnymi.** Zmuszanie handlowców do ręcznego przepisywania e-maili z Outlooka do CRM. CRM bez wpiętego API do automatycznego zgrywania logów skazany jest na niepowodzenie.

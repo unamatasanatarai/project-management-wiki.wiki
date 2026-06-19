@@ -16,9 +16,13 @@ Dla PM-a i PO to narzędzie do zarządzania pojemnością zespołu (capacity) or
 
 ## Jak to działa w praktyce
 
-Na spotkaniu planistycznym (np. Sprint Planning) zespół analizuje najwyżej priorytetyzowane elementy z product backlogu. Na podstawie historycznej efektywności (velocity) i aktualnej dostępności ludzi (urlopy, święta), zespół deklaruje, ile zadań jest w stanie dowieźć.
+W praktyce Plan Iteracji to tarcza, która chroni "czas wejścia w skupienie" programistów (tzw. Deep Work) przed niekończącymi się wrzutkami od strony Biznesu. To swoisty mini-kontrakt między biznesem a IT: "Dajcie nam spokojnie zrobić to, na co się przed chwilą umówiliśmy".
 
-Wybrane elementy są rozbijane na konkretne podzadania techniczne (tasks/subtasks) i przypisywane do konkretnych osób lub pozostawiane do pobrania z góry kolumny. Wynik tego planowania jest zamrażany w systemie (np. Jira) jako aktywny sprint.
+Działanie dzieli się na trzy kroki:
+
+1. **Ustalenie Zdolności (Capacity):** PM/Scrum Master matematycznie wylicza, ile godzin przepalą nadchodzące L4, święta i rezerwa na awarie, uzyskując "netto" czas operacyjny dla Zespołu na najbliższe 2 tygodnie.
+2. **Deklaracja (Commitment):** Zespół wciąga do "koszyka na ten tydzień" zadania z Backlogu, aż nie uderzy pod "sufit" Zdolności. Na tym etapie plan zostaje "Zamrożony" i nie wolno już do niego dorzucać nowych zapytań (Scope Creep).
+3. **Egzekucja i Weryfikacja:** Zespół koduje bez rozpraszaczy. Pod koniec iteracji prezentuje Biznesowi "Namacalne" przyrosty kodu podczas Demo/Review.
 
 ## Przykład z projektu
 
@@ -44,12 +48,11 @@ Wybrane elementy są rozbijane na konkretne podzadania techniczne (tasks/subtask
 2. Cel Iteracji (Iteration Goal / Sprint Goal). Zamiast traktować plan jako listę "15 wyrwanych z kontekstu zadań", PM powinien wymusić na zespole nazwanie tego, co robią, jednym zdaniem. Np. "Celem Iteracji 4 jest umożliwienie klientowi zalogowania się i opłacenia faktury". To nadaje sens technicznej pracy i ułatwia podejmowanie decyzji w trakcie tygodnia, gdy trzeba z czegoś zrezygnować.
 3. Estymowanie bez presji. PM nigdy nie powinien wymuszać na inżynierach zaniżania wycen (np. "Weźcie to na 3 godziny zamiast 5, bo klient zapłacił za mało"). Plan iteracji to kontrakt z samym sobą. Jeśli zespół zostanie zmuszony do wciśnięcia zbyt wielu zadań w krótki czas, zemści się to długiem technologicznym i ogromną ilością błędów (Bugs).
 
-
 ## Gdzie to się pojawia
 
-* Spotkania planistyczne (Sprint Planning).
-* Codzienne spotkania statusowe (Daily Standup) – gdzie zespół sprawdza postęp realizacji planu iteracji.
-* Narzędzia do zarządzania zadaniami (Jira/Azure DevOps) jako aktywny Sprint Backlog.
+* Podczas "Planowania Sprintu" (Sprint Planning) jako główny produkt i cel całego, nierzadko wielogodzinnego spotkania.
+* W narzędziach klasy Jira / Azure DevOps, przyjmując postać zamkniętego, ścisłego "Sprint Backlogu" i przypisanej wersji.
+* W rozmowach z niezadowolonym Biznesem jako potężny argument: "To świetny pomysł, ale nie mieści się w planie tej iteracji, możemy go wrzucić najwcześniej do następnej za dwa tygodnie".
 
 ## Powiązania
 

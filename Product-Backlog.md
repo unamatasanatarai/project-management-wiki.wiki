@@ -16,18 +16,13 @@ Dla PO to podstawowe narzędzie zarządzania wartością. Dla zespołu to sposó
 
 ## Jak to działa w praktyce
 
-Product Backlog jest żywy. Elementy są dodawane, usuwane, dzielone, doprecyzowywane i priorytetyzowane. Najważniejsze elementy na górze powinny być gotowe do pracy szybciej niż luźne pomysły na dole.
+W praktyce Product Backlog to twarda hierarchia zadań (Maszyna zrzutowa), oddzielająca zadania gotowe do zakodowania natychmiast od korporacyjnej sfery marzeń i mglistych życzeń.
 
-Dobry Product Backlog:
+Działanie dzieli się na trzy kroki:
 
-* ma ownera,
-* jest uporządkowany według wartości i priorytetu,
-* zawiera elementy o różnym poziomie szczegółowości,
-* jest regularnie refinowany,
-* ma widoczne zależności,
-* nie przechowuje wiecznie nieaktualnych pomysłów.
-
-Product Backlog nie jest planem sprintu. Dopiero wybrane elementy trafiają do Sprint Backlogu.
+1. **Uformowanie Góry Lodowej (Iceberg Shape):** PM (często z Product Ownerem) umieszcza na "Szczycie Listy" małe, rozbite, bezlitośnie precyzyjne klocki z kryteriami odbioru (Gotowe do kodowania dzisiaj). Na dnie Backlogu zalegają gigantyczne bryły i mgliste hasła jak "Wdrożenie modułu AI" na rok 2026.
+2. **Bezlitosne Cięcie Śmieci (Grooming / Refinement):** Co najmniej raz w tygodniu zespół przeczesuje środek tablicy. Wyrzuca zgłoszenia, które przestarzały się miesiąc temu, nie pozwalając na powstawanie tzw. "Cmentarzyska Oczekujących Błędów".
+3. **Pionizacja Wartości (Strict Vertical Order):** Backlog nie posiada dwóch zadań "Priorytet 1". Zawsze to, co znajduje się na linii "Nr 5" jest absolutnie ważniejsze dla Biznesu od tego, co figuruje pod linią "Nr 6". Zespół programistów odcina ten plaster z góry niczym wędlinę i uderza z nim od razu do działania.
 
 ## Przykład z projektu
 

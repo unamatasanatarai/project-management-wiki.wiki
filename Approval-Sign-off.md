@@ -16,14 +16,13 @@ Z perspektywy biznesowej i prawnej, approval to moment, w którym klient mówi: 
 
 ## Jak to działa w praktyce
 
-Proces nie powinien być niespodzianką. Aby uzyskać sign-off, PM musi wcześniej uzgodnić z klientem kryteria akceptacji (Acceptance Criteria). Sam moment odebrania prac dokumentuje się pisemnie – poprzez maila, zatwierdzenie ticketu w systemie (np. Jira/Confluence) lub podpis na protokole odbioru.
+W praktyce Sign-off służy do postawienia ostatecznej blokady dla nowych pomysłów i życzeń klienta, by zespół mógł legalnie i bezpiecznie przejść do realizacji pracy lub wystawić fakturę.
 
-Typowe kroki w procesie:
-* dostarczenie produktu (deliverable) wraz z kompletem dokumentacji testowej,
-* uruchomienie okresu weryfikacji (Review Period) przez klienta,
-* zebranie ewentualnych uwag i ich sprawna mitygacja,
-* formalna prośba o sign-off skierowana do właściwego sponsora/właściciela,
-* archiwizacja potwierdzenia i zmiana statusu w raportach portfolio.
+Działanie dzieli się na trzy kroki:
+
+1. **Uzgodnienie kryteriów (Acceptance Criteria):** Przed rozpoczęciem prac PM musi mieć potwierdzone w mailu/kontrakcie jasne zasady, jak dokument lub produkt będzie testowany i odbierany.
+2. **Formalna bramka (Review Period):** Dostarczenie rezultatu do sponsora projektu z sztywnym okresem czasu (np. 3 dni) na sprawdzenie pracy i wniesienie ostatnich uwag.
+3. **Odcięcie ("Zamrożenie"):** Uzyskanie podpisu pod protokołem lub wyraźnego zapisu "Zatwierdzam" w mailu. Od tego momentu każda najmniejsza zmiana jest płatnym wnioskiem o zmianę (Change Request).
 
 ## Przykład z projektu
 
@@ -46,28 +45,21 @@ Typowe kroki w procesie:
 2. Zdefiniowanie na samym początku projektu tabeli RACI, aby jasno wskazać, czyj dokładnie podpis jest wymagany do zamknięcia danego etapu (uniknięcie sytuacji, w której akceptuje osoba bez kompetencji budżetowych).
 3. Zamrożenie prac zespołu (lub ich spowolnienie) w momencie braku akceptacji kluczowych kamieni milowych, co jasno komunikuje klientowi powagę sytuacji.
 
-
 ## Gdzie to się pojawia
 
-Approval / Sign-off pojawia się w:
-* zamknięciu etapów kluczowych (Stage Gates),
-* odbiorach produktów cząstkowych (Deliverables) i makiet UI/UX,
-* testach akceptacyjnych użytkowników (UAT),
-* zatwierdzaniu budżetu, harmonogramu oraz Project Charteru,
-* zakończeniu całego projektu (Project Close-out).
-
-PM na co dzień monitoruje zbliżające się kamienie milowe powiązane z płatnościami, gdzie warunkiem koniecznym jest uzyskanie formalnego approvalu.
+* Bramki decyzyjne pomiędzy fazami projektu (tzw. Phase Gates lub Tollgates).
+* Podpisanie protokołu odbioru (UAT Sign-off) zwalniającego transzę płatności na fakturze.
+* Akceptacja kluczowej dokumentacji na starcie (Project Charter, Business Requirements Document).
 
 ## Powiązania
 
-* [Acceptance Criteria](Acceptance-Criteria) – warunki techniczne i biznesowe, które muszą być spełnione, aby uzyskać sign-off.
-* [Stage Gate](Stage-Gate) – formalna bramka decyzyjna, która wymaga zestawu sign-offów, aby pójść dalej.
-* [Invoice / PO](Invoice-PO) – dokumenty finansowe, których wystawienie jest zazwyczaj uwarunkowane posiadaniem podpisanego odbioru.
-* [Change Control](Change-Control) – po uzyskaniu sign-offu, każda zmiana w danym elemencie musi przejść przez oficjalną ścieżkę kontroli zmian.
+* [Acceptance Criteria](Acceptance-Criteria)
+* [Stage Gate](Stage-Gate)
+* [Invoice / PO](Invoice-PO)
+* [Change Control](Change-Control)
 
 ## Typowe błędy / nieporozumienia
 
-* Milczący akcept (Implicit Approval). Założenie, że „skoro klient nie odpowiada od tygodnia, to pewnie jest super”. Brak sprzeciwu to NIE JEST sign-off.
-* Zły poziom decyzyjności. Pobranie akceptacji od testera lub analityka, podczas gdy budżetem zarządza Dyrektor, który może potem zakwestionować wyniki.
-* Brak kryteriów wejścia/wyjścia. Pozwolenie klientowi na testowanie produktu bez spisanych reguł, co prowadzi do zgłaszania nowych wymagań jako „błędów”.
-* Podpisywanie „na słowo”. Zgoda na rozpoczęcie kolejnej drogiej fazy, bo klient obiecał, że „podpisze protokół jutro”.
+* **"Cicha akceptacja" (Implicit Approval).** PM zakłada, że skoro klient przez tydzień nie odpisał na maila z raportem, to na pewno wszystko zaakceptował. Przy pierwszej awarii klient oświadczy, że tego dokumentu w ogóle nie czytał.
+* **Prośba o podpis niewłaściwej osoby.** Otrzymanie Sign-offu od analityka klienta, po czym dyrektor z kompetencjami budżetowymi odrzuca fakturę i żąda przebudowy całego modułu.
+* **Zgoda na pracę na słowo ("Zróbcie to, podpiszę jutro").** Uruchomienie deweloperów lub podpisanie umów z podwykonawcami na bazie uścisku dłoni. Jeśli "jutro" budżet klienta zostanie ścięty, całe koszty ponosi dostawca oprogramowania.

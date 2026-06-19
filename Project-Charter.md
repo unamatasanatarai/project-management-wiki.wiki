@@ -16,21 +16,13 @@ Dla PM-a charter jest ochroną przed chaosem startowym. Jeśli pojawia się spó
 
 ## Jak to działa w praktyce
 
-Project Charter powstaje na początku projektu, zwykle po decyzji biznesowej i przed pełnym planowaniem. Nie musi być długi. Ważne, żeby odpowiadał na kluczowe pytania.
+W praktyce Project Charter służy PM-owi jako "Tarcza i Legitymacja" blokująca korytarzowe rozkazy Zarządu i dająca mu władzę do wydawania poleceń ludziom w IT.
 
-Typowa zawartość:
+Działanie dzieli się na trzy kroki:
 
-* cel projektu i oczekiwane outcome'y,
-* uzasadnienie biznesowe,
-* zakres wysokiego poziomu,
-* elementy poza zakresem, jeśli są znane,
-* sponsor i kluczowi interesariusze,
-* PM i jego mandat,
-* główne założenia, ograniczenia i ryzyka,
-* orientacyjny budżet i timeline,
-* sposób governance i eskalacji.
-
-Charter powinien być zatwierdzony przez sponsora lub właściwy organ decyzyjny. Bez tego jest tylko notatką startową.
+1. **Opisanie Szybkiego Fundamentu (High-Level Definiton):** PM spisuje na maksymalnie dwóch stronach twardy Cel Projektu, ramy czasowe oraz "Zgrubny" budżet (rzędu wielkości), bez 3-miesięcznego wnikania w tabele w Excelu.
+2. **Bezlitosne Mianowanie "Tego Jednego Sponsora" (Sponsor Accountability):** Dokument zmusza organizację do wskazania tylko JEDNEGO człowieka (Dyrektora płacącego), który swoim bonusem na koniec roku poręczy za ewentualną porażkę inwestycji.
+3. **Odbicie Stempla (Sign-off & Authority):** Dyrektor stawia pod Kartą oficjalny podpis. Od tego momentu PM staje się "Legalną władzą". Kiedy żąda dostępu do bazy danych, wysyła mailem Charter i Prawnik odblokowuje mu bramki z powodu istnienia "podkładki prawnej".
 
 ## Przykład z projektu
 

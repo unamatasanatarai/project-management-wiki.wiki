@@ -16,19 +16,13 @@ Dla managementu PMO daje widoczność: które projekty są zagrożone, gdzie bra
 
 ## Jak to działa w praktyce
 
-Zakres PMO zależy od organizacji. Może być lekką funkcją wsparcia albo silną jednostką kontrolną.
+W praktyce PMO jest korporacyjnym parasolem spajającym chaotyczne strumienie projektowe w jedną czytelną listę strategiczną (Portfolio).
 
-Typowe zadania PMO:
+Działanie dzieli się na trzy kroki:
 
-* utrzymanie standardów i szablonów projektowych,
-* zbieranie statusów i przygotowanie raportów portfolio,
-* kontrola jakości danych o harmonogramie, budżecie i ryzykach,
-* wsparcie PM-ów w planowaniu i governance,
-* prowadzenie procesu stage gate,
-* koordynacja alokacji zasobów między projektami,
-* monitorowanie zależności i konfliktów w portfolio.
-
-Dobre PMO nie jest tylko „biurem slajdów”. Powinno pomagać podejmować decyzje i pokazywać problemy wcześniej, niż staną się kryzysem.
+1. **Ustandaryzowanie Procesów (Template Unification):** PMO narzuca jednolity format zgłaszania ryzyk, kosztorysów i raportowania, tworząc gigantyczną, spójną bibliotekę na całą firmę, uniemożliwiając PMom tzw. radosną twórczość w Excelu.
+2. **Egzekwowanie Bramek Gated (Gating Process):** Stanowią "Strażnika" kapitału firmy. Odrzucają słabe wnioski o uruchomienie projektu, przepuszczając tylko te, które w dokumentacji [Business Case] bronią potężnego zwrotu z inwestycji (ROI).
+3. **Audyt i Policja (Compliance Enforcement):** Komórka PMO rutynowo ocenia, czy projekty w toku posuwają się zgodnie z firmową metodyką i wyłapują "Śmiertelnie chore" inicjatywy, bez skrupułów przerywając ich dalsze dofinansowanie z budżetu (Kill Point).
 
 ## Przykład z projektu
 

@@ -16,10 +16,13 @@ Health Check działa jak profilaktyczne badanie u lekarza — ma formę partners
 
 ## Jak to działa w praktyce
 
-Health Check i Audit różnią się intencją oraz sposobem prowadzenia:
+W praktyce Health Check to wezwanie firmowego lekarza by sprawdził, czy pacjent (Projekt) oddycha, by pomóc mu wstać z kolan. Audyt to wezwanie prokuratora po to, żeby ukarać zespół za złamanie procedur (brak podpisów). PM wzywa to pierwsze, by uniknąć drugiego.
 
-* **Health Check:** Prowadzony zazwyczaj przez PMO, Agile CoE lub doświadczonego PM-a z zewnątrz. Polega na wywiadach z zespołem, analizie backlogu, metryk (np. Velocity, Burn Rate) i RAID logu. Kończy się listą rekomendacji i akcji naprawczych.
-* **Audit:** Prowadzony przez dedykowanych audytorów (wewnętrznych lub zewnętrznych). Jest restrykcyjny. Sprawdza się dokumentację, „papierowy” ślad decyzji, procedury bezpieczeństwa i finanse. Kończy się formalnym raportem zgodności (pass/fail) oraz listą niezgodności, które *muszą* zostać usunięte.
+Działanie dzieli się na trzy kroki:
+
+1. **Wdrożenie Obserwatora (Assessment):** PM z zewnątrz lub pracownik PMO wchodzi w projekt. Nie ocenia kodu (nie potrafi), ale patrzy na procesy: Czy w backlogu wiszą zadania sprzed roku? Czy koszty nie wykrwawiają firmy? 
+2. **Katalizator Prawdy:** Zewnętrzny audytor przełamuje "Watermelon Status" (projekt zielony na zewnątrz dla Zarządu, czerwony wewnątrz dla zespołu) zmuszając do pokazania twardych dowodów.
+3. **Twarde Rekomendacje:** Kończy proces tabelą z priorytetami: "Musicie natychmiast podpisać ubezpieczenie", "Musicie zwolnić tempo, bo ludzie odejdą". Zespół ma obowiązek wdrożyć te "leki".
 
 ## Przykład z projektu
 
@@ -44,13 +47,11 @@ Health Check i Audit różnią się intencją oraz sposobem prowadzenia:
 2. Unikanie pułapki "Watermelon Status". Raporty statusowe często cierpią na syndrom arbuza - na zewnątrz są piękne i zielone (w Excelu dla Zarządu), ale w środku czerwone (prawdziwy stan prac programistów). Rolą cyklicznych "Health Checków" przeprowadzanych przez PMO jest rozbijanie tych arbuzów, zanim zmienią się w spektakularną porażkę na produkcji.
 3. Standaryzacja poprzez ankiety. Profesjonalny Health Check ma strukturę. PM przeprowadzający takie badanie używa gotowego formularza (np. 50 pytań), badając: 1) Zarządzanie Zakresem, 2) Ryzyka, 3) Relacje ze Sponsorem, 4) Moralę zespołu. Na koniec wylicza ustandaryzowany wskaźnik "Zdrowia", który można porównywać między projektami w firmie.
 
-
 ## Gdzie to się pojawia
 
-* **Projekty w kryzysie (Project Turnaround):** Gdy projekt nagle zmienia status na czerwony bez wcześniejszych ostrzeżeń.
-* **Koniec fazy (Stage Gate):** Jako element weryfikacji przed przejściem do kolejnego etapu i uruchomieniem kolejnej transzy budżetu.
-* **Regulowane branże (Banking, MedTech, Automotive):** Gdzie audyty zgodności z normami są warunkiem dopuszczenia produktu na rynek.
-* **Przeglądy okresowe portfolio:** Jako rutynowe, kwartalne badanie losowo wybranych projektów w organizacji.
+* "Red Projects" / Turnarounds - programy z ogromnymi przekroczeniami budżetu, wymagające zamrożenia prac i wycięcia "chorych" zakresów.
+* Jako żelazny mechanizm biura projektów (PMO), wymuszający "losowe" rutynowe przeglądy (np. raz na pół roku), by wyłapać kryzys prewencyjnie.
+* W branżach regulowanych prawem (Medycyna/Finanse), gdzie formalny Audit to twardy warunek do uruchomienia aplikacji na produkcję.
 
 ## Powiązania
 

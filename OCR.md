@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się OCR. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce OCR to maszyna do zabijania tzw. "Data Entry Jobs" (monotonnego przepisywania na klawiaturze). Rozpoznaje skrzywione zdjęcia kartek z pieczątkami i "odkleja" z nich suchy, maszynowy tekst, eksportując to do systemów firmowych w Excelu, PDFach i SQL.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy OCR staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Wstępne Czyszczenie (Image Pre-processing):** Użytkownik robi zamazane zdjęcie faktury po zmroku. Serwer chmurowy prostuje to zdjęcie, poprawia kontrast, odszumia ziarno, a tło staje się całkowicie białe.
+2. **Ekstrakcja Makijażowa (Layout Parsing):** Inteligentny silnik szuka na skanie wyrazów ułożonych "mniej więcej po lewej stronie" (jak kwota brutto na paragonach) ignorując ułożenie w pionie lub pogniecenie rogu.
+3. **Integracja Pod Szablon (Export/Integration):** Rozpoznany tekst zostaje dopasowany do formatu XML lub JSON i wepchnięty siłą do wiersza "NIP" i "DO ZAPŁATY" prosto do systemu księgowego (ERP), z całkowitym ominięciem przepisywania ręcznego.
 
 ## Przykład z projektu
 
@@ -43,13 +47,11 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Testowanie Skrajnych Przypadków (Edge Cases) i Uczących się Masek (Layouts). Programiści mają nawyk testowania rozwiązań OCR na pięknie wygenerowanych fakturach elektronicznych "od linijki" pobranych z internetu. A na produkcji z kuriera przychodzi pokruszona faktura z Biedronki zadrukowana złą czcionką (tzw. "paragony"). Rolą PM-a (i analityka UX/QA) jest przynieść najbrudniejsze, krzywe, skanowane do góry nogami pliki i kazać programistom napisać maski (Templates), które same znajdują pole "Kwota" pozycjonując się względem np. słowa "Do zapłaty". Modele OCR potrafią szukać danych po współrzędnych kartki, co stanowi najtrudniejsze zadanie implementacji, zmuszające często zespół deweloperski do wielotygodniowej kalibracji "w polu" z rzeczywistymi stertami dokumentacji, a nie na symulatorze.
 3. Koszty stałe vs. Płacenie za Skan. Zarządzający w firmach chętnie wprowadzają to usprawnienie, bo "od zaraz ułatwi nam to pracę w finansach". PM musi uważać podczas planowania budżetu na warunki kontraktów zewnętrznych dostawców OCR w Chmurze (jak usługi Azure/AWS lub Google Cloud Vision). Silniki chmurowe często nie są oparte o licencję roczną "na instalację", lecz pobierają np. 1 grosz ZA KAŻDĄ ODCZYTANĄ STRONĘ/DOKUMENT. I nagle darmowe przyspieszenie u księgowej owocuje przerażającą fakturą pod koniec roku za wywołania API na milionach stron. Prawidłowy plan wdrożenia (Business Case), który tworzy PM, musi krzyżowo wyliczyć próg opłacalności (ROI), zestawiając koszt godzinowy "przepisywaczki" (Data Entry Clerk), z kosztem jednostkowym zrzutu chmurowego z OCR, aby uniknąć przeinwestowania (Over-engineering).
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* W automatyzacji Księgowości Biznesowej (FinTech), gdzie na koniec miesiąca system masowo odczytuje faktury włożone do sterty niszczarek skanujących.
+* W aplikacjach bankowych - logowanie za pomocą "Zrób zdjęcie dowodu osobistego", OCR odczytuje imię i serię dowodu ułatwiając rejestrację konta.
+* Procesach obiegu dokumentów (Document Management Systems / ECM) np. ubezpieczalni, wyciągających diagnozy medyczne ze skanów z przychodni i wpisujących je do bazy na poczet wypłaty odszkodowań.
 
 ## Powiązania
 

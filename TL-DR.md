@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się TL;DR. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce TL;DR to "Wymuszenie Decyzji Snajperskiej". Dyrektor z budżetem nie czyta logów z bazy i analiz systemowych; on skanuje wzrokiem tylko pierwsze trzy linijki maila i szuka w nim konkretu do autoryzacji "TAK/NIE".
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy TL;DR staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Agresywny Nagłówek (Positioning):** Wysłanie 5-stronicowego raportu technicznego, ale wbicie na samą górę absolutnie najważniejszej pigułki z tagiem `TL;DR:` wyboldowanym czarnym fontem.
+2. **Ekstrakcja Faktów (Fact-boxing):** Zredukowanie poetyckiego opisu wady oprogramowania do prostej logiki: "Co spadło? Koszyk. Dlaczego to ważne? Tracimy milion zł dziennie. Czego wymagam? Podpisu na restart baz o 14:00".
+3. **Decyzja Zamknięta (Binary Output):** Narzucenie na końcu TL;DR prostego żądania decyzji TAK/NIE. Zmuszenie do szybkiej akcji w taksówce przez Sponsora z komórką w ręku, bez czytania 40 akapitów tekstu.
 
 ## Przykład z projektu
 
@@ -50,10 +54,9 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Na twardych eskalacjach w łańcuchu krytycznym (P1 Incident), gdy o 3:00 w nocy wybudzony prezes banku musi jednym słowem pozwolić inżynierom położyć serwery bez dociekania detali z logów.
+* W opisach zagmatwanych i przepotężnych ticketów (Zadań w Jira), dając programistom pigułkę "z czym walczymy", zanim przekopią się przez 50 komentarzy analityków.
+* W cotygodniowych Raportach ze Statusu Projektu (Status Report), trafiających masowo do decydentów, gdzie służy za Executive Summary ratujące wszystkich przed tonięciem w tabelkach.
 
 ## Powiązania
 
@@ -66,6 +69,6 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Typowe błędy / nieporozumienia
 
-* **Używanie skrótu bez wspólnej definicji.** Ten sam termin może znaczyć coś innego dla sprzedaży, IT, marketingu i zarządu, dlatego warto dopisać roboczą interpretację w dokumentacji projektu.
-* **Traktowanie pojęcia jako celu samego w sobie.** TL;DR ma pomagać w decyzjach lub pracy operacyjnej, a nie zastępować analizę problemu, danych i odpowiedzialności.
-* **Brak przełożenia na działanie.** Jeśli po użyciu pojęcia nie wiadomo, kto co robi dalej, termin nie spełnił swojej funkcji.
+* **Wylewność Zamiast Pigułki.** Pisanie TL;DR, które zajmuje całą stronę A4 i streszcza szczegółowo całe wypracowanie – całkowicie masakrując intencję (Too Long).
+* **Brak Wywołania Decyzji.** Umieszczenie suchych, dramatycznych wniosków ("Nasze API padło totalnie"), bez podania inżynierskiego, wycenionego sposobu ratunku z narzuceniem prezesowi konkretnego pytania do przegłosowania.
+* **Rozmycie Chronologiczne (Zasada Lejka).** Opowiadanie historii "Od zarania dziejów" ("Gdy w 2021 roku zakupiliśmy dyski..."), zamiast wyciągnięcia bezdusznego wyroku na sam absolutny wierzchołek ekranu komputera.

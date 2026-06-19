@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się RIGC (Promptowy). Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce RIGC na poziomie Promptu zakłada sztucznej inteligencji "Ostrogi inżynieryjne", zmieniając beztroski model LLM w rygorystyczny aparat do wyszukiwania danych bez zmyślania i opowiadania dowcipów.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy RIGC (Promptowy) staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Ubezwłasnowolnienie Modelu (Grounding in Context):** Wyciągnięcie AI "wtyczki z Wikipedii". Bot ma absolutny zakaz korzystania z wiedzy historycznej i musi przeszukiwać i formułować myśli wyłącznie z twardych plików PDF wklejonych w jego okno (Zero Halucynacji z zewnątrz).
+2. **Architektura Limitu (Constraints Imposing):** Zablokowanie niepotrzebnych przepływów (Generujących koszty tokenów chmurowych). Nakazuje się by AI "nie generowało ozdobników na początku maila", "mieściło się w 15 słowach" lub "w ogóle odmawiało odpowiedzi na żarty".
+3. **Instruktaż Roli Zadaniowej (Role and Instruction Focus):** Ustalenie wąskiego pola operacji jako "Specjalisty Compliance", co utwardza słownictwo bota jako fachowe, ostre i skupione na jednym procesie odczytywania załączonego pliku, pod groźbą systemowej porażki aplikacji.
 
 ## Przykład z projektu
 
@@ -50,10 +54,9 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Na deskach kreślarskich "Inżynierów AI (Prompt Engineers)", którzy muszą dostarczyć w pełni skalowalne oprogramowanie oparte o LLM.
+* Podczas budowy mechanizmów obronnych przeciwko "Włamaniom do promptu" (Prompt Injection Guardrails).
+* Przy wytwarzaniu specjalistycznych asystentów wewnętrznych korporacji, którzy nie mają być ludzcy, a twardzi maszynowo.
 
 ## Powiązania
 

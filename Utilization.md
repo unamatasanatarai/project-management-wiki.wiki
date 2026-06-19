@@ -16,9 +16,13 @@ Dla PM-a i Resource Managera to metryka służąca do optymalizacji kosztów i p
 
 ## Jak to działa w praktyce
 
-Wskaźnik wylicza się ze wzoru: `(Godziny przepracowane w projektach komercyjnych / Całkowity czas pracy w biurze, np. 160h w miesiącu) * 100%`. 
+W praktyce Utilization to "Licznik Taksometru". Służy do bezwzględnego pilnowania, czy pracownicy faktycznie zarabiają dla firmy pieniądze u klienta (Billable), czy przepalają budżet wewnętrzny na spotkaniach i "byciu w biurze" (Non-Billable).
 
-Dane pobiera się bezpośrednio z zalogowanych przez pracowników timesheetów (np. Toggl, Harvest, Jira Tempo). Zdrowy, rynkowy standard utylizacji dla roli produkcyjnej (dev, QA) w software house wynosi około 75-85%. Reszta czasu (15-25%) ucieka naturalnie na spotkania firmowe, szkolenia, przerwy i administrację.
+Działanie dzieli się na trzy kroki:
+
+1. **Bezwzględne Raportowanie (Time Tracking):** Wymuszenie na inżynierach wpisywania każdej godziny do systemu (np. Jira Tempo). Zespół musi etykietować zadania jako komercyjne (płatne przez klienta) lub wewnętrzne (np. szkolenie BHP - koszt dla firmy).
+2. **Kalkulacja Wykorzystania (Utilization Rate):** System dzieli matematycznie godziny płatne (np. 120h) przez wszystkie godziny etatu w miesiącu (160h). Otrzymujemy współczynnik (75%), mówiący ile "czystego zysku" wygenerował dany inżynier.
+3. **Sterowanie Luzem (Slack Management):** Utrzymywanie wskaźnika celowo na poziomie maksimum 80% (Złoty Standard IT). Pozostawienie 20% czasu pustego jest konieczne, by deweloper miał przestrzeń na pożary produkcyjne i refaktoryzację kodu, bez opóźniania projektu (Zapobieganie wypaleniu).
 
 ## Przykład z projektu
 
@@ -47,10 +51,9 @@ Dane pobiera się bezpośrednio z zalogowanych przez pracowników timesheetów (
 
 ## Gdzie to się pojawia
 
-* Raporty finansowe i rentowności agencji / software house'ów.
-* Przeglądy efektywności operacyjnej dostarczania (Delivery Reviews).
-* Systemy do logowania czasu pracy (Timesheets).
-* Rozliczenia budżetowe projektów typu Time & Materials (T&M).
+* Na twardych raportach miesięcznych w Software House’ach (P&L - Profit and Loss), gdzie dyrektorzy finansowi bezwzględnie weryfikują zyskowność poszczególnych oddziałów i zwalniają menedżerów, którzy trzymają ludzi "na ławce" (Zero utylizacji).
+* Podczas kontraktowania projektów Time & Materials (Rozliczenie za godziny), gdzie klient domaga się raportu utylizacji zespołu z dokładnością do 15 minut przed uregulowaniem faktury za "Wypracowany Czas Inżynierów".
+* W systemach typu Jira Portfolio / Tempo, gdzie PM i Resource Managerowie na poziomie map ciepła (Heatmaps) walczą o inżynierów, próbując ratować fioletowe paski osób wpadających w utylizację rzędu 120% (Natychmiastowe ryzyko odejścia z pracy).
 
 ## Powiązania
 
@@ -60,9 +63,9 @@ Dane pobiera się bezpośrednio z zalogowanych przez pracowników timesheetów (
 
 ## Typowe błędy / nieporozumienia
 
-* **Dążenie do 100% utylizacji za wszelką cenę.** Ciskanie zespołu do granic możliwości powoduje natychmiastowe przemęczenie, dramatyczny spadek jakości kodu, eksplozję błędów (bugs) i odejścia ludzi z pracy.
-* **Utylizowanie ludzi bezużytecznymi zadaniami.** Zmuszanie deweloperów bez projektu do robienia czegokolwiek (np. pisania dokumentacji, która nikomu nie posłuży) tylko po to, żeby „w Excelu zgadzały się słupki utylizacji”.
-* **Błędne logowanie czasu.** Pracownicy wpisują oszukane dane do timesheetów ze strachu przed zwolnieniem, przez co zarząd podejmuje strategiczne decyzje na podstawie sfałszowanych raportów.
+* **Kult Stu Procent (Wyciskanie Cytryny).** Wciskanie programistom projektów płatnych aż do 100% ich etatu. Tak zutylizowany system operacyjny, przy pierwszej najmniejszej awarii bazy danych, w całości się zawala (Brak zapasu), generując lawinę niepłatnych nadgodzin i falę zwolnień ze stresu.
+* **Sztuczne Nabijanie Zegara (Fake Billables).** Rozliczanie wewnętrznych zadań szkoleniowych lub siedzenia "na ławce" jako zadań płatnych u klienta tylko po to, by "Słupki w Excelu się zgadzały przed Zarządem" – to jest defraudacja ukrywająca brak projektów, która mści się natychmiast na pierwszej analizie faktur.
+* **Karanie za Prędkość (Punishing Efficiency).** Sytuacja, w której genialny programista pisze kod w 4 godziny zamiast w 8 godzin, przez co jego utylizacja spada (Skończył wcześniej). Jeśli PM zacznie go za to karać "niskim wskaźnikiem wykorzystania", inżynier zacznie celowo pracować dwa razy wolniej, by wpisywać do tabeli pełne 8 godzin (Prawo Parkinsona).
 
 ## Różnica między Utilization a Productivity
 

@@ -16,9 +16,13 @@ Dla PM-a i PO to drogowskaz pozwalający kontrolować zakres paczek wdrożeniowy
 
 ## Jak to działa w praktyce
 
-PO wspólnie z PM-em i Tech Leadem analizują backlog produktu. Grupują powiązane tematycznie funkcjonalności (np. cały moduł fakturowania) w tzw. wersje (releases, np. v1.1.0). 
+W praktyce Release Plan jest "Planem Wojskowej Inwazji". Przestaje skupiać się na kodzie, a koncentruje się na rygorystycznym przełączeniu nowego oprogramowania w świecie żywych użytkowników i fizycznej organizacji firmy.
 
-Na podstawie velocity zespołu szacuje się, w której iteracji dany zakres zostanie ukończony, i ustala orientacyjną datę wdrożenia. Plan jest elastyczny w podejściu Agile (zakres może się delikatnie zmienić, by utrzymać datę) lub sztywny w Waterfallu (data i zakres są zabetonowane).
+Działanie dzieli się na trzy kroki:
+
+1. **Tworzenie Okna Wdrożenia (Maintenance Window Booking):** Organizacja wymusza i zatwierdza konkretny dzień (lub noc), w którym cały biznes godzi się na zaplanowaną niedostępność systemu, co chroni programistów przed zwolnieniem, gdy oprogramowanie "leży".
+2. **Budowa Skryptu Sekwencyjnego (Runbook / Cut-over Plan):** Zarządzający tworzy minutowy protokół czynności na noc wdrożeniową (np. "O 23:00 wyłączenie bazy, o 23:15 wgrywanie nowego modułu, o 23:30 włączenie przekierowań dla VIP-ów").
+3. **Powołanie Sztabu Ratunkowego (Hypercare & Roll-back):** Przedział czasowy (np. 48h) zaraz po wgraniu kodu, podczas którego na łączach w gotowości czekają analitycy oraz programiści, a główny architekt dysponuje zapisanym na papierze planem przywrócenia kopii zapasowej w razie pożaru.
 
 ## Przykład z projektu
 
@@ -51,9 +55,9 @@ Na podstawie velocity zespołu szacuje się, w której iteracji dany zakres zost
 
 ## Gdzie to się pojawia
 
-* Spotkania synchronizacyjne między produktem, delivery i operacjami (Ops).
-* Narzędzia typu Jira (zakładka Releases / Wersje).
-* Komunikacja dla klientów (tzw. product changelog / "co nowego").
+* Podczas zwołania Zarządu i Rady Nadzorczej w systemach krytycznych (np. bankowość Core Banking Systems), by zaakceptować "Go/No-Go".
+* W rytuałach zespołów DevOps i SRE (Site Reliability Engineering), operujących fizycznymi paczkami serwerowymi.
+* Na biurkach działów Marketingu i PR, które muszą w tej samej minucie "odpalić" reklamy i wpuścić ruch z mediów społecznościowych.
 
 ## Powiązania
 

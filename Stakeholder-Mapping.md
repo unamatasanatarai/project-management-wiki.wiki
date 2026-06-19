@@ -14,20 +14,13 @@ Bez zmapowania interesariuszy PM traktuje wszystkich ludzi w projekcie intuicyjn
 
 ## Jak to działa w praktyce
 
-PM wraz z zespołem pre-sales lub kluczowymi analitykami rysuje układ współrzędnych: Oś X = Poziom Zainteresowania, Oś Y = Poziom Wpływu (Władzy). Następnie nanosi na cztery ćwiartki zidentyfikowane osoby:
+W praktyce Stakeholder Mapping to tajna broń PM-a - "Rozpiska Bojowa Sił". Zamiast tracić czas na wszystkich wokół, inżynier procesowy kategoryzuje ludzi do szuflad by zredukować spam i zmaksymalizować uderzenie decyzyjne.
 
-1. **Wysoki Wpływ / Wysokie Zainteresowanie (Kluczowi Gracze - Manage Closely):**
-   * *Kto:* **Sponsor**, Product Owner, Dyrektor IT klienta.
-   * *Strategia:* Maksymalne zaangażowanie, stały kontakt, spotkania 1:1, natychmiastowe informowanie o ryzykach.
-2. **Wysoki Wpływ / Niskie Zainteresowanie (Keep Satisfied):**
-   * *Kto:* Dyrektor Bezpieczeństwa (Security), Dział Prawny, Audytorzy.
-   * *Strategia:* Dbać o spełnienie ich twardych wymagań, nie zarzucać codziennym szumem, wysyłać kluczowe statusy, upewnić się, że nie zablokują projektu na koniec.
-3. **Niski Wpływ / Wysokie Zainteresowanie (Keep Informed):**
-   * *Kto:* Użytkownicy końcowi systemu, zespół wsparcia (Helpdesk).
-   * *Strategia:* Informować o postępach, prowadzić newslettery, zapraszać na prezentacje wersji demo (Sprint Reviews), aby budować ich pozytywne nastawienie i ułatwić późniejsze wdrożenie.
-4. **Niski Wpływ / Niskie Zainteresowanie (Monitor):**
-   * *Kto:* Zewnętrzni dostawcy prądu, inne działy niemające styczności z systemem.
-   * *Strategia:* Minimalny nakład pracy, ogólny monitoring, reagowanie tylko przy zmianie ich pozycji na matrycy.
+Działanie dzieli się na trzy kroki:
+
+1. **Osie Siły (Power/Interest Matrix):** Narysowanie bezlitosnych krzyżowych osi, gdzie na górze lądują osoby z mocą zatrzymania fabryki ("Power"), a na dole osoby bez tej mocy. Prawa strona to z kolei fanatycy szukający wiedzy ("Interest"), a lewa to znudzeni pracownicy czekający na wyplaty.
+2. **Kategoryzacja Graczy (Slotting):** Osadzenie zarządu w prawej-górnej ćwiartce ("Ściśle nadzorować"), użytkowników platformy w prawej-dolnej ("Zasypywać newsletterami by czuli miłość") i inspektorów prawnych w lewej-górnej ("Chronić dupę formalnościami, ale im nie zawracać gitary statusami wdrożeń").
+3. **Dynamika Mapy (Dynamic Adjustments):** Systematyczne, odbywające się co kwartał przenoszenie kluczowych graczy między obszarami. Np. przeniesienie inżyniera QA z "Niskiego Wpływu" do góry (Krytycznego Wpływu) na czas przed oddaniem platformy do fazy produkcyjnej (Release).
 
 ## Przykład z projektu
 
@@ -61,9 +54,9 @@ PM wraz z zespołem pre-sales lub kluczowymi analitykami rysuje układ współrz
 
 ## Gdzie to się pojawia
 
-* Warsztaty startowe i faza planowania projektu,
-* Przeglądy strategiczne konta (Account Reviews),
-* Narzędzia wizualne (Miro, Mural, Confluence).
+* Na poufnych spotkaniach PM-a i zarządu przygotowujących plan gry w wielkich wdrożeniach (Kick-off) z niechętnym, wrogim rynkowo klientem z korporacji ubezpieczeniowych.
+* Przy pisaniu w plikach PDF oficjalnych, rozbudowanych "Planów Komunikacji" określających, co i z jaką częstotliwością będzie generowane dla danego plemienia w organizacji (Communication Plan).
+* Kiedy narastają gigantyczne spięcia eskalacyjne pomiędzy wieloma dyrektorami w dużej zmianie organizacyjnej (Change Management) dla ustalenia priorytetów pożarniczych.
 
 ## Powiązania
 
@@ -72,5 +65,6 @@ PM wraz z zespołem pre-sales lub kluczowymi analitykami rysuje układ współrz
 
 ## Typowe błędy / nieporozumienia
 
-* **Statyczna mapa:** Stworzenie mapy na początku projektu i nigdy więcej do niej niezaglądanie. Układ sił w trakcie projektu dynamicznie się zmienia – osoba z niskim zainteresowaniem może nagle stać się kluczowym graczem (np. gdy system wchodzi w fazę testów bezpieczeństwa, dyrektor security przesuwa się gwałtownie w prawo na osi zainteresowania). Mapa musi być aktualizowana proaktywnie.
-* **Udostępnianie mapy klientowi:** Mapa interesariuszy to dokument **wyłącznie do użytku wewnętrznego zespołu PM/delivery**. Pokazanie klientowi wykresu, na którym jego Dyrektor Prawny jest oznaczony jako „Niskie zainteresowanie, monitorować”, a wicedyrektor jako „Oporny krytyk”, wywoła gigantyczny skandal dyplomatyczny i zniszczy relacje biznesowe.
+* **Upublicznienie Wywiadu.** Pozostawienie brutalnej, kategoryzacyjnej Mapy Sił Wpływów jako widocznego pliku na publicznym dysku (SharePoint), co skutkuje politycznym zrujnowaniem projektu przez urażonych dyrektorów.
+* **Betonowanie Pozycji.** Brak systematycznej re-ewaluacji sił co 3 miesiące; PM zakłada, że ten sam dyrektor IT ma identyczną władzę przy wycenie, co podczas pożaru na serwerach produkcyjnych.
+* **Matryca bez Akcji.** Narysowanie kwadratów na tablicy dla formalności, po czym i tak zwoływanie bezsensownych, masowych spotkań po 40 osób by omówić kolor przycisku, zamiast załatwić to snajpersko z dwiema decyzyjnymi jednostkami.

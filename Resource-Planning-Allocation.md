@@ -16,9 +16,13 @@ Dla PM-a to proces zapewniający fizyczną możliwość wykonania harmonogramu �
 
 ## Jak to działa w praktyce
 
-PM zgłasza zapotrzebowanie na dany profil (np. „Potrzebuję 0.5 FTE Senior Node.js Developera na okres od maja do sierpnia”) do Resource Managera lub szefa działu (Chapter Lead). 
+W praktyce Resource Planning to brutalne "Zderzenie Podaży z Popytem" (Supply vs Demand), które eliminuje fikcję biznesową typu "Projekt robi się sam z wolnych godzin".
 
-Zasób zostaje przypisany w systemie PPM (Project Portfolio Management). Od tego momentu PM ma prawo planować zadania tej osoby w ramach przyznanego czasu (alokacji). PM musi monitorować tzw. Utilization (utylizację) – czyli czy przypisany człowiek faktycznie ma co robić i nie przepala budżetu, siedząc bezczynnie.
+Działanie dzieli się na trzy kroki:
+
+1. **Obliczenie Mocy Przerobowych (Capacity Calculation):** Odcięcie z systemu dni urlopowych, chorobowych, szkoleń oraz ogólnych zebrań organizacyjnych. Odkrycie prawdy, że programista pracujący 8h na umowie, do projektu ma dostępne jedynie 6h operacyjnych (tzw. Productivity Factor).
+2. **Rezerwacja Rąk do Pracy (Resource Booking):** Wpisanie twardej deklaracji do kalendarzy i narzędzi, ile procent etatu danego człowieka jest bezwzględnie zamknięte dla konkretnego projektu (np. 50% czasu od poniedziałku do wtorku dla projektu A).
+3. **Zarządzanie Konfliktami (Conflict Resolution):** Jeśli projekt B żąda tych samych 50% pracownika, zarząd wymusza twardą decyzję o opóźnieniu zadania lub obniżeniu jakości - nie ma wirtualnego naciągania ludzi do 150% etatów.
 
 ## Przykład z projektu
 

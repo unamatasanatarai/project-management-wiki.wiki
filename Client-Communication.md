@@ -16,14 +16,13 @@ Dobra komunikacja eliminuje lęk u klienta. Nawet jeśli projekt napotyka ogromn
 
 ## Jak to działa w praktyce
 
-Komunikacja nie może być dziełem przypadku ani zależeć od humoru PM-a. Musi być zaprojektowana jako proces w ramach planu zarządzania komunikacją (Communication Plan), określający kto, jak często, za pomocą jakich narzędzi i o czym rozmawia z klientem.
+W praktyce Client Communication to budowanie parasola ochronnego dla zespołu deweloperskiego poprzez twardy proces zarządzania oczekiwaniami, a nie luźne rozmowy o pogodzie.
 
-Typowe elementy dobrze wdrożonej komunikacji:
-* tygodniowe statusy operacyjne (skoncentrowane na zadaniach i blockerach),
-* miesięczne przeglądy dla managementu (kontekst budżetowy i kamienie milowe),
-* ustrukturyzowane, pisemne raporty (Status Reports) z jasnymi wskaźnikami RAG,
-* natychmiastowe, telefoniczne zgłaszanie krytycznych blockerów (no surprises policy),
-* spisywanie podsumowań z każdego ważniejszego spotkania (MoM).
+Działanie dzieli się na trzy kroki:
+
+1. **Ustalenie Zasad (Communication Plan):** Na start projektu PM narzuca strukturę: "Raport wysyłam w piątek o 15:00. Na telefony odpowiadam od 9 do 17. Nie używamy prywatnych WhatsAppów do zgłaszania bugów".
+2. **Realizacja (Rytm Statusowy):** PM wysyła regularne raporty używając sygnalizacji świetlnej (Status RAG). Kiedy klient widzi kolor żółty lub czerwony – PM natychmiast inicjuje formalną rozmowę, zanim problem eskaluje do zarządu.
+3. **Ślad Rewizyjny (Paper Trail):** Każde ustne ustalenie na Zoomie (np. "To zgadzamy się, że zrobimy to bez testów") PM natychmiast podsumowuje pisemnie w notatce (MoM), wymuszając akceptację mailową jako dowód na wypadek sporu.
 
 ## Przykład z projektu
 
@@ -46,27 +45,22 @@ Typowe elementy dobrze wdrożonej komunikacji:
 2. Unikanie technicznego żargonu w bezpośrednich mailach do biznesu. Jeśli padła baza danych, nie piszemy "Nasz klaster Kubernetes utracił quorum przez partycję sieci". Piszemy "Ze względu na awarię sieci, aplikacja nie będzie dostępna do godziny 18:00. Uruchomiliśmy zapasowy serwer i pracujemy nad stabilizacją".
 3. Chronienie "jednego głosu" w projekcie. Zespół deweloperski nie powinien samodzielnie informować klienta o poważnych opóźnieniach na Slacku bez wiedzy PM-a, ponieważ to tworzy chaos komunikacyjny.
 
-
 ## Gdzie to się pojawia
 
-Client Communication pojawia się w:
-* codziennym zarządzaniu projektem (Daily / Weekly Statuses),
-* procesie eskalowania problemów i zatwierdzania zmian (Change Control),
-* spotkaniach komitetów sterujących i przeglądach strategicznych (QBR),
-* zbieraniu feedbacku po wdrożeniach (Retrospectives / Post-mortem).
-
-W pracy PM-a zarządzanie komunikacją z klientem zajmuje od 50% do 80% czasu – to podstawowe narzędzie pracy tej roli.
+* Raporty statusowe i cotygodniowe calle z interesariuszami (Weekly Status).
+* Spotkania decyzyjne Komitetu Sterującego (Steering Committee).
+* Zarządzanie sytuacjami kryzysowymi i eskalacjami (Escalations).
 
 ## Powiązania
 
-* [Status Report](Status-Report) – kluczowy, formalny artefakt pisemny w komunikacji z klientem.
-* [Expectation Management](Expectation-Management) – psychologiczny cel komunikacji; sterowanie oczekiwaniami tak, by klient nie przeżył rozczarowania.
-* [MoM](MoM) – pisemne zabezpieczenie ustaleń poczynionych w trakcie komunikacji ustnej.
-* [Escalation Path](Escalation-Path) – zdefiniowana ścieżka postępowania w komunikacji, gdy sytuacja ulega zaognieniu.
+* [Status Report](Status-Report)
+* [Expectation Management](Expectation-Management)
+* [MoM](MoM)
+* [Escalation Path](Escalation-Path)
 
 ## Typowe błędy / nieporozumienia
 
-* Reaktywność zamiast proaktywności. Odzywanie się do klienta tylko wtedy, gdy on sam zapyta: „Co tam słychać w projekcie?”. To rodzi podejrzenia, że dostawca coś ukrywa.
-* Przeładowanie informacyjne (Data Dumping). Wysyłanie klientowi logów z Jiry lub szczegółowych raportów technicznych na 50 stronach. Klient (szczególnie biznesowy) potrzebuje esencji: „Gdzie jesteśmy, jakie są ryzyka, jakich decyzji potrzebujemy”.
-* Obiecywanie rzeczy niemożliwych (People Pleasing). Zgadzanie się na każdą, nawet absurdalną prośbę klienta podczas rozmowy telefonicznej („Tak, zrobimy to na jutro”), bez wcześniejszej konsultacji z zespołem deweloperskim.
-* Komunikacja wyłącznie negatywna. Kontaktowanie się z klientem tylko wtedy, gdy coś się psuje. Jeśli klient widzi nazwisko PM-a na telefonie i od razu dostaje skoku ciśnienia, relacja jest toksyczna. Należy celebrować i komunikować również sukcesy oraz dowiezione Milestone'y.
+* **Reaktywność zamiast proaktywności.** Odzywanie się do klienta tylko wtedy, gdy on sam zapyta: „Co tam słychać w projekcie?”. To rodzi podejrzenia, że dostawca coś ukrywa.
+* **Przeładowanie informacyjne (Data Dumping).** Wysyłanie klientowi logów z Jiry lub szczegółowych raportów technicznych na 50 stronach. Klient (szczególnie biznesowy) potrzebuje esencji: „Gdzie jesteśmy, jakie są ryzyka, jakich decyzji potrzebujemy”.
+* **Obiecywanie rzeczy niemożliwych (People Pleasing).** Zgadzanie się na każdą, nawet absurdalną prośbę klienta podczas rozmowy telefonicznej („Tak, zrobimy to na jutro”), bez wcześniejszej konsultacji z zespołem deweloperskim.
+* **Komunikacja wyłącznie negatywna.** Kontaktowanie się z klientem tylko wtedy, gdy coś się psuje. Jeśli klient widzi nazwisko PM-a na telefonie i od razu dostaje skoku ciśnienia, relacja jest toksyczna. Należy celebrować i komunikować również sukcesy oraz dowiezione Milestone'y.

@@ -14,13 +14,13 @@ W dużych projektach enterprise PM-owie i Product Ownerzy codziennie napotykają
 
 ## Jak to działa w praktyce
 
-Spotkanie komitetu jest wysoce ustrukturyzowane i prowadzone według sztywnej agendy. PM jest uczestnikiem, który przygotowuje wsad informacyjny, ale spotkaniu przewodniczy zazwyczaj Sponsor.
+W praktyce SteerCo to "Sąd Najwyższy" projektu. Nie dyskutuje się tu o kolorach przycisków w kodzie. Do tego pokoju wnosi się wyłącznie prośby o miliony złotych, prośby o dymisję inżynierów lub eskalacje krytycznych blokad.
 
-Standardowy przebieg komitetu:
-1. **Status Check:** PM prezentuje wysokopoziomowy status projektu oparty na metrykach **RAG**, postęp realizacji kamieni milowych oraz stan budżetu.
-2. **Review of Key Risks:** Omówienie top 3 ryzyk z RAID logu, które wymagają wsparcia executive.
-3. **Requests for Decision:** Kluczowy punkt – PM prezentuje wnioski o zmiany (Change Requests). Pokazuje opcję A, B, C, opisuje wpływ na koszt i czas, oraz rekomenduje jedno rozwiązanie.
-4. **Formal Vote / Approval:** Decydenci głosują, Sponsor podejmuje ostateczną decyzję, co zostaje zaprotokołowane w **MoM**.
+Działanie dzieli się na trzy kroki:
+
+1. **Uderzenie Faktami (Status & RAG):** PM przez 5 minut rzutuje bezwzględny stan pacjenta (Czas, Budżet, Zakres) – z naciskiem na obszary oznaczone "na czerwono".
+2. **Postawienie pod Ścianą (Key Decisions):** PM wykłada problem (np. brakuje nam maszyn na weekend), po czym daje decydentom 2 opcje (np. dopłacamy 100k PLN za szybki transport, albo wstrzymujemy projekt do środy).
+3. **Pobranie Krwi na Piśmie (Formal Resolution):** Komitet dyskutuje przez 10 minut. Wybiera opcję. Sekretarz Komitetu wbija tę decyzję do protokołu (MoM), uwalniając PM-a z odpowiedzialności za wybraną strategię obarczoną ryzykiem.
 
 ## Przykład z projektu
 
@@ -49,9 +49,9 @@ Standardowy przebieg komitetu:
 
 ## Gdzie to się pojawia
 
-* Projekty typu enterprise, transformacje cyfrowe i duże programy wielo-zespołowe,
-* Kluczowe punkty kontrolne projektów (Phase Gates / Stage Gates),
-* Formalne procesy eskalacji kontraktowych.
+* Przy przekraczaniu "Bramek Kontrolnych" (Stage Gates), gdzie Komitet fizycznie naciska guzik w systemie finansowym, uwalniając transze funduszy na budowę kolejnego modułu.
+* Podczas gigantycznych kryzysów wdrożeniowych (Severity 1), gdy tylko grono dyrektorów ma autorytet uciąć usługę milionom klientów i przywrócić z archiwów starą wersję bazy (Rollback).
+* Cyklicznie raz w miesiącu, jako żelazny mechanizm trzymający Sponsora "na smyczy" informacyjnej, by nie odciął się od odpowiedzialności za niepowodzenia.
 
 ## Powiązania
 
@@ -61,5 +61,6 @@ Standardowy przebieg komitetu:
 
 ## Typowe błędy / nieporozumienia
 
-* **Mylenie Komitetu ze Statusem Operacyjnym:** Poświęcanie 45 minut z 60-minutowego spotkania zarządu na opowiadanie przez PM-a o tym, jakie bugi znaleziono w kodzie albo jak działa dany formularz. Członkowie komitetu zaczną się nudzić, wyciągną telefony i przestaną przychodzić na spotkania. Prezentacja PM-a musi trwać maksymalnie 10 minut i skupiać się wyłącznie na finansach, terminach kamieni milowych i decyzjach do podjęcia.
-* **Brak wcześniejszego uzgodnienia decyzji (No Pre-alignment):** Przychodzenie na komitet z rewolucyjnym i drogim wnioskiem o zmianę, o którym Sponsor słyszy pierwszy raz w życiu. Skutkuje to agresją i natychmiastowym odrzuceniem wniosku. Dobry PM kluczowe i trudne decyzje „omawia i wygrzewa” ze Sponsorem oraz ważnymi interesariuszami na spotkaniach 1:1 na kilka dni przed oficjalnym komitetem, tak aby samo głosowanie na komitecie było już tylko formalnością.
+* **Kółko Dyskusyjne.** Zamienienie Komitetu Sterującego w godzinne spotkanie projektowe, na którym prezes uczy PM-a jak się ustawia marginesy w formularzu na stronie internetowej.
+* **Atak z Zaskoczenia.** Przedstawienie po raz pierwszy kontrowersyjnej, milionowej decyzji na forum publicznym SteerCo, co zawsze skutkuje odrzuceniem (brak kuluarowego przygotowania gruntu przed spotkaniem).
+* **Brak Zębów (No Follow-Up).** Zakończenie burzliwego posiedzenia bez konkretnej, twardo zapisanej w protokole konkluzji, kto bierze za co odpowiedzialność do następnego wtorku.

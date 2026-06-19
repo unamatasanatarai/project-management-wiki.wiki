@@ -16,12 +16,13 @@ W odróżnieniu od luźnych zapytań ofertowych, ITT narzuca sztywne reguły gry
 
 ## Jak to działa w praktyce
 
-Proces ITT jest silnie sformalizowany i dzieli się na etapy:
+W praktyce ITT to zaproszenie do bezwzględnego turnieju, w którym wygrywa ten, kto najlepiej zagra według narzuconych reguł. To nie jest miejsce na kreatywność w układzie dokumentu, to miejsce na precyzyjne wypełnienie setek stron excela.
 
-1.  **Publikacja:** Klient wysyła dokumentację ITT do wyselekcjonowanych dostawców (lub publikuje publicznie).
-2.  **Sesja Q&A:** Oferenci mają określony czas (np. 7 dni) na zadanie pytań doprecyzowujących. Klient odpowiada zbiorczo wszystkim uczestnikom jednocześnie, zachowując równe szanse.
-3.  **Złożenie ofert:** Dostawca musi dostarczyć kompletną ofertę (techniczną i komercyjną) przed upływem rygorystycznego terminu (np. do 14:00 w danym dniu). Spóźnienie o minutę oznacza automatyczną dyskwalifikację.
-4.  **Ocena i Shortlist:** Zamawiający ocenia dokumenty, odrzuca niespełniające kryteriów formalnych i zaprasza najlepszych do finałowych negocjacji (np. etapu BAFO).
+Działanie dzieli się na trzy kroki:
+
+1. **Studium Opłacalności (Bid/No-Bid):** PM wraz z zespołem architektonicznym analizują opasły tom wymagań ITT. Zastanawiają się, czy firma w ogóle ma szansę sprostać wymaganiom ("Czy zdążymy przygotować ofertę w 2 tygodnie? Czy mamy ten niszowy certyfikat ISO?").
+2. **Kalkulacja (Pricing & Tech Solution):** Zespół szacuje ile roboczogodzin, serwerów i licencji zje projekt. PM rozdziela zadania: "Ty piszesz SLA, ty architekturę, ty koszty".
+3. **Złożenie (Submission):** Oferta wysyłana jest przez bezpieczny portal (często publiczny). Jedna minuta spóźnienia poza wyznaczony termin to natychmiastowa dyskwalifikacja.
 
 ## Przykład z projektu
 
@@ -48,12 +49,11 @@ Proces ITT jest silnie sformalizowany i dzieli się na etapy:
 2. Proces pytań i odpowiedzi (Q&A / Clarification Period). ITT jest często napisane niejasno. PM nie może "zgadywać", co klient miał na myśli. Musi wysłać listę oficjalnych pytań w wyznaczonym okienku czasowym (np. "W paragrafie 4 piszecie Państwo o integracji z systemem księgowym - z jakim dokładnie systemem?"). Odpowiedzi klienta stają się wiążącą częścią ITT dla wszystkich startujących.
 3. Unikanie "Over-engineeringu" w ofertach. Jeśli w ITT klient żąda "samochodu, który jedzie 100 km/h", dostawca nie powinien oferować "samochodu jadącego 200 km/h", jeśli podniesie to cenę. Przetargi publiczne i korporacyjne oparte na ITT są brutalne: wygrywa ten, kto spełni minimalne wymagania brzegowe przy optymalnej cenie. "Więcej i drożej" zazwyczaj oznacza przegraną.
 
-
 ## Gdzie to się pojawia
 
-* **Faza Pre-sales / Przed-projektowa:** Narzędzie służące do zakontraktowania prac i wyłonienia dostawcy.
-* **Przetargi publiczne (Public Procurement):** Obowiązkowy i obwarowany prawnie format zakupowy.
-* **Działy Procurement / Zakupów w Enterprise:** Standardowa ścieżka wyboru dostawców IT dla dużych budżetów.
+* W przetargach publicznych (tzw. "Zamówienia Publiczne"), gdzie prawo wymusza absolutną przejrzystość pod groźbą prokuratora.
+* Przy wejściu do dużej korporacji (tzw. Vendor Onboarding), kiedy duży bank szuka dostawcy chmury i narzuca swoje twarde ramy kontraktowe.
+* W biurach tzw. "Bid Managerów", którzy zawodowo zajmują się wyłącznie wypełnianiem, kompletowaniem i wysyłaniem dokumentacji ITT.
 
 ## Powiązania
 

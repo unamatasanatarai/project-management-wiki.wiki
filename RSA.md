@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się RSA. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce RSA odciąża dział marketingu z ręcznego tworzenia setek reklam, oddając kontrolę algorytmom AI Google, które szybciej testują psychologiczne słowa kluczowe.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy RSA staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Karmienie Silnika Różnorodnością (Asset Loading):** Marketer wrzuca do systemu nie jedną gotową reklamę, ale worek pełen 15 różnych nagłówków i opisów opartych na sprzecznych emocjach (Tanie, Szybkie, Bezpieczne).
+2. **Generowanie w Czasie Rzeczywistym (Real-time Assembly):** System Google, kiedy wyłapie potencjalnego klienta ułamek sekundy przed wyświetleniem strony, skleja z tych "Klocków" idealny, najlepiej dopasowany wariant tekstu.
+3. **Samo-czyszczenie Złych Opcji (Machine Learning Optimization):** Słowa i kombinacje, na które ludzie nie klikają, są samoczynnie odrzucane przez sieć, zostawiając w ruchu tylko najbardziej dochodowe nagłówki (bez potrzeby klikania przez PM-a kampanii).
 
 ## Przykład z projektu
 
@@ -52,10 +56,9 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Na pierwszym etapie zakładania kampanii w ekosystemie Google Ads (dawne AdWords).
+* W procesach optymalizacji współczynników konwersji (CTR i Conversion Rate Optimization).
+* Jako główny element rozmów z agencjami reklamowymi przy ocenie siły ich tekstów (Ad Strength).
 
 ## Powiązania
 

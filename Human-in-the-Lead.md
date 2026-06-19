@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się Human in the Lead. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce Human in the Lead wyciąga AI z fotela kierowcy i wsadza na miejsce pasażera z potężnym kalkulatorem. PM projektuje system tak, aby to człowiek inicjował cały proces decyzyjny (był liderem) - AI nie uruchamia się samo, jest wywoływane na specjalne życzenie operatora.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy Human in the Lead staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Inicjatywa Człowieka (Kierownica):** Ekspert otwiera proces (np. trudną reklamację) i prosi narzędzie AI o podsumowanie wątku.
+2. **Generacja Wsparcia (Asystent):** AI przygotowuje kompleksową notatkę, szukając w bazie podobnych spraw i wystawiając diagnozę "Zwróć klientowi pieniądze".
+3. **Decyzja Eksperta (Autoryzacja):** Człowiek całkowicie ignoruje podpowiedź (jeśli uzna za fałszywą) lub z niej korzysta. W żadnym momencie workflow system sam nie zwraca pieniędzy bez twardego podpisu z autorytetem pracownika.
 
 ## Przykład z projektu
 
@@ -43,13 +47,11 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Zarządzanie zjawiskiem "Automation Bias" (Zbytnie ufanie maszynom). Gdy asystent AI działa dobrze przez pół roku, Rzeczoznawcy przestają czytać jego rekomendacje i zaczynają ślepo klikać "Zatwierdź". Rolą PM-a i projektantów UX jest czasami celowe spowalnianie użytkownika (np. pop-up "Czy na pewno sprawdziłeś numer VIN?"), aby wymusić świadomość (Friction) przy braniu odpowiedzialności za wynik wygenerowany przez maszynę.
 3. Mapowanie Procesów. Przed napisaniem choćby jednej linijki kodu integrującej modele LLM, PM wraz z Business Analyst rysuje na tablicy schemat blokowy całego przepływu pracy. Wyraźnie zaznacza na nim grubą, czerwoną linią "Granicę Autonomii AI". Za tę czerwoną linię algorytm nie ma prawa wejść bez wyraźnego żądania autoryzowanego (zalogowanego) pracownika firmy.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* W architekturach wspierających pracę ekspertów medycznych (diagnostyka), prawników, architektów - tam gdzie 1 błąd kosztuje miliony lub życie.
+* Przy projektowaniu tzw. "Agentów AI" by chronić systemy przed całkowicie autonomicznym dokonywaniem krytycznych zmian w systemach CRM/ERP (tzw. blokada na Actuators).
+* W wytycznych dotyczących etyki AI (Responsible AI), chroniących organizację przed procesami sądowymi za zrzucanie decyzji na "czarne pudełko".
 
 ## Powiązania
 

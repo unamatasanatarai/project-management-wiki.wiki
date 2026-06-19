@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się Kwiat lotosu. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce Kwiat Lotosu to brutalny gorset na kreatywność. Narzuca geometryczną strukturę na wybiegający na wszystkie strony umysł. W przeciwieństwie do zwykłej "Burzy Mózgów", tutaj nie ma luźnego rzucania hasłami – jest twarda konieczność wymyślenia dokładnie 8 rozwiązań dla 8 obszarów, co wypycha zespół poza strefę "oczywistych odpowiedzi".
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy Kwiat lotosu staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Centrum:** Na środku wpisuje się problem główny (np. "Jak zwiększyć sprzedaż o 20%").
+2. **Pierwszy Pierścień (8 Tematów):** Zespół MUSI wypisać 8 głównych obszarów (np. Ceny, Proces Koszyka, Nowe Rynki). Nie 7, nie 9. Dokładnie 8.
+3. **Drugi Pierścień (Rozwinięcie):** Każdy z 8 obszarów staje się centrum nowego "kwiatu". Zespół wymyśla po 8 małych rozwiązań dla każdego z nich. Po godzinie powstaje siatka 64 gotowych pomysłów operacyjnych.
 
 ## Przykład z projektu
 
@@ -44,13 +48,11 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Wizualna strukturyzacja burzy mózgów. Zwykła lista w Wordzie nie pokazuje powiązań między pomysłami. Macierz Kwiatu Lotosu pokazuje od razu architekturę problemu. Jeśli w danym "kwiacie pobocznym" zespół wygenerował w 3 minuty 8 świetnych pomysłów, to znaczy, że znaleźliśmy żyłę złota. Jeśli przy "Cenach konkurencji" z trudem wymyślono 2 pomysły i zatrzymano się, PM wie, że to obszar ślepy, w który nie warto inwestować czasu.
 3. Odizolowanie "Silnych Osobowości" (HiPPO/Dominantów). W klasycznej burzy mózgów głośny dyrektor dominuje dyskusję i forsuje swój jeden pomysł (np. "Wina marketingu!"). Kwiat Lotosu działa jako moderator - zmusza tego dyrektora do wyjścia poza swój płatek i wymyślenia rozwiązań w pozostałych 7 obszarach narzuconych przez siatkę. Rozbija to "myślenie tunelowe" zespołu i de-eskaluje konflikty na warsztatach (Workshop).
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Na warsztatach Discovery / Design Thinking, gdy zespół projektowy uderza w mur (tzw. "Mental Block") i nie potrafi wymyślić nowych funkcjonalności (Feature'ów) produktu.
+* Podczas kryzysów operacyjnych w PMO, kiedy trzeba rozebrać duży problem ("Wielka rotacja pracowników") na mniejsze, namacalne inicjatywy naprawcze.
+* W procesach wymyślania strategii marketingowych dla nowych rynków B2B.
 
 ## Powiązania
 

@@ -16,9 +16,13 @@ Wskazują one zespołowi priorytety — pracownicy wiedzą, które zachowania i 
 
 ## Jak to działa w praktyce
 
-Dobre KPI musi spełniać zasadę SMART (być skonkretyzowane, mierzalne, osiągalne, istotne i określone w czasie). Każdy wskaźnik powinien mieć określoną **wartość bazową (Baseline)**, **wartość docelową (Target)** oraz zdefiniowane źródło danych.
+W praktyce KPI to "układ napędowy zachowań". To twardy psychologiczny mechanizm: powiedz pracownikom z czego ich rozliczysz, a oni dostosują do tego cały proces. Jeśli KPI to "ilość wydanych kodów rabatowych", support rozda miliony kodów w ciągu dnia doprowadzając firmę na skraj bankructwa.
 
-W delivery projektowym KPI mierzy się w cyklach (tygodniowych, sprintowych, miesięcznych). Jeśli wskaźnik spada poniżej zdefiniowanego progu ostrzegawczego, wyzwalana jest automatyczna akcja naprawcza lub eskalacja — np. zmiana statusu RAG projektu na żółty i rewizja planu alokacji zasobów.
+Działanie dzieli się na trzy kroki:
+
+1. **Początek (Baseline):** Ustalenie punktu zero (np. "Obecnie klient czeka 30 dni na kredyt, to nasza linia startowa, z którą będziemy walczyć").
+2. **Twarda Matematyka (Definition):** Matematyczne określenie co dokładnie mierzymy. "Mierzymy dni robocze, od wpłynięcia e-maila do wysłania umowy PDF. Bez wyjątków".
+3. **Ewaluacja (Review):** Kwartał po wdrożeniu PM porównuje "Baseline" z nowym wynikiem. Jeśli jest 14 dni, target został dowieziony. Jeśli jest 28, projekt poległ biznesowo.
 
 ## Przykład z projektu
 
@@ -47,9 +51,9 @@ W delivery projektowym KPI mierzy się w cyklach (tygodniowych, sprintowych, mie
 
 ## Gdzie to się pojawia
 
-* **SLA (Service Level Agreement):** Gdzie KPI określają gwarantowaną jakość usług dostawcy, a ich niedotrzymanie skutkuje karami finansowymi.
-* **Dashboards / Raporty statusowe:** Wizualna prezentacja kondycji projektu dla zarządu i sponsora.
-* **Performance Reviews / Ocena roczna pracowników:** Gdzie realizacja indywidualnych KPI wpływa na premie i awanse.
+* Przy podpisywaniu SLA (Service Level Agreement), stanowiąc wskaźnik od którego nalicza się kary umowne.
+* W cyklicznych "Status Reportach" (np. SteerCo Deck), stanowiąc jedyny obiektywny wskaźnik dla C-Level zarządu czy projekt idzie zgodnie z budżetem.
+* Podczas budowy strategii (Objective Key Results - OKRs) jako wskaźniki "operacyjnej kondycji silnika" podczas gdy firma jedzie po nowej trasie.
 
 ## Powiązania
 

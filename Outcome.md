@@ -16,16 +16,13 @@ Dla PM-a, PO i sponsora outcome jest punktem odniesienia przy priorytetyzacji. J
 
 ## Jak to działa w praktyce
 
-Outcome powinien być nazwany przed wyborem szczegółowego rozwiązania. Najpierw warto ustalić, jaka zmiana ma nastąpić, a dopiero potem dobierać zakres, funkcje i technologię.
+W praktyce Outcome (Rezultat/Zmiana) wymusza porzucenie myślenia o kodowaniu funkcji na rzecz rozwiązywania problemu biznesowego. Gwarantuje firmie zwrot z inwestycji (ROI).
 
-Praktyczny zapis outcome może wyglądać tak:
+Działanie dzieli się na trzy kroki:
 
-* „zmniejszyć liczbę zgłoszeń ręcznych o 25%”,
-* „skrócić onboarding klienta z 5 dni do 1 dnia”,
-* „zwiększyć aktywację użytkowników w pierwszym tygodniu z 40% do 55%”,
-* „ograniczyć liczbę błędów fakturowania o połowę”.
-
-Outcome wymaga pomiaru. Jeśli nie da się wskazać metryki lub obserwowalnej zmiany, najpewniej opisujemy intencję albo deliverable, a nie efekt.
+1. **Definicja Bólu (Baseline):** Ustalenie przed projektem: "Nasi konsultanci tracą po 2 godziny dziennie na logowanie do 5 systemów. Tracimy przez to 100 000 zł miesięcznie".
+2. **Definicja Zmiany (The Outcome):** Sponsor wyznacza cel uderzeniowy: "Chcemy, by konsultanci zaczynali pracę w 15 sekund". Zespół nie dostaje zaleceń jak to zrobić. Odpina się od myślenia o konkretnej aplikacji (Output).
+3. **Cięcie Zbędnego Kodu (Feature Cutting):** Zespół szuka najszybszego rozwiązania, odrzucając np. pisanie potężnego systemu od nowa na rzecz wdrożenia Single Sign-On (SSO). Biznes dostaje to samo (Outcome: szybkość) za jedną dziesiątą ceny i czasu (Mniejszy Output).
 
 ## Przykład z projektu
 

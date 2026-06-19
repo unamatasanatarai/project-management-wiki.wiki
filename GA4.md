@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się GA4. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce GA4 to jedyny dowód na to, czy nowa strona naprawdę działa, czy tylko ładnie wygląda w portoflio grafika. PM używa tego narządzia, aby uciąć "gdybania" zarządu i udowodnić w cyfrach, kto klika w który przycisk na produkcji.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy GA4 staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Definicja Planu Mierzenia (Tracking Plan):** Przed napisaniem linii kodu PM wymusza decyzję, na co będziemy patrzeć. "Oskryptujmy przycisk ZALOGUJ i przycisk ZAPŁAĆ".
+2. **Zakodowanie Zdarzeń (Events):** Programiści podpinają małe kawałki kodu wyzwalane ukrytym mechanizmem Google dokładnie w chwili np. zatwierdzenia wniosku przez internautę.
+3. **Ocena Twardych Danych (Data-driven):** Po starcie aplikacji PM nie robi ankiety "czy apka wam się podoba". Otwiera darmowy panel od Google'a i widzi brutalaną prawdę: z 1000 osób, które weszły, 990 odpadło na polu z numerem PESEL.
 
 ## Przykład z projektu
 
@@ -43,13 +47,11 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Śledzenie Zdarzeń, a nie Odsłon (Events vs Pageviews). Stare wersje narzędzi zliczały tylko "Wejścia na stronę". GA4 bazuje w 100% na "Zdarzeniach" (Event-driven). Zespół deweloperski wspólnie z biznesem musi ustalić nazewnictwo: np. event `add_to_cart` musi być odpalany w kodzie w ułamku sekundy, w którym ktoś faktycznie kliknął ten przycisk.
 3. Wykorzystanie GA4 do weryfikacji hipotez (A/B Testing). Kiedy biznes spiera się z designerem, czy "Kup teraz" ma być u góry ekranu, czy na dole, PM ukraca dyskusję: "Zrobimy wariant A i wariant B. Wpuścimy po 50% ruchu, podepniemy GA4 i za tydzień liczby same podejmą decyzję, która opcja ma wyższy wskaźnik konwersji".
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* W procesie Release Planningu, jako twardy warunek (Definition of Done) dla wypuszczenia nowej platformy.
+* Na testach typu A/B, kiedy puszcza się równolegle dwie wersje aplikacji, a GA4 rozstrzyga, która przynosi firmie większy zysk.
+* Dashboardy e-commerce z "Lejkami sprzedażowymi" (Funnels), pokazującymi brutalnie punkty wyjścia (Drop-off) użytkowników.
 
 ## Powiązania
 

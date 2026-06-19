@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się HTTP. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce HTTP to poczta dostarczająca paczki (dane) między komputerami. Jeśli PM rozumie podstawowe kody kuriera (np. HTTP 404 - Nie znaleziono adresu, HTTP 500 - Magazyn spłonął), jest w stanie samodzielnie diagnozować, dlaczego aplikacja klienta "nie działa", zanim wyśle zgłoszenie do programistów.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy HTTP staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Złożenie Zamówienia (Request):** Użytkownik klika "Kup" na telefonie. Aplikacja wysyła kurierem (HTTP POST) pakunek z danymi karty do serwera w chmurze.
+2. **Praca w Magazynie:** Serwer przyjmuje dane, przetwarza je w bazie (np. zdejmuje środki z konta) bez utrzymywania aktywnego, ciągłego połączenia (Bezstanowość).
+3. **Potwierdzenie Odbioru (Response):** Kurier wraca do telefonu z kodem statusu. Zwraca HTTP 200 (Wszystko poszło super, pokaż zielony ptaszek) lub HTTP 400 (Wysłałeś złe zamówienie, brakuje CVV).
 
 ## Przykład z projektu
 
@@ -43,13 +47,11 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Znajomość podstawowych kodów statusu. PM nietechniczny zyskuje ogromny szacunek u deweloperów, kiedy na Demo, widząc błąd, potrafi zapytać: "Zwróciło wam 401 Unauthorized czy 403 Forbidden?". Kody HTTP z grupy 2xx to Sukces, 4xx to błąd po stronie Klienta/Aplikacji, a 5xx to błąd po stronie Serwera.
 3. Weryfikacja bezpieczeństwa (HTTPS). HTTP to protokół tekstowy (wszystko widać w sieci). Złotą zasadą PM-a na każdym projekcie jest to, że nie ma prawa wypuścić na produkcję żadnego systemu, który przyjmuje hasła lub dane osobowe bez zapiętej kłódki "HTTPS" (Szyfrowanie za pomocą certyfikatu SSL/TLS).
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Przy definiowaniu Kontraktów API (Swagger / OpenAPI), gdzie ustala się jakie kody odpowiedzi musi obsłużyć aplikacja mobilna (frontend) ze strony serwera (backend).
+* Na panelach monitoringu środowisk produkcyjnych (np. Grafana / Datadog), gdzie "Wzrost ilości błędów HTTP 5xx" automatycznie budzi w nocy administratorów.
+* W narzędziach typu Postman do "ręcznego wywoływania" zapytań, by PM mógł zweryfikować czy serwer przetwarza dane poprawnie jeszcze przed stworzeniem interfejsu graficznego.
 
 ## Powiązania
 

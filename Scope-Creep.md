@@ -16,17 +16,13 @@ Dla PM-a rozpoznanie scope creep pozwala zatrzymać projekt przed przeciążenie
 
 ## Jak to działa w praktyce
 
-Scope creep pojawia się, gdy nowe elementy trafiają do pracy bez CR, bez aktualizacji backlogu, bez zmiany baseline albo bez rozmowy o trade-offach.
+W praktyce Scope Creep to "Cichy Zabójca Projektów". Zjawisko to nie wynika ze złej woli, ale z naturalnej chęci programistów do "zrobienia czegoś małego przy okazji", z pominięciem procedury finansowej.
 
-Typowe sygnały:
+Działanie dzieli się na trzy kroki:
 
-* „to tylko mała zmiana” powtarza się co tydzień,
-* zespół robi rzeczy spoza planu,
-* sprinty pękają przez dodatkowe prośby,
-* deadline zostaje ten sam mimo rosnącego zakresu,
-* nikt nie wie, kto zatwierdził zmianę.
-
-Najlepszą ochroną jest jasny scope, out of scope i change control.
+1. **Wrzucony Kamień (The Initial Request):** Klient podczas luźnej rozmowy o zaakceptowanym przycisku dodaje niewinną prośbę: "A przy okazji tego przycisku, dajcie znać by wysyłał SMS-a do zarządu, przecież to chwilka".
+2. **Uległość bez Kalkulacji (Unassessed Acceptance):** Project Manager (lub inżynier) zgadza się na to, chcąc zadowolić klienta, i nie wpisuje tego "SMS-a" do zablokowanego harmonogramu i wycen.
+3. **Pęknięcie Balonu (Cascading Failure):** Po miesiącu takich "darmowych drobnostek" (np. 15 sztuk), zespół spala w tajemnicy 300 roboczogodzin. Główny projekt z umowy staje w miejscu na 3 tygodnie, a firma IT przepala dziesiątki tysięcy złotych bez możliwości wystawienia faktury.
 
 ## Przykład z projektu
 
@@ -55,16 +51,9 @@ Najlepszą ochroną jest jasny scope, out of scope i change control.
 
 ## Gdzie to się pojawia
 
-Scope Creep pojawia się w:
-
-* projektach z niejasnym zakresem,
-* fixed price,
-* sprintach z ciągłymi wrzutkami,
-* braku change control,
-* relacjach z klientem bez jasnych granic,
-* projektach z wieloma interesariuszami.
-
-W codziennej pracy PM powinien reagować, gdy dodatkowa praca pojawia się bez decyzji o konsekwencjach.
+* W kontraktach typu Fixed-Price, gdy menedżerowie sprzedaży (Sales) podpisali złą umowę i klient myśli, że kupił "nielimitowany zespół na rok".
+* Podczas spotkań z użytkownikami końcowymi (UAT), gdy widzą gotowy system i pod wpływem wizualizacji wymyślają 100 nowych funkcji.
+* W projektach wdrożeniowych z bardzo słabym Analitykiem Biznesowym (BA), który nie udokumentował procesu as-is, przez co zespół ciągle "odkrywa" nowy zakres w trakcie kodowania.
 
 ## Powiązania
 
@@ -77,11 +66,9 @@ W codziennej pracy PM powinien reagować, gdy dodatkowa praca pojawia się bez d
 
 ## Typowe błędy / nieporozumienia
 
-* Mylenie scope creep ze zmianą. Zmiana może być dobra, jeśli jest świadomie zatwierdzona.
-* Bagatelizowanie małych próśb. Wiele małych zmian tworzy duże odchylenie.
-* Brak zapisu decyzji. Ustne zgody trudno egzekwować przy sporze.
-* Zgoda zespołu bez zgody biznesowej lub finansowej. Zespół nie powinien samodzielnie zwiększać zakresu.
-* Odkładanie rozmowy z klientem. Im później PM nazwie problem, tym trudniej go zatrzymać.
+* **Gumowy Kontrakt.** Zostawienie luki w umowie ułatwiającej darmowe dodawanie małych poprawek bez wyliczania ich skumulowanego kosztu na koniec.
+* **Potakiwanie bez Kalkulacji.** Zgoda na prośbę rzuconą w biegu na korytarzu bez przepuszczenia jej przez formalny mechanizm wyceny (Change Control).
+* **Złoty Zespół (Gold Plating).** Kiedy to deweloperzy zamiast uciążliwego klienta z własnej inicjatywy programują z nudów niechciane "pozłacane" dodatki, niszcząc budżet od wewnątrz.
 
 ## Różnica między scope creep a Change Request
 

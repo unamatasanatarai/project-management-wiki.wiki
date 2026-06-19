@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się SPANCO. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce SPANCO jest "Lejkiem Matematycznym", zmuszającym działy sprzedaży do operowania na mierzalnych wskaźnikach przychodu (Pipeline Forecast), obnażając iluzję handlowców o rzekomych kontraktach i miłych rozmowach.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy SPANCO staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Zadeklarowanie Kroków w Narzędziu (CRM Statusing):** Każde działanie sprzedażowe w korporacyjnym systemie jest ściśle zamknięte w 6 fazach (S - Suspect: zaledwie zbadany potencjalnie, N - Negotiation: trwają już walki o cenę z gotową ofertą).
+2. **Wycena Prawdopodobieństwa (Probability Weighing):** Przypisanie każdej z sześciu liter narastającego współczynnika (od 5% dla P do 90% dla C), powodujące chłodną kalkulację (Szansa wynosi 10 milionów w negocjacjach o statusie C? Zakładaj w książkach księgowych wpłaty tylko na 9).
+3. **Bezwzględne Kontrolowanie Blokad (Bottleneck Audits):** Władze firmy sprawdzają, na której z liter utykają miliony. Odnajdują przyczynę, że na etapie A (Approach) handlowcy nie potrafią zrobić dobrej prezentacji, więc organizują tam potężne szkolenie zamykające straty na lejku.
 
 ## Przykład z projektu
 
@@ -50,10 +54,9 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Przy tworzeniu prognoz na zebrania zarządów kwartalnych jako wykres szans przetrwania firmy.
+* Bezpośrednio we wszystkich wielkich maszynach klasy CRM i Marketing Automation operujących sprzedażą korporacyjną.
+* Na przeglądach postępów zespołów (Pre-Sales Pipeline Reviews), służąc Menedżerom do wymuszenia twardych odpowiedzi na pytanie "Kiedy będzie przelew".
 
 ## Powiązania
 

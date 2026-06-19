@@ -14,11 +14,13 @@ PM zarządza projektem na poziomie operacyjnym, ale nie posiada budżetu ani wł
 
 ## Jak to działa w praktyce
 
-Sponsor nie uczestniczy w codziennych statusach ani w standupach zespołu deweloperskiego. Interesuje go wyłącznie makro-zarządzanie: realizacja kamieni milowych, kondycja finansowa projektu (RAG status budżetu) oraz zwrot z inwestycji (ROI).
+W praktyce Sponsor to "Prezydent Projektu". Podczas gdy PM jest inżynierem zarządzającym trybikami na placu budowy, Sponsor pozostaje w oddali i ma w ręku kluczyki do sejfu z pieniędzmi i podpisami.
 
-PM komunikuje się ze Sponsorem zazwyczaj raz na dwa tygodnie lub raz w miesiącu podczas **Steering Committee** lub dedykowanych spotkań 1:1. 
+Działanie dzieli się na trzy kroki:
 
-Relacja z nim opiera się na twardych konkretach – Sponsor oczekuje od PM-a jasnych opcji decyzyjnych w przypadku problemów, a nie opowieści o szczegółach technicznych kodu.
+1. **Nadanie Władzy (Project Charter Authorization):** Na samym początku Sponsor fizycznie (lub mailowo) zatwierdza start inicjatywy, nadając PM-owi prawo do wydawania zasobów firmy.
+2. **Korekty Toru Lotu (Steering):** Pojawia się cyklicznie (np. raz na kwartał na Komitecie Sterującym), wysłuchując skróconego do bólu statusu finansowego (Traffic Lights) i zatwierdzając prośby o dorzucenie miliona złotych do potężnego pożaru.
+3. **Uderzenie z Góry (Top-Down Escalation):** Jeżeli PM trafia na mur nie do przejścia (np. Dyrektor innego działu odmawia pomocy deweloperom), wkracza Sponsor. Dzwoniąc jako równy rangą Dyrektor, wymusza decyzje korporacyjne w 5 minut.
 
 ## Przykład z projektu
 
@@ -47,9 +49,9 @@ Relacja z nim opiera się na twardych konkretach – Sponsor oczekuje od PM-a ja
 
 ## Gdzie to się pojawia
 
-* Karta Projektu (Project Charter) – formalne powołanie projektu i PM-a przez Sponsora,
-* Spotkania Komitetu Sterującego (Steering Committee),
-* Procesy akceptacji dużych zmian budżetowych i aneksów (Change Control).
+* Przy podpisywaniu głównych Kamieni Milowych i zatwierdzaniu płatności wielomilionowych faktur dla podwykonawców (Gate Approvals).
+* Podczas spotkań na szczycie przy eskalacjach, ratując PM-a z pułapek politycznych stawianych przez inne departamenty.
+* Na galach inaugurujących (Kick-off) i podsumowujących ogromne inicjatywy, budując wizerunek i poczucie sensu wewnątrz tysięcznych zespołów.
 
 ## Powiązania
 
@@ -59,5 +61,6 @@ Relacja z nim opiera się na twardych konkretach – Sponsor oczekuje od PM-a ja
 
 ## Typowe błędy / nieporozumienia
 
-* **„Sponsor widmo” (Ghost Sponsor):** Sytuacja, w której Sponsor podpisał budżet na starcie, a potem całkowicie odciął się od projektu, nie odpisuje na maile i nie pojawia się na komitetach sterujących. Projekt bez aktywnego Sponsora staje się „osierocony” i przy pierwszej dużej blokadzie organizacyjnej zaliczy katastrofę, bo PM nie ma od kogo uzyskać decyzji strategicznych. Rola PM-a to aktywne „zarządzanie w górę” i ciągłe dbanie o zaangażowanie Sponsora.
-* **Przeładowywanie Sponsora szczegółami operacyjnymi (Micro-reporting):** Wysyłanie do Sponsora maili o tym, że zachorował tester, albo że zespół kłóci się o kolor guzika w aplikacji. Sponsor traci wtedy zaufanie do PM-a, uważając, że ten nie radzi sobie z podstawowym zarządzaniem projektowym. Do Sponsora idzie się tylko z tematami, które realnie zagrażają kamieniom milowym lub budżetowi i wymagają jego decyzji.
+* **Sponsor-Widmo.** Pozwolenie by dyrektor sfinansował start prac i całkowicie zniknął na rok, uniemożliwiając zdobycie decyzji czy dodatkowego budżetu w razie pożarów politycznych na dole.
+* **Śmietnik Operacyjny (Micro-reporting).** Wysyłanie Sponsorowi 15-stronicowych e-maili technicznych z narzekaniami na błędy w kodzie, powodując szybką utratę szacunku i zaufania na szczycie.
+* **Strach przed Eskalacją.** Kiedy niedoświadczony PM zamiast użyć autorytetu Sponsora do zburzenia murów (np. dział prawny blokuje projekt), woli miesiącami czekać by nie "wyjść na donosiciela".

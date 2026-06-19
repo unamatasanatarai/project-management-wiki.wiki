@@ -16,12 +16,13 @@ Dla klienta oznacza to elastyczność – płaci tylko za realną pracę i może
 
 ## Jak to działa w praktyce
 
-1. Strony podpisują umowę ramową (MSA), definiując cennik (stawki godzinowe za poszczególne role, np. Senior Dev: 180 PLN/h, QA: 130 PLN/h).
-2. Zespół deweloperski codziennie skrupulatnie loguje czas pracy w systemie (np. Jira Tempo) z podziałem na konkretne zadania.
-3. Na koniec miesiąca PM generuje raport godzinowy (Timesheet), a klient go zatwierdza.
-4. Liczba zaakceptowanych godzin jest mnożona przez stawki z umowy i na tej podstawie wystawiana jest faktura.
+W praktyce T&M to "Taksometr IT". Zamiast wyceniać z góry budowę całego samochodu i podpisywać się krwią (Fixed-Price), dostawca sprzedaje czysty "czas wynajmu mechaników i użytych części". 
 
-Często dla bezpieczeństwa klienta wprowadza się tzw. **T&M with a Cap** – czyli elastyczne rozliczenie godzinowe, ale ze sztywnym limitem maksymalnym (np. do kwoty 200 000 PLN), którego dostawcy bez formalnej zgody nie wolno przekroczyć.
+Działanie dzieli się na trzy kroki:
+
+1. **Ustalenie Stawki (Rate Card):** Zabetonowanie w umowie twardego cennika, np. Programista Senior kosztuje 250 PLN/h, a architekt chmury 400 PLN/h. Bez wyceniania samego produktu.
+2. **Pedantyczne Logowanie (Time Tracking):** Zespół codziennie spędza 15 minut, wpisując w narzędzia (np. Jira Tempo) z aptekarską dokładnością, że od 9:00 do 14:00 kodował bazę danych w zadaniu XYZ-123.
+3. **Miesięczna Weryfikacja (Timesheet Approval):** PM generuje raport "przepalonych" w miesiącu godzin, klient go audytuje, klika "Akceptuj" i księgowość wystawia bezdyskusyjną fakturę za ten wycinek pracy.
 
 ## Przykład z projektu
 
@@ -50,9 +51,9 @@ Często dla bezpieczeństwa klienta wprowadza się tzw. **T&M with a Cap** – c
 
 ## Gdzie to się pojawia
 
-* Projekty realizowane w metodologiach zwinnych (Scrum, Kanban).
-* Umowy typu Body Leasing / Team Augmentation (wynajem specjalistów IT).
-* Projekty badawczo-rozwojowe (R&D) oraz budowa innowacyjnych produktów od zera.
+* Podczas tworzenia innowacyjnych start-upów technologicznych (R&D), gdzie nikt z zarządu nie wie na początku prac, jak będzie wyglądał docelowy produkt, więc nie da się wycenić go ryczałtem.
+* Przy kontraktowaniu agencji outsourcingowych (Body Leasing / Team Augmentation), "wypożyczając" dodatkowych programistów na godziny, by ratować opóźnienia własnego zespołu produkcyjnego.
+* Na comiesięcznych zderzeniach z dyrektorem finansowym, który weryfikuje brutalny koszt (Burn Rate) wobec realnie wyprodukowanej wartości przed puszczeniem kolejnego przelewu.
 
 ## Powiązania
 
@@ -62,9 +63,9 @@ Często dla bezpieczeństwa klienta wprowadza się tzw. **T&M with a Cap** – c
 
 ## Typowe błędy / nieporozumienia
 
-* **Brak kontroli nad efektywnością zespołu.** Klient płaci za godziny, więc dostawca teoretycznie nie musi się spieszyć. Jeśli PM nie dba o jakość i tempo delivery, klient szybko poczuje, że płaci za „siedzenie na krzesłach”, a nie za dowożenie wartości, co zniszczy relację.
-* **Traktowanie estymaty jako obietnicy Fixed Price.** Klient dostaje na początku luźny szacunek: „Zrobienie tego modułu zajmie około 100-120 godzin”. Gdy z powodu komplikacji technicznych deweloperzy logują 150 godzin, klient odmawia zapłaty, nie rozumiejąc, że w czystym T&M estymata to nie gwarancja ceny.
-* **Niedokładne lub nieterminowe logowanie czasu.** Deweloperzy uzupełniają karty czasu pracy raz na miesiąc „z pamięci”, wpisując równe 8 godzin dziennie w ogólne zadania. Klient podczas audytu odrzuca taki raport, żądając precyzyjnych opisów, co realnie robiono w danej godzinie.
+* **Traktowanie Estymaty jak Przysięgi.** Sytuacja, w której Inżynier ocenił prace na 100 godzin ("na oko"), wyszło 150 godzin, a nieuświadomiony w modelu T&M klient odmawia dopłaty, domagając się dokończenia "za obiecaną kwotę z Fixed Price".
+* **Bezkarna Powolność.** Zespół logujący maksymalne godziny bez dowożenia jakości, co kończy się nagłym zerwaniem kontraktu przez klienta, który widzi, że płaci wyłącznie "za wysiadywanie foteli" (sztuczne pompowanie czasu).
+* **Fikcyjne Timesheety.** Programiści wpisujący z pamięci na koniec miesiąca luźne "8h - kodowanie", zmuszając PM-a do świecenia oczami przed klientem na audycie faktur, który żąda dowodu na konkretny przydział czasu do zadań z Jiry.
 
 ## Różnica między Time & Materials (T&M) a Fixed Price
 

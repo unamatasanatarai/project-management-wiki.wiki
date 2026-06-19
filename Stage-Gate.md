@@ -16,17 +16,13 @@ Dla PM-a stage gate jest mechanizmem kontroli i ochroną przed „płynięciem d
 
 ## Jak to działa w praktyce
 
-Przed stage gate PM przygotowuje materiał decyzyjny: status, deliverables, ryzyka, problemy, budżet, zależności, decyzje otwarte i rekomendację. Osoby decyzyjne oceniają, czy projekt może przejść do kolejnej fazy.
+W praktyce Stage-Gate to "Śluza Podwodna". Nie wejdziesz do nowej komnaty, zanim nie zamkniesz drzwi za sobą i nie udowodnisz kontrolerom, że w pomieszczeniu z budżetem jest stabilne ciśnienie.
 
-Możliwe decyzje:
+Działanie dzieli się na trzy kroki:
 
-* go - projekt przechodzi dalej,
-* no-go - projekt nie przechodzi dalej,
-* hold - projekt zostaje wstrzymany,
-* rework - trzeba poprawić określone elementy i wrócić do decyzji,
-* conditional go - projekt przechodzi dalej pod warunkiem spełnienia konkretnych działań.
-
-Kryteria stage gate powinny być znane wcześniej. Jeśli pojawiają się dopiero na spotkaniu, zespół nie miał realnej szansy przygotować się do decyzji.
+1. **Przygotowanie Kwitów (Gate Preparation):** PM wymusza na zespole ułożenie gigantycznego pakietu informacji: kosztorysy, kody usterkowe, wykresy i ryzyka. Wszystko to jest kondensowane do brutalnej formy 3-slajdowej prezentacji by uświadomić prezesów.
+2. **Brutalne Zderzenie z Biznesem (Gate Meeting):** Zespół staje przed Komitety (Sterującym). Żadnych kłamstw i chowania za "jeszcze jednym sprintem". Zarząd ocenia suchą rentowność dotychczas wykonanej Fazy i ryzyko podpalenia pieniędzy w Fazie następnej.
+3. **Wyrok Finansowy (Go/Kill Decision):** Po twardej analizie zapada jeden z czterech brutalnych wyroków: GO (idziemy na całość i włączamy tryb palenia pieniędzy z budżetu wykonawczego), KILL (odstrzelenie projektu, bo wtopiliśmy już wystarczająco), HOLD (zamrożenie zasobów) lub RECYCLE (wracacie na deski kreślarskie poprawiać wskaźnik ROI).
 
 ## Przykład z projektu
 
@@ -59,17 +55,9 @@ Kryteria stage gate powinny być znane wcześniej. Jeśli pojawiają się dopier
 
 ## Gdzie to się pojawia
 
-Stage Gate pojawia się w:
-
-* projektach waterfall i hybrydowych,
-* wdrożeniach enterprise,
-* programach transformacyjnych,
-* projektach compliance lub regulacyjnych,
-* governance model,
-* decyzjach inwestycyjnych i portfolio,
-* przejściach między fazami: discovery, analiza, build, testy, wdrożenie.
-
-W codziennej pracy PM używa stage gate do zebrania decyzji, których nie da się rozwiązać samym raportem statusowym.
+* Przy inwestycjach infrastrukturalnych, kiedy wydanie np. 50 mln zł na sprzęt produkcyjny obwarowane jest twardymi dowodami z wyników symulacji inżynieryjnych.
+* W procesach rozwoju Nowych Produktów (NPD - New Product Development), ucinając produkcję szalonego pomysłu badaczy R&D zanim firma narobi sobie wstydu komercyjnego.
+* Na wielkich Komitetach Sterujących dla korporacyjnych wdrożeń ERP, podczas przejścia z faz "Spisania Wymagań" do drastycznie drogiej fazy "Budowy Kodu".
 
 ## Powiązania
 
@@ -82,11 +70,9 @@ W codziennej pracy PM używa stage gate do zebrania decyzji, których nie da si�
 
 ## Typowe błędy / nieporozumienia
 
-* Traktowanie stage gate jak formalności. Jeśli decyzja zawsze brzmi „go”, gate nie pełni funkcji kontrolnej.
-* Brak kryteriów przejścia. Zespół powinien wiedzieć wcześniej, co musi być gotowe.
-* Decyzje bez właścicieli. Jeśli gate kończy się listą problemów bez ownerów, projekt dalej stoi.
-* Przepuszczanie projektu mimo braku kluczowych akceptacji. To zwykle przenosi ryzyko na droższy etap.
-* Zbyt ciężki proces dla małych inicjatyw. Stage gate powinien być proporcjonalny do ryzyka i skali projektu.
+* **Papierowa Bramka.** Robienie ze Spotkania Decyzyjnego luźnego poklepywania się po plecach z góry zaklepanym "Go", nawet jeśli wskaźniki rentowności inwestycji są dramatycznie na minusie.
+* **Przemycanie Długu.** Przepchnięcie projektu na siłę przez Śluzę mimo braków audytowych czy technologicznych po to, żeby zapłacono za poprzedni etap, co potem wysadza serwery na Produkcji.
+* **Zaskakiwanie Egzaminem.** Ustalanie kryteriów wejścia (Checklisty) na sam koniec Fazy w pośpiechu, przez co inżynierowie budują bez wytycznych jak zostanie oceniony ich kod na wlocie do Bramy.
 
 ## Różnica między stage gate a milestone
 

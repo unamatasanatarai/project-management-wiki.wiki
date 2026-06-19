@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się PAS. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce formuła PAS wykorzystywana jest do natychmiastowego przełamania bariery obojętności klienta. Odchodzi od chwalenia funkcji produktu i przechodzi do brutalnego adresowania bolączek odbiorcy.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy PAS staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Identifikacja Problemu (Problem - Przyciągnięcie Uwagi):** Otwarcie przekazu mocnym, spersonalizowanym pytaniem np. "Znowu marnujesz czas na ręczne zamykanie miesiąca w arkuszu kalkulacyjnym?".
+2. **Potęgowanie Frustracji (Agitation - Rozdrapanie rany):** Zamiast mówić od razu o produkcie, komunikat uświadamia konsekwencje status quo: "Gdy księgowość pomyłkowo przeoczy jeden NIP na fakturze z przemęczenia, Urząd Skarbowy nałoży na Waszą firmę 50 tysięcy kary". Odbiorca odczuwa realny dyskomfort.
+3. **Prezentacja Wybawienia (Solution - Natychmiastowa Ulga):** Ostatnia faza oferująca środek przeciwbólowy z Call-to-Action: "Odetnij ryzyko w 24 godziny. Zobacz jak nasz OCR czyta faktury bez pomyłek za Ciebie".
 
 ## Przykład z projektu
 
@@ -44,13 +48,11 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Agitacja to eskalacja straty (Loss Aversion). Ludzie nie kupują produktów, żeby coś zyskać. Kupują, żeby czegoś nie stracić. Badania w psychologii (Nobel dla Daniela Kahnemana) udowodniły, że "Strach przed utratą 100 złotych jest psychologicznie dwa razy mocniejszy niż radość ze znalezienia 100 złotych". Agitacja to pokazanie człowiekowi, co go czeka, jak nie zmieni swojego działania (strata zdrowia, strata pozycji, strata uśmiechu szefa). Rozdrapanie rany polega na namalowaniu dystopijnego obrazu przyszłości, w którym problem klienta pączkuje i przejmuje kontrolę nad jego biznesem.
 3. Call To Action (Konieczność pchnięcia). Każda formuła, czy to PAS, czy pokrewne (BAB – Before, After, Bridge) są bezwartościowe, jeżeli po genialnym wywołaniu emocji (Solution) zabraknie uderzenia z wielkiego przycisku "Call to Action" (Zadzwoń, Zarezerwuj, Kup Teraz). Z psychologicznego punktu widzenia, na etapie 'Solution', organizm klienta wypełnia się ulgą (dopaminą). PM ma na stole 3 sekundy na to, żeby ten zrelaksowany entuzjazm zamienić w ruch na myszce i kliknięcie. Brak widocznego wezwania do akcji pod spodem, to oddanie wyedukowanego z problemów klienta... prosto w ramiona algorytmów Facebooka.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* W reklamach płatnych (Facebook Ads, LinkedIn B2B Ads) ze względu na wysoką klikalność w stosunku do krótkiego czasu uwagi użytkownika (Attention Span).
+* Podczas budowy architektury stron sprzedażowych (Landing Page - Above The Fold section).
+* W mailingu z zimnymi kontaktami (Cold Email Outreach) skierowanymi do zapracowanych dyrektorów i menedżerów (Zamiast nudnego opisu "My jesteśmy firmą xyz...").
 
 ## Powiązania
 

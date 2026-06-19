@@ -16,14 +16,13 @@ Follow-up buduje kulturę *accountability* (odpowiedzialności). Stanowi oficjal
 
 ## Jak to działa w praktyce
 
-Najpopularniejszą formą follow-up jest zwięzły e-mail wysyłany do wszystkich uczestników (oraz osób zainteresowanych, które nie mogły się pojawić) maksymalnie w ciągu kilku godzin po zakończeniu spotkania. Często przybiera formę notatki ze spotkania (MoM - Minutes of Meeting).
+W praktyce Follow-up to dokumentowanie "dupochronu" i walka z projektową amnezją. Jeśli w ciągu 24 godzin po trudnej decyzji nie wypiszesz wszystkiego twardo w mailu do Zarządu, za miesiąc nikt "nie będzie pamiętał, by się na to zgadzał".
 
-Dobry follow-up powinien zawierać:
+Działanie dzieli się na trzy kroki:
 
-* **Podsumowanie decyzji:** jasne i krótkie spisanie tego, co zostało postanowione,
-* **Action Items (Lista działań):** tabela lub lista, gdzie każde zadanie ma przypisanego **dokładnie jednego właściciela** (Owner) oraz **sztywny termin realizacji** (Deadline),
-* **Kolejne kroki:** informacja o dacie następnego spotkania lub kamienia milowego,
-* **Prośbę o weryfikację:** formuła zapraszająca do zgłaszania poprawek, jeśli ktoś zapamiętał ustalenia inaczej (np. „W razie uwag, proszę o informację do jutra do końca dnia”).
+1. **Uściski i Pijar na Żywo (The Meeting):** Zespół uśmiecha się na telekonferencji, kłóci przez 2 godziny, pada mnóstwo opinii na temat integracji API z Klientem, pada obietnica zrobienia tego do piątku.
+2. **Chirurgiczne Cięcie (The E-mail):** PM zaraz po zakończeniu rozmowy wysyła maila "W nawiązaniu do...". Omija całą historię kłótni. Wypunktowuje 3 twarde decyzje podjęte za zgodą sponsora i wskazuje palcem w tabeli "Action Items" jedynego odpowiedzialnego pracownika po imieniu, by nie rozmyła się wena w tłumie.
+3. **Czekanie na Cichy Podpis (Silent Approval):** PM zostawia zdanie na końcu: "Jeśli ktoś zapamiętał ustalenia inaczej, proszę o maila zwrotnego do końca dnia". Jeżeli wszyscy zignorują maila, PM traktuje go jako prawnie (i politycznie) wiążący wyrok.
 
 ## Przykład z projektu
 
@@ -49,17 +48,11 @@ Dobry follow-up powinien zawierać:
 2. Krótko, w wypunktowaniach, używając "Action Items". PM nie pisze eseju "Jan powiedział to, Anna odpowiedziała tamto". Używa sekcji: Decyzje, Następne Kroki (kto robi co, do kiedy). Wzrok ma skanować maila i odnajdywać "termin do" oraz "odpowiedzialnego".
 3. Żelazna dokumentacja (CyA - Cover your A*s). Follow-up to darmowa tarcza ochronna na spotkaniu ze Sponsorem za 3 miesiące. Kiedy prezes zapyta: "Czemu to nie działa?", PM odkopuje Follow-up i pokazuje: "Brakowało decyzji z waszej strony od 12 marca, trzykrotnie wysyłaliśmy follow-up przypominający".
 
-
 ## Gdzie to się pojawia
 
-Follow-up pojawia się w:
-
-* podsumowaniach codziennych statusów i spotkań z klientem,
-* warsztatach projektowych i sesjach zbierania wymagań,
-* procesach eskalacji (jako przypomnienie o czekającej decyzji managera),
-* komunikacji z podwykonawcami i dostawcami zewnętrznymi.
-
-PM lub wyznaczony PMO traktuje pisanie follow-upów jako nawyk operacyjny – każde oficjalne spotkanie bez follow-upu uznaje się za niebyłe z procesowego punktu widzenia.
+* Rejestr Decyzji (Decision Log) na SharePoint / Confluence jako twardy, obiektywny zapis faktów.
+* Każdorazowe, formalne spotkania ze Sponsorem (Steering Committee), chroniące PM-a przed konsekwencjami zmiany zdania.
+* Przepytywanki zespołu na Daily Scrumie w kontekście niewykonanych Action Items z ustaleń z klientem.
 
 ## Powiązania
 

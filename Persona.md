@@ -16,19 +16,13 @@ Dla PO i UX/UI Designera persona pomaga priorytetyzować funkcje, język interfe
 
 ## Jak to działa w praktyce
 
-Persona powinna wynikać z badań, rozmów z użytkownikami, danych analitycznych, supportu lub wiedzy SME. Nie musi być długa, ale musi pomagać podejmować decyzje.
+W praktyce Persona eliminuje projektowanie oprogramowania "Dla Wszystkich" (czyli dla nikogo), zakotwiczając decyzje programistów w bólu konkretnej osoby.
 
-Typowe elementy persony:
+Działanie dzieli się na trzy kroki:
 
-* rola lub typ użytkownika,
-* cel użytkownika,
-* główne zadania,
-* problemy i frustracje,
-* kontekst użycia,
-* poziom wiedzy technicznej,
-* potrzeby wobec produktu.
-
-Persona powinna być używana w projektowaniu i refinement, a nie tylko wisieć w prezentacji.
+1. **Ustalenie Bolączek i Profilu (Research):** UX/UI Designer na podstawie wywiadów tworzy profil oparty na demografii, frustracjach i kontekście operacyjnym (np. "Kierowca ciężarówki noszący grube rękawice w słońcu").
+2. **Umieszczenie w Środowisku (Empathy Mapping):** Zespół umieszcza Personę w centrum prac projektowych. PM wywiesza jej plakat obok biurek programistów.
+3. **Filtrowanie Wymagań Biznesowych (Filter):** Kiedy pojawia się szalony pomysł na np. "Piękne, ukryte, małe przyciski", PM uderza w profil i mówi: "Czy nasz Kierowca w grubych rękawicach w słońcu w to trafi? Nie. Zmienić na potężne kafelki". W ten sposób kod pisany jest pod prawdziwego klienta.
 
 ## Przykład z projektu
 

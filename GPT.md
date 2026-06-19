@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się GPT. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce GPT to silnik tekstowy, który zdejmuje z zespołu konieczność zaczynania "od pustej kartki" (Blank Page Syndrome). Nie jest wyrocznią ani bazą wiedzy, lecz potężnym asystentem do transformacji danych z jednego formatu na inny.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy GPT staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Wstrzyknięcie Kontekstu (Prompting):** PM nie pyta bota "Jak zarządzać projektem?". Dostarcza mu twardy kontekst: wkleja surowe notatki z dwugodzinnego spotkania, listę decyzji i szablon korporacyjny.
+2. **Transformacja (Generative AI):** Algorytm trawi dane i formatuje je w oczekiwaną strukturę. Przebudowuje bełkotliwe notatki w profesjonalny dokument "Minutes of Meeting" z wyodrębnionymi elementami Action Items.
+3. **Nadzór (Human-in-the-Loop):** Człowiek bierze gotowy "draft", koryguje oczywiste "halucynacje" (wymyślone nazwiska) i jednym kliknięciem rozsyła dokument. Oszczędność: 40 minut.
 
 ## Przykład z projektu
 
@@ -44,13 +48,11 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Nauka "Inżynierii Promptów" (Prompt Engineering). Jakość tego, co wypluje GPT, zależy w 100% od tego, co mu zadasz na wejściu. PM powinien uczyć zespół, by nie pisać "Napisz mi ogłoszenie", ale stosować strukturę: Rola ("Jesteś ekspertem HR..."), Kontekst ("Piszesz ofertę dla firmy IT..."), Zadanie ("Napisz ogłoszenie na 300 słów..."), oraz Format ("Zwróć wynik jako tabelę z 3 kolumnami...").
 3. Świadomość halucynacji (Hallucinations). PM musi bezwzględnie wpoić zespołowi, że GPT brzmi pewnie siebie, nawet gdy całkowicie zmyśla. Każdą daną statystyczną, wygenerowany kod, albo fakt historyczny stworzony przez GPT należy potraktować jako podpowiedź i samodzielnie zweryfikować u źródła przed wysłaniem do interesariuszy.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* W narzędziach deweloperskich (np. GitHub Copilot), gdzie model GPT podpowiada programistom całe bloki kodu na podstawie komentarza w języku naturalnym.
+* Przy pisaniu powtarzalnych, długich dokumentów, takich jak "User Stories" do Jiry, czy formalne maile do interesariuszy z użyciem poprawnego żargonu prawniczego.
+* Przy procesach burzy mózgów (Brainstorming), gdy zespół szuka "5 alternatywnych sposobów" na rozwiązanie danego bloku technologicznego na projekcie.
 
 ## Powiązania
 

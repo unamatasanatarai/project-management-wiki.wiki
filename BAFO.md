@@ -16,14 +16,13 @@ Dla organizacji handlowej BAFO to moment prawdy. Kończy etap elastycznego dopas
 
 ## Jak to działa w praktyce
 
-W procesach przetargowych enterprise (RFP), po zebraniu pierwszych ofert i przeprowadzeniu rund negocjacji, klient oficjalnie wzywa wybrane firmy do złożenia BAFO. Wyznacza przy tym krótki i nieprzekraczalny termin.
+W praktyce BAFO służy jako ostateczne odcięcie negocjacji, zmuszając dostawcę do obnażenia swojej minimalnej marży w celu ratowania lub wygrania dużego przetargu.
 
-Typowe zadania przy przygotowaniu BAFO:
-* analiza uwag klienta z poprzednich rund (co było za drogie, co niejasne),
-* ponowne przeliczenie kosztów projektu przez Delivery Managera lub PM-a,
-* zatwierdzenie obniżonej marży przez zarząd lub dyrektora finansowego,
-* optymalizacja zakresu (scope), jeśli klient dopuścił zmianę wymagań w zamian za niższą cenę,
-* złożenie oficjalnego dokumentu handlowego z wyraźną adnotacją „Best and Final Offer”.
+Działanie dzieli się na trzy kroki:
+
+1. **Agregacja wiedzy:** PM i Account Manager analizują wszystkie dotychczasowe rundy pytań od klienta, aby zrozumieć, czy przegrywają ceną, zakresem, czy czasem dostawy.
+2. **Kalkulacja twardego dna:** PM wspólnie z zarządem wyliczają absolutnie najniższą, akceptowalną marżę projektową (np. zejście z 25% na 10%), poniżej której realizacja kontraktu przyniesie firmie straty.
+3. **Wysłanie ultimatum:** Dokument zostaje wysłany z adnotacją "Take it or leave it" (Bierzesz albo zostawiasz). Klient dowiaduje się, że dalsze próby obniżania ceny skutkują wycofaniem się firmy z postępowania.
 
 ## Przykład z projektu
 
@@ -49,27 +48,21 @@ Typowe zadania przy przygotowaniu BAFO:
 2. Zapewnienie, że w dokumencie BAFO są jasno wypisane wszystkie "Wykluczenia z Zakresu" (Out of Scope), by klient nie oczekiwał funkcji odrzuconych w toku negocjacji.
 3. Ścisła kooperacja z działem prawnym, ponieważ BAFO nierzadko staje się bezpośrednio załącznikiem nr 1 do głównej umowy (Statement of Work).
 
-
 ## Gdzie to się pojawia
 
-BAFO pojawia się w:
-* końcowej fazie procesów zakupowych (Procurement / Pre-sales),
-* przetargach publicznych i komercyjnych (RFP / RFQ),
-* negocjacjach dużych kontraktów ramowych (MSA) lub doprecyzowaniu SoW,
-* relacjach z podwykonawcami i Vendorami (gdy my jesteśmy kupującym).
-
-PM rzadko sam tworzy BAFO – zazwyczaj wspiera Account Managera lub Bida w estymacji kosztów dostawy, dbając o to, by obniżona cena w BAFO była w ogóle realna do dowiezienia.
+* Ostatni etap postępowań przetargowych (RFP / RFQ) w dużych korporacjach i sektorze publicznym.
+* Krytyczny moment renegocjacji rocznych umów ramowych (MSA), gdy klient grozi odejściem do konkurencji.
+* Sytuacje zakupowe wewnątrz projektu, np. gdy PM negocjuje z trzema różnymi dostawcami licencji na chmurę.
 
 ## Powiązania
 
-* [RFP](RFP) – zapytanie ofertowe, którego logicznym i formalnym finałem jest często właśnie faza BAFO.
-* [SoW](SoW) – dokument opisujący ostateczny zakres prac, dopasowany do warunków zatwierdzonych w BAFO.
-* [Estimate / Effort Estimation](Estimate-Effort-Estimation) – rzetelna estymacja wysiłku jest kluczem, by BAFO nie stało się finansową pułapką dla projektu.
-* [Vendor Evaluation](Vendor-Evaluation) – proces oceny dostawców, w którym punktacja z BAFO decyduje o wyborze zwycięzcy.
+* [RFP](RFP)
+* [SoW](SoW)
+* [Estimate / Effort Estimation](Estimate-Effort-Estimation)
+* [Vendor Evaluation](Vendor-Evaluation)
 
 ## Typowe błędy / nieporozumienia
 
-* Składanie „fałszywego BAFO”. Obniżenie ceny o symboliczny 1%, licząc na to, że klient i tak nas wybierze. Jeśli konkurencja podejdzie do tematu agresywnie, odpadamy z procesu.
-* Agresywne dumpowanie cen. Obniżenie budżetu poniżej kosztów wytworzenia (delivery). Wynikiem jest podpisany kontrakt, który od pierwszego dnia generuje straty (Negative Margin) i rotację w zespole.
-* Zmiana warunków na gorsze po BAFO. Próba ukrycia wyciętych funkcjonalności w tekście umowy. Niszczy to zaufanie i grozi natychmiastową dyskwalifikacją u klienta korporacyjnego.
-* Traktowanie BAFO jako początku kolejnych negocjacji. Słowo „Final” oznacza koniec. Próby dalszego targowania się po tej fazie pokazują brak profesjonalizmu.
+* **"Udawane" BAFO.** Odesłanie klientowi obniżki rzędu 1%, licząc, że to wystarczy. Konkurencja złoży prawdziwe BAFO i wygra cały wielomilionowy kontrakt.
+* **Uleganie "jeszcze jednej rundzie".** Złamanie zasady słowa "Final". Jeśli klient po otrzymaniu BAFO prosi o dodatkowy rabat, a dostawca się zgadza, klient zyskuje dowód na to, że BAFO było kłamstwem i będzie dalej szantażował dostawcę w trakcie realizacji projektu.
+* **Agresywny dumping.** Ślepa chęć wygrania logo znanego klienta poprzez obniżenie ceny poniżej kosztów wytworzenia zespołu. Prowadzi to do rozpoczęcia projektu z ujemną marżą i wyniszczającego cięcia kosztów kosztem jakości (Technical Debt).

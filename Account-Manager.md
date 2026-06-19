@@ -16,15 +16,13 @@ Podczas gdy zespoły projektowe skupiają się na codziennych problemach technic
 
 ## Jak to działa w praktyce
 
-Account Manager reprezentuje interesy firmy przed pionem zakupowym klienta, a wewnątrz organizacji jest głosem klienta. Odpowiada za komercyjną stronę relacji.
+W praktyce Account Manager (AM) stanowi handlowy pancerz projektu, zdejmując z PM-a i zespołu wytwórczego ciężar negocjacji finansowych i strategicznych z klientem.
 
-Typowe zadania Account Managera:
-* regularny kontakt z kluczowymi decydentami (Stakeholders) po stronie klienta,
-* monitorowanie ogólnego poziomu satysfakcji ze współpracy (NPS/CSAT),
-* prowadzenie negocjacji handlowych, odnawianie umów (Renewals) oraz aneksowanie stawek,
-* identyfikowanie szans sprzedażowych (Upselling / Cross-selling),
-* opieka nad procesem fakturowania i rozwiązywanie sporów finansowych,
-* organizowanie cyklicznych przeglądów biznesowych (QBR).
+Działanie dzieli się na trzy kroki:
+
+1. **Budowa siatki relacji:** AM identyfikuje i buduje osobiste relacje z dyrektorami i osobami decyzyjnymi (tzw. "portfelami") po stronie klienta, by wiedzieć o nowych budżetach przed konkurencją.
+2. **Ochrona kontraktu (Farming):** Cykliczne spotkania przeglądowe (QBR - Quarterly Business Review), podczas których AM raportuje oszczędności wygenerowane przez zespół i zabezpiecza odnowienie umowy.
+3. **Monetyzacja szans (Upsell/Cross-sell):** PM zgłasza AM-owi problem techniczny klienta, a AM zamienia go na propozycję handlową (np. sprzedaż dodatkowego zespołu ds. bezpieczeństwa lub testów).
 
 ## Przykład z projektu
 
@@ -47,27 +45,22 @@ Typowe zadania Account Managera:
 2. Informowanie go na bieżąco o zmianach personalnych i nastrojach po stronie klienta (tzw. account intelligence), by AM wiedział z jakim nastawieniem klient wejdzie na spotkanie handlowe.
 3. Wspólne uczestnictwo w spotkaniach Steering Committee, gdzie PM opowiada o postępach i metrykach, a AM pilnuje strategicznego dopasowania do celów spółki.
 
-
 ## Gdzie to się pojawia
 
-Account Manager pojawia się w:
-* firmach usługowych, agencjach, software house'ach i korporacjach B2B,
-* strukturach sprzedażowych i działach rozwoju biznesu (Business Development),
-* komitetach sterujących (Steering Committees) dużych programów,
-* fazach negocjacji kontraktów handlowych (MSA, SoW).
-
-Dla PM-a Account Manager to kluczowy partner wewnątrz firmy – to do niego PM idzie, gdy klient nie płaci faktur, drastycznie zmienia wymagania lub gdy pojawia się okazja do powiększenia zespołu projektowego.
+* Kwartalne przeglądy biznesowe i strategiczne (Quarterly Business Reviews).
+* Płatności i eskalacje (np. wstrzymanie faktury przez klienta).
+* Fazy aneksowania kontraktów i odnawiania umów ramowych (MSA, SOW).
+* Poszukiwanie nowych budżetów w strukturach "Enterprise" obecnego klienta.
 
 ## Powiązania
 
-* [Delivery Manager](Delivery-Manager) – ściśle współpracuje z AM; AM odpowiada za relację biznesową i sprzedaż, DM za techniczne wykonanie.
-* [QBR](Business-Review-QBR) – AM jest głównym gospodarzem i organizatorem kwartalnych przeglądów biznesowych z klientem.
-* [Contract](Contract) – AM jest właścicielem umowy handlowej i dba o jej zapisy finansowe oraz prawne.
-* [Commercials](Commercials) – AM definiuje marże, stawki za roboczogodzinę (Rate Cards) i modele rozliczeń.
+* [Delivery Manager](Delivery-Manager)
+* [QBR](Business-Review-QBR)
+* [Contract](Contract)
+* [Commercials](Commercials)
 
 ## Typowe błędy / nieporozumienia
 
-* Sprzedawanie „gruszek na wierzbie”. Obiecywanie klientowi nierealnych terminów lub technologii bez wcześniejszej konsultacji z działem delivery. Kończy się to frustracją zespołu i spektakularną porażką projektu.
-* Ignorowanie problemów w delivery. Udawanie przed klientem, że wszystko jest w porządku, podczas gdy projekty płoną. Taki brak szczerości rujnuje zaufanie w relacji biznesowej.
-* Wchodzenie w rolę Project Managera. AM, który próbuje osobiście zarządzać zadaniami programistów, rozdzielać pracę i ustalać priorytety w sprincie. Od tego jest PM i PO; AM powinien operować na poziomie kontraktu i relacji.
-* Reaktywne podejście (tzw. „order taker”). Kontaktowanie się z klientem tylko wtedy, gdy kończy się umowa lub gdy klient sam zgłasza chęć zakupu czegoś nowego. Dobry AM proaktywnie proponuje rozwiązania problemów klienta.
+* **Sprzedawanie "gruszek na wierzbie".** Obiecywanie klientowi drastycznie skróconych terminów lub niedostępnych technologii po to, by podpisać umowę na powiększenie zespołu. Cały koszt tego błędu spada potem na PM-a i dział Delivery.
+* **Wchodzenie w buty Project Managera.** Próby ręcznego priorytetyzowania backlogu programistom przez AM-a pod naciskiem klienta (bez konsultacji z PM i Product Ownerem), co rozbija procesy w zespole wytwórczym.
+* **"Krzywy" strumień informacji.** Ignorowanie sygnałów ostrzegawczych z zespołu. AM udaje przed klientem, że "wszystko jest świetnie", podczas gdy projekt technologicznie płonie. Skutkuje to nagłą, drastyczną utratą zaufania przy nieuniknionej awarii produkcyjnej.

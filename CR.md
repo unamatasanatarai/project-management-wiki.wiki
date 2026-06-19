@@ -12,18 +12,15 @@ Change Request — formalny wniosek o zmianę zakresu, budżetu, harmonogramu lu
 
 CR istnieje po to, aby okiełznać naturalną tendencję projektów do ciągłej zmiany i zapobiec katastrofie, jaką jest Scope Creep (niekontrolowany rozrost zakresu). Zmiany w projektach są nieuniknione, ale bez formalnego procesu CR każda „mała prośba” klienta bezkarnie zjadałaby budżet i czas zespołu, prowadząc do niedotrzymania terminów.
 
-Mechanizm CR działa jak bezpiecznik finansowo-operacyjny. Wymusza na obu stronach (kliencie i dostawcy) zatrzymanie się i zadanie pytania: „Ile ta zmiana realnie kosztuje, jak wpłynie na datę wdrożenia i jakie ryzyka ze sobą niesie?”. CR sprawia, że każda modyfikacja staje się świadomą decyzją biznesową, a nie przypadkowym kaprysem.
+Mechanizm CR działa jak bezpiecznik finansowo-operacyjny. Wymusza na obu stronach (kliencie i dostawcy) zatrzymanie się i zadanie pytania: „Ile ta zmiana realnie kosztuje, jak wpłynie na datę wdrożenia i jakie ryzyka ze sobą niesie?”. CR sprawia, że każda modyfikacja staje się świadom## Jak to działa w praktyce
 
-## Jak to działa w praktyce
+W praktyce CR to tarcza PM-a chroniąca budżet. Kiedy klient rzuca pomysł "dodajmy jeszcze ten mały przycisk", PM odpowiada "super pomysł, zróbmy z tego formalny Change Request, żebyście wiedzieli, ile to będzie kosztować".
 
-Proces CR jest ściśle uregulowany w planie kontroli zmian (Change Control Plan). Może zostać zainicjowany zarówno przez klienta (nowe wymaganie), jak i przez wykonawcę (np. odkryte ograniczenie techniczne).
+Działanie dzieli się na trzy kroki:
 
-Typowe kroki w procesie CR:
-* zgłoszenie i zarejestrowanie wniosku w rejestrze zmian (Change Log),
-* przeprowadzenie analizy wpływu (Impact Analysis) przez PM-a, analityka i architekta (oszacowanie dodatkowych roboczogodzin, wpływu na architekturę i harmonogram),
-* przedstawienie klientowi wyceny i konsekwencji wdrożenia CR,
-* decyzja klienta: akceptacja (podpisanie anksu/zlecenia), odrzucenie lub odłożenie na później,
-* po formalnym zatwierdzeniu – aktualizacja linii bazowych (Baselines) i wdrożenie zadania do backlogu.
+1. **Zgłoszenie Zmiany:** Interesariusz (lub zespół) wysyła zapotrzebowanie na nową funkcję, która nie była ujęta w podpisanej umowie. 
+2. **Analiza Wpływu (Impact Analysis):** PM konsultuje się z architektem i analitykiem: "O ile przesunie się termin, jeśli to dodamy?" (np. 40 godzin pracy, koszt: 10 000 zł).
+3. **Decyzja (CCB - Change Control Board):** Wyceniony wniosek trafia do sponsora. Sponsor decyduje: zatwierdzam (budżet rośnie), odrzucam, lub wrzucamy do koszyka "zrobimy to po starcie aplikacji" (Phase 2).
 
 ## Przykład z projektu
 
@@ -42,27 +39,21 @@ Typowe kroki w procesie CR:
 2. Edukowanie nowo dołączających członków zespołu, by odpowiadali klientom "Podejdę z tym do PM-a, ułożymy Change Request", a nie mówili "Jasne, nie ma problemu, zrobimy to w piątek".
 3. Chronienie zespołu przed tzw. Scope Creepem, czyli niezauważalnym puchnięciem zakresu (np. wprowadzaniem drobnych modyfikacji w architekturze pod pretekstem poprawiania bugów bez procesowania CR-ów).
 
-
 ## Gdzie to się pojawia
 
-CR pojawia się w:
-* procesie zarządzania zakresem (Scope Management) i kontroli zmian,
-* spotkaniach statusowych i komitetach sterujących jako punkt agendy,
-* aneksowaniu umów handlowych (SoW),
-* raportowaniu kondycji projektu (jeśli duża liczba otwartych CR-ów paraliżuje prace).
-
-PM na co dzień kontroluje, czy zadania realizowane przez zespół nie są ukrytymi CR-ami, które powinny zostać dodatkowo sformalizowane i wycenione.
+* Realizacja kontraktów typu Fixed Price, gdzie każda dodatkowa linijka kodu zmniejsza marżę dostawcy.
+* Rejestry Zmian (Change Logs) aktualizowane co tydzień przed spotkaniem statusowym.
+* Klauzule w umowach prawnych (Scope of Work), regulujące ścieżkę autoryzacji nowych wymagań.
 
 ## Powiązania
 
-* [Scope Creep](Scope-Creep) – CR to główne narzędzie walki z patologicznym, ukrytym rozrostem zakresu.
-* [Change Control](Change-Control) – nadrzędny proces i system zarządzania, którego pojedynczym elementem wykonawczym jest dokument CR.
-* [Baseline](Baseline) – zatwierdzony CR oficjalnie modyfikuje i nadpisuje linię bazową harmonogramu i budżetu.
-* [Impact Analysis](Impact-Analysis) – obowiązkowy krok analityczny wykonywany dla każdego zgłoszonego CR.
+* [Scope Creep](Scope-Creep)
+* [Change Control](Change-Control)
+* [Baseline](Baseline)
+* [Impact Analysis](Impact-Analysis)
 
 ## Typowe błędy / nieporozumienia
 
-* Robienie zmian „w prezencie”. Zgadzanie się na wdrażanie mniejszych wymagań klienta bez CR, żeby „utrzymać dobre relacje”. Suma takich prezentów szybko doprowadza do gigantycznego opóźnienia i straty marży projektu.
-* Brak analizy wpływu (Impact Analysis). Akceptowanie CR-u „na oko”. Założenie, że zmiana jest prosta, a potem odkrycie, że psuje ona architekturę całego systemu i wymaga dodatkowych tygodni testów.
-* Biurokracja paraliżująca projekt. Wymaganie formalnego, 5-stronicowego dokumentu CR dla poprawy literówki na stronie internetowej. Proces musi być dostosowany do skali zmiany (np. uproszczona ścieżka dla mikro-zmian w zwinnych projektach).
-* Mylenie CR-u z naprawą błędu (Bugfixing). Próba fakturowania klienta poprzez CR za naprawę funkcjonalności, która po prostu została źle zakodowana przez zespół i nie spełniała oryginalnej specyfikacji z umowy.
+* **Robienie zniżek i prezentów ("po cichu").** Deweloperzy kodują małe prośby klienta bez procesowania ich przez CR. Suma "małych próśb" po 3 miesiącach wysadza w powietrze cały harmonogram.
+* **Wymaganie CR na błędy (Bugfixing).** Dostawca próbuje obciążyć klienta formularzem Change Request za naprawienie funkcji, którą sam źle napisał (wersja niezgodna z wyjściową specyfikacją).
+* **Paraliż biurokratyczny.** Wymuszanie 5-stronicowego dokumentu na zmianę literówki w aplikacji webowej. Proces CR musi być zwinny — małe zmiany wyceniamy "od ręki" na cotygodniowym statusie, duże trafiają do komitetu.u z naprawą błędu (Bugfixing). Próba fakturowania klienta poprzez CR za naprawę funkcjonalności, która po prostu została źle zakodowana przez zespół i nie spełniała oryginalnej specyfikacji z umowy.

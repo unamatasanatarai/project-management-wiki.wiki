@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się GCP. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce GCP to wynajęcie armii serwerów na minuty zamiast kupowania własnego sprzętu za setki tysięcy złotych, by zgnił w piwnicy firmy. PM używa chmury jako wentyla bezpieczeństwa – eliminuje ryzyko awarii własnego sprzętu i płaci rachunki (OpEx) proporcjonalne do obciążenia systemu.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy GCP staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Migracja od żelastwa do Chmury:** Firma sprzedaje swoje fizyczne serwery na złom i wykupuje miesięczny "abonament" w usługach od Google. Kod utrzymywany jest w obcych serwerowniach o potężnych zabezpieczeniach.
+2. **Zarządzanie elastycznością:** Płacimy za "kliknięcia". Gdy w nocy aplikacja śpi, zużywa minimum zasobów, a rachunek wynosi grosze. W Black Friday potężne mechanizmy Google'a same dopalają zasoby ratując stronę przed "padnięciem" (Auto-scaling).
+3. **Analiza rachunków (FinOps):** Zamiast amortyzować sprzęt (CapEx), PM codziennie śledzi portal Billingowy (finansowy), żeby upewnić się, że programiści z nieuwagi nie włączyli za drogich serwerów testowych z użyciem kart graficznych i nie puścili firmy z torbami.
 
 ## Przykład z projektu
 
@@ -44,13 +48,11 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Zrozumienie SLA usług chmurowych. Kiedy biznes pyta: "Czy nasza baza na pewno nie upadnie?", PM powołuje się na to, że usługa wykupiona w chmurze GCP (np. Cloud Spanner) ma 99.999% SLA gwarantowane w kontrakcie, uwalniając lokalny zespół od stresu naprawiania dysków fizycznych o 3 nad ranem w niedzielę. Usługodawca bierze na siebie awarie fizyczne infrastruktury (IaaS/PaaS).
 3. Zarządzanie Vendor Lock-in (Uzależnienie od jednego dostawcy). Warto być czujnym, gdy zespół IT używa zaawansowanych usług "zamkniętych" specyficznych tylko dla Google'a (np. Google BigQuery). Projekt po paru latach nie będzie łatwy do przeniesienia (wymaga ogromnych zmian w kodzie) np. do AWS lub Azure. PM powinien dopytywać, czy zespół może korzystać z technologii przenośnych (jak Docker / Kubernetes), aby firma łatwiej mogła zmienić dostawcę, gdyby zaszła taka potrzeba biznesowa.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Procesy skalowania w firmach SaaS, aby płynnie przeżywać skoki obciążenia (tzw. "Wykopy" / "Efekt Slashdota").
+* Jako usługa konkurencyjna w kontraktach na infrastrukturę podczas przetargów (często zderzana z AWS od Amazona czy Azure od Microsoftu).
+* Prace nad rozwiązaniami ML/AI korzystającymi z gotowych, wysoce-przetworzonych modeli dostępnych u Google.
 
 ## Powiązania
 

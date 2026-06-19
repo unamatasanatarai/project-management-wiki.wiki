@@ -16,13 +16,13 @@ Dla organizacji to narzędzie zapewniające płynność finansową (cash flow) o
 
 ## Jak to działa w praktyce
 
-PM prowadzi dedykowany arkusz (Financial Tracker) lub korzysta z systemów klasy ERP. Proces obejmuje:
-1. Zbieranie co tydzień logowanego czasu pracy zespołu i przeliczanie go na koszt finansowy (stawki godzinowe).
-2. Rejestrowanie kosztów zewnętrznych (faktury za serwery, licencje, podwykonawców).
-3. Śledzenie statusu wystawionych faktur i płatności od klienta (Invoicing pipeline).
-4. Aktualizowanie prognozy kosztów do końca projektu (Forecasting).
+W praktyce Financial Tracking to rola PM-a jako prywatnego bankiera dla projektu. W odróżnieniu od księgowych, PM musi wiedzieć, ile pieniędzy wyda w przyszłym miesiącu i ostrzec Sponsora przed zderzeniem ze ścianą bankructwa, zanim przyjdą faktury.
 
-Wszelkie odchylenia od Cost Baseline są natychmiast analizowane.
+Działanie dzieli się na trzy kroki:
+
+1. **Brutalna Ewaluacja Rzeczywistości (Actuals):** Co tydzień PM zmusza zespół do wpisania każdej "godziny" pracy do systemu, mnoży ją przez twardą stawkę i dorzuca koszty zewnętrzne (np. w chmurze AWS). Zapisuje, ile gotówki już fizycznie spalono.
+2. **Korekta Kursu w Przyszłość (Forecasting):** Patrzy w przód. Mając dotychczasowe tempo "spalania gotówki" (Burn Rate), PM wylicza na twardo, ile ostatecznie kosztować będzie zamknięcie projektu (EAC).
+3. **Trudne Rozmowy ze Sponsorem:** Jeżeli nowa prognoza wychodzi 30% ponad budżet startowy, PM rezygnuje z uśmiechów na statusie i odpala alarm, wymuszając decyzję o ucięciu części wymagań lub dodrukowaniu pieniędzy przez komitet sterujący.
 
 ## Przykład z projektu
 
@@ -50,12 +50,11 @@ Wszelkie odchylenia od Cost Baseline są natychmiast analizowane.
 2. Rozbijanie kosztów na CapEx i OpEx. W dużych organizacjach PM musi rozumieć, z jakiego portfela czerpie pieniądze. CapEx (nakłady inwestycyjne) idzie na budowę trwałej wartości, OpEx (koszty operacyjne) idzie na bieżące serwery czy licencje oprogramowania w chmurze (SaaS). 
 3. Walka o odzyskanie (Recovery). Jeśli "Actuals" są na minusie (Projekt jest pod kreską), PM wycina z zakresu (Scope) "Nice-to-have" i przesuwa drogie zasoby, by dowieźć "Must-have" za resztę pieniędzy. Tracking to nie jest "bierne patrzenie jak statek tonie", to instrument do podejmowania trudnych decyzji.
 
-
 ## Gdzie to się pojawia
 
-* Cotygodniowe lub comiesięczne przeglądy finansowe z dyrektorem finansowym (CFO).
-* Arkusze kalkulacyjne (Excel/Google Sheets) jako tzw. Budget Tracker.
-* Systemy raportowania czasu i kosztów (np. JIRA Tempo, SAP, FinancialForce).
+* Comiesięczne narady Komitetów Sterujących (Steering Committees) i twarde przeglądy marż projektowych z Dyrektorem Finansowym (CFO).
+* Rozprawy nad zmianą kształtu umów na wsparcie i serwery po zakończeniu etapu MVP.
+* Na dashboardach monitorujących w systemach takich jak Jira Tempo, Harvest lub specjalnych trackerach w arkuszach kalkulacyjnych.
 
 ## Powiązania
 

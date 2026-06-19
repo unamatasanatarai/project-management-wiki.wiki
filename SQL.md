@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się SQL. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce SQL jest "Wytrychem do Czystej Prawdy". Umożliwia pominięcie paneli menedżerskich i anegdot, a zamiast tego zwraca czystą, brutalną statystykę wprost z serwera na temat zachowań klientów, awarii i problemów.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy SQL staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Ustalenie Pytania Analitycznego (Business Logic):** Project Manager i zarząd nie wiedzą czegoś kluczowego (np. ilu klientów z województwa X kliknęło przycisk Zwrot po grudniowej promocji i ile nas to kosztowało).
+2. **Napisanie i Testowanie Skryptu (Query Writing):** Analityk lub deweloper przekłada to pytanie na składnię matematyczną i uruchamia przeszukiwanie na setkach milionów rekordów bazy.
+3. **Agregacja i Wnioski (Data Aggregation):** Z milionów zgromadzonych wierszy, baza pod wpływem SQL-a wypluwa w ułamku sekundy czystą tabelę podsumowującą, która ucina wszystkie spory biznesowe na korytarzach firmy – dając dowód w postaci twardej waluty analitycznej.
 
 ## Przykład z projektu
 
@@ -49,10 +53,9 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Na głębokich spotkaniach diagnostycznych z analitykami danych, próbującymi dociec korzeni potężnych awarii procesów biznesowych i operacyjnych (Troubleshooting).
+* Jako główny język podpięty pod potężne "Telewizory i Dashborady" (np. Power BI / Tableau) u dyrektorów sprzedaży, by widzieli zmieniające się metryki w czasie rzeczywistym.
+* W procesach wdrożeniowych architektury danych i planowaniu potężnych Hurtowni Danych (Data Warehouses) dla Banków i Sklepów korporacyjnych.
 
 ## Powiązania
 

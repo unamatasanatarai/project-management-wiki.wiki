@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się MVM. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce MVM to najtańszy rzut monetą, jaki może wykonać organizacja, zanim wleje setki tysięcy w infrastrukturę dla AI. Model buduje się celowo prymitywnie, żeby w ułamku budżetu (i czasu) dowieść hipotezę istnienia jakiegokolwiek prawa matematycznego w zebranych plikach danych firmy.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy MVM staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Wybór Celu i Redukcja Wymiarów:** PM pyta: "Co przewidujemy?" (np. Churn Klienta) i drastycznie redukuje zmienne wejściowe do np. dwóch najważniejszych kolumn z Excela.
+2. **Błyskawiczny Trening z Modelem "Głupim" (Baseline):** Zamiast zaawansowanej "Sieci Neuronowej", analityk trenuje model oparty o prymitywną "Regresję Liniową" albo "Drzewo Decyzyjne". Zazwyczaj zajmuje to kilkadziesiąt godzin.
+3. **Weryfikacja Sygnału nad Szumem (Signal vs Noise):** Zespół weryfikuje MVM na danych historycznych. Jeśli wynik różni się w sposób istotny od losowego zgadywania, udowodniono sensowność dalszych prac i można poprosić o większy budżet.
 
 ## Przykład z projektu
 
@@ -44,13 +48,11 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Walidacja Sygnału nad Szumem (Signal vs Noise). MVM służy tylko jednemu celowi. Przed wylaniem fundamentów domowych za milion, kupuje wiertło za 10 zł i sprawdza, czy 3 metry pod ziemią jest błoto, czy skała. PM musi zadać biznesowi krytyczne pytanie: "Co zrobimy, jeśli nawet zaawansowany model wykaże, że przewidywanie pomidorów to czysty los i nie zależy on od żadnych danych historycznych, które zbieramy?". MVM odpowiada na to pytanie szybko i bez żalu po spalonym budżecie inwestycyjnym. 
 3. Benchmarking - Ustalenie punktu zerowego (Baseline). Największy problem biznesu i projektów AI to brak punktu odniesienia. Zespół trenuje świetny model językowy i mówi: "Mamy dokładność 85%!". Biznes odpowiada: "To mało, chcemy 99%!". MVM to broń w ręku PM-a. Jeśli PM pokaże, że "Głupi, całkowicie losowy skrypt MVM trafiał z dokładnością 50%, to nasz obecny, zaawansowany wynik 85% to arcydzieło technologiczne nad którym pracowaliśmy pół roku". MVM ustala twardą, ugruntowaną w liczbach podłogę.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* W procesach Proof of Concept (PoC) oraz Proof of Value (PoV) w inicjatywach Machine Learningowych, walcząc o udowodnienie wartości dla zarządu.
+* Na spotkaniach pomiędzy biznesem a Data Scientistami, gdy PM blokuje "Overengineering" oraz wymusza stworzenie punktu odniesienia (Baseline).
+* W metodologiach takich jak CRISP-DM jako naturalny pomost między zrozumieniem danych biznesowych a wielomiesięcznym trenowaniem potężnych modeli.
 
 ## Powiązania
 

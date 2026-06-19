@@ -16,19 +16,13 @@ Dla PM-a Resource Manager jest partnerem przy planowaniu zespołu, zastępstw, r
 
 ## Jak to działa w praktyce
 
-Resource Manager zbiera informacje o dostępności, kompetencjach, obciążeniu i planowanych potrzebach projektów. Współpracuje z PM-ami, Delivery Managerami, Engineering Managerami i sprzedażą.
+W praktyce Resource Manager to "Kadrowy Kontroler Lotów", który zarządza ruchem ludzi, zapobiegając wypaleniu z przeciążenia oraz stratom finansowym z siedzenia na "ławce rezerwowych" (Bench).
 
-Typowe zadania:
+Działanie dzieli się na trzy kroki:
 
-* planowanie alokacji ludzi,
-* rozwiązywanie konfliktów o zasoby,
-* monitorowanie availability i utilization,
-* wsparcie staffing requestów,
-* planowanie zastępstw,
-* dopasowanie kompetencji do potrzeb projektu,
-* prognozowanie zapotrzebowania na role.
-
-Dobry Resource Manager nie patrzy tylko na procent alokacji. Sprawdza też, czy dana osoba ma właściwe kompetencje, kontekst i realną dostępność.
+1. **Inwentaryzacja Kompetencji (Skills Mapping):** Tworzy i aktualizuje ogromną siatkę (Matrix) pokazującą, że programista "Jan" umie Javę, zna się na ubezpieczeniach, i kosztuje 200 zł/h, więc nie można go dać do prostego projektu z e-commerce, gdzie budżet to 100 zł/h.
+2. **Centralny Zamek (Gatekeeping):** PM-owie nie mogą samodzielnie przychodzić do zespołów i kraść ludzi do swoich projektów. Muszą złożyć "Zapotrzebowanie (Resource Request)", które RM filtruje i zderza z priorytetami całego biznesu.
+3. **Zapobieganie Pożarom Alokacji (Utilization Tracking):** RM śledzi na bieżąco, kto raportuje ponad 100% obciążenia, co jest alarmem do wypalenia zawodowego. Narzuca twarde zasady urlopowania i rotacji ludzi w trudnych projektach.
 
 ## Przykład z projektu
 
@@ -57,17 +51,9 @@ Dobry Resource Manager nie patrzy tylko na procent alokacji. Sprawdza też, czy 
 
 ## Gdzie to się pojawia
 
-Resource Manager pojawia się w:
-
-* planowaniu projektów,
-* staffing requestach,
-* capacity planning,
-* software house'ach i consultingu,
-* organizacjach matrixowych,
-* konfliktach o kluczowe kompetencje,
-* forecastowaniu zapotrzebowania na role.
-
-W codziennej pracy PM kontaktuje się z Resource Managerem, gdy potrzebuje ludzi, zmienia się plan albo rośnie ryzyko związane z dostępnością zespołu.
+* W firmach o Strukturze Macierzowej (Matrix Organization), gdzie inżynierzy mają podwójne szefostwo.
+* Jako jedno z głównych ról w zarządczych ciałach PMO (Project Management Office) decydujących o zatwierdzaniu lub ubijaniu projektów brakiem rąk do pracy.
+* W dużych korporacjach doradczych i Software House'ach jako podstawa utrzymania rentowności marży.
 
 ## Powiązania
 

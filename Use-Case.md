@@ -16,20 +16,13 @@ Dla BA, QA i developera use case jest praktyczną podstawą do analizy scenarius
 
 ## Jak to działa w praktyce
 
-Use Case opisuje interakcję krok po kroku. Może być formalny albo lekki, zależnie od projektu.
+W praktyce Use Case to "Scenariusz Błędów i Sukcesów". Służy do tego, żeby przed wysłaniem milionowego kontraktu do programistów, wymusić na Analitykach przemyślenie na papierze absolutnie każdej odnogi decyzyjnej systemu, by kod nigdy nie zawiesił się w martwym punkcie.
 
-Typowe elementy:
+Działanie dzieli się na trzy kroki:
 
-* nazwa,
-* aktor,
-* cel,
-* warunki początkowe,
-* główny scenariusz,
-* alternatywne ścieżki,
-* wyjątki,
-* rezultat końcowy.
-
-Use Case jest szczególnie przydatny, gdy proces ma wiele kroków, warunków i wyjątków.
+1. **Definicja Wejścia i Wyjścia (Pre/Post-conditions):** Zabetonowanie logiki. Ustalenie, że aby w ogóle dotknąć Use Case'a "Wysłanie Faktury", aktor musi bezwzględnie spełniać warunek początkowy: (Zalogowany i posiada uprawnienia ROOT). Zakończeniem musi być zawsze aktualizacja Bazy Danych.
+2. **Nakreślenie Głównej Autostrady (Happy Path):** Spisanie numerycznie, krok-po-kroku prostej ścieżki idealnej, w której użytkownik klika, podaje poprawne dane, a serwer w milisekundy akceptuje przelew bez zająknięcia.
+3. **Inżynieria Zabezpieczeń (Alternative/Exception Flows):** To serce metody – metodyczne spisywanie odnóg. "Punkt 3.A: Co system robi, jeśli karta kredytowa jest pusta?", "Punkt 5.C: Co zrobimy, jak system zewnętrzny zgasł w połowie zapytania API?". Dobre Exceptions chronią aplikację przed paniką (Crash).
 
 ## Przykład z projektu
 
@@ -61,17 +54,9 @@ Use Case jest szczególnie przydatny, gdy proces ma wiele kroków, warunków i w
 
 ## Gdzie to się pojawia
 
-Use Case pojawia się w:
-
-* analizie wymagań,
-* dokumentacji funkcjonalnej,
-* projektowaniu procesów,
-* test cases,
-* UAT,
-* systemach z wieloma rolami i wyjątkami,
-* integracjach system-system.
-
-W codziennej pracy use case pomaga zrozumieć pełny przebieg, a nie tylko pojedynczy ekran.
+* Jako absolutny rdzeń, pancernej Dokumentacji Wymagań (System Requirements Specification), często podpisywanej z gilotyną kar finansowych przez zarządy we wdrożeniach Waterfallowych i projektach rządowych (Gdzie nie ma miejsca na domysły zwinne Agile).
+* W rękach Testerów (QA) budujących żelazne, zautomatyzowane Skrypty Testowe (Test Cases) – tester bierze jeden Use Case i mnoży go na dziesiątki złośliwych scenariuszy awaryjnych celowo próbując wysadzić produkcję w powietrze by upewnić się, że deweloper poprawnie obsłużył każdą odnogę dokumentu.
+* Przy trudnych zderzeniach z biznesem w fazie Estymacji, kiedy to Use Case jest traktowany jako twarda, fizyczna "Jednostka wyceny", dająca podstawę do wliczenia roboczogodzin (Technika wyceny Use Case Points - UCP).
 
 ## Powiązania
 
@@ -84,11 +69,9 @@ W codziennej pracy use case pomaga zrozumieć pełny przebieg, a nie tylko pojed
 
 ## Typowe błędy / nieporozumienia
 
-* Opis tylko happy path. Wyjątki często są najważniejszą częścią use case.
-* Zbyt techniczny opis. Use case powinien pokazywać cel i interakcję, nie tylko implementację.
-* Brak aktora. Bez aktora trudno zrozumieć perspektywę użycia.
-* Zbyt ciężki format dla prostych funkcji. Nie każda user story potrzebuje pełnego use case.
-* Brak powiązania z testami. Use case powinien pomagać QA przygotować scenariusze.
+* **Zauroczenie Autostradą (Tylko Happy Path).** Dostarczenie dokumentu mającego 20 Przypadków Użycia, w których użytkownicy wszystko robią dobrze, a internet nie mruga. Zero scenariuszy Błędów (Exceptions) - to czysta zapowiedź natychmiastowej katastrofy w środowisku produkcyjnym i dziur bezpieczeństwa.
+* **Kodowanie w Use Case'ach (Techniczny Bełkot).** Analityk wpychający w treść kroku Use Case'a nazwy konkretnych tabel bazy danych i komendy JSON. Use case ma opisywać interakcję Człowieka z Czarną Skrzynką (Systemem). Nie wolno w nim wpychać sztywnych decyzji technologicznych o modelu bazy.
+* **Strzelanie z Armaty do Muchy.** Używanie potężnej, sformalizowanej architektury 2-stronicowych Use Case'ów do trywialnych funkcji, jak "Kliknij przycisk, aby zwinąć menu w rogu", całkowicie paraliżując biurokracją zespół i paląc pieniądze na analizę zbędnych wariantów (Gdzie wystarczyła prosta historyjka User Story).
 
 ## Różnica między Use Case a User Story
 

@@ -16,15 +16,13 @@ Dla dostawcy usług to idealna okazja do budowania relacji partnerskiej (trusted
 
 ## Jak to działa w praktyce
 
-Spotkanie odbywa się raz na kwartał. Uczestniczą w nim wysocy rangą menedżerowie (C-level, Dyrektorzy pionów, Sponsorzy) z obu stron, a także Account Managerowie i Delivery Managerowie. Prezentacja na QBR musi być oparta na twardych danych finansowych i operacyjnych.
+W praktyce QBR to strategiczne "Sprawdzam", podczas którego dostawca musi udowodnić dyrektorom po stronie klienta, że za ich pieniądze dowiózł w tym kwartale wartość, a nie tylko faktury.
 
-Typowe elementy agendy QBR:
-* podsumowanie zrealizowanych kamieni milowych i dostarczonej wartości w ostatnich 90 dniach,
-* przegląd wskaźników zdrowia projektów (KPI, SLA, csat/NPS),
-* transparentne omówienie dużych problemów i wdrożonych planów naprawczych,
-* analiza finansowa (wykorzystanie budżetu, prognozy wydatków),
-* omówienie strategii biznesowej klienta na kolejny kwartał,
-* przedstawienie propozycji nowych inicjatyw lub usprawnień ze strony dostawcy.
+Działanie dzieli się na trzy kroki:
+
+1. **Agregacja Twardych Danych:** Przed spotkaniem Account Manager i PM wyciągają metryki z ostatnich 90 dni — ile incydentów rozwiązano, czy utrzymano SLA, jakie koszty optymalizacyjnie ucięto.
+2. **Rozliczenie Przeszłości i Eskalacje:** Na spotkaniu pokazuje się te liczby. Omawia się, gdzie dostawca zawiódł (i jaki jest plan naprawczy), a gdzie dowiózł oszczędności (Value Delivered).
+3. **Planowanie Przyszłości (Roadmapa):** Klient dzieli się swoimi planami biznesowymi na kolejny rok, a dostawca wykorzystuje tę wiedzę do zaprezentowania nowych rozwiązań i podpisania kolejnych kontraktów (Up-selling).
 
 ## Przykład z projektu
 
@@ -47,27 +45,21 @@ Typowe elementy agendy QBR:
 2. Używanie QBR do wczesnego identyfikowania "Churnu" (ryzyka odejścia klienta do konkurencji) — brak uwag od klienta jest często gorszym sygnałem niż konstruktywna krytyka.
 3. Ścisła współpraca z Account Managerem, aby oddzielić na QBR tematy sprzedażowe (Up-selling, nowe moduły) od twardych raportów wykonania projektu (Delivery).
 
-
 ## Gdzie to się pojawia
 
-Business Review / QBR pojawia się w:
-* długoterminowym zarządzaniu kontem klienta (Account Management),
-* governance dużych programów i portfeli projektowych,
-* strategicznym raportowaniu wyników pionów delivery do zarządu,
-* procesach odnawiania kontraktów (Contract Renewals).
-
-PM rzadko prowadzi QBR samodzielnie – jego rolą jest dostarczenie rzetelnych danych, wykresów z realizacji kamieni milowych oraz case studies do prezentacji przygotowywanej przez Account lub Delivery Managera.
+* Długoterminowe kontrakty B2B typu Managed Services lub utrzymanie oprogramowania.
+* Cykle odnawiania umów licencyjnych SaaS na rozwiązania klasy Enterprise.
+* Półroczne ewaluacje podwykonawców w organizacjach typu korporacyjnego (Vendor Evaluation).
 
 ## Powiązania
 
-* [SLA](SLA) – twarde wskaźniki poziomu usług, których podsumowanie kwartalne jest stałym punktem QBR.
-* [Client Communication](Client-Communication) – QBR to najwyższy, strategiczny poziom matrycy komunikacji z klientem.
-* [Executive Sponsor](Executive-Sponsor) – główny odbiorca i uczestnik QBR, oceniający opłacalność inwestycji w projekty.
-* [Roadmap](Roadmap) – podczas spotkania roadmapa produktowa klienta jest zderzana z możliwościami realizacyjnymi dostawcy.
+* [SLA](SLA)
+* [Client Communication](Client-Communication)
+* [Executive Sponsor](Executive-Sponsor)
+* [Roadmap](Roadmap)
 
 ## Typowe błędy / nieporozumienia
 
-* Zamiana QBR-u w operacyjne narzekanie. Dyskutowanie o jednym zepsutym bugu lub spóźnieniu konkretnego dewelopera. Od tego są statusy, na QBR rozmawia się o trendach i strategii.
-* Brak twardych danych. Opowiadanie ogólnikami: „Jest dobrze, zespół ciężko pracuje”. Biznes interesują liczby, zwrot z inwestycji (ROI) i realizacja celów.
-* Jednostronna prezentacja. Sytuacja, w której dostawca przez 2 godziny czyta slajdy, nie dopuszczając klienta do głosu. QBR to dialog, a najcenniejsza część to feedback od klienta.
-* Ukrywanie problemów. Próba pudrowania rzeczywistości i pokazywania samych sukcesów, gdy projekty płoną. Klient szybko przejrzy taki teatr, co zniszczy zaufanie do dostawcy.
+* **Zamiana QBR-u w spotkanie statusowe.** Dyskutowanie przez 40 minut z Dyrektorem o tym, dlaczego jeden konkretny programista spóźnił się we wtorek z zadaniem w Jirze. QBR służy do podsumowania trendów (np. 15% opóźnień w kwartale), a nie do gaszenia pożarów na produkcji.
+* **Ukrywanie problemów.** Pudrowanie rzeczywistości slajdami o tym "jak świetnie współpracujemy", podczas gdy system leżał przez tydzień. Taki brak transparentności natychmiast niszczy zaufanie zarządu.
+* **Brak wezwania do działania (Action Items).** Zakończenie dwugodzinnej prezentacji uściskiem dłoni, bez jakichkolwiek decyzji odnośnie przedłużenia umowy, zwiększenia budżetów lub skorygowania jakości usług w nowym kwartale.

@@ -16,17 +16,13 @@ Dla BA i PO są podstawą do wyprowadzenia wymagań funkcjonalnych, technicznych
 
 ## Jak to działa w praktyce
 
-Business Requirements powstają zwykle na początku inicjatywy, w discovery, business case, project charter albo podczas warsztatów z interesariuszami.
+W praktyce Business Requirements to "tłumaczenie" marzeń interesariuszy na konkretne, mierzalne cele, które chronią projekt przed tworzeniem niepotrzebnych "wodotrysków".
 
-Przykłady business requirements:
+Działanie dzieli się na trzy kroki:
 
-* skrócić czas obsługi reklamacji z 10 do 5 dni,
-* umożliwić sprzedaży obsługę leadów w jednym procesie,
-* zmniejszyć liczbę ręcznych korekt faktur,
-* spełnić nowe wymaganie regulatora przed określoną datą,
-* zwiększyć adopcję kanału samoobsługowego.
-
-Z tych wymagań dopiero wynikają funkcje systemu, procesy, integracje i raporty.
+1. **Zbieranie Oczekiwań:** Analityk Biznesowy (BA) lub PM pyta sponsora: "Dlaczego chcecie nową aplikację?". Odpowiedzi są spisywane w postaci problemów do rozwiązania (np. "Klienci dzwonią z pytaniami o status zamówienia, co kosztuje nas 100 tys. zł miesięcznie").
+2. **Definicja Wymagań (BRD):** Zespół tworzy Business Requirements Document. Formułuje cel: "Aplikacja musi zredukować liczbę telefonów o 30% poprzez samodzielne sprawdzanie statusów przez użytkowników". To jest właśnie BR.
+3. **Kaskadowanie:** Wymagania Biznesowe są "tłumaczone" na wymagania funkcjonalne dla programistów ("Stwórz widok statusu zamówienia łączący się z bazą CRM"). Każdy napisany fragment kodu musi wspierać główny cel.
 
 ## Przykład z projektu
 
@@ -49,37 +45,27 @@ Z tych wymagań dopiero wynikają funkcje systemu, procesy, integracje i raporty
 2. Zatrudnienie dedykowanego Analityka Biznesowego (BA), którego jedynym celem w fazie przedprojektowej jest przekuwanie mętnych pomysłów prezesów na precyzyjne dokumenty Business Requirements Document (BRD).
 3. Podpisywanie BRD formalnym dokumentem "Sign-off" — zabezpieczenie, by w połowie trwania projektu dział sprzedaży nagle nie uznał, że celem było coś zupełnie innego (niż kredyty e-commerce).
 
-
 ## Gdzie to się pojawia
 
-Business Requirements pojawiają się w:
-
-* discovery,
-* business case,
-* project charter,
-* warsztatach z interesariuszami,
-* analizie wymagań,
-* priorytetyzacji zakresu,
-* definiowaniu success criteria.
-
-W codziennej pracy pomagają odpowiadać na pytanie: „czy ta funkcja wspiera cel biznesowy, czy jest tylko pomysłem?”.
+* Warsztaty z klientami (Discovery/Inception) zbierające "bóle" biznesowe.
+* Tworzenie dokumentów Business Requirements Document (BRD).
+* Sporządzanie Scope of Work (SoW) do kontraktów handlowych.
+* Sesje z programistami, gdy PM odrzuca techniczne pomysły argumentując: "To nie spełnia wymogu biznesowego".
 
 ## Powiązania
 
-* [Requirements](Requirements) - business requirements są jednym z typów wymagań.
-* [Functional Requirements](Functional-Requirements) - opisują, co system ma robić, aby wesprzeć potrzebę biznesową.
-* [Objective](Objective) - cel projektu jest źródłem wymagań biznesowych.
-* [Outcome](Outcome) - wymagania biznesowe powinny prowadzić do mierzalnego efektu.
-* [BA](BA) - BA pomaga doprecyzować wymagania biznesowe.
-* [Business Case](Business-Case) - uzasadnia, dlaczego wymagania biznesowe są warte inwestycji.
+* [Requirements](Requirements)
+* [Functional Requirements](Functional-Requirements)
+* [Objective](Objective)
+* [Outcome](Outcome)
+* [BA](BA)
+* [Business Case](Business-Case)
 
 ## Typowe błędy / nieporozumienia
 
-* Mylenie business requirement z funkcją. „Eksport do Excela” to funkcja; potrzeba biznesowa może brzmieć „umożliwić analizę danych poza systemem”.
-* Zbyt ogólne sformułowania, np. „poprawić efektywność”. Trzeba wskazać, czego dotyczy poprawa.
-* Brak metryki lub obserwowalnego efektu. Wtedy trudno ocenić, czy wymaganie zostało spełnione.
-* Pomijanie interesariuszy operacyjnych. Manager może znać cel, ale użytkownik zna realny proces.
-* Przechodzenie od razu do rozwiązania. Najpierw trzeba zrozumieć problem.
+* **Dyktowanie rozwiązań technicznych jako BR.** Zapisanie przez dyrektora: "Chcę 3 niebieskie przyciski łączące się z API", podczas gdy prawdziwym BR powinno być "Chcę skrócić proces reklamacji".
+* **Brak Traceability (Śledzenia).** Sytuacja, w której zespół IT od 3 miesięcy koduje skomplikowaną architekturę powiadomień, chociaż żadne oryginalne Wymaganie Biznesowe tego nie uzasadnia (powstaje sztuka dla sztuki).
+* **Niezdefiniowanie miar sukcesu.** Zapisanie celu jako "Zwiększenie satysfakcji klienta" bez twardej metryki, przez co na końcu projektu nie da się dowieść, czy wymaganie zostało spełnione.
 
 ## Różnica między Business Requirements a Functional Requirements
 

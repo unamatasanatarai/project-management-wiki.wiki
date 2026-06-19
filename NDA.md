@@ -14,14 +14,13 @@ W branży IT wiedza to waluta. Zanim klient pokaże dostawcy kod źródłowy swo
 
 ## Jak to działa w praktyce
 
-NDA podpisuje się na samym początku relacji, często przed pierwszym szczegółowym spotkaniem (Discovery Call). Może być jednostronne (tylko jedna strona chroni swoje dane) lub dwustronne (obie strony wymieniają się poufnymi informacjami).
+NDA to pierwszy, brzegowy firewall przed utratą wiedzy technologicznej. Reguluje formalnie to, czym można się dzielić na spotkaniach roboczych z zewnętrznymi podmiotami (Pre-Sales, Konsultacje).
 
-Dokument precyzuje:
-* Czas trwania ochrony (np. 5 lat od zakończenia rozmów),
-* Sposób oznaczania informacji (np. maile z dopiskiem „CONFIDENTIAL”),
-* Konsekwencje naruszenia (twarde kary umowne liczone w dziesiątkach/setkach tysięcy euro).
+Działanie dzieli się na trzy kroki:
 
-Dla zespołu delivery podpisane NDA oznacza twardy obowiązek przestrzegania zasad bezpieczeństwa: zakaz trzymania danych klienta na prywatnych komputerach, zakaz rozmawiania o szczegółach projektu w miejscach publicznych czy wrzucania fragmentów kodu klienta do publicznych narzędzi AI.
+1. **Definicja Zakresu (Scope of Confidentiality):** PM i prawnik definiują sztywno co stanowi "Sekret" (np. "Wszystkie zrzuty ekranu bazy danych, ale nie wiedza ogólnodostępna na blogu").
+2. **Kaskadowanie Kary (Back-to-Back Liability):** Zapisanie w NDA kar finansowych uderzających na wskroś, czyli takich, w których firma płaci milion kary, jeśli "jej freelancer, pracujący na umowie zlecenie" opublikuje kod na swoim GitHubie.
+3. **Izolacja na Produkcji (Clean Desk/Repo Policy):** Po podpisaniu NDA, PM zabezpiecza fizycznie środowisko zespołu - odcina dostępy, blokuje wklejanie logów do publicznego ChatGPT i wymusza oznaczanie maili stemplem "[CONFIDENTIAL]".
 
 ## Przykład z projektu
 

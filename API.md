@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się API. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce API to umowa pomiędzy dwoma systemami o tym, w jaki sposób i w jakim formacie będą ze sobą "rozmawiać". 
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy API staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Studium dokumentacji:** PM i Architekt analizują dokumentację techniczną API (np. Swagger) zewnętrznego dostawcy, by upewnić się, że w ogóle udostępnia on potrzebne dane (np. czy API kuriera pozwala na śledzenie paczki w czasie rzeczywistym).
+2. **Negocjacje limitów (Rate Limiting):** Ustalenie z dostawcą API ograniczeń biznesowych — ile zapytań system może wykonać za darmo (np. 1000/sek), a kiedy zaczyna obowiązywać opłata.
+3. **Zaprogramowanie żądań:** Programiści konfigurują własną aplikację, aby poprawnie formatowała zapytania (Request), wysyłała je pod odpowiedni adres (Endpoint) z kluczem autoryzacyjnym (Token), a po otrzymaniu odpowiedzi (Response) wyświetlała wyniki klientowi.
 
 ## Przykład z projektu
 
@@ -43,22 +47,19 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Budowa systemów opartych na mikrousługach (Microservices).
+* Wdrożenia bramek płatności (np. Stripe, PayU, BLIK).
+* Tworzenie "Custom GPTs" lub asystentów AI z dostępem do firmowych baz danych.
+* Procesy integracji narzędzi klasy SaaS (np. połączenie CRM z systemem do mailingu).
 
 ## Powiązania
 
-* [GPT](GPT) - powiązane pojęcie z tego samego obszaru: Technologie, Integracje i IT.
-* [GenAI](GenAI) - powiązane pojęcie z tego samego obszaru: Technologie, Integracje i IT.
-* [LLM](LLM) - powiązane pojęcie z tego samego obszaru: Technologie, Integracje i IT.
-* [RAG](RAG) - powiązane pojęcie z tego samego obszaru: Technologie, Integracje i IT.
-* [KPI](KPI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
-* [ROI](ROI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
+* [ADK](ADK)
+* [MCP](MCP)
+* [A2A](A2A)
 
 ## Typowe błędy / nieporozumienia
 
-* **Używanie skrótu bez wspólnej definicji.** Ten sam termin może znaczyć coś innego dla sprzedaży, IT, marketingu i zarządu, dlatego warto dopisać roboczą interpretację w dokumentacji projektu.
-* **Traktowanie pojęcia jako celu samego w sobie.** API ma pomagać w decyzjach lub pracy operacyjnej, a nie zastępować analizę problemu, danych i odpowiedzialności.
-* **Brak przełożenia na działanie.** Jeśli po użyciu pojęcia nie wiadomo, kto co robi dalej, termin nie spełnił swojej funkcji.
+* **Traktowanie integracji API jako "szybkiego przycisku".** Błędne założenie, że skoro usługa X "ma API", to integracja zajmie godzinę. Brak wyceny czasu na uwierzytelnienie, mapowanie danych i testowanie błędów w komunikacji.
+* **Nieprzygotowanie scenariuszy na błędy (Error Handling).** Założenie, że API zawsze działa w 100%. Jeśli system zewnętrzny "spadnie", a PM nie zaplanował ekranu błędu dla użytkownika, klient zobaczy "Biały ekran śmierci" we własnej aplikacji.
+* **Ignorowanie bezpieczeństwa kluczy API.** Udostępnienie w repozytorium kodu klucza autoryzacyjnego ("hasła") do płatnego API (np. OpenAI), co pozwala hakerom na podłączenie się do firmowego rachunku i drenaż budżetu projektu.

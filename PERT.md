@@ -16,18 +16,13 @@ PERT istnieje po to, aby przenieść dyskusję z biznesem i klientem z poziomu �
 
 ## Jak to działa w praktyce
 
-Podczas planowania lub [Refinementu](Refinement-Grooming), zamiast jednej oceny czasowej, zespół inżynieryjny lub eksperci dziedzinowi ([SME](SME)) podają trzy wartości dla danego zadania:
+W praktyce PERT eliminuje "wróżenie z fusów" ze strony inżynierów i zdejmuje z nich strach przed rzuceniem jednej, sztywnej daty.
 
-1. **Estymacja optymistyczna ($o$):** Wszystko idzie idealnie, brak niespodziewanych problemów, konfiguracja działa od strzału.
-2. **Estymacja najbardziej prawdopodobna ($m$):** Normalny tryb pracy, standardowe problemy, które zazwyczaj potrafimy rozwiązać.
-3. **Estymacja pesymistyczna ($p$):** Czarny scenariusz (tzw. *murphy's law*): środowisko testowe nie działa, API dostawcy ma błędy, kluczowy deweloper idzie na zwolnienie lekarskie.
+Działanie dzieli się na trzy kroki:
 
-Następnie PM stosuje wzór na oczekiwany czas ($TE$):
-$$\text{TE} = \frac{o + 4m + p}{6}$$
-
-Dzięki nadaniu najwyższej wagi (4) scenariuszowi najbardziej prawdopodobnemu, skrajne wychylenia optymistyczne i pesymistyczne zostają wygładzone, dając znacznie bardziej realistyczny wynik niż zwykła średnia arytmetyczna.
-
-Dodatkowo, obliczając odchylenie standardowe dla zadań na [Ścieżce Krytycznej](Critical-Path) ($\sigma = (p - o) / 6$), PM może określić np. z 95% pewnością przedział dat, w którym projekt zostanie sfinalizowany.
+1. **Zebranie 3 Wartości Brzegowych:** PM pyta dewelopera o czas wykonania przy "Idealnych wiatrach" ($o$), "Realistycznym Dniu" ($m$) i w scenariuszu "Pożaru Serwera" ($p$).
+2. **Wyliczenie Estymaty Ważonej ($TE$):** PM odcedza matematycznie skrajności, narzucając przeważającą wagę scenariuszowi realistycznemu, zgodnie z formułą $\text{TE} = (o + 4m + p) / 6$. 
+3. **Zabezpieczenie przed Zarządem (Standard Deviation):** Wyliczając ryzyko z wzoru $\sigma = (p - o) / 6$, PM zamiast podawać "15 dni" – oświadcza Sponsornowi projektowemu, że "Szacunek waha się w przedziale 13-17 dni, z prawdopodobieństwem trafności na poziomie 68%".
 
 ## Przykład z projektu
 

@@ -16,14 +16,13 @@ Dla zespołu delivery proces ten to filtr bezpieczeństwa. Pozwala upewnić się
 
 ## Jak to działa w praktyce
 
-Proces jest prowadzony przez interdyscyplinarny zespół ekspertów (prawników, audytorów finansowych, architektów IT, oficerów bezpieczeństwa). Strona badana otrzymuje szczegółowy kwestionariusz oraz listę dokumentów i systemów, do których musi udzielić dostępu (często w dedykowanym, zabezpieczonym środowisku online, tzw. Virtual Data Room).
+W praktyce Due Diligence to bezwzględny audyt śledczy. Firmy kłamią w prezentacjach sprzedażowych, a to badanie służy zdarciu maski i udowodnieniu, czy deklarowana przez nich technologia, rentowność i bezpieczeństwo są prawdziwe, zanim ryzykujemy własnymi pieniędzmi.
 
-Typowe obszary weryfikacji Due Diligence:
+Działanie dzieli się na trzy kroki:
 
-* **DD Finansowe:** analiza sprawozdań finansowych, płynności, historii podatkowej oraz stabilności przychodów,
-* **DD Prawne:** weryfikacja struktury właścicielskiej, trwających sporów sądowych, praw do własności intelektualnej i zapisów w kluczowych umowach,
-* **DD Technologiczne (Tech DD):** ocena jakości kodu źródłowego, długu technologicznego, architektury systemów, procedur deploymentu oraz licencji open-source,
-* **DD Bezpieczeństwa i Compliance:** kontrola polityk ochrony danych osobowych (RODO), certyfikatów bezpieczeństwa oraz odporności na cyberataki.
+1. **Otwarcie Data Room (Kwarantanna Danych):** Badana firma jest proszona o wrzucenie wszystkich swoich poufnych logów, dokumentów finansowych i wyników skanów bezpieczeństwa do zabezpieczonego "wirtualnego pokoju", do którego dostęp mają tylko audytorzy.
+2. **Uderzenie Trzech Departamentów:** Zespół audytujący przeprowadza potrójny atak badawczy: Finanse sprawdzają płynność i zadłużenie (czy nie zbankrutują w trakcie naszego projektu), Prawo szuka ukrytych kar lub niedozwolonych zapisów o prawach autorskich, a Tech robi skany bezpieczeństwa kodu.
+3. **Wystawienie Decyzji "Go / No-Go":** Zarząd otrzymuje jednostronicowe rekomendacje. Albo firma podpisuje umowę (Go), żąda obniżenia ceny ze względu na wykryty dług techniczny, albo ucieka przed współpracą (No-Go).
 
 ## Przykład z projektu
 
@@ -47,17 +46,11 @@ Typowe obszary weryfikacji Due Diligence:
 2. Zrozumienie, że "Due Diligence" działa w obie strony. Zanim korporacja rozpocznie projekt budowy wielkiego zakładu u podwykonawcy, musi pozwolić podwykonawcy na wykonanie Due Diligence jej własnych, technicznych środowisk, aby ten mógł udowodnić (i wycenić) potencjalne braki przed startem inwestycji.
 3. Dopasowanie wagi badania do ryzyka. Spędzenie miesiąca na audytowaniu finansowym nowej drukarni dostarczającej wizytówki dla biura jest stratą czasu (niski wpłw na firmę). Jednakże przy integracji rdzenia finansowego nowej bramki płatniczej (Core System), pominiecie Due Diligence jest proszeniem się o katastrofę.
 
-
 ## Gdzie to się pojawia
 
-Due Diligence pojawia się w:
-
-* procesach fuzji i przejęć (M&A - Mergers and Acquisitions),
-* zaawansowanych fazach przetargowych i zakupowych (Procurement) przy weryfikacji kluczowych dostawców,
-* rundach inwestycyjnych (Venture Capital / Private Equity),
-* audytach wstępnych przed wejściem w strategiczne partnerstwa technologiczne.
-
-Project Manager rzadko prowadzi DD samodzielnie – najczęściej wspiera proces, dostarczając dokumentację operacyjną lub koordynując pracę ekspertów technicznych odpowiadających na pytania audytorów.
+* Audyty podczas fuzji i przejęć spółek IT (Mergers and Acquisitions - M&A).
+* Analiza techniczna podczas przetargów publicznych (Procurement) przed zakupem drogich licencji.
+* Sprawdzanie dojrzałości technologicznej startupu przed wielomilionową rundą finansowania (VC).
 
 ## Powiązania
 

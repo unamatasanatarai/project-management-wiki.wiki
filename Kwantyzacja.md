@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się Kwantyzacja. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce kwantyzacja to sztuka brutalnej kompresji. Modele bazowe AI to "krowy" pożerające RAM za tysiące dolarów dziennie. Inżynier dokonuje kwantyzacji obcinając precyzję po przecinku (z 16 bitów na 4 bity). Model waży nagle 4 razy mniej, ale traci promile swojego IQ.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy Kwantyzacja staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Wybór Algorytmu:** Data Scientist decyduje się na format kompresji (np. GGUF dla procesorów CPU lub AWQ/GPTQ dla chmur z kartami graficznymi).
+2. **Kwantyzacja (Konwersja):** Specjalny skrypt zamienia gigabajty skomplikowanych ułamków wektora w proste, "zaokrąglone" liczby całkowite.
+3. **Benchmarking:** Zespół testuje, czy model po "zabiegu lobotomii" (kwantyzacji) wciąż zdaje firmowe testy logiki. Jeśli tak – puszcza się go na produkcję oszczędzając 80% kosztów serwera.
 
 ## Przykład z projektu
 
@@ -43,13 +47,11 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Balansowanie Precyzją a Szybkością. PM kierujący produktem (Product Manager) musi podjąć decyzję biznesową: "Czy dla naszych użytkowników ważniejsze jest to, żeby czat odpowiadał w 1 sekundę ze średnią precyzją, czy żeby myślał 10 sekund i odpowiadał z genialną precyzją?". Kwantyzacja nie tylko zmniejsza potrzebę RAM-u, ale drastycznie przyspiesza generowanie słów (Tokens Per Second). W systemach czasu rzeczywistego szybkość często wygrywa z precyzją.
 3. Zarządzanie degradacją jakości. PM musi wymagać od zespołu ML zbudowania twardego zestawu testów benchmarkowych (np. 100 konkretnych pytań, na które model musi umieć odpowiedzieć). Kwantyzacja modelu z 16 do 8 bitów najczęściej jest "darmowym obiadem" (nie czuć spadku jakości). Jednak kompresja do 4, a tym bardziej 2 bitów sprawia, że model zaczyna "głupieć" i halucynować. PM musi monitorować testy jakości, wyznaczając twardą granicę degradacji, na którą zgodzi się Biznes.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* W firmowych chmurach "On-Premise", gdzie organizacja odmawia używania płatnych chmur OpenAI (np. z racji ochrony tajemnic firmowych RODO) i instaluje darmowego LLaMA 3 na biurowym PC.
+* Podczas rozmów optymalizacyjnych FinOps, by ściąć miesięczne faktury od AWS/Azure o 70%.
+* Przy instalowaniu agentów AI bezpośrednio "na brzegu" (Edge AI) - w smartfonach lub maszynach produkcyjnych bez łącza internetowego.
 
 ## Powiązania
 

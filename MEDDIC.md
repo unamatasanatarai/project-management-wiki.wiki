@@ -16,9 +16,16 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się MEDDIC. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce MEDDIC to lejek decyzyjny dla dyrektorów sprzedaży, który ma bezlitośnie odfiltrować z rurociągu ("Pipeline") te kontrakty, które pochłoną budżet na darmowe analizy (Pre-sales), a na końcu i tak nie zostaną podpisane, bo nikt u klienta nie miał realnej władzy zakupowej.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy MEDDIC staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie opiera się na 6 precyzyjnych pytaniach. Jeśli na którekolwiek z nich odpowiedź brzmi "Nie wiem", szansa sprzedażowa jest zawieszana, do czasu zdobycia twardych danych od klienta:
+
+1. **Metrics (Metryki):** Jaki finansowy cel klient osiągnie dzięki nam?
+2. **Economic Buyer (Sponsor Biznesowy):** Czy rozmawiamy z osobą, która może wydać milion bez pytania innych o zgodę?
+3. **Decision Criteria (Kryteria Decyzyjne):** Na jakiej matematycznej podstawie klient oceni nasz produkt?
+4. **Decision Process (Proces Decyzyjny):** Jaka jest formalna, prawna ścieżka podpisywania umów w tej korporacji?
+5. **Identify Pain (Ból Biznesowy):** Co boli klienta tak bardzo, że nie może poczekać z decyzją do przyszłego roku?
+6. **Champion (Bohater Wewnętrzny):** Kto w firmie klienta walczy o ten projekt jak o własne życie i awansuje po jego sukcesie?
 
 ## Przykład z projektu
 
@@ -45,13 +52,11 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Szukanie Championa. System MEDDIC świetnie uczy, że firmom nie sprzedaje się "Najlepszego produktu". Sprzedaje się dzięki konkretnej, zdeterminowanej osobie po stronie Klienta (Champion), która bardzo chce awansować dzięki wdrożeniu tego systemu. Zadaniem PM-a i analityka na pierwszych spotkaniach jest wyłuskanie tej osoby i dostarczanie jej doskonałych materiałów (prezentacji, analiz), by zaniosła je do swojego szefa i obroniła pomysł zakupu.
 3. Quantyfikowanie bólu klienta (Identify Pain + Metrics). "Mamy stary system" to nie jest Ból. Ból pojawia się, gdy system przynosi straty. MEDDIC wymusza zamianę luźnego narzekania na Twarde Liczby. Dopóki klient nie jest w stanie powiedzieć "Ten stary system powoduje odejście 5% klientów rocznie, co kosztuje nas 400 tys. Euro", sprzedaż prawdopodobnie się nie uda, bo klient uzna na końcu procesu, że "Projekt kosztuje za dużo" w stosunku do mało palącego problemu.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Podczas cotygodniowych spotkań lejka sprzedażowego (Pipeline Review), na których dyrektor handlowy przepytuje Account Managerów z ich obiecujących kontraktów.
+* W pracy Architektów Rozwiązań i Analityków (Pre-Sales), jako tarcza ochronna przed zaangażowaniem w techniczne estymowanie projektów "Widm".
+* Przy wchodzeniu do nowych "Enteprise'ów", na etapie definiowania twardych argumentów zwrotu z inwestycji (ROI).
 
 ## Powiązania
 

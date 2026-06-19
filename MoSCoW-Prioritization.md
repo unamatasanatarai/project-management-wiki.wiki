@@ -16,14 +16,13 @@ Dla PO i PM-a to praktyczne narzędzie do definiowania MVP, negocjacji scope i o
 
 ## Jak to działa w praktyce
 
-Kategorie MoSCoW:
+W praktyce MoSCoW to narzędzie do brutalnej obrony zakresu (Scope) i czasu wdrożenia. Pozwala PM-owi powstrzymać klienta przed włożeniem wszystkiego do koszyka z etykietą "Krytyczne", poprzez narzucenie twardych limitów matematycznych na poszczególne kategorie.
 
-* Must-have - bez tego rozwiązanie nie ma sensu lub nie spełnia celu.
-* Should-have - ważne, ale możliwe do przesunięcia bez zniszczenia wartości podstawowej.
-* Could-have - mile widziane, jeśli zostanie capacity.
-* Won't-have - świadomie nie będzie realizowane teraz.
+Działanie dzieli się na trzy kroki:
 
-Najtrudniejsze jest uczciwe użycie Must-have. Jeśli większość wymagań trafia do Must-have, technika przestaje działać.
+1. **Ustalenie Sztywnych Wartości:** PM informuje klienta, że kategoria "Must-have" może zajmować maksymalnie 60% czasu/budżetu projektu, "Should" to 20%, a "Could" to kolejne 20%.
+2. **Brutalne Sortowanie Wymagań:** Każdy "Task" na liście trafia do koszyka. Jeśli Must-have przekroczy 60% – zespół fizycznie musi odrzucić najsłabsze elementy do koszyka "Should".
+3. **Ścinanie W Zależności Od Czasu:** W sytuacji, gdy harmonogram zaczyna się sypać pod koniec projektu, PM w pierwszej kolejności bezlitośnie obcina "Could" i opóźnia "Should", chroniąc stabilność podstawowego jądra systemu (Must-have).
 
 ## Przykład z projektu
 
@@ -54,17 +53,9 @@ Najtrudniejsze jest uczciwe użycie Must-have. Jeśli większość wymagań traf
 
 ## Gdzie to się pojawia
 
-MoSCoW pojawia się w:
-
-* warsztatach scope,
-* definiowaniu MVP,
-* priorytetyzacji backlogu,
-* release planning,
-* rozmowach z klientem o ograniczeniach,
-* analizie CR,
-* planowaniu etapów projektu.
-
-W codziennej pracy pomaga szybko rozdzielić krytyczne elementy od dodatków.
+* Na warsztatach Inception / Discovery z nowym klientem, aby wyznaczyć sztywną linię co wejdzie do MVP.
+* W procesach Zarządzania Zmianą (Change Control), gdy wpychanie nowych "Must-have" w połowie projektu zmusza do wyrzucenia innego "Must-have" z wózka.
+* Podczas planowania Backlogu Sprintu przez Product Ownera (PO) przy zwinnych metodykach dowożenia (Scrum/Agile).
 
 ## Powiązania
 

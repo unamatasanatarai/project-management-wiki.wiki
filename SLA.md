@@ -14,16 +14,13 @@ SLA chroni biznes klienta przed stratami finansowymi wynikającymi z awarii syst
 
 ## Jak to działa w praktyce
 
-SLA klasyfikuje zgłoszenia błędów według stopnia ich wpływu na biznes (Severity/Priority) i dla każdej klasy definiuje dwa kluczowe parametry operacyjne:
-* **Response Time (Czas reakcji):** Czas, w jakim zespół wsparcia musi przyjąć zgłoszenie, potwierdzić je i przypisać inżyniera.
-* **Resolution Time (Czas naprawy / obejścia):** Czas, w jakim błąd musi zostać fizycznie naprawiony lub zneutralizowany na produkcji (np. poprzez Workaround).
+W praktyce SLA to "Bicz Finansowy", który chroni zamawiającego przed zjawiskiem, w którym zewnętrzna firma IT reaguje na krytyczną awarię w środku nocy z prędkością żółwia.
 
-Przykładowa matryca SLA dla systemu produkcyjnego:
-* **P1 - Critical (Błąd blokujący sprzedaż dla wszystkich):** Response Time: 15 minut, Resolution Time: 2 godziny. Dostępność serwerów (Uptime): 99.9% w skali miesiąca.
-* **P2 - High (Funkcja działa wadliwie, ale jest obejście):** Response Time: 1 godzina, Resolution Time: 8 godzin.
-* **P3 - Minor (Drobny błąd wizualny):** Response Time: 1 dzień, Resolution Time: 5 dni.
+Działanie dzieli się na trzy kroki:
 
-Jeśli w danym miesiącu zespół wsparcia przekroczy czas naprawy błędu P1 lub dostępność systemu spadnie poniżej 99.9%, klient przy opłacaniu faktury potrąca karę umowną (np. 5% wartości abonamentu za każde 0.1% obniżenia uptime).
+1. **Ustanowienie Tabeli Kategoryzacji Błędów (Severity Matrix):** Obie strony zgadzają się, czym różni się mała usterka (P3 - Minor: Literówka na stronie) od całkowitego dramatu (P1 - Critical: Koszyk zakupowy wyłączony, padł serwer).
+2. **Narzucenie Zegara Policyjnego (Time to Respond/Resolve):** Dla każdego P1 ustala się żelazne, prawne ograniczenia czasowe: np. 15 minut na podniesienie telefonu i rozpoczęcie naprawy o 3 w nocy, oraz 4 godziny na pełne przywrócenie systemu.
+3. **Automatyczne Kary (SLA Credits/Penalties):** Kiedy zepsuty system stoi 5 godzin zamiast 4, nikt się nie kłóci. Skrypty monitorujące odnotowują to, a dział księgowości po prostu w tym miesiącu wysyła fakturę mniejszą o potężną karę umowną (Kredyt SLA).
 
 ## Przykład z projektu
 

@@ -16,18 +16,13 @@ Dla PO epic pomaga zarządzać większym obszarem wartości. Dla PM-a pomaga śl
 
 ## Jak to działa w praktyce
 
-Epic jest zwykle zbyt duży na jeden sprint lub jedną iterację. Najpierw opisuje się jego cel, wartość, zakres wysokiego poziomu i ograniczenia. Potem dzieli się go na mniejsze elementy, które można doprecyzować, oszacować i realizować.
+W praktyce Epic to kontener, który agreguje pracę. Nikt w systemie typu Jira nie zamyka "Epików" z dnia na dzień. Służą one Zarządowi do mierzenia w procentach, na jakim etapie jest wdrożenie dużej i zauważalnej rynkowo funkcji.
 
-Dobry epic powinien mieć:
+Działanie dzieli się na trzy kroki:
 
-* nazwę i cel biznesowy,
-* opis wartości,
-* zakres wysokiego poziomu,
-* główne założenia i zależności,
-* kryteria sukcesu lub expected outcome,
-* powiązane features lub user stories.
-
-Epic nie powinien żyć wiecznie. Jeśli miesiącami nie jest dzielony ani realizowany, prawdopodobnie jest tylko etykietą na pomysł.
+1. **Uchwycenie Potrzeby Biznesowej:** Product Owner zakłada główny folder (Epica), definiując ogromny cel (np. "Wdrożenie Płatności Apple Pay").
+2. **Brutalna Dekompozycja:** Wraz z zespołem tnie on Epica na małe, 2-dniowe zadania (User Stories/Tasks) – np. podpięcie biblioteki, projekt widoku, testy błędów. Te małe zadania można wziąć do pracy (Do Sprintu).
+3. **Śledzenie Postępu:** Kiedy deweloperzy zamykają codzienne zadania (User Stories), PM oraz Sponsor obserwują na wykresie rosnący słupek postępu samego Epica (z 0% na 100%), bez konieczności zagłębiania się w techniczne zawiłości ticketów.
 
 ## Przykład z projektu
 
@@ -54,20 +49,11 @@ Epic nie powinien żyć wiecznie. Jeśli miesiącami nie jest dzielony ani reali
 2. Złota zasada wielkości Epica. Jeśli zrobisz coś w jednym sprincie (np. w 2 tygodnie) – to jest User Story. Jeśli potrzebujesz 1-3 miesięcy i zaangażowania wielu osób – to jest Epic. Jeśli potrzebujesz na coś roku – to najprawdopodobniej jest Inicjatywa lub po prostu osobny Projekt.
 3. Unikanie "Epiców - worków na śmieci". PM nie powinien tworzyć Epiców w stylu "Poprawki UX" albo "Inne", wrzucając tam przez dwa lata wszystkie drobne zadania z projektu. Epic musi mieć jasny początek, koniec i cel biznesowy, który da się ostatecznie "zamknąć" i odtrąbić sukces.
 
-
 ## Gdzie to się pojawia
 
-Epic pojawia się w:
-
-* Product Backlogu,
-* roadmapie,
-* planowaniu MVP,
-* discovery,
-* refinement,
-* release planning,
-* raportowaniu postępu większych obszarów.
-
-W codziennej pracy epic pomaga odpowiedzieć, do jakiego większego celu należy dana user story.
+* Przy tworzeniu wysokopoziomowych Roadmap Projektowych pokazujących inicjatywy rozpisane na miesiące/kwartały.
+* W raportach statusowych dla Zarządu, które nie operują poziomem pojedynczych "tasków", lecz agregują wiedzę w "Epickie" moduły.
+* W narzędziach Atlassian (Jira) jako główna funkcjonalność łącząca setki User Stories (tzw. Epic Link).
 
 ## Powiązania
 

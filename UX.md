@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się UX. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce UX (User Experience) to "Smarowanie Trybów Cyfrowych". Zamiast rzucać w użytkownika zbiorem funkcji, zespół projektuje środowisko pozbawione tarcia, w którym droga do wykonania przelewu lub zakupu trwa milisekundy i jest bezwzględnie intuicyjna.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy UX staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Audyt Porażek (Heuristic Evaluation):** Odkrycie i matematyczne namierzenie punktów w systemie (Friction Points), gdzie użytkownik klika 5 razy zamiast 2 razy, frustruje się szukając funkcji, lub rezygnuje z zakupu na ostatnim kroku koszyka.
+2. **Budowa Mapy Przejścia (User Journey Mapping):** Zebranie danych twardych (Analityka, Nagrania myszki np. w Hotjar) i stworzenie "autostrady" przepływu ekranów pozbawionej ślepych zaułków, wyrzucając skomplikowane żargony IT na rzecz ludzkich słów.
+3. **A/B Testowanie (Iterative Validation):** Zamiast ufać instynktowi Prezesa, organizuje się ułamek sekundy z dwiema różnymi wersjami ekranu dla 10 tysięcy użytkowników. System, który wygra (lepsza konwersja, krótszy czas trwania sesji zadaniowej), wygrywa we wdrożeniu na całą populację aplikacji.
 
 ## Przykład z projektu
 
@@ -47,10 +51,9 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Podczas obrony ogromnych budżetów na rozwój produktu, używając wskaźnika zwrotu z inwestycji (UX ROI) na twardych danych: "Poprawienie tego okna logowania zmniejszy dzwonienie na nasz Helpdesk o 40%, co oszczędzi firmie milion złotych na infolinii rocznie".
+* W potężnych systemach wewnętrznych korporacji (CRM / ERP), gdzie marny UX przekłada się na realny czas – jeśli 500 pracowników spędza dziennie 15 minut na zmaganiach z niedziałającym formularzem urlopu, to firma finansowo wykrwawia tysiące nadgodzin.
+* W starciu rynkowym startupów z wielkimi korporacjami: gdy korporacja ma monopol i stare systemy (Legacy), nowy startup wygrywa wyłącznie potężnym UX, przejmując sfrustrowanych klientów "Płynnym interfejsem jednym kliknięciem".
 
 ## Powiązania
 
@@ -63,6 +66,6 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Typowe błędy / nieporozumienia
 
-* **Używanie skrótu bez wspólnej definicji.** Ten sam termin może znaczyć coś innego dla sprzedaży, IT, marketingu i zarządu, dlatego warto dopisać roboczą interpretację w dokumentacji projektu.
-* **Traktowanie pojęcia jako celu samego w sobie.** UX ma pomagać w decyzjach lub pracy operacyjnej, a nie zastępować analizę problemu, danych i odpowiedzialności.
-* **Brak przełożenia na działanie.** Jeśli po użyciu pojęcia nie wiadomo, kto co robi dalej, termin nie spełnił swojej funkcji.
+* **Pomylenie UX z UI (Kosmetyka zamiast Fundamentów).** Ignorowanie faktu, że system jest logicznie zepsuty i fatalnie powolny w dostarczaniu wartości, a łatanie tego wyłączenie "zmianą kolorów czcionki i wstawieniem animowanego logo w rogu", twierdząc dumnie że to nowa wersja (Lipstick on a pig).
+* **Testowanie na Zarządzie.** Opieranie decyzji projektowych "Czy to jest wygodne" o subiektywne opinie 5 wiceprezesów przy kawie w klimatyzowanym biurze na najnowszych iPhonach, podczas gdy prawdziwym użytkownikiem systemu magazynowego jest 50-letni kierowca wózka widłowego obsługujący zabrudzony tablet w słońcu na hali (Brak empatii kontekstowej).
+* **Zaskakiwanie Rewolucją.** Wymuszenie na 10 tysiącach wiernych klientów kompletnie zreorganizowanego, nieznanego im ekranu z dnia na dzień w imię "Nowego wspaniałego UX". Skutkuje to zmasowaną furią, bojkotem w AppStore i masowymi dezaktywacjami, zamiast miękkiego, iteracyjnego przepinania funkcji po kolei.

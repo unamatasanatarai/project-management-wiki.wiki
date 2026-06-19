@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się DoW. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce Denial of Wallet to koszmar ery GenAI. W erze klasycznych serwerów atak DDoS kosztował firmę przerwę w dostawie prądu. Dziś, gdy jeden zaawansowany prompt w API kosztuje ułamki centów, zapętlenie bota potrafi w kilkanaście godzin nabić na karcie firmowej fakturę z chmury na dziesiątki tysięcy dolarów, skutecznie uśmiercając startup.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy DoW staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Ustawienie Limitów Żądań (Rate Limiting):** Inżynierowie zabezpieczają API, uniemożliwiając konkretnemu kontu lub numerowi IP wysłanie więcej niż X zapytań w ciągu minuty/godziny.
+2. **Nakładanie Twardych Budżetów (Hard Caps):** DevOps na poziomie samej chmury AWS/Azure/OpenAI ustawia automatyczne odcięcie infrastruktury (Kill-switch) po przekroczeniu kwoty dziennego wydatku np. o 150%. 
+3. **Aktywne Monitorowanie (Alerting):** PM lub architekt włącza alerty SMS/e-mail, by zespół inżynierów dostał natychmiastowe powiadomienie, gdy zużycie tokenów podskoczy nienaturalnie, co daje szansę na zablokowanie ataku przed wyczerpaniem limitów miesięcznych.
 
 ## Przykład z projektu
 
@@ -43,25 +47,23 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Instalowanie wielostopniowych alarmów budżetowych (Budget Alerts) zamiast polegania tylko na księgowości. PM nie może dowiedzieć się o ataku pod koniec miesiąca z faktury. System musi wysłać SMS/e-mail (Alert w chmurze), gdy budżet dzienny przekroczy 50%, 80% i 100% zakładanego zużycia, pozwalając na szybką ręczną interwencję.
 3. Zrozumienie różnicy w motywacjach ataku. W klasycznym ataku "DDoS" atakujący chce obalić witrynę z powodów ideologicznych/konkurencyjnych (żąda wielkiej mocy botnetu). W DoW często ataki wykonują tzw. "Scrapery" (np. firma konkurencyjna budująca własny model używa zasobów ofiary do generowania swoich danych treningowych na jej koszt).
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Projektowanie kosztów i architektury w rozwiązaniach chmurowych bazujących na GenAI (np. integracje z OpenAI API).
+* Wypełnianie matrycy ryzyk finansowych projektu przed przekazaniem rozwiązania na środowisko publiczne (Produkcję).
+* Incydenty bezpieczeństwa i reakcje awaryjne przy nienaturalnych "spikach" w zużyciu infrastruktury.
 
 ## Powiązania
 
-* [GPT](GPT) - powiązane pojęcie z tego samego obszaru: Technologie, Integracje i IT.
-* [GenAI](GenAI) - powiązane pojęcie z tego samego obszaru: Technologie, Integracje i IT.
-* [LLM](LLM) - powiązane pojęcie z tego samego obszaru: Technologie, Integracje i IT.
-* [RAG](RAG) - powiązane pojęcie z tego samego obszaru: Technologie, Integracje i IT.
-* [KPI](KPI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
-* [ROI](ROI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
+* [GPT](GPT)
+* [GenAI](GenAI)
+* [LLM](LLM)
+* [RAG](RAG)
+* [KPI](KPI)
+* [ROI](ROI)
 
 ## Typowe błędy / nieporozumienia
 
-* **Używanie skrótu bez wspólnej definicji.** Ten sam termin może znaczyć coś innego dla sprzedaży, IT, marketingu i zarządu, dlatego warto dopisać roboczą interpretację w dokumentacji projektu.
-* **Traktowanie pojęcia jako celu samego w sobie.** DoW ma pomagać w decyzjach lub pracy operacyjnej, a nie zastępować analizę problemu, danych i odpowiedzialności.
-* **Brak przełożenia na działanie.** Jeśli po użyciu pojęcia nie wiadomo, kto co robi dalej, termin nie spełnił swojej funkcji.
+* **Poleganie wyłącznie na obietnicach w skryptach po stronie klienta.** Jeśli zabezpieczysz wysyłkę tylko w formularzu Reacta (JavaScript), atakujący użyje Postmana albo cURL-a i wywoła bezpośrednio API tysiące razy omijając Twoje blokady.
+* **Czekanie na powiadomienia na fakturze miesięcznej.** PM nie instaluje natychmiastowych alertów budżetowych. Dowiaduje się o "kradzieży" dopiero od działu księgowości na koniec miesiąca, gdy z karty ubyło już kilkadziesiąt tysięcy dolarów.
+* **Brak zabezpieczeń w systemach testowych.** DoW może zdarzyć się podczas testów wydajnościowych przez samego testera, jeśli ten nieumiejętnie ustawi zapętlenie automatyzacji i będzie pytał żywego serwera LLM zamiast tzw. "Mocków" (testowych zaslepek).

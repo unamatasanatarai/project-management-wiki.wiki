@@ -16,18 +16,13 @@ Dla PM-a lub Scrum Mastera Sprint Backlog daje widoczność, co zespół zobowi�
 
 ## Jak to działa w praktyce
 
-Sprint Backlog powstaje podczas sprint planningu. Zespół wybiera elementy, które wspierają Sprint Goal i mieszczą się w realnym capacity.
+W praktyce Sprint Backlog to "Krótkoterminowy Zamknięty Magazyn". Po wpisaniu tam konkretnych klocków deweloperskich, drzwi się zamykają. Inżynier ma tam spokój i pewność, co robi do przyszłego czwartku.
 
-Sprint Backlog zwykle zawiera:
+Działanie dzieli się na trzy kroki:
 
-* user stories lub backlog items,
-* taski techniczne,
-* plan wykonania,
-* estymacje lub rozbicie pracy,
-* widoczny status,
-* zależności i ryzyka sprintu.
-
-Sprint Backlog może być aktualizowany w trakcie sprintu przez zespół, ale wrzutki spoza celu sprintu powinny być świadome i ograniczone.
+1. **Wybór Klocków (Pulling Items):** Na podstawie celu biznesowego (Sprint Goal) deweloperzy wyciągają część zadań z ogromnej sterty (Product Backlogu) z gwarancją, że zdążą to przetworzyć w 14 dni.
+2. **Krojenie i Układanie (Task Breakdown):** Przekładanie wielkich marzeń biznesowych na setki małych, 4-godzinnych, brutalnych zadań inżynieryjnych, w których napisane są komendy do bazy, kolory w heksach i konfiguracje API.
+3. **Prowadzenie Ognia (Daily Burn):** Codzienne uderzanie w ten stos, przerzucając "Karteczki" lub "Tickety" po ścianie na status Done. Im mniejsza "Sterta" zostaje w Magazynie na koniec iteracji, tym zdrowszy proces.
 
 ## Przykład z projektu
 
@@ -56,16 +51,9 @@ Sprint Backlog może być aktualizowany w trakcie sprintu przez zespół, ale wr
 
 ## Gdzie to się pojawia
 
-Sprint Backlog pojawia się w:
-
-* Scrum,
-* sprint planning,
-* daily scrum,
-* monitorowaniu postępu sprintu,
-* sprint review,
-* rozmowach o capacity i focusie zespołu.
-
-W codziennej pracy Sprint Backlog odpowiada na pytanie: „nad czym pracujemy teraz i po co?”.
+* W narzędziach typu Jira jako aktywny widok Tablicy (Active Board), przed którą programiści tłumaczą się codziennie o 9:00 rano z postępów (Daily Standup).
+* Jako tarcza w rękach Scrum Mastera podczas prób wrzucenia dodatkowej pracy w środku 2-tygodniowej iteracji przez prezesów "Na wczoraj".
+* Podczas szacowania wydajności grupy na zebraniach (Sprint Planning), by obliczyć dokładną wagę przerobu roboczogodzin (Velocity).
 
 ## Powiązania
 
@@ -78,11 +66,9 @@ W codziennej pracy Sprint Backlog odpowiada na pytanie: „nad czym pracujemy te
 
 ## Typowe błędy / nieporozumienia
 
-* Sprint Backlog jako lista życzeń na sprint. Powinien wynikać z celu i capacity.
-* Wrzutki w trakcie sprintu bez decyzji. To niszczy focus i przewidywalność.
-* Branie elementów niespełniających DoR. Zespół zaczyna sprint od pytań zamiast delivery.
-* Brak Sprint Goal. Wtedy Sprint Backlog jest zbiorem przypadkowych zadań.
-* Mylenie ze Product Backlogiem. Sprint Backlog jest tylko krótkoterminowym wycinkiem pracy.
+* **Rozpychanie Walizki.** Dyktowanie inżynierom przez biznes, że mają wziąć "jeszcze dwa taski" w połowie Sprintu, skutecznie masakrując wyliczoną w pocie czoła przepustowość maszyn (Capacity).
+* **Praca z Mętnej Wody.** Wrzucanie do Sprintu abstrakcyjnych pomysłów bez żadnej analizy wykonalności (Brak DoR), co powoduje zablokowanie dewelopera na dopytywaniu klienta "jak to ma właściwie działać".
+* **Magazyn Części Zamiennych.** Całkowity brak celu (Sprint Goal) łączącego zadania, przez co na koniec cyklu zespół oddaje garść luźnych funkcji, z których żadna nie daje spójnego systemu operacyjnego.
 
 ## Różnica między Product Backlog a Sprint Backlog
 

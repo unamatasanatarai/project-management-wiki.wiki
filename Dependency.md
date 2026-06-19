@@ -16,17 +16,13 @@ Dla PM-a zarządzanie zależnościami to jeden z kluczowych elementów kontroli 
 
 ## Jak to działa w praktyce
 
-Dependency powinno mieć opis, ownera, termin, wpływ na projekt i status. Najważniejsze zależności powinny być widoczne w planie, RAID logu lub harmonogramie.
+W praktyce Dependency (Zależność) to niewidzialna smycz, przez którą zespół IT może pracować świetnie i szybko, a projekt i tak poniesie porażkę, bo czekał na mały element od zewnętrznego dostawcy, o którym nikt nie wiedział.
 
-Typowe dependencies:
+Działanie dzieli się na trzy kroki:
 
-* zadanie B może ruszyć dopiero po zadaniu A,
-* zespół czeka na decyzję architekta,
-* vendor musi dostarczyć środowisko,
-* klient musi przygotować dane testowe,
-* integracja zależy od API innego zespołu.
-
-Dependency bez ownera jest tylko nadzieją, że ktoś coś dowiezie.
+1. **Brutalne Mapowanie Środowiska (Pre-mortem):** PM pyta przed startem każdego zadania: "Na kogo musimy czekać? Kto ma wiedzę? Jaki system zewnętrzny blokuje nasz system?". To wyłapuje ryzyka przed ich wybuchem.
+2. **Nanoszenie Nitek (Visual Tracking):** Zależności twardo wpina się do wykresu (np. w postaci czerwonych strzałek na wykresie Gantta). Jeśli Moduł B polega na Module A, PM wie, że opóźnienie w A wprost zabija B bez możliwości jakichkolwiek negocjacji.
+3. **Aktywne "Ściganie" Zewnętrznych Ownerów:** "Czekanie" to nie jest strategia. Jeśli zespół czeka na zatwierdzenie Prawnika (Zależność), to obowiązkiem PM-a jest nękanie prawnika aż do skutku, by "odblokował taśmę produkcyjną".
 
 ## Przykład z projektu
 
@@ -50,37 +46,34 @@ Dependency bez ownera jest tylko nadzieją, że ktoś coś dowiezie.
 2. Zrozumienie rodzajów zależności. Należy odróżnić zależność twardą/logiczną ("Nie zbuduję dachu, póki nie wylejesz fundamentów") od zależności zasobowej ("Nie zbuduję drugiej ściany, bo ten sam jeden jedyny majster maluje akurat płot"). Tę drugą da się rozwiązać, zatrudniając drugiego pracownika.
 3. Komunikacja "Hand-off" (Przekazania pałeczki). PM musi upewnić się, że Zespół B wie, że to od nich zależy los Zespołu A. Często zespoły platformowe/infrastrukturalne nie mają pojęcia, że blokują swoim opóźnieniem wielomilionowy projekt strategiczny.
 
-
 ## Gdzie to się pojawia
 
-Dependency pojawia się w:
-
-* harmonogramie,
-* release planie,
-* RAID logu,
-* critical path,
-* projektach wielozespołowych,
-* integracjach systemowych,
-* współpracy z vendorami.
-
-W codziennej pracy PM pyta: „od czego zależy następny krok i kto to dowozi?”.
+* Budowanie architektury harmonogramu (Wykresy Sieciowe / Pert / Gantt).
+* Planowanie synchronizacji pracy pomiędzy kilkoma, niezależnymi od siebie zespołami (Program Increment Planning, np. w SAFe).
+* Śledzenie kluczowych blokerów zewnętrznych (np. czekanie na sprzęt lub API z zewnątrz).
 
 ## Powiązania
 
-* [RAID Log](RAID-Log) - dependencies są jednym z elementów RAID.
-* [Critical Path](Critical-Path) - zależności tworzą ścieżkę krytyczną.
-* [Risk](Risk) - zależność może stać się ryzykiem.
-* [Blocker](Blocker) - niespełniona zależność może zablokować pracę.
-* [Release Plan](Release-Plan) - release wymaga koordynacji zależności.
-* [Vendor / Supplier](Vendor-Supplier) - vendor często tworzy zewnętrzne dependency.
+* [RAID Log](RAID-Log)
+* [Critical Path](Critical-Path)
+* [Risk](Risk)
+* [Blocker](Blocker)
+* [Release Plan](Release-Plan)
+* [Vendor / Supplier](Vendor-Supplier)
 
 ## Typowe błędy / nieporozumienia
 
-* Brak ownera zależności. Ktoś musi aktywnie pilnować jej dostarczenia.
-* Traktowanie dependency jak informacji, nie jak ryzyka. Zależności wymagają monitoringu.
-* Odkrywanie zależności za późno. Najlepiej mapować je podczas planowania.
-* Brak daty. Zależność bez terminu nie pomaga w harmonogramie.
-* Ignorowanie zależności decyzyjnych. Brak decyzji może blokować tak samo jak brak kodu.
+* **Brak ownera zależności.** Ktoś musi aktywnie pilnować jej dostarczenia.
+* **Traktowanie dependency jak informacji, nie jak ryzyka.** Zależności wymagają monitoringu.
+* **Odkrywanie zależności za późno.** Najlepiej mapować je podczas planowania.
+* **Brak daty.** Zależność bez terminu nie pomaga w harmonogramie.
+* **Ignorowanie zależności decyzyjnych.** Brak decyzji może blokować tak samo jak brak kodu.
+
+## Różnica między dependency a blocker
+
+Dependency to zależność, która może być zaplanowana i zarządzana. Blocker to przeszkoda, która już zatrzymała pracę.
+
+Przykład: oczekiwanie na API za dwa tygodnie to dependency. Brak API dziś, gdy testy miały ruszyć, to blocker.
 
 ## Różnica między dependency a blocker
 

@@ -14,16 +14,13 @@ Zrozumienie i identyfikacja ryzyka istnieje po to, aby zdjąć z projektu „kl�
 
 ## Jak to działa w praktyce
 
-Ryzyko nie jest stanem faktycznym – jest jedynie prawdopodobieństwem. W praktyce każde ryzyko musi być opisane według ścisłego standardu językowego, aby unikać ogólników:
+W praktyce Zarządzanie Ryzykiem to "Zarządzanie Niewidzialnym Budżetem". Zamienia strach inżynierów (że serwer kiedyś wybuchnie) w matematykę (prawdopodobieństwo i wpływ finansowy).
 
-> **„Z powodu [PRZYCZYNA], może dojść do [ZDARZENIE], co doprowadzi do [SKUTEK].”**
+Działanie dzieli się na trzy kroki:
 
-Każde ryzyko trafia do rejestru ([Risk Register]), gdzie określa się jego parametry (np. w skali 1–5):
-* **Prawdopodobieństwo (P):** Jak duże jest ryzyko, że to się wydarzy?
-* **Wpływ (I):** Jak mocno uderzy to w projekt (w dniach, euro, jakości), jeśli się wydarzy?
-* **Waga ryzyka (Score):** Wynik mnożenia $P \times I$, który determinuje priorytet zajęcia się tematem.
-
-Ryzyko, które się zmaterializowało, automatycznie zamyka się w rejestrze ryzyk i otwiera jako [Issue] (problem).
+1. **Wymyślanie Złych Scenariuszy (Elicitation):** Na wczesnym etapie PM pyta zespół i biznes brutalnie wprost: "Co może pójść tragicznie źle i opóźnić projekt?". Wszelkie obawy są spisywane.
+2. **Ocena Wartości Oczekiwanej (EMV Scoring):** Każda "Obawa" otrzymuje procent szansy na wystąpienie oraz wycenę szkód w złotówkach. Po ich pomnożeniu powstaje finansowa "Rezerwa na Ryzyka".
+3. **Mrożenie Kapitału (Risk Reserve Booking):** Tak wyliczona kwota rezerwy zostaje zakontraktowana z biznesem i fizycznie zamrożona na osobnych kontach, by w razie pożaru ratować zespół bez zwoływania specjalnych komisji o dokapitalizowanie.
 
 ## Przykład z projektu
 

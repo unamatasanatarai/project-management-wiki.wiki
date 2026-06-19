@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się CTA. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce CTA to element, który ma "domknąć" ścieżkę klienta. Nie pozwala mu zgadywać, co ma zrobić dalej — daje mu natychmiastowy, wizualny rozkaz przejścia do kolejnego kroku (np. do koszyka).
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy CTA staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Określenie Głównego Celu:** Zespół ustala jedną akcję, na której najbardziej im zależy na danej stronie (np. "zostawienie adresu email"). 
+2. **Projektowanie (Design & Copywriting):** UX Designer rysuje duży przycisk, wokół którego usuwa wszelkie rozpraszacze (menu, inne linki). Copywriter pisze krótki, aktywny tekst uderzający w korzyść: "Odbierz darmowy audyt" (zamiast generycznego "Wyślij").
+3. **Testowanie (A/B Testing):** Wypuszcza się dwie wersje strony. Jedna ma zielony przycisk, druga pomarańczowy. Po 1000 wejść sprawdza się, które CTA sprowadziło więcej zapytań (Konwersja).
 
 ## Przykład z projektu
 
@@ -41,25 +45,20 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Wymaganie prowadzenia testów A/B. PM upewnia się, że zespół nie zgaduje na podstawie "wydaje mi się", lecz programuje dwa warianty (np. zielony przycisk "Kup" vs czerwony "Zamów") i bada to na ruchu z 1000 użytkowników.
 3. Kontrolowanie spójności na linii Reklama -> CTA -> Landing Page. Jeśli reklama obiecuje "Darmowy audyt", a CTA na stronie mówi "Kup konsultację za 100 zł", klient natychmiast ucieknie (tzw. Bounce Rate).
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Strony sprzedażowe typu Landing Page, zaprojektowane pod jedną konkretną kampanię reklamową.
+* Mailingi sprzedażowe i newslettery, w których na końcu znajduje się duży odnośnik do produktu.
+* Pop-upy z zapisem na darmowy e-book (tzw. Lead Magnet).
 
 ## Powiązania
 
-* [SPIN](SPIN) - powiązane pojęcie z tego samego obszaru: Marketing i Reklama.
-* [Kwiat lotosu](Kwiat-lotosu) - powiązane pojęcie z tego samego obszaru: Marketing i Reklama.
-* [AIDA](AIDA) - powiązane pojęcie z tego samego obszaru: Marketing i Reklama.
-* [PAS](PAS) - powiązane pojęcie z tego samego obszaru: Marketing i Reklama.
-* [KPI](KPI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
-* [ROI](ROI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
+* [Conversion Rate (CR)](Conversion-Rate)
+* [A/B Testing](A-B-Testing)
+* [Landing Page](Landing-Page)
 
 ## Typowe błędy / nieporozumienia
 
-* **Używanie skrótu bez wspólnej definicji.** Ten sam termin może znaczyć coś innego dla sprzedaży, IT, marketingu i zarządu, dlatego warto dopisać roboczą interpretację w dokumentacji projektu.
-* **Traktowanie pojęcia jako celu samego w sobie.** CTA ma pomagać w decyzjach lub pracy operacyjnej, a nie zastępować analizę problemu, danych i odpowiedzialności.
-* **Brak przełożenia na działanie.** Jeśli po użyciu pojęcia nie wiadomo, kto co robi dalej, termin nie spełnił swojej funkcji.
+* **Zbyt wiele wezwań do działania.** Zespół produktowy chce zadowolić każdego i wrzuca na ekran 4 różne przyciski: "Kup", "Zapisz do newslettera", "Przeczytaj blog", "Obejrzyj wideo". Użytkownik dostaje paraliżu decyzyjnego (Paradox of Choice) i zamyka stronę.
+* **Generyczne komunikaty ("Wyślij").** Przycisk z napisem "Wyślij" w formularzu nie niesie żadnej obietnicy wartości. Zmiana z "Wyślij" na "Pobierz darmowy raport" potrafi podnieść konwersję o kilkadziesiąt procent.
+* **Niedopasowanie (Clickbait).** Reklama na Facebooku obiecuje darmową wiedzę ("Zapisz się na webinar"), a po kliknięciu użytkownik ląduje na CTA krzyczącym "Kup kurs za 500 zł". Użytkownik natychmiast ucieka ze strony (wysoki Bounce Rate).

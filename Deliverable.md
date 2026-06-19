@@ -16,17 +16,13 @@ Dla PM-a deliverable jest podstawą planowania, odbioru i raportowania. Zamiast 
 
 ## Jak to działa w praktyce
 
-Deliverable powinien być opisany tak, żeby odbiorca rozumiał, co dostanie. Dobry opis zawiera:
+W praktyce Deliverable to jedyna rzecz, za którą Klient naprawdę chce zapłacić. Klient nie płaci za "spotkania", "analizę" czy "kodowanie" (to są czynności) – płaci za oddaną funkcjonalność, instrukcję obsługi lub wdrożony raport (to są Deliverables).
 
-* nazwę i cel deliverable,
-* zakres zawartości,
-* ownera po stronie wykonawczej,
-* osobę lub rolę akceptującą,
-* kryteria akceptacji,
-* termin dostarczenia,
-* zależności lub założenia.
+Działanie dzieli się na trzy kroki:
 
-W projektach fixed price deliverables często są powiązane z płatnościami i sign-offem. W Agile deliverable może mieć mniejszą skalę, np. działająca funkcjonalność, ale nadal musi być możliwy do sprawdzenia.
+1. **Zamiana Czasowników na Rzeczowniki:** PM nigdy nie wpisuje w harmonogramie zadania "Testowanie", lecz jego fizyczny rezultat: "Raport z testów bezpieczeństwa" i umiejscawia to w czasie.
+2. **Definiowanie Kryteriów Odbioru (Acceptance Criteria):** Przed rozpoczęciem prac PM twardo ustala z klientem, jak ten rezultat ma wyglądać (np. format, długość, zakres), żeby uniknąć sytuacji "myślałem, że dostarczycie mi co innego".
+3. **Formalne Przekazanie (Hand-over):** Zespół deweloperski dostarcza produkt. Deliverable nie jest "gotowe", dopóki wyznaczony interesariusz go nie otworzy, nie zweryfikuje i nie złoży podpisu na protokole odbioru (Sign-off), odblokowując tym samym fakturę.
 
 ## Przykład z projektu
 
@@ -54,29 +50,34 @@ W projektach fixed price deliverables często są powiązane z płatnościami i 
 2. Wiązanie fakturowania z Deliverables (Milestone Billing). Klient nie powinien płacić za to, że 5 programistów przepracowało u niego miesiąc (jeśli nie jest to czysty wynajem ciał - T&M). Powinien płacić za dostarczenie konkretnego modułu oprogramowania (Release).
 3. Przypisywanie kryteriów akceptacji do każdego Deliverable. Jeśli PM obiecuje dostarczyć "Podręcznik Użytkownika", musi zdefiniować: W jakim formacie (PDF/Wiki)? Jak długi? Czy musi zawierać screeny? W przeciwnym razie klient może go odrzucić, domagając się interaktywnego kursu wideo.
 
-
 ## Gdzie to się pojawia
 
-Deliverables pojawiają się w:
-
-* scope i statement of work,
-* WBS i planowaniu prac,
-* harmonogramie i milestone planie,
-* acceptance criteria i odbiorach,
-* status reportach,
-* fakturowaniu etapów projektu,
-* zamykaniu fazy lub całego projektu.
-
-W codziennej pracy deliverable pomaga ustalić, czy rozmowa dotyczy pracy do wykonania, czy rezultatu do odebrania.
+* Załączniki (Statement of Work - SoW) do twardych umów z klientem.
+* Strukturyzacja prac zespołu w planie (Work Breakdown Structure - WBS).
+* Harmonogramy powiązane z kamieniami milowymi rozliczeń finansowych (Milestone Billing).
 
 ## Powiązania
 
-* [Scope](Scope) - określa, jakie deliverables są częścią projektu.
-* [Acceptance Criteria](Acceptance-Criteria) - definiują warunki odbioru deliverable.
-* [Approval / Sign-off](Approval-Sign-off) - formalna akceptacja deliverable przez uprawnioną osobę.
-* [WBS](WBS) - rozbija projekt na mniejsze elementy pracy i rezultaty.
-* [Milestone](Milestone) - często oznacza dostarczenie ważnego deliverable.
-* [DoD](DoD) - pomaga określić, kiedy praca nad elementem jest zakończona.
+* [Scope](Scope)
+* [Acceptance Criteria](Acceptance-Criteria)
+* [Approval / Sign-off](Approval-Sign-off)
+* [WBS](WBS)
+* [Milestone](Milestone)
+* [DoD](DoD)
+
+## Typowe błędy / nieporozumienia
+
+* **Mylenie deliverable z aktywnością.** „Warsztat z klientem” to aktywność; „uzgodniona mapa procesu po warsztacie” to deliverable.
+* **Brak kryteriów akceptacji.** Bez nich odbiór zależy od opinii, a nie od uzgodnionych warunków.
+* **Zbyt ogólna nazwa.** „Dokumentacja” nie wystarcza, jeśli nie wiadomo, co ma zawierać.
+* **Brak osoby akceptującej.** Deliverable bez odbiorcy często zostaje w stanie „prawie gotowe”.
+* **Dopisywanie deliverables bez zmiany scope, budżetu lub czasu.** To prosta droga do scope creep.
+
+## Różnica między deliverable a task
+
+Task to praca do wykonania. Deliverable to rezultat tej pracy.
+
+Przykład: „przeprowadzić analizę API” to task. „Raport z rekomendacją integracji API zaakceptowany przez Solution Architecta” to deliverable. Task może być zamknięty przez wykonawcę, ale deliverable musi nadawać się do odbioru przez odbiorcę.
 
 ## Typowe błędy / nieporozumienia
 

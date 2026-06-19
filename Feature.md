@@ -16,18 +16,13 @@ Dla PM-a feature jest praktyczną jednostką planowania, estymacji, release i ko
 
 ## Jak to działa w praktyce
 
-Feature powinien mieć opis, cel, użytkownika lub odbiorcę, zakres, podstawowe scenariusze i kryteria akceptacji na odpowiednim poziomie. Następnie może zostać rozbity na user stories lub tasks.
+W praktyce Feature to język biznesu, a nie inżynierów. Zarządu nie interesują pojedyncze "User Stories" czy optymalizacja bazy danych. PM używa pojęcia Feature, aby sprzedać inwestorowi postęp widoczny gołym okiem na wykresie.
 
-Przykłady features:
+Działanie dzieli się na trzy kroki:
 
-* reset hasła,
-* pobieranie faktur,
-* panel statusu zamówienia,
-* eksport raportu,
-* konfiguracja powiadomień,
-* integracja płatności kartą.
-
-Feature nie powinien być tylko techniczną pracą wewnętrzną, chyba że jej wartość jest jasno powiązana z produktem lub delivery.
+1. **Uchwycenie Konkretu (Zauważalnej Wartości):** PM nie nazywa Feature'em "Zrobienia nowej tabeli w SQL". Nazywa go "Pobieraniem faktur w PDF". Biznes musi natychmiast zrozumieć wartość po samym tytule.
+2. **Pakowanie Zadania (Grupowanie Stories):** PO pakuje do tego koszyka wiele technicznych i projektowych "User Stories" (od widoku UX po API). Ten koszyk (Feature) można oszacować w makro-skali (np. na kwartał).
+3. **Zaprezentowanie Wartości (Release/Demo):** Kiedy Feature jest ukończony, PM organizuje demonstrację i mówi do Zarządu: "Wypuściliśmy funkcję resetowania hasła". Klienci dostają coś działającego od A do Z, bez tłumaczenia im, co działo się pod maską.
 
 ## Przykład z projektu
 
@@ -50,20 +45,11 @@ Feature nie powinien być tylko techniczną pracą wewnętrzną, chyba że jej w
 2. Unikanie "Feature Creep" (Pełzanie Zakresu). Gdy "Feature" to "Zarządzanie Użytkownikami", klient często ma tendencję do dorzucania tam w nieskończoność nowych "fajnych" pomysłów (np. awatary 3D, statusy online). Rolą PM-a jest twarde "zamrożenie" definicji Feature'a w MVP i ucięcie dyskusji: "To wykracza poza definicję tej funkcji w tym wydaniu".
 3. Tzw. "Feature Toggles" (Zarządzanie flagami). Jeśli Feature jest duży, zespól wdraża go produkcyjnie fragmentami, ale używa techniki w kodzie, by go ukryć przed klientem końcowym (tzw. Feature Flag), aż wszystkie kawałki będą gotowe i działające jako biznesowa całość.
 
-
 ## Gdzie to się pojawia
 
-Feature pojawia się w:
-
-* Product Backlogu,
-* roadmapie,
-* release planie,
-* refinement,
-* planowaniu MVP,
-* komunikacji z biznesem,
-* testach akceptacyjnych.
-
-W codziennej pracy feature pomaga utrzymać rozmowę o wartości, a nie tylko o technicznych taskach.
+* Przy budowie wysokopoziomowych Produktowych Roadmap, aby komunikować kierunek rozwoju na najbliższe kwartały.
+* W procesie Release Planningu, by odciąć moment "Go-live" (wdrożenia na produkcję) po skończeniu zamkniętej całości biznesowej.
+* Na pierwszych stronach folderów marketingowych i specyfikacji technicznych budowanych przed sprzedażą (Pre-sales).
 
 ## Powiązania
 

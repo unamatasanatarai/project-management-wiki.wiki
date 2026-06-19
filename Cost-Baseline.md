@@ -16,9 +16,13 @@ Dla PM-a Cost Baseline to finansowe zwierciadło harmonogramu – pozwala oceni�
 
 ## Jak to działa w praktyce
 
-PM bierze spakietowane zadania (Work Packages) z WBS, nakłada je na oś czasu harmonogramu, dodaje koszty zasobów oraz Contingency Reserve. Wynik jest prezentowany w ujęciu miesięcznym lub tygodniowym (np. Styczeń: 40k, Luty: 60k, Marzec: 100k...).
+W praktyce Cost Baseline to nienaruszalna "linia życia" na wykresie, która pokazuje Sponsora, w którym dokładnie miesiącu jego konto bankowe zostanie obciążone określoną kwotą.
 
-Po zatwierdzeniu przez sponsora linia zostaje zamrożona. Graficznie Cost Baseline przybiera formę tzw. **Krzywej S** (S-Curve), ponieważ wydatki na początku i końcu projektu są małe, a w środku (faza developmentu) rosną najszybciej. PM co miesiąc nanosi na ten wykres linię kosztów rzeczywistych (Actual Cost).
+Działanie dzieli się na trzy kroki:
+
+1. **Agregacja Kosztów w Czasie:** PM nie rzuca kwoty "Milion złotych za projekt". Rozbija ją na miesiące, np. "Styczeń: 50 tys. PLN (Analiza), Luty: 150 tys. PLN (Development)".
+2. **Narysowanie Krzywej S (S-Curve):** PM tworzy wykres. Koszty zazwyczaj rosną powoli na początku, drastycznie przyspieszają w fazie kodowania i znów zwalniają podczas testów, tworząc literę "S". Ten wykres jest zamrażany po podpisaniu (Baselined).
+3. **Mierzenie Odchyleń (Variance Tracking):** Co miesiąc PM nakłada rzeczywiście wydane pieniądze (Actual Cost) na ten zamrożony wykres. Jeśli rzeczywista linia leci stromo w górę nad linią Cost Baseline, zespół przepala budżet szybciej niż dostarcza wartość.
 
 ## Przykład z projektu
 
@@ -44,15 +48,15 @@ Po zatwierdzeniu przez sponsora linia zostaje zamrożona. Graficznie Cost Baseli
 
 ## Gdzie to się pojawia
 
-* Raporty statusowe dla dyrektora finansowego i PMO.
-* Narzędzia do zarządzania finansami projektów (np. JIRA Financial Management, MS Project).
-* Wykresy S-Curve na spotkaniach Komitetu Sterującego.
+* Comiesięczne raportowanie finansowe do Zarządu (Status Reports).
+* Mechanizmy zwalniania kolejnych transz finansowania (Funding Gates).
+* Procesy akceptowania dodatkowych wydatków (Change Control).
 
 ## Powiązania
 
-* [Budget / BAC](Budget-BAC) - BAC to końcowy punkt, w którym zamyka się wykres Cost Baseline.
-* [Schedule Baseline](Schedule-Baseline) - finansowy bliźniak harmonogramu bazowego; zmiana dat w harmonogramie automatycznie rozrywa Cost Baseline.
-* [Actual Cost (AC)](Actual-Cost) - rzeczywiste koszty, które bez przerwy nakłada się na Cost Baseline w celu analizy odchyleń.
+* [Budget / BAC](Budget-BAC)
+* [Schedule Baseline](Schedule-Baseline)
+* [Actual Cost (AC)](Actual-Cost)
 
 ## Typowe błędy / nieporozumienia
 

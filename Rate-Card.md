@@ -14,9 +14,13 @@ Rate Card standaryzuje i upraszcza wycenę projektów oraz rozliczenia operacyjn
 
 ## Jak to działa w praktyce
 
-Stawki w Rate Card są negocjowane na poziomie umowy ramowej (**MSA**) i obowiązują zazwyczaj przez rok lub czas trwania kontraktu. Różnią się w zależności od technologii (np. niszowy programista Cobol będzie droższy niż standardowy dev PHP) oraz poziomu doświadczenia (Junior, Mid, Senior, Lead).
+W praktyce Rate Card działa jako "Cennik z Pizzerii" w świecie IT. Odcina całkowicie poematy o złożoności projektu, pozwalając na matematyczne policzenie usługi od sztuki wynajętego człowieka.
 
-W projektach rozliczanych w modelu **Time & Materials (T&M)**, na koniec miesiąca PM wyciąga raport z Jiry/Timesheetów (np. Senior Dev przepracował 160 godzin). Następnie mnoży te godziny przez stawkę z przypisanej mu roli w Rate Card (np. 160h x 80 EUR/h = 12 800 EUR) i na tej podstawie wystawia fakturę.
+Działanie dzieli się na trzy kroki:
+
+1. **Ustanowienie Tabeli (Grid Negotiation):** Klient przed uruchomieniem jakichkolwiek projektów negocjuje arkusz z dostawcą: wyznacza twarde kwoty w podziale na stopień "Seniority" (np. Junior, Mid, Senior) i specjalizację (Java, QA, DevOps).
+2. **Kwalifikacja Pracownika (CV Audit):** Kiedy dostawca "dokłada" dewelopera do projektu, PM klienta dokonuje audytu profilu z załącznikiem Rate Card. Weryfikuje czy dana osoba faktycznie ma 5 lat doświadczenia by opłacać go ze stawki Senior.
+3. **Miesięczne Odcięcie (Timesheet Multiplication):** Na koniec miesiąca zarządzający wyciąga raport z systemu (np. Jira). Jeśli zatwierdzony "Senior" raportował 100 godzin pracy, mechanicznie mnoży się to przez stawkę z tabeli. Proces jest bezdyskusyjny i nie wymaga handlowca.
 
 ## Przykład z projektu
 

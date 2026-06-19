@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się CSAT. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce CSAT służy do wyłapywania pożarów na gorąco, a nie do klepania się po plecach raz na kwartał. Wskaźnik opiera się na jednym prostym pytaniu zadanym klientowi natychmiast po interakcji.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy CSAT staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Wyzwalacz (Trigger):** Użytkownik zamyka zgłoszenie w Helpdesku lub kończy czat z obsługą. System odczekuje 5 minut i wysyła automatyczną wiadomość.
+2. **Krótka Ankieta:** Klient dostaje pytanie "Jak oceniasz rozwiązanie swojego problemu?" z opcją kliknięcia jednej z pięciu gwiazdek lub uśmiechniętych buziek. Zero długich formularzy.
+3. **Pętla Zwrotna (Feedback Loop):** Oceny 4-5 trafiają do raportu dla zarządu. Ocena 1-2 natychmiast generuje alert (np. na Slacku) dla Managera, który ma 24 godziny, by zadzwonić do klienta, przeprosić i naprawić problem.
 
 ## Przykład z projektu
 
@@ -41,25 +45,20 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Analizowanie trendów CSAT w korelacji z nowymi wydaniami na produkcję (Releases). Jeśli ocena obsługi nagle drastycznie spada na dzień po wrzuceniu wielkiego update'u platformy (np. nowy interfejs UI), oznacza to problem z samą nową architekturą, a nie kulturą osobistą konsultantów.
 3. Chronienie zespołu pierwszej linii przed oskarżeniami. Często niska ocena wynika ze słabej funkcjonalności "polityki zwrotów", na którą narzeka klient, a nie ze złej pracy pracownika call-center rozpatrującego tiket.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Działy wsparcia klienta (Customer Support) i zespoły Helpdesku (ITSM).
+* Sklepy e-commerce natychmiast po dostarczeniu paczki kurierem.
+* Analityka w aplikacjach mobilnych (np. okienko "Oceń naszą aplikację" po 3 udanych transakcjach).
 
 ## Powiązania
 
-* [LTV](LTV) - powiązane pojęcie z tego samego obszaru: Analityka i Dane.
-* [OCR](OCR) - powiązane pojęcie z tego samego obszaru: Analityka i Dane.
-* [GCP](GCP) - powiązane pojęcie z tego samego obszaru: Analityka i Dane.
-* [JSON](JSON) - powiązane pojęcie z tego samego obszaru: Analityka i Dane.
-* [KPI](KPI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
-* [ROI](ROI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
+* [NPS](NPS)
+* [CES](CES)
+* [Customer Success](Customer-Success)
 
 ## Typowe błędy / nieporozumienia
 
-* **Używanie skrótu bez wspólnej definicji.** Ten sam termin może znaczyć coś innego dla sprzedaży, IT, marketingu i zarządu, dlatego warto dopisać roboczą interpretację w dokumentacji projektu.
-* **Traktowanie pojęcia jako celu samego w sobie.** CSAT ma pomagać w decyzjach lub pracy operacyjnej, a nie zastępować analizę problemu, danych i odpowiedzialności.
-* **Brak przełożenia na działanie.** Jeśli po użyciu pojęcia nie wiadomo, kto co robi dalej, termin nie spełnił swojej funkcji.
+* **Pytanie o wszystko na raz.** Wysyłanie do klienta ankiety CSAT składającej się z 15 pytań o design, czas reakcji i jakość produktu po to, by rozwiązał problem z hasłem. Klient ignoruje maila, a wskaźnik konwersji (Response Rate) spada do 1%.
+* **Karanie konsultantów za "1".** Pracownik dostaje negatywną ocenę CSAT, bo firma ma politykę "brak zwrotów", z którą klient się nie zgadza. Karany jest konsultant wsparcia, choć problem leży po stronie twardych zasad biznesowych firmy.
+* **Brak reakcji na złe oceny.** Mierzenie CSAT tylko po to, by mieć ładny wykres w prezentacji (tzw. Vanity Metric). Jeśli nikt nie dzwoni do klientów dających "jedynki", ankieta traci jakikolwiek sens operacyjny.

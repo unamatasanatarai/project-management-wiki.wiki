@@ -16,9 +16,13 @@ Dla PM-a to idealne narzędzie do zarządzania makro-harmonogramem i rozliczania
 
 ## Jak to działa w praktyce
 
-Zamiast setek zadań, Milestone Plan zawiera listę od kilku do kilkunastu kluczowych punktów na osi czasu z przypisanymi sztywnymi datami. Kamień milowy ma czas trwania równy 0 – to nie jest proces, to moment w czasie. Albo został osiągnięty, albo nie.
+W praktyce Milestone Plan to język, którym Project Managerowie "dogadują się" z zarządem. Ogranicza dyskusję z setek zadań technologicznych do kilkunastu punktów biznesowych, w których uwalniane są środki finansowe lub wchodzą w życie kary umowne.
 
-Przykładowe kamienie milowe: „Podpisanie architektury (Sign-off)”, „Gotowość środowiska UAT”, „Zakończenie migracji produkcyjnej”. Status planu raportuje się najczęściej za pomocą kolorów RAG (Red-Amber-Green).
+Działanie dzieli się na trzy kroki:
+
+1. **Wybór Krytycznych Dat (Key Dates):** PM nanosi na plan tylko te zdarzenia, które fizycznie blokują wejście w kolejne fazy inwestycji (np. "Środowisko UAT przygotowane do testów").
+2. **Definiowanie Binarnych Kryteriów Odbioru:** Milestone ma czas trwania równy 0. Odpowiada na pytanie TAK/NIE. PM ustala twarde kryteria ("Gotowe to znaczy 95% testów pomyślnych na środowisku X").
+3. **Powiązanie z Płatnościami (Milestone Billing):** W kontraktach z podwykonawcami osiągnięcie konkretnego punktu zostaje powiązane z wystawieniem faktury (np. "Kamień nr 3 - Uruchomienie Koszyka - wypłata 50 tys. PLN").
 
 ## Przykład z projektu
 
@@ -46,14 +50,13 @@ Przykładowe kamienie milowe: „Podpisanie architektury (Sign-off)”, „Gotow
 ##### Najbardziej praktyczne działania PM-a w takiej sytuacji
 1. Zero-Duration (Brak czasu trwania). Częstym błędem młodych PM-ów jest robienie z "Milestone" zwykłego, grubego taska i wpisywanie mu trwania (np. "Faza analizy - trwa 4 tygodnie"). To błąd w sztuce! Kamień milowy w profesjonalnym planowaniu to diament na osi czasu. Ma trwać 0 dni. Jest momentem przecięcia wstęgi, momentem wbicia łopaty, a nie procesem kopania dołka. Dzięki temu odpowiedź na pytanie "Czy zrobione?" to binarne TAK lub NIE, bez owijania w bawełnę ("Prawie zrobione na 90%").
 2. Powiązanie Płatności z Milestone'ami (Milestone Billing). W kontraktach z zewnętrznymi dostawcami oprogramowania (B2B, Software House), to absolutnie kluczowe narzędzie obrony przed przepalaniem budżetu. Płatności za faktury (np. na raty po 100 000 PLN) nie wykonuje się pod koniec miesiąca, "bo programiści przepracowali godziny". Fakturę płaci się TYLKO WTEDY, gdy zostanie technicznie i formalnie osiągnięty biznesowy Kamień Milowy, czyli np. "Biznes poświadczył testy modułu raportowania i odebrał go jako działający". Jak jest opóźnienie w Milestone - dostawca po prostu czeka na przelew.
-3. Komunikacja "Top-Down" (Z góry na dół). PM układa plan od szczegółu (Bottom-up) żeby znać realizm dat i stworzyć Gantta, z którego będzie spowiadał zespół deweloperski. Następnie musi wejść na drugi biegun (Top-down) i sprowadzić 3 miesiące pracy zespołu do jednego, czytelnego punktu dla dyrekcji ("Moduł Płatności - DONE"). Milestone Plan to most tłumaczący żargon IT na prosty, zarządczy język decyzyjny (Harmonogram, Budżet, Pieniądz).
-
+3. Komunikacja "Top-Down" (Z góry na dół). PM układa plan od szczegółu (Bottom-up) żeby znać realizm dat i stworzyć Gantta, z którego będzie spowiadał zespół deweloperski. Następnie musi wejść na drugi biegun (Top-down) i sprowadzić 3 miesiące pracy zespołu do jednego, czytelnego punkt dla dyrekcji ("Moduł Płatności - DONE"). Milestone Plan to most tłumaczący żargon IT na prosty, zarządczy język decyzyjny (Harmonogram, Budżet, Pieniądz).
 
 ## Gdzie to się pojawia
 
-* Raporty dla Steering Committee (Komitetu Sterującego) i zarządu.
-* Załączniki do umów z podwykonawcami (powiązanie płatności faktur z kamieniami milowymi).
-* Wysokopoziomowe przeglądy statusu portfolio projektów (PMO dashboard).
+* Na spotkaniach Komitetu Sterującego (Steering Committee) jako główny slajd wizualny w PowerPoincie odsuwający dyskusję od wykresu Gantta.
+* W umowach IT z Software House'ami jako fundament wypłacania kolejnych transz budżetu w zamian za dostarczoną wartość (Fixed Price z rozliczeniem Milestone'owym).
+* W wysokopoziomowych raportach (Executive Summaries) wysyłanych do interesariuszy co tydzień przez biuro projektów (PMO).
 
 ## Powiązania
 

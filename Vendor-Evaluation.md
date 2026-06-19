@@ -14,13 +14,13 @@ W nowoczesnym IT projekty często opierają się na podwykonawcach (np. agencja 
 
 ## Jak to działa w praktyce
 
-Proces ten dzieli się na dwa etapy:
+W praktyce Vendor Evaluation to "Filtrowanie Ryzykownych Kłamców". Zamiast podpisywać kontrakty z Software House'ami na podstawie tego, jak dobry obiad postawił handlowiec, PM tworzy matematyczną gilotynę tnącą dostawców poprzez algorytmiczne wagi (Scorecards).
 
-1. **Ocena Wstępna (Pre-award Evaluation):**
-   Dział zakupów wraz z PM-em i architektem ocenia napływające oferty w przetargu. Tworzy się matrycę oceny (Vendor Scorecard), gdzie przyznaje się punkty (np. skala 1-5) w kategoriach: stabilność finansowa, referencje od innych klientów, poziom zabezpieczeń cybernetycznych (ISO 27001) oraz dopasowanie stacku technologicznego.
+Działanie dzieli się na trzy kroki:
 
-2. **Ocena Bieżąca (Post-award / Performance Evaluation):**
-   W trakcie trwania projektu, PM co kwartał wystawia vendorowi ocenę na podstawie realnych metryk delivery: czy dowożą zadania na czas? Jaki jest wskaźnik defektów w ich kodzie? Czy rotacja ludzi w ich zespole jest niska? Wynik tej oceny decyduje o przedłużeniu umowy lub nałożeniu planu naprawczego.
+1. **Budowa Bezdusznej Matrycy (Weighted Scorecard):** Zdefiniowanie w Excelu kluczowych wag. Jeśli robisz projekt dla banku, Waga Kosztów to 20%, a Waga Zabezpieczeń i ISO 27001 to rygorystyczne 80%. System wypluwa suchy, twardy wynik ostateczny.
+2. **Dowody Kodem, Nie Słowami (PoC / Audyt):** Zamiast wierzyć kolorowym prezentacjom (Sales Pitch), PM zlecający projekt narzuca na vendora tzw. Proof of Concept (Dostarczenie na test próbki 100 linii kodu na brudno) oraz wymusza bezwzględne sprawdzenie rekomendacji kuluarowych (Backchanneling).
+3. **Cykliczna Ewaluacja Katowa (SLA Audits):** Już po wejściu dostawcy w projekt, PM co miesiąc egzekwuje SLA, odnotowując każde odstępstwo (Defekty w kodzie powracające na Produkcję), które automatycznie aktywuje procedurę ucinania kary finansowej z faktury podwykonawcy.
 
 ## Przykład z projektu
 
@@ -49,9 +49,9 @@ Proces ten dzieli się na dwa etapy:
 
 ## Gdzie to się pojawia
 
-* Procesy wyboru podwykonawców w fazie planowania zakupów,
-* Kwartalne przeglądy biznesowe dostawców (Quarterly Business Reviews – QBR),
-* Procesy audytowe PMO i zarządzanie ryzykiem w portfolio dostawców.
+* W brutalnych przetargach na potężne usługi (RFP - Request for Proposal), gdzie PM z działem zakupów (Procurement) buduje żelazny formularz oceniający, uniemożliwiający wygranie konkursu "koledze prezesa".
+* Na kwartalnych egzekucjach zwanych Quarterly Business Review (QBR), gdzie PM zrzuca Vendorowi na biurko statystyki wykazujące 30% spadek jakości dostarczanego kodu i obniża im wskaźnik rotacji kontraktowej, zmuszając dostawcę do darmowego dodania dodatkowych Seniorów.
+* W analizie Bezpieczeństwa Łańcucha Dostaw (Supply Chain Security), by upewnić się na etapie pre-selektów, że serwery podwykonawców, z którymi dzielimy się naszym kodem źródłowym, nie leżą na otwartych przestrzeniach AWS z hasłem 'admin123'.
 
 ## Powiązania
 
@@ -61,5 +61,6 @@ Proces ten dzieli się na dwa etapy:
 
 ## Typowe błędy / nieporozumienia
 
-* **Ocena wyłącznie przez pryzmat ceny:** Wybieranie dostawcy IT tylko dlatego, że zaoferował najniższą stawkę godzinową w Rate Card. Taki vendor bardzo często przysyła do projektu niedoświadczonych juniorów, co skutkuje tragiczną jakością kodu, masą bugów i koniecznością przepisywania systemu od nowa przez droższych ekspertów. Całkowity koszt projektu (TCO) drastycznie rośnie.
-* **Brak konsekwencji po złej ocenie:** Prowadzenie cyklicznej oceny, z której jasno wynika, że podwykonawca od pół roku nie dowozi 40% zakresu i łamie SLA, przy jednoczesnym braku jakichkolwiek działań (np. eskalacji, naliczenia kar czy redukcji ich zespołu). Wtedy proces oceny staje się martwą biurokracją.
+* **Zabójcza Pokusa "Najtańszych Godzin" (Rate Card Trap).** PM kupuje agencję deweloperską tylko dlatego, że "Wychodzą po 50 PLN za godzinę", nie wliczając do oceny (Vendor Evaluation) wagi Jakości Kodu. Skutkiem jest napisany przez tańszych i mało doświadczonych programistów bubel technologiczny, w którym odzyskiwanie błędów pożera trzykrotność wyjściowego, "Taniego" kontraktu.
+* **Halucynacja Excela Zamiast Rzeczywistości.** Oddanie ostatecznej oceny technicznych Vendorów IT całkowicie działowi Zakupów (Finansów) i zlekceważenie powołania Głównego Architekta do komisji przetargowej; w ten sposób wygrywają ubezpieczyciele i bankierzy, uziemiając potężny zespół w przestarzały technologicznie stack wirtualny.
+* **Porzucenie Audytowania po Podpisaniu (Fire and Forget).** Zaliczenie przez Vendora matrycy ocen, po czym brak egzekucji i jakichkolwiek kwartalnych przeglądów umów na żywym organizmie dostarczania (QBR). Dostawca, wyczuwając zniknięcie bata (Zaniechanie Ewaluacji Post-Award), wymienia bezkarnie Seniorów, którzy wygrali mu przetarg na darmowych Stażystów.

@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się SPIN. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce SPIN to technika "Lekarza i Pacjenta", używana przez handlowców, analityków lub project managerów. Zamiast zasypywać klienta rozwiązaniami technicznymi, przeprowadzasz z nim brutalny wywiad, zmuszając go by sam uświadomił sobie katastrofę, do której zmierza.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy SPIN staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Wykopanie Problemu (Situation & Problem):** Ekspert wchodzi i pyta o czyste fakty: Jak wygląda obecnie infrastruktura klienta i co w niej aktualnie boli (np. że serwery są stare i przegrzewają się w lecie).
+2. **Pogłębianie Finansowej Rany (Implication):** To kluczowy etap techniki. Ekspert nie sprzedaje, tylko pyta: "A co się stanie z Twoją fabryką (Konsekwencja), jeżeli w czwartek ten przegrzany serwer padnie, zatrzymując sprzedaż na dwa tygodnie?". Klient fizycznie kalkuluje zyski i straty, czując strach w budżecie firmy.
+3. **Ratunek z Uzdrowieniem (Need-Payoff):** Kiedy pacjent zrozumie jak chory jest proces, ekspert zadaje pytanie dające wizję ucieczki od problemu: "A ile milionów byście zabezpieczyli, gdyby ten serwer został automatycznie odtworzony w chmurze AWS z redundancją zaledwie w 30 sekund?". Klient sam prosi o uleczenie.
 
 ## Przykład z projektu
 
@@ -49,10 +53,9 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Przy zbijaniu "Wąskich Wymagań" klienta we wczesnej analizie biznesowej (Discovery phase), uświadamiając im że realnie potrzebują czegoś zupełnie innego.
+* Jako technika ratunkowa w renegocjacjach kosztów ubezpieczeń albo aneksów kosztowych do ogromnych, budżetowych umów.
+* W procesie przedsprzedaży zaawansowanych systemów B2B, na etapie weryfikacji przez Inżynierów Rozwiązań (Solution Architects).
 
 ## Powiązania
 

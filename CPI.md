@@ -16,14 +16,13 @@ Dla PM-a to najważniejsza metryka finansowa – pozwala w ułamku sekundy oceni
 
 ## Jak to działa w praktyce
 
-Wskaźnik wylicza się ze wzoru: `CPI = EV / AC`
-* **EV (Earned Value):** Wartość pracy, którą faktycznie wykonaliśmy (wyrażona w budżecie).
-* **AC (Actual Cost):** Koszt, jaki realnie ponieśliśmy, żeby tę pracę wykonać.
+W praktyce CPI to chłodny, matematyczny sędzia. Zapobiega to oszukiwaniu samego siebie przez PM-a słowami "jakoś to będzie, zaraz nadgonimy budżet". 
 
-Interpretacja wyniku:
-* **CPI = 1.0:** Wydajemy dokładnie tyle, ile zaplanowaliśmy na dany zakres. Idealnie.
-* **CPI > 1.0 (np. 1.2):** Świetnie. Za każdą wydaną złotówkę zespół dostarcza pracę wartą 1,20 PLN (jesteśmy pod budżetem).
-* **CPI < 1.0 (np. 0.8):** Alarm. Za każdą wydaną złotówkę dostajemy tylko 80 groszy wartości. Projekt generuje straty (jesteśmy nad budżetem).
+Działanie dzieli się na trzy kroki:
+
+1. **Obliczenie EV (Earned Value):** PM bierze listę zamkniętych w tym miesiącu zadań i sprawdza, na ile złotych wyceniono je w pierwotnym planie (np. 50 tys. zł). To nasza wypracowana wartość.
+2. **Obliczenie AC (Actual Cost):** PM bierze timesheety i faktury za ten miesiąc (np. wydaliśmy 100 tys. zł).
+3. **Wyliczenie i Reakcja (CPI):** Podział 50k / 100k daje wynik CPI = 0.5. Wynik poniżej 1.0 oznacza krwawienie finansowe. Zespół wydaje dwa razy więcej niż zarabia – niezbędna jest natychmiastowa eskalacja.
 
 ## Przykład z projektu
 
@@ -47,21 +46,22 @@ Interpretacja wyniku:
 
 ## Gdzie to się pojawia
 
-* Raporty statusowe EVM (Earned Value Management).
-* Pulpity menedżerskie (PMO Dashboards) – CPI poniżej 0.95 zazwyczaj zapala czerwone światło (status RED).
-* Prognozowanie ostatecznego kosztu projektu (używane jako dzielnik w formule EAC).
+* Komitety Sterujące (Steering Committees) w ogromnych kontraktach rządowych lub infrastrukturalnych.
+* Metodyki wyceny projektów (Earned Value Management).
+* Raporty dla zarządu (C-Level Dashboards), gdzie wskaźnik zapala się na czerwono lub zielono.
+* Narzędzia klasy PPM (Project Portfolio Management) jak np. MS Project, Jira Align.
 
 ## Powiązania
 
-* [SPI](SPI) - bliźniaczy wskaźnik efektywności, ale dotyczący harmonogramu (Schedule Performance Index).
-* [EAC](EAC) - końcowy koszt projektu wylicza się bezpośrednio w oparciu o aktualny wskaźnik CPI.
-* [Financial Tracking](Financial-Tracking) - system zbierania danych do podstawienia pod wzór CPI.
+* [SPI](SPI)
+* [EAC](EAC)
+* [Financial Tracking](Financial-Tracking)
 
 ## Typowe błędy / nieporozumienia
 
-* **Myślenie, że wysokie CPI zawsze oznacza sukces.** Jeśli CPI wynosi 1.5, bo PM drastycznie przeszacował budżet na początku albo zespół pomija testy bezpieczeństwa, żeby gonić czas – to sztuczny i niebezpieczny sukces.
-* **Wyliczanie CPI na podstawie zgadywanego postępu.** Jeśli zespół raportuje postęp zadań jako "90% gotowe" przez 3 tygodnie z rzędu, wyliczone CPI jest fikcją.
-* **Brak reakcji na trend.** Ignorowanie faktu, że CPI spada z tygodnia na tydzień (np. 1.1 → 1.0 → 0.92), i czekanie z działaniem naprawczym, aż budżet fizycznie się skończy.
+* **Poleganie na deklarowanym % wykonania.** PM oblicza EV pytając programistę "Na ile procent to masz?". Odpowiedź "90%" pada przez 3 tygodnie z rzędu. To fałszuje CPI, które powinno opierać się tylko na twardo ukończonych, odebranych zadaniach.
+* **Radość ze zbyt wysokiego CPI.** Jeśli CPI wynosi 2.0 (wydaliśmy dwa razy mniej niż zakładano), to nie jest to sukces, a dowód na kompletnie zepsutą estymację bazową lub drastyczne oszczędzanie na jakości (np. pominięto testy).
+* **Ignorowanie wskaźnika w pierwszej połowie projektu.** Założenie, że "złe CPI się wyrówna pod koniec". W praktyce, po przekroczeniu 20% wykonania projektu, CPI rzadko poprawia się o więcej niż 10%. Zły start oznacza opóźniony finisz.
 
 ## Różnica między CPI a Odchyleniem Kosztów (CV)
 

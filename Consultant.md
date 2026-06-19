@@ -16,19 +16,13 @@ Dla PM-a consultant jest źródłem wiedzy eksperckiej, ale też potencjalnym ry
 
 ## Jak to działa w praktyce
 
-Consultant może pracować punktowo albo być częścią zespołu projektowego. Jego praca często kończy się rekomendacją, dokumentem, modelem procesu, oceną rozwiązania, warsztatem lub wsparciem decyzyjnym.
+W praktyce Consultant to najdroższy zasób w projekcie, wynajmowany na krótko, aby rozwiązać problem, z którym nie radzi sobie zespół. Jego celem nie jest pisanie kodu, lecz wskazanie, jak ten kod napisać.
 
-Typowe zadania consultanta:
+Działanie dzieli się na trzy kroki:
 
-* diagnoza problemu biznesowego lub technicznego,
-* analiza procesu i rekomendacje zmian,
-* wsparcie wyboru narzędzia lub vendora,
-* prowadzenie warsztatów z interesariuszami,
-* przygotowanie roadmapy lub target operating model,
-* review architektury, procesu albo organizacji,
-* wsparcie wdrożenia jako ekspert dziedzinowy.
-
-PM powinien dopilnować, żeby praca consultanta miała jasny rezultat, termin, odbiorcę i wpływ na decyzje projektowe.
+1. **Definicja Ram (Scope of Work):** Zanim Konsultant dołączy do projektu, PM musi twardo określić, co ekspert ma zbadać (np. audyt bazy danych) i w jakim terminie (np. 3 dni robocze).
+2. **Transfer Wiedzy:** Konsultant działa w projekcie weryfikując architekturę lub proces. PM dopilnowuje, aby jego praca nie była "czarną skrzynką" – Konsultant musi dokumentować swoje wnioski.
+3. **Zalecenia i Egzekucja (Actionable Output):** Konsultant wychodzi z projektu, zostawiając dokument z rekomendacjami. To zespół PM-a (a nie Konsultant) jest odpowiedzialny za fizyczne wdrożenie tych zaleceń do systemu.
 
 ## Przykład z projektu
 
@@ -51,37 +45,28 @@ PM powinien dopilnować, żeby praca consultanta miała jasny rezultat, termin, 
 2. Nie mylenie ról w zespole. Konsultant to nie jest dodatkowa para "tanich rąk do programowania" (Staff Augmentation). Jego rolą jest wskazać drogę (Doradztwo), a zadaniem zespołu jest tę drogę przejść (Realizacja).
 3. Upewnienie się, że wiedza nie znika wraz z konsultantem. PM organizuje sesję "Knowledge Transfer", na której ekspert tłumaczy zespołowi wewnętrznemu swoje znaleziska, by w przyszłości zespół nie popełniał tych samych błędów architektonicznych.
 
-
 ## Gdzie to się pojawia
 
-Consultant pojawia się w:
-
-* discovery i pre-sales,
-* transformacjach biznesowych,
-* projektach wdrożeniowych enterprise,
-* wyborze technologii lub vendora,
-* due diligence,
-* warsztatach z klientem,
-* analizie procesów i zmianie organizacyjnej.
-
-W codziennej pracy PM powinien traktować consultanta jako eksperta, ale nadal zarządzać jego pracą przez deliverables i decyzje.
+* Przedwdrożeniowe fazy analityczne i architektoniczne (Discovery).
+* Audyty ratunkowe w projektach o wysokim ryzyku awarii (Rescue Missions).
+* Prowadzenie skomplikowanych warsztatów biznesowych z trudnymi interesariuszami.
 
 ## Powiązania
 
-* [SME](SME) - consultant może pełnić rolę eksperta dziedzinowego, ale zwykle jest angażowany zewnętrznie lub projektowo.
-* [Client Workshop](Client-Workshop) - konsultanci często prowadzą lub wspierają warsztaty.
-* [Business Requirements](Business-Requirements) - rekomendacje consultanta mogą wpływać na wymagania biznesowe.
-* [Solution Architect](Solution-Architect) - consultant technologiczny często współpracuje z architektem rozwiązania.
-* [Vendor / Supplier](Vendor-Supplier) - consultant może być częścią zespołu dostawcy.
-* [Deliverable](Deliverable) - praca consultanta powinna kończyć się konkretnym rezultatem.
+* [SME](SME)
+* [Client Workshop](Client-Workshop)
+* [Business Requirements](Business-Requirements)
+* [Solution Architect](Solution-Architect)
+* [Vendor / Supplier](Vendor-Supplier)
+* [Deliverable](Deliverable)
 
 ## Typowe błędy / nieporozumienia
 
-* Consultant bez jasno określonego rezultatu. Sam udział eksperta w spotkaniach nie gwarantuje wartości.
-* Rekomendacje bez ownerów. Jeśli nikt nie odpowiada za wdrożenie rekomendacji, zostają w prezentacji.
-* Mylenie doradztwa z decyzją. Consultant może rekomendować, ale decyzję zwykle podejmuje sponsor, klient lub właściciel obszaru.
-* Zbyt akademickie rekomendacje. Projekt potrzebuje decyzji możliwych do wdrożenia w danym budżecie, czasie i organizacji.
-* Brak transferu wiedzy. Jeśli po odejściu consultanta zespół nie rozumie rozwiązania, powstaje zależność od zewnętrznej osoby.
+* **Consultant bez jasno określonego rezultatu.** Sam udział eksperta w spotkaniach nie gwarantuje wartości.
+* **Rekomendacje bez ownerów.** Jeśli nikt nie odpowiada za wdrożenie rekomendacji, zostają w prezentacji.
+* **Mylenie doradztwa z decyzją.** Consultant może rekomendować, ale decyzję zwykle podejmuje sponsor, klient lub właściciel obszaru.
+* **Zbyt akademickie rekomendacje.** Projekt potrzebuje decyzji możliwych do wdrożenia w danym budżecie, czasie i organizacji.
+* **Brak transferu wiedzy.** Jeśli po odejściu consultanta zespół nie rozumie rozwiązania, powstaje zależność od zewnętrznej osoby.
 
 ## Różnica między consultant a vendor
 

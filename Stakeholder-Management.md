@@ -14,11 +14,13 @@ Większość projektów IT nie upada z powodów czysto technologicznych (złego 
 
 ## Jak to działa w praktyce
 
-Zarządzanie interesariuszami opiera się na 4 krokach:
-1. **Identyfikacja:** Kto jest zaangażowany?
-2. **Analiza i Mapowanie:** Jaki mają wpływ i jakie mają nastawienie? (Stosuje się tu **Stakeholder Mapping**).
-3. **Planowanie Komunikacji:** Jak będziemy z nimi rozmawiać? (Np. ze Sponsorem rozmawiamy przez raporty wysokopoziomowe raz na miesiąc, z architektem technologicznym klienta na statusach technicznych dwa razy w tygodniu).
-4. **Angażowanie i Monitoring:** Reagowanie na zmiany nastrojów. Jeśli kluczowy sprzymierzeniec odchodzi z firmy, PM musi natychmiast zbudować relację z jego następcą, zanim ten zacznie zmieniać priorytety projektu.
+W praktyce Stakeholder Management to "Zaawansowana Gra Dyplomatyczna". To budowanie koalicji, neutralizowanie kretów i usypianie oporu za pomocą doskonale skrojonych słów oraz działań twardych.
+
+Działanie dzieli się na trzy kroki:
+
+1. **Wykrycie Ognisk (Identification):** PM mapuje w tajemnicy na gigantycznej siatce pozycje kluczowych osób - sprawdzając, który dyrektor nienawidzi naszego oprogramowania, a kto ma siłę do obrony budżetu.
+2. **Snajperska Komunikacja (Targeted Engagement):** Rzucenie na wojnę precyzyjnych narzędzi: dla dyrektora - 1 zgrabny slajd pokazujący tylko ROI. Dla inżynierów bezpieczeństwa - wielogodzinny warsztat z otwartym kodem, gdzie mogą zgłaszać usterki.
+3. **Pielęgnowanie Relacji i Tłumienie Pożarów (Monitoring & Adjustment):** Obserwacja na żywo zmian na szczytach władzy w korporacji. Jeśli przyjazny Sponsor zwalnia się z pracy, PM z wyprzedzeniem rzuca się do "nowego człowieka" podsuwając materiały o genialności rozwiązania, zanim konkurencja obrzydzi mu ten koncept.
 
 ## Przykład z projektu
 
@@ -47,9 +49,9 @@ Zarządzanie interesariuszami opiera się na 4 krokach:
 
 ## Gdzie to się pojawia
 
-* Codzienna praca PM-a, Account Managera i Delivery Managera,
-* Plany zarządzania komunikacją (Communication Plans),
-* Negocjacje zakresu i rozwiązywanie konfliktów na komitetach sterujących.
+* W potężnych programach Transformacji Cyfrowej, chroniąc inżynierów produkcyjnych przed histerycznym oporem panikujących po drugiej stronie Związków Zawodowych.
+* Przy fuzjach i przejęciach firm M&A, gdzie pracownicy obydwu podmiotów boją się migracji danych do nowego serwera jako zwiastuna utraty dominacji ich środowiska.
+* Przy opracowywaniu złośliwych Raportów Statusowych, formując je idealnie pod profil odbiorcy omijając całkowicie temat potknięć operacyjnych i wyciągając wskaźniki przychodów.
 
 ## Powiązania
 
@@ -59,5 +61,6 @@ Zarządzanie interesariuszami opiera się na 4 krokach:
 
 ## Typowe błędy / nieporozumienia
 
-* **Mylenie zarządzania interesariuszami z potakiwaniem (Pleasing Everyone):** Próba spełnienia każdego, nawet najbardziej sprzecznego życzenia każdego interesariusza. Jeśli PM zgadza się na wszystko, doprowadzi do Scope Creep, przepalenia budżetu i katastrofy harmonogramu. Zarządzanie polega na mówieniu „nie” w sposób profesjonalny, oparty na faktach i celach biznesowych projektu.
-* **Komunikacja na zasadzie „One-Size-Fits-All”:** Wysyłanie tego samego, gigantycznego maila ze szczegółami technicznymi i do programistów, i do dyrektora finansowego, i do Sponsora. Powoduje to, że nikt nie czyta wiadomości od PM-a. Komunikacja musi być ściśle spersonalizowana pod odbiorcę.
+* **Powszechne Potakiwanie.** Próba dogodzenia każdemu prezesowi i inżynierowi, co natychmiast prowadzi do rozerwania pierwotnego zakresu (Scope Creep) i wywrócenia serwerów z opóźnienia.
+* **Informacyjny Spam.** Rozsyłanie jednego gigantycznego maila z logami bazodanowymi do całej korporacji, doprowadzając do ignorowania PM-a przez wszystkich z powodu przebodźcowania niezrozumiałą treścią.
+* **Ignorowanie Pasażerów z Tyłu.** Skupianie się tylko na ludziach z pieniędzmi (Sponsorach) i zapominanie o pracownikach szeregowych, którzy z poczucia zagrożenia sabotują potem klikanie w nowym systemie.

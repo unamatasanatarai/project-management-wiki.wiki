@@ -16,9 +16,13 @@ W praktyce macierz pomaga odpowiedzieć na pytanie, czy lepiej zwiększać sprze
 
 ## Jak to działa w praktyce
 
-Najpierw organizacja określa, czy planuje działać na istniejącym czy nowym rynku. Następnie analizuje, czy będzie oferować obecny produkt, czy tworzyć nowy.
+W praktyce Macierz Ansoffa zdejmuje dyskusję zarządu z poziomu emocji ("zróbmy innowacyjny produkt X") do poziomu twardej kalkulacji ryzyka, opierając się na dwóch zmiennych: rynek i produkt.
 
-Połączenie tych dwóch wymiarów pozwala wybrać jedną z czterech strategii. Im dalej firma oddala się od obecnego rynku i produktu, tym większe zwykle staje się ryzyko inwestycji oraz niepewność rezultatów.
+Działanie dzieli się na trzy kroki:
+
+1. **Mapowanie pomysłów:** PM rozkłada pomysły na 4 ćwiartki macierzy: Penetracja Rynku, Rozwój Rynku, Rozwój Produktu i Dywersyfikacja.
+2. **Kalkulacja ryzyka:** Odrzucenie opcji najgroźniejszych (np. Dywersyfikacja), które wymagają kompetencji i budżetów nieobecnych dziś w organizacji.
+3. **Dopasowanie metodyki i budżetu:** Jeśli wybrana ćwiartka to "Penetracja rynku" — PM uruchamia procesy optymalizacyjne. Jeśli "Rozwój Produktu" — buduje proces w oparciu o zwinne prototypowanie (MVP) z wysokim buforem na nieznane (Contingency Reserve).
 
 ## Przykład z projektu
 
@@ -43,25 +47,22 @@ Połączenie tych dwóch wymiarów pozwala wybrać jedną z czterech strategii. 
 2. Dopasowanie metodologii prowadzenia projektu do wybranej ćwiartki (np. penetracja rynku to proces ciągłej optymalizacji, ale rozwój nowego produktu wymaga zwinnego podejścia Agile i budowy MVP).
 3. Świadomość, że im dalej od "Penetracji Rynku", tym większy budżet i bufor czasowy (Contingency Reserve) należy zabezpieczyć na nieznane ryzyka (Unknown-Unknowns).
 
-
 ## Gdzie to się pojawia
 
-* Strategie wzrostu przedsiębiorstw.
-* Warsztaty strategiczne i planowanie rozwoju.
-* Analizy biznesowe oraz biznesplany.
-* Ocena nowych produktów i rynków.
-* Spotkania zarządów oraz właścicieli firm.
+* Warsztaty strategiczne (Strategy Offsites) z zarządem i C-Level.
+* Procesy Pivotowania startupu w poszukiwaniu Product-Market Fit.
+* Budowa Business Case'a przed złożeniem wniosku o gigantyczny budżet inwestycyjny.
 
 ## Powiązania
 
-* [SWOT](SWOT) - pomaga ocenić mocne i słabe strony organizacji przed wyborem strategii wzrostu.
-* [ROI](ROI) - może służyć do oceny opłacalności wybranych kierunków rozwoju.
-* [MVP](MVP) - często wykorzystywany przy strategii rozwoju produktu.
-* [Business Case](Business-Case) - pomaga uzasadnić inwestycję wynikającą z wybranej strategii.
-* [Roadmap](Roadmap) - pozwala zaplanować realizację działań rozwojowych.
+* [SWOT](SWOT)
+* [ROI](ROI)
+* [MVP](MVP)
+* [Business Case](Business-Case)
+* [Roadmap](Roadmap)
 
 ## Typowe błędy / nieporozumienia
 
-* **Traktowanie macierzy jako gotowej odpowiedzi.** Narzędzie wspiera decyzję, ale nie zastępuje analizy rynku i danych.
-* **Pomijanie poziomu ryzyka.** Dywersyfikacja zwykle wymaga większych inwestycji i wiąże się z większą niepewnością.
-* **Skupienie wyłącznie na wzroście.** Nie każda organizacja musi stale wchodzić na nowe rynki lub tworzyć nowe produkty.
+* **Niedoszacowanie ryzyka w dywersyfikacji.** Optymistyczne zakładanie, że "skoro robimy świetny soft dla aptek, zrobimy świetny soft dla stoczni". Dywersyfikacja to budowa nowej firmy od zera, co drastycznie podnosi wskaźnik porażki.
+* **Traktowanie macierzy jak wyroczni.** Wykorzystanie Ansoffa bez głębszej analizy danych liczbowych. Narzędzie strukturyzuje dyskusję, ale nie wyliczy za PM-a ROI poszczególnych wariantów.
+* **Paraliż analityczny.** Zamrożenie firmy na etapie tworzenia kilkunastu macierzy w Excelu, zamiast wybrania najbezpieczniejszej opcji (np. Penetracji) i szybkiego zwalidowania jej na rynku.

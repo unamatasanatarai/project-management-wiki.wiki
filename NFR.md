@@ -16,18 +16,13 @@ Dla PM-a NFR są ważne, bo często generują ukrytą pracę: architekturę, tes
 
 ## Jak to działa w praktyce
 
-NFR powinny być identyfikowane wcześnie, najlepiej podczas analizy wymagań i projektowania architektury. Muszą być mierzalne albo przynajmniej weryfikowalne.
+W praktyce NFR to zabezpieczenie projektu przed oddaniem produktu, który "działa", ale nikt nie jest w stanie z niego korzystać. Wymusza projektowanie pod kątem ekstremalnych obciążeń i brzegowych przypadków użytkowania.
 
-Przykłady:
+Działanie dzieli się na trzy kroki:
 
-* system obsługuje 5 000 równoczesnych użytkowników,
-* 95% zapytań API odpowiada poniżej 300 ms,
-* dostępność usługi wynosi 99,9% miesięcznie,
-* dane osobowe są szyfrowane w spoczynku i transmisji,
-* system przechowuje logi audytowe przez 5 lat,
-* interfejs spełnia WCAG 2.1 AA.
-
-NFR trzeba uwzględnić w estymacji. Nie są „dodatkiem technicznym”, tylko częścią zakresu jakości.
+1. **Wymuszenie Mierzalności (Quantification):** PM odrzuca miękkie wymagania ("System ma działać szybko"). Zmusza Analityka Biznesowego do wpisania twardych metryk: "Renderowanie strony głównej dla 10 000 użytkowników równocześnie w czasie poniżej 1.2 sekundy na łączu LTE".
+2. **Wycena Architektury (NFR Costing):** Każdy dopisany NFR musi mieć przełożenie na pieniądze. Podniesienie Dostępności (Availability) z 99.0% do 99.999% dla klienta to koszt sprzętu i redundancji rzędu kilkudziesięciu tysięcy złotych za serwery (AWS/Azure).
+3. **Blokada Jakościowa (Definition of Done):** NFR staje się sztywnym punktem kontrolnym dla Testerów (QA). Nawet jeśli programista zakoduje idealny formularz (Functional Requirement), a strona wczytuje się przez 10 sekund - kod nie przechodzi do fazy produkcyjnej (No-Go).
 
 ## Przykład z projektu
 

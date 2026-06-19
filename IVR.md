@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się IVR. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce IVR to pierwsze wrażenie klienta w starciu z korporacją. Źle zaprojektowany IVR to "zabójca konwersji", ponieważ klient rzuci słuchawką z frustracji. Dobrze zaprojektowany IVR skraca kolejki dla konsultantów rozwiązując błahe sprawy automatem.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy IVR staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Drzewo Decyzyjne (Call Flow Design):** Projektant UX rozrysowuje ścieżki ("Jeśli wciśnie 1 to zrób X, jeśli 2 to zrób Y"). Upewnia się, że nigdzie nie ma "ślepego zaułka" bez możliwości powrotu do głównego menu.
+2. **Nagranie Zasad (Prompts):** PM zamawia nagrania u profesjonalnego lektora. Kładzie nacisk na to, żeby opcje były krótkie ("Sprzedaż - 1, Serwis - 2"), a nie w formie epopei.
+3. **Integracja w Tle (CTI):** System podpina się pod bazę danych firmy. Dzięki temu dzwoniący klient po wpisaniu swojego kodu klienta, zostaje od razu przekierowany do "swojego" doradcy, ucinając zbędne formalności.
 
 ## Przykład z projektu
 
@@ -43,13 +47,11 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Integracja IVR z CTI (Computer Telephony Integration). Kiedy IVR każe klientowi wpisać "Numer PESEL na klawiaturze", by przyspieszyć weryfikację, a potem, po połączeniu z człowiekiem, ten człowiek mówi: "Proszę podać PESEL", cały projekt IVR traci sens biznesowy. PM musi dopilnować, aby dane wpisane przez klienta na klawiaturze w IVR "wędrowały" wraz z połączeniem bezpośrednio na ekran komputera konsultanta.
 3. Przechodzenie na Voiceboty (AI/NLP). Klasyczne IVR oparte na tonowym wybieraniu cyfr (DTMF) powoli odchodzi do lamusa. Rozwijając Call Center, PM powinien kierować projekt w stronę Conversational AI (np. Google Dialogflow), gdzie klient po prostu mówi naturalnym zdaniem: "Miałem stłuczkę na parkingu", a bot sam kategoryzuje to jako wybór "1 -> Szkody majątkowe -> OC" bez narzucania drzewa decyzyjnego.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Przy modernizacjach "Call Center", gdzie głównym KPI sponsora jest ucięcie kosztów zatrudnienia operatorów (tzw. Call Deflection).
+* Podczas fuzji dużych firm (Mergers), gdy trzeba ujednolicić komunikaty z 5 starych infolinii pod jednym, głównym numerem korporacyjnym.
+* Na testach użyteczności CX (Customer Experience), kiedy analizuje się dlaczego użytkownicy wybierają w ciemno klawisz "0" chcąc natychmiast rozmawiać z człowiekiem.
 
 ## Powiązania
 

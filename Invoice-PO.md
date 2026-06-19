@@ -16,11 +16,13 @@ Dla PM-a brak aktualnego PO to czerwona flaga – oznacza ryzyko, że zespół d
 
 ## Jak to działa w praktyce
 
-1. PM uzgadnia z klientem zakres prac na kolejny kwartał lub kamień milowy (np. 150 000 PLN).
-2. Klient generuje w swojej firmie dokument **PO (Purchase Order)** z unikalnym numerem i przesyła go do PM-a.
-3. PM daje zielone światło zespołowi do startu prac.
-4. Po zakończeniu etapu lub miesiąca, PM raportuje wykonanie prac, a dział finansowy dostawcy wystawia **Invoice (Fakturę)**, wpisując na niej numer PO klienta.
-5. Księgowość klienta widzi zgodność faktury z zamówieniem PO i automatycznie autoryzuje przelew.
+W praktyce PO (Purchase Order - Zamówienie) i Invoice (Faktura) to taniec między dwiema księgowościami. W świecie Enterprise PM nigdy nie prosi zespołu o rozpoczęcie programowania tylko dlatego, że Klient wysłał maila "Zgadzamy się". Rozpoczyna się praca dopiero po wygenerowaniu numeru PO, bo bez niego Klient zablokuje płatność na końcu miesiąca.
+
+Działanie dzieli się na trzy kroki:
+
+1. **Rezerwacja Koszyka (Purchase Order):** Korporacja Klienta wystawia dokument z 10-cyfrowym numerem PO, na którym "zamraża" na kontach firmowych 100,000 PLN pod ten konkretny projekt.
+2. **Delivery i Zlecenie Płatności:** Zespół dowozi funkcjonalność i zatwierdza kamień milowy (Milestone). PM wysyła do swojej księgowości dyspozycję "Zrobiliśmy, wystaw Fakturę na kwotę z PO".
+3. **Parowanie Dokumentów:** Faktura musi posiadać numer PO na nagłówku. Jeśli PM tego nie dopilnuje, maszyna księgowa Klienta (tzw. system AP - Accounts Payable) automatycznie odrzuci Fakturę, a PM zostanie pociągnięty do odpowiedzialności za zaburzenie firmowego Cashflow.
 
 ## Przykład z projektu
 
@@ -44,13 +46,11 @@ Dla PM-a brak aktualnego PO to czerwona flaga – oznacza ryzyko, że zespół d
 2. Monitorowanie zużycia budżetu na PO (PO Depletion). Klient często wystawia na początku roku tzw. "Blanget PO" (Ślepe zamówienie) na np. 200 000 PLN, z którego PM "odcina" kawałki co miesiąc wystawiając faktury za przepracowane godziny. Kluczową rolą finansową PM-a jest śledzenie salda. Nie można pozwolić, by zespół wypracował 210 000 PLN z puli zamówienia wynoszącego 200 000 PLN, bo te 10 000 PLN będzie niemal nieściągalne od korporacji.
 3. Terminy Płatności na Fakturze (Payment Terms). W świecie B2B faktura rzadko jest płacona "od ręki". Standardem na Invoice są terminy takie jak "Net 30" (Płatne do 30 dni od wystawienia faktury) czy nawet "Net 60". PM projektując harmonogram milestonów projektowych musi brać pod uwagę ten przepływ gotówki (Cashflow), aby jego własna firma miała środki na zapłacenie pensji programistom w terminie.
 
-
 ## Gdzie to się pojawia
 
-* Korporacyjne systemy zakupowe i księgowe (SAP, Oracle, Coupa).
-* Rozliczenia miesięczne w projektach Time & Materials oraz Fixed Price.
-* Umowy ramowe (MSA) jako załączniki wykonawcze.
-* Comiesięczne statusy finansowe (Financial Tracking).
+* W statusach finansowych projektu (Financial Tracking), jako żelazna rubryka "Wartość wystawionego PO vs Wartość Wystawionych Faktur".
+* W procesach PMO, gdzie weryfikuje się tzw. "PO Depletion" (Zjadanie funduszy z dużego "ślepego zamówienia" / Blanket PO).
+* W każdym nowym SOW (Umowie projektowej), która sama w sobie nie jest uprawnieniem do wystawienia faktury - jest jedynie przepustką dla korporacji do wygenerowania PO na te usługi.
 
 ## Powiązania
 

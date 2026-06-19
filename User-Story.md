@@ -16,13 +16,13 @@ Dla PM-a user stories są praktyczną jednostką planowania i śledzenia pracy w
 
 ## Jak to działa w praktyce
 
-Dobra user story ma rolę, cel, wartość i acceptance criteria. Powinna być wystarczająco mała, żeby dało się ją zrealizować w krótkim cyklu pracy.
+W praktyce User Story to "Bilet do dyskusji". Służy do wywołania kłótni w sali konferencyjnej pomiędzy właścicielem biznesowym a testerami i inżynierami. Format samego zdania z perspektywy człowieka chroni przed wpadaniem w technologiczne ramy zanim nie wymyśli się celu na poziomie biznesu.
 
-Przykład formatu:
+Działanie dzieli się na trzy kroki:
 
-„Jako klient chcę pobrać fakturę PDF, aby przekazać ją do księgowości”.
-
-Do story trzeba dopisać acceptance criteria, zależności, makiety lub reguły biznesowe, jeśli są potrzebne. Sam format zdania nie wystarcza.
+1. **Kotwiczenie w Człowieku (Złoty Format):** Rygorystyczne spisywanie żądań w ramie "Jako Kto (Rola), Chcę Czego (Cel), Po To Aby (Wartość Biznesowa)". Zablokowanie z góry zdań typu "Zaktualizuj tabelę SQL" z brakiem uzasadnienia zysku firmy.
+2. **Krojenie do Granic Sprintu (Slicing):** Bezpardonowe cięcie "Historii epickich" na kawałki tak małe (np. dodanie jednego przycisku z powiadomieniem e-mail), by zespół inżynierów był w stanie skończyć ten element w trakcie trwania jednego krótkiego cyklu 14-dniowego.
+3. **Narada i Kryteria (Acceptance Criteria):** Głośne odczytanie User Story przed zespołem, w wyniku którego rodzą się pytania techniczne. Na żywo do User Story dopisywana jest Tarcza Wymagań (Kryteria Akceptacji), np. "Przycisk działa dopiero po wpisaniu w pole Hasła o sile 8 znaków z symbolem". Bez Kryteriów Akceptacji całe zadanie to zaledwie halucynacja analityka.
 
 ## Przykład z projektu
 
@@ -49,17 +49,9 @@ Do story trzeba dopisać acceptance criteria, zależności, makiety lub reguły 
 
 ## Gdzie to się pojawia
 
-User Story pojawia się w:
-
-* Product Backlogu,
-* refinement,
-* sprint planning,
-* acceptance criteria,
-* testach QA,
-* komunikacji PO z zespołem,
-* planowaniu MVP.
-
-W codziennej pracy user story pomaga utrzymać rozmowę przy potrzebie użytkownika, a nie tylko przy implementacji.
+* Serce tablicy inżynieryjnej w Jirze (Product Backlog) jako najmniejsza jednostka decydująca o kierunku, za pomocą której Product Owner brutalnie szereguje w kolumnach: "To nam przyniesie pieniądze jutro, a to leży w lodówce na za dwa lata".
+* Na rygorystycznych naradach zwanych Groomingiem (Backlog Refinement), gdzie programiści rzucają tym biletem pod naporem szczegółowych pytań technicznych "Zaraz, a skąd ten klient bierze PDF-a?", co zmusza biznes do myślenia na chłodno nad szczegółami wdrożenia.
+* Jako absolutny fundament dla Testerów Automatyzacji, którzy traktują punkt po punkcie Kryteria Akceptacji z User Story jako komendy do wyklikania przez bezlitosne skrypty w środowisku testowym (Behavior-Driven Development / BDD).
 
 ## Powiązania
 
@@ -72,11 +64,9 @@ W codziennej pracy user story pomaga utrzymać rozmowę przy potrzebie użytkown
 
 ## Typowe błędy / nieporozumienia
 
-* Story bez wartości, np. „jako system chcę zapisać dane”. To często task techniczny, nie potrzeba użytkownika.
-* Format zdania bez rozmowy. User Story ma wspierać analizę, nie zastępować jej.
-* Brak acceptance criteria. Zespół nie wie, kiedy story jest gotowe.
-* Zbyt duża story. Jeśli obejmuje wiele scenariuszy, trzeba ją podzielić.
-* Role wpisywane sztucznie. „Jako użytkownik” bywa zbyt ogólne, jeśli różne osoby mają różne potrzeby.
+* **Pół-Historyjka bez Literki W (Brak Why).** Wypuszczenie potężnego kodu do produkcji na bazie story "Jako zalogowany admin chcę widzieć wykres" całkowicie urywając zdanie "...PO TO, ABY analizować piki logowań i zarządzać przepustowością serwerów (WHY)". Brak uzasadnienia zysku (Wartości Biznesowej) oznacza palenie budżetów w techniczne zachcianki bez rygoru rentowności (ROI).
+* **Syndrom Maszyny (Jako Baza Danych Chcę...).** Niszczenie psychologicznego sensu tej metody, uciekając w "Jako silnik Apache chcę przetworzyć token, żeby skonsumować JWT", ignorując w ogóle żywego człowieka w tym procesie, zamiast nazywać to po prostu uczciwym Technicznym Zadaniem pobocznym (Tech Task).
+* **Niezdefiniowane Zakończenie (Brak Kryteriów Odbioru).** Puszczenie zadań "Historyjek" do programistów bez żelaznego muru zwanego Kryteriami Akceptacji. Kończy się to tym, że programista pisze w 3 minuty byle co i wyrzuca "Gotowe do testów", bo literalnie spełnił samo zwięzłe zdanie tytułowe (Ominięto całą fizyczną inżynierię wymagań warunków brzegowych i bezpieczeństwa).
 
 ## Różnica między User Story a task
 

@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się RAG. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce RAG narzuca sztucznej inteligencji korporacyjny "Kaganiec", wymuszając na asystencie AI opieranie się wyłącznie na twardych, zweryfikowanych PDF-ach należących do firmy.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy RAG staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Wdrożenie Bazy Dowodowej (Knowledge Retrieval):** Narzędzie przeczesuje prywatną bazę wektorową pełną korporacyjnych procedur (Zasilanie Danymi / Data Ingestion) pod kątem słów kluczowych powiązanych z promptem od użytkownika.
+2. **Wstrzyknięcie Kontekstu (Augmentation):** Odnalezione przez maszynę fragmenty umów i PDF-ów są bezlitośnie "wpychane" do świadomości Modelu Językowego (LLM) jako twardy kontekst instruktażowy.
+3. **Generowanie z Blokadą Halucynacji (Generation with Citation):** AI odpowiada na pytanie wyciągając wiedzę wyłącznie z podanych mu kawałków i natychmiast generuje do nich hiperłącza dla prawników (Citations), ucinając możliwość zmyślania odpowiedzi na własną rękę.
 
 ## Przykład z projektu
 
@@ -46,10 +50,9 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* W przetargach na budowę wirtualnych asystentów AI dla kancelarii prawnych, audytorskich lub szpitali (Obszary o "Czystości Danych").
+* W rozmowach inżynieryjnych o wektorowych bazach wiedzy i osadzeniach (Embeddings), łączących prywatne zasoby z OpenAI.
+* Jako absolutny wymóg podczas prac z Compliance (Bezpieczeństwem Korporacyjnym), które zabrania używania AI na "luźnym internecie".
 
 ## Powiązania
 

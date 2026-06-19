@@ -16,13 +16,13 @@ Dla PM-a objective jest filtrem decyzyjnym. Gdy pojawia się konflikt o zakres, 
 
 ## Jak to działa w praktyce
 
-Objective powinien być ustalony na początku inicjatywy i zrozumiały dla zespołu oraz interesariuszy. Nie musi zawierać wszystkich metryk, ale powinien dawać kierunek.
+W praktyce Objective stanowi barierę ochronną (Scope Filter) przeciwko dodawaniu bezsensownych funkcjonalności (Feature Creep). Stanowi nadrzędny sens istnienia projektu.
 
-Słaby objective: „Wdrożyć nowy CRM”.
+Działanie dzieli się na trzy kroki:
 
-Lepszy objective: „Skrócić czas obsługi leadów sprzedażowych przez ujednolicenie procesu w jednym systemie CRM”.
-
-Dobry objective pomaga potem zdefiniować success criteria, KPI, zakres MVP i priorytety backlogu. Jeśli praca nie wspiera celu, powinna zostać zakwestionowana albo przesunięta.
+1. **Ustalenie Nadrzędnego Celu (The "Why"):** Sponsor z PM-em werbalizują cel na spotkaniu Kick-off ("Zbudowanie nowego CRM" to słaby cel. Poprawny cel to "Skrócenie czasu obsługi klienta i odblokowanie przepustowości Działu Handlowego").
+2. **Definicja Wskaźników Sukcesu (Success Criteria):** Skoro cel jest jakościowy i rozmyty, przypina się do niego twarde wskaźniki (KPI/OKR), np. "Skrócenie czasu od odebrania telefonu do wystawienia oferty z 4 minut do 1 minuty".
+3. **Decyzyjność Operacyjna (Filter for Backlog):** W fazie Delivery każdy nowy pomysł zgłoszony przez interesariusza zderza się z celem. PM pyta: "Czy dodanie bazy wiedzy wspiera nasz Objective przyspieszenia obsługi?". Jeśli odpowiedź brzmi nie – zadanie zostaje odrzucone.
 
 ## Przykład z projektu
 

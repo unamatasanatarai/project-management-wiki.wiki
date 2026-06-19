@@ -16,15 +16,13 @@ Bez jasnego identyfikowania blockerów, programiści lub analitycy mogliby marno
 
 ## Jak to działa w praktyce
 
-Gdy pojawia się blocker, informacja o nim musi trafić do PM-a/Scrum Mastera od razu (np. na Daily Standupie lub poprzez zmianę flagi zadania w Jirze na „Blocked”). Od tego momentu zegar tyka, a PM porzuca inne obowiązki, by tę przeszkodę usunąć.
+W praktyce blocker to pożar, który zmusza PM-a do porzucenia Excela, podniesienia słuchawki i natychmiastowego przepchnięcia decyzji lub rozwiązania problemu siłą.
 
-Typowe kroki przy obsłudze blockera:
-* jednoznaczne oznaczenie zablokowanego zadania w systemie zarządzania pracą,
-* określenie wpływu na inne zadania i ścieżkę krytyczną (Critical Path),
-* precyzyjne zidentyfikowanie źródła blokady (np. brak dostępu do API, brak decyzji biznesowej, awaria środowiska),
-* bezpośredni kontakt z osobą lub zespołem, który trzyma klucz do rozwiązania,
-* eskalacja tematu wyżej, jeśli standardowe kanały komunikacji zawodzą,
-* poinformowanie zespołu o odblokowaniu i monitorowanie powrotu do pracy.
+Działanie dzieli się na trzy kroki:
+
+1. **Błyskawiczna Eskalacja:** Programista zgłasza "stoję, bo nie mam dostępów do serwera klienta". System zostaje oznaczony na czerwono, a zespół zatrzymuje się na tym konkretnym zadaniu.
+2. **Rzucenie Sił (Swarming):** Scrum Master, PM, a w razie potrzeby i Dyrektor IT natychmiast angażują się w odblokowanie dostępu, wykorzystując bezpośrednie kanały nacisku na klienta, całkowicie priorytetyzując ten problem.
+3. **Odblokowanie i Powrót do Pracy:** Po usunięciu przeszkody (podanie haseł), czerwona flaga zostaje zdjęta, a deweloper wraca do programowania.
 
 ## Przykład z projektu
 
@@ -47,27 +45,22 @@ Typowe kroki przy obsłudze blockera:
 2. Chronienie terminu "Blocker" przed inflacją i dewaluacją. Kiedy wszystko jest nazywane "Blockerem" przez spanikowanych interesariuszy, to z czasem nikt nie zwraca już na nie uwagi.
 3. Po rozwiązaniu palącego Blockera zorganizowanie krótkiego spotkania Post-Mortem (Retrospektywy), aby odpowiedzieć na pytanie: "Jak zmienić proces, by taka sytuacja nie zablokowała nas w przyszłości?".
 
-
 ## Gdzie to się pojawia
 
-Blocker pojawia się w:
-* codziennych spotkaniach synchronizacyjnych (Daily Standup / Daily Scrum),
-* tablicach Kanban i sprint backlogach (jako wizualna flaga/kolor),
-* RAID Logu oraz statusach projektowych wysyłanych do PMO,
-* dyskusjach o wydajności zespołu (Velocity / Burn Rate).
-
-Dla programisty lub testera blocker to powód do natychmiastowego zgłoszenia problemu wyżej; dla PM-a to codzienna bitwa o utrzymanie płynności delivery.
+* Na codziennych spotkaniach synchronizacyjnych (Daily Standup) jako główne zagrożenie dla postępów sprintu.
+* Na tablicach Kanban lub w Jirze (często jako czerwona flaga z oznaczeniem "Blocked").
+* W rejestrze problemów i ryzyk projektowych (RAID log).
+* W raportach eskalacyjnych kierowanych do Zarządu (jeśli blokada zagraża dacie wdrożenia).
 
 ## Powiązania
 
-* [Impediment](Impediment) – blocker to specyficzny, twardy rodzaj impedimentu, który całkowicie zatrzymuje pracę (impediment jedynie ją spowalnia).
-* [Issue](Issue) – blocker to zmaterializowany problem (issue) o najwyższym priorytecie wpływu na harmonogram.
-* [Critical Path](Critical-Path) – blocker na ścieżce krytycznej oznacza bezpośrednie opóźnienie daty wdrożenia całego projektu.
-* [Escalation](Escalation) – mechanizm uruchamiany, gdy PM nie ma uprawnień lub siły przebicia, by samodzielnie usunąć blocker.
+* [Impediment](Impediment)
+* [Issue](Issue)
+* [Critical Path](Critical-Path)
+* [Escalation](Escalation)
 
 ## Typowe błędy / nieporozumienia
 
-* Zgłaszanie blockera zbyt późno. Deweloper milczy przez 3 dni, próbując samemu rozwiązać problem, a na koniec ogłasza, że „od wtorku stoi”.
-* „Over-blocking” (nadmierne flagowanie). Oznaczanie każdego trudnego zadania jako blocker. Jeśli wszystko jest blockerem, priorytety przestają istnieć.
-* Brak zadań alternatywnych. Całkowite bezrobocie zespołu z powodu jednej blokady. Dobre zarządzanie wymaga posiadania w zapasie zadań niepodatnych na dany blocker (np. refaktoryzacja, dokumentacja).
-* Ściąganie blockera bez weryfikacji. Oznaczenie zadania jako „w toku” w Jirze, podczas gdy rzeczywista przyczyna techniczna nie została usunięta.
+* **Nazywanie każdego drobnego problemu "Blockerem".** Zgłaszanie problemu z kolorem przycisku na interfejsie jako "Blokady Projektu". Prowadzi to do zmęczenia zespołu (alert fatigue) – gdy pojawi się prawdziwy pożar, nikt już nie zareaguje.
+* **Bierne czekanie z Blockerem w ciszy.** Sytuacja, w której programista traci dostęp do bazy we wtorek, ale mówi o tym PM-owi dopiero w piątek, zakładając, że "jakoś sam sobie z tym poradzi".
+* **Brak zadań buforowych.** Przestój całego, pięcioosobowego zespołu deweloperskiego przez 2 dni, z powodu jednej blokady infrastrukturalnej, ponieważ PM nie przygotował dla nich zastępczych zadań technicznych na czas kryzysu.

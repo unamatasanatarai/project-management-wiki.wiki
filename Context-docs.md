@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się Context docs. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce Context Docs to wstrzykiwanie w LLM-a twardych, firmowych procedur, by przestał "wymyślać" (halucynować) odpowiedzi i zaczął opierać się wyłącznie na dostarczonych mu PDF-ach.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy Context docs staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Gromadzenie Źródeł (Knowledge Base):** PM lub analityk zbiera pliki, które definiują prawdę w firmie (np. regulaminy urlopowe w PDF, dokumentacje API, notatki ze spotkań).
+2. **Indeksowanie dla AI (RAG):** System inżynieryjny tnie te pliki na małe kawałki (chunks) i umieszcza w wektorowej bazie danych, aby model AI mógł je szybko przeszukiwać (Retrieval-Augmented Generation).
+3. **Wymuszanie Kontekstu (Prompting):** Model AI otrzymuje w tle instrukcję: "Odpowiadaj na pytania użytkowników wyłącznie na podstawie dostarczonego Contextu. Jeśli odpowiedzi nie ma w dokumentach, powiedz: 'Nie wiem'".
 
 ## Przykład z projektu
 
@@ -42,22 +46,20 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Zabezpieczenie danych wrażliwych. PM musi pilnować, by w paczce "Context Docs" dostarczanej modelowi nie znalazły się przypadkowo dokumenty zawierające poufne zarobki (Payroll) poszczególnych osób, bo chatbot bardzo chętnie odpowie na pytanie "Kto w firmie zarabia najwięcej?".
 3. Oddzielenie wiedzy od samego modelu AI. PM edukuje biznes, że sam model językowy jest tylko "inteligentnym silnikiem rozumiejącym tekst", a to jakość dostarczonych "Context Docs" definiuje, jak mądre odpowiedzi dostanie użytkownik.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Wewnętrzne systemy asystentów AI (np. boty HR, wewnętrzne Wiki).
+* Algorytmy automatyzujące przeszukiwanie tysięcy stron umów prawnych lub dokumentacji.
+* Tworzenie twardych procedur bezpieczeństwa zapobiegających wyciekom danych (Data Privacy).
 
 ## Powiązania
 
-* [C2PA](C2PA) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [Kwantyzacja](Kwantyzacja) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [AI slop](AI-slop) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [Osobista rada nadzorcza AI](Osobista-rada-nadzorcza-AI) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [KPI](KPI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
-* [ROI](ROI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
+* [C2PA](C2PA)
+* [Kwantyzacja](Kwantyzacja)
+* [AI slop](AI-slop)
+* [Osobista rada nadzorcza AI](Osobista-rada-nadzorcza-AI)
+* [KPI](KPI)
+* [ROI](ROI)
 
 ## Typowe błędy / nieporozumienia
 

@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się ZOPA. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce ZOPA (Zone of Possible Agreement) to "Kalkulator Granic Bólu". Służy do uświadomienia PM-owi, że przed rzuceniem się w krzyki o zniżkę u Software House'u, musi najpierw chłodno przeanalizować, czy przeciwnik ma w ogóle matematyczną możliwość zjazdu z marżą bez zbankrutowania.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy ZOPA staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Ustalenie Osobistego Muru (Walk-away Point):** Ustalenie z własnym Sponsorem maksymalnej granicy (np. 1 000 000 PLN). Powyżej tej kwoty po prostu wychodzimy z pokoju, rezygnujemy i szukamy innej firmy z Azji (BATNA).
+2. **Szpiegostwo Granicy Bólu Przeciwnika:** Wywiad środowiskowy sprawdzający, jaki jest twardy koszt stały (Pensje, biura) dostawcy IT. Zespół dedukuje, że minimum poniżej którego ta agencja straci na nas kasę, to 700 000 PLN.
+3. **Manewrowanie w Strefie:** Gdy znasz przedział (Twój max = 1M, Ich min = 700k), otrzymujesz 300 tysięcy "ZOPY". Nie rzucasz na stół 950k, tylko na otwarcie rzucasz (Kotwica/Anchoring) 650k, testując ich granicę bólu, po czym dobijasz do bezbolesnych 800k (Szybki kompromis po środku).
 
 ## Przykład z projektu
 
@@ -47,10 +51,9 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Przy wynajmie wielkich podwykonawców, gdzie Project Managerowie muszą chłodno lawirować w strefie opłacalności tak, aby zbytnio nie "zgnieść" firmy kodującej – zbankrutowany podwykonawca pożuci serwery i zniszczy wasz system z zemsty.
+* W starciu "Czas vs Scope" – kiedy ZOPA dla pieniędzy w projekcie nie istnieje (Budżet wynosi zero dodanych środków), wkracza elastyczne negocjowanie harmonogramu ("Nie mamy złotówki, to tnijmy wymogi bezpieczeństwa, żeby dowieźć").
+* Na negocjacjach rekrutacyjnych Senior Inżynierów rzucających kwotami spoza drabinki (Range) korporacyjnej; wymusza to odkrycie szerszej ZOPY poprzez dorzucanie do negocjacji akcji firmy czy dni wolnych.
 
 ## Powiązania
 
@@ -63,6 +66,6 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Typowe błędy / nieporozumienia
 
-* **Używanie skrótu bez wspólnej definicji.** Ten sam termin może znaczyć coś innego dla sprzedaży, IT, marketingu i zarządu, dlatego warto dopisać roboczą interpretację w dokumentacji projektu.
-* **Traktowanie pojęcia jako celu samego w sobie.** ZOPA ma pomagać w decyzjach lub pracy operacyjnej, a nie zastępować analizę problemu, danych i odpowiedzialności.
-* **Brak przełożenia na działanie.** Jeśli po użyciu pojęcia nie wiadomo, kto co robi dalej, termin nie spełnił swojej funkcji.
+* **Szarża z Zamkniętymi Oczami (Brak Analizy Przeciwnika).** Wejście w bardzo twarde, wielogodzinne uderzenia argumentami w firmę chmurową żądając zniżki 80%, na co nie ma żadnej matematycznej szansy. Walka w obszarze, gdzie ZOPA naturalnie nie istnieje (poza barierą bólu) to utrata reputacji, zepsucie kontraktu i stracony czas.
+* **Zgniecenie Vendora w Progu Bólu (Zwycięstwo Pyrrusowe).** Wynegocjowanie siłowe takich zniżek, że dostawca ledwo godzi się na podpisanie, a ZOPA jest na krawędzi minimalnego przetrwania. Przez to sfrustrowany dostawca daje do projektu stażystów i drastycznie tnie na jakości kodu – "Tani zakup" wybuchnie po kilku miesiącach.
+* **Sufit Rzucony jako Otwarcie.** Ujawnienie swoich kart (Brak "Poker Face'a") poprzez wypowiedzenie jako pierwszej kwoty równej waszemu budżetowi maksymalnemu (Limit Górny ZOPA). Partner to usłyszy i zabetonuje, uniemożliwiając Wam jakąkolwiek walkę o niższą marżę dla firmy.

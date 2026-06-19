@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się ROAS. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce ROAS to "Wykrywacz Przepalania Budżetu", który łączy koszty kampanii ze sprzedażą, ignorując puste wskaźniki (takie jak "lajki" czy "wyświetlenia").
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy ROAS staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Podpięcie Śledzenia Konwersji (Tracking Setup):** Analityk wkleja specjalny kod na stronę sklepu (np. Pixel/Tag), który potrafi zidentyfikować, czy osoba klikająca w dany baner w internecie faktycznie dokonała zakupu.
+2. **Ustalenie Progu Odcięcia (Break-Even ROAS):** Firma wylicza twardą granicę (np. "Musimy mieć ROAS 3.0, czyli 3 zł przychodu na 1 zł wydatku, żeby w ogóle wyjść na zero, bo resztę zjada koszt produkcji i logistyki").
+3. **Bezlitosna Optymalizacja (Budget Shifting):** Kampanie, które zarabiają powyżej progu, dostają natychmiastowe zwiększenie finansowania (Skalowanie). Kampanie, które zarabiają poniżej, są wyłączane od razu, by powstrzymać krwotok finansowy.
 
 ## Przykład z projektu
 
@@ -48,10 +52,9 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* W panelach reklamowych Google Ads, Meta Ads (Facebook/Instagram), TikTok Ads.
+* W raportach e-commerce i dokumentach P&L (Zysków i Strat) działów marketingu.
+* Na spotkaniach zarządu podczas decyzji, czy zespół ma prawo prosić o dodatkowy budżet na skalowanie działań w internecie.
 
 ## Powiązania
 

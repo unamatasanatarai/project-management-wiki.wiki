@@ -16,19 +16,13 @@ Dla PM-a ta rola jest ważna, bo priorytet jego projektu może wynikać nie tylk
 
 ## Jak to działa w praktyce
 
-Portfolio Manager zbiera dane z projektów i programów, porównuje inicjatywy oraz przygotowuje rekomendacje decyzyjne dla zarządu, sponsorów lub portfolio board.
+W praktyce Portfolio Manager jest "Sędzią Ostatecznym" nad strumieniem pieniędzy w korporacji, bezwzględnie ucinającym inicjatywy, które odklejają się od głównej Strategii Biznesowej.
 
-Typowe zadania:
+Działanie dzieli się na trzy kroki:
 
-* priorytetyzacja inicjatyw,
-* ocena business case i spodziewanej wartości,
-* monitorowanie budżetu portfolio,
-* analiza konfliktów o zasoby,
-* rekomendowanie stop, go, hold lub continue,
-* raportowanie statusu portfolio,
-* pilnowanie zgodności inicjatyw ze strategią.
-
-Dobry Portfolio Manager nie tylko agreguje statusy. Pomaga podejmować trudne decyzje: co finansować, co ograniczyć i co zakończyć.
+1. **Kompilacja Pełnego Rejestru (Portfolio Backlog):** Zbieranie wszystkich próśb projektowych od dyrektorów do jednego repozytorium inwestycyjnego (Silosów korporacyjnych).
+2. **Brutalne Zderzenie ze Strategią (Strategic Alignment):** Jeśli zarząd uznał, że firma w tym roku oszczędza, a dyrektor HR przynosi wniosek o "Kosztowną grę integracyjną za 2 miliony", Portfel Manager natychmiast mrozi ten wniosek i odbiera dofinansowanie.
+3. **Przesuwanie Armii Specjalistów (Resource Shifting):** Menedżer Portfela posiada Radar Wydajności (Capacity Planning). Jeżeli jedna gałąź firmy usycha, a na innej pojawia się zyskowny kontrakt – bez litości przesuwa budżety i ludzi, zamrażając inne inwestycje.
 
 ## Przykład z projektu
 

@@ -16,11 +16,13 @@ Dla PM-a w świecie enterprise prawidłowe oznaczanie kosztów to warunek koniec
 
 ## Jak to działa w praktyce
 
-W projektach software'owych podział wygląda następująco:
-* **CAPEX:** Faza analizy, projektowania architektury, pisanie nowego kodu, budowanie nowych funkcji i testy przedwdrożeniowe. Powstaje nowe oprogramowanie, które firma wciąga na bilans jako "wartość niematerialną i prawną".
-* **OPEX:** Naprawa błędów (bugfixing) po wdrożeniu, utrzymanie serwerów, wsparcie użytkowników (L1/L2/L3 support), opłacanie miesięcznych subskrypcji SaaS (np. Jira, Microsoft 365).
+W praktyce podział na CAPEX i OPEX decyduje o tym, czy firma zapłaci za projekt z "kieszeni inwestycyjnej" (odkładanej na rozwój), czy z "kieszeni bieżącej" (zjadając dzisiejszy zysk). 
 
-PM w swoich timesheetach lub systemach finansowych (np. SAP) musi konfigurować osobne kody projektowe (WBS codes) dla prac kapitałowych i operacyjnych.
+Działanie dzieli się na trzy kroki:
+
+1. **Klasyfikacja Przed Startem:** Na etapie Business Case PM dzieli budżet. Zapisuje: 500 tys. zł na nowe licencje i godziny deweloperów (CAPEX - tworzenie wartości) oraz 50 tys. zł miesięcznie na utrzymanie i serwery po starcie (OPEX).
+2. **Księgowanie Czasu (Timesheety):** W trakcie projektu inżynierowie logują swój czas. PM pilnuje, by kodowanie nowej funkcji szło na specjalny kod budżetowy "CAPEX", a łatanie bugów na kod "OPEX".
+3. **Amortyzacja vs Koszt:** Projekt się kończy. Część CAPEX-owa trafia do księgowości jako "wartość firmy" odliczana przez lata, a część OPEX-owa na bieżąco obciąża wynik finansowy (EBITDA).
 
 ## Przykład z projektu
 
@@ -52,15 +54,15 @@ PM w swoich timesheetach lub systemach finansowych (np. SAP) musi konfigurować 
 
 ## Powiązania
 
-* [Financial Tracking](Financial-Tracking) - śledzenie kosztów z uwzględnieniem ich charakteru (inwestycyjny vs operacyjny).
-* [Asset](Asset) - produkt projektu zakwalifikowany jako CAPEX staje się oficjalnym aktywem firmy.
-* [Software Development Life Cycle (SDLC)](SDLC) - fazy SDLC bezpośrednio determinują, kiedy koszty przełączają się z CAPEX na OPEX.
+* [Financial Tracking](Financial-Tracking)
+* [Asset](Asset)
+* [SDLC](SDLC)
 
 ## Typowe błędy / nieporozumienia
 
-* **Zrzucanie bugfixingu do CAPEX.** Próba księgowania naprawy błędów jako tworzenia nowego oprogramowania. W razie audytu skarbowego grozi to potężnymi karami finansowymi dla firmy.
-* **Wszystko w jeden worek.** PM nie instruuje zespołu, jak logować czas. Developerzy wrzucają wsparcie powdrożeniowe i refaktoryzację do ogólnego taska developmentu, co niszczy strukturę podatkową projektu.
-* **Nieuwzględnienie specyfiki chmury.** Przejście z serwerów własnych (CAPEX - zakup maszyn fizycznych) na AWS/Azure (OPEX - miesięczna faktura za zużycie) drastycznie zmienia strukturę budżetu, o czym PM musi uprzedzić biznes.
+* **Zrzucanie bugfixingu do CAPEX.** Próba księgowania naprawy błędów powdrożeniowych jako tworzenia nowego oprogramowania (bo deweloper poprawia kod). W razie audytu skarbowego grozi to potężnymi karami finansowymi.
+* **Wszystko w jeden worek.** PM nie instruuje zespołu, jak logować czas. Developerzy wrzucają wsparcie L3 i refaktoryzację do ogólnego taska "Development", co niszczy strukturę podatkową projektu.
+* **Nieuwzględnienie specyfiki chmury.** Niezrozumienie, że przejście z serwerów własnych (CAPEX) na AWS/Azure (OPEX - miesięczna faktura za zużycie) drastycznie zmienia strukturę wydatków u CFO, blokując niekiedy projekty migracyjne.
 
 ## Różnica między CAPEX a OPEX
 

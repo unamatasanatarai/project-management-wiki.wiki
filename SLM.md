@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się SLM. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce SLM jest jak "Kalkulator Kieszonkowy" w opozycji do "Superkomputera" (LLM). Bierzesz sztuczną inteligencję o mniejszej mocy i instalujesz bezpośrednio na własnym dysku bez opłacania subskrypcji w internecie.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy SLM staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Wybór Zamkniętego Zbioru Zadań (Task Narrowing):** Ustalenie, że model ma robić tylko jedną, wąską rzecz, np. segregować zapytania klientów (a nie pomagać pisać wiersze i programować stacje kosmiczne).
+2. **Pobranie i Odcięcie Od Sieci (Air-gapped Deployment):** Ściągnięcie "małej" wagi modelu (np. ważącej zaledwie kilka gigabajtów) na prywatny komputer w biurze i całkowite fizyczne zablokowanie modelowi połączeń z zewnętrznym internetem.
+3. **Ekstrakcja Wrażliwych Danych (Privacy Computing):** Bezpłatne przetworzenie setek tysięcy CV, kart chorobowych pacjentów lub umów ubezpieczeniowych wprost z dysku, dające 100% pewności, że żadna z tych danych nie wyleciała na zagraniczne serwery deweloperów AI.
 
 ## Przykład z projektu
 
@@ -47,10 +51,9 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Przy budowaniu aplikacji dla sektora Medycznego, Finansowego i Zbrojeniowego, gdzie istnieje absolutny prawny zakaz wysyłania danych do chmur zagranicznych dostawców (GDPR / HIPAA compliance).
+* Jako małe modele działające lokalnie na smartfonach najnowszej generacji pod odcięciu od sieci (Edge Computing AI).
+* Na dyskach programistów tworzących tanie zautomatyzowane lejki i narzędzia do obsługi tysięcy dokumentów bez ponoszenia kosztów za żądania w zewnętrznym API (Token Usage).
 
 ## Powiązania
 

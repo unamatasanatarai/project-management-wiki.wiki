@@ -16,20 +16,13 @@ Dla PM-a vendor jest źródłem wartości, ale też zależnością i ryzykiem. T
 
 ## Jak to działa w praktyce
 
-Współpraca z vendorem powinna mieć jasne zasady: co dostarcza, kiedy, w jakim standardzie, kto akceptuje wyniki i co dzieje się przy opóźnieniach lub defektach.
+W praktyce Vendor to "Zakupione Ryzyko". Służy do przerzucenia odpowiedzialności za zbudowanie trudnego elementu z własnych pracowników na firmę zewnętrzną (outsourcing), zabezpieczając się twardymi umowami.
 
-Typowe obszary zarządzania vendorem:
+Działanie dzieli się na trzy kroki:
 
-* zakres usług lub dostawy,
-* harmonogram i milestone'y,
-* SLA i poziomy supportu,
-* komunikacja operacyjna,
-* eskalacje,
-* fakturowanie i PO,
-* ryzyka zależności,
-* odbiory i sign-off.
-
-Dobry PM nie zakłada, że vendor „po prostu dowiezie”. Vendor wymaga takiej samej przejrzystości jak wewnętrzny strumień prac.
+1. **Zakontraktowanie Wymogów (SOW/SLA):** Spisanie z firmą zewnętrzną żelaznej umowy (Statement of Work), określającej co do minuty, jak szybko mają reagować na błędy w kodzie i jakie poniosą kary finansowe za opóźnienia.
+2. **Ustanowienie Mostu (Single Point of Contact):** Wskazanie po stronie Vendora jednego dedykowanego Delivery Managera. W razie awarii PM nie krzyczy na programistów Vendora (nie ma do tego prawa), tylko wymaga naprawy bezpośrednio od tego kierownika.
+3. **Bezwzględny Audyt Odbioru (Acceptance Sign-off):** Traktowanie dostarczonego kodu jako "nieufnego". Przed zapłaceniem faktury (Purchase Order), własny zespół QA (Testerzy) skanuje kod dostawcy, upewniając się, że spełnia wewnętrzne standardy bezpieczeństwa firmy.
 
 ## Przykład z projektu
 
@@ -58,17 +51,9 @@ Dobry PM nie zakłada, że vendor „po prostu dowiezie”. Vendor wymaga takiej
 
 ## Gdzie to się pojawia
 
-Vendor / Supplier pojawia się w:
-
-* procurement,
-* RFP, RFQ i tenderach,
-* projektach klient-dostawca,
-* integracjach z zewnętrznymi systemami,
-* usługach supportu i utrzymania,
-* modelach T&M, fixed price i retainer,
-* vendor evaluation.
-
-W codziennej pracy PM powinien traktować vendora jako zarządzaną zależność, nie czarną skrzynkę.
+* Przy przetargach i negocjacjach o wielomilionowe budżety, gdzie Dział Zakupów (Procurement) ściera się z dostawcami zewnętrznymi (Software House, licencje chmurowe).
+* Na cotygodniowych naradach (Vendor Sync / Status Meetings), gdzie PM zmusza zewnętrznego kierownika do tłumaczenia się z opóźnień w dowozie zakontraktowanych funkcjonalności.
+* W procesie zamykania projektu (Handover), gdy PM wymusza na Vendorze przekazanie pełnych praw autorskich do kodu, haseł i dokumentacji zanim księgowość opłaci ostatnią ratę.
 
 ## Powiązania
 
@@ -81,11 +66,9 @@ W codziennej pracy PM powinien traktować vendora jako zarządzaną zależność
 
 ## Typowe błędy / nieporozumienia
 
-* Brak jasnego ownera po stronie vendora. Bez kontaktu decyzyjnego eskalacje trwają za długo.
-* Zakres usług opisany zbyt ogólnie. To prowadzi do sporów o to, co jest w cenie.
-* Ignorowanie czasu odpowiedzi vendora w harmonogramie. Zewnętrzne zależności rzadko działają natychmiast.
-* Brak kryteriów odbioru. Trudno egzekwować jakość bez uzgodnionych warunków.
-* Traktowanie vendora jak wewnętrznego zespołu bez kontraktowych ograniczeń. Vendor działa w ramach umowy, nie tylko dobrej woli.
+* **Traktowanie Vendora jak Własnego Pracownika.** Zlecanie zewnętrznym programistom zadań na komunikatorze z dnia na dzień i rozliczanie ich z obecności, kompletnie zapominając, że ci ludzie pracują w innej firmie, co natychmiast łamie kontrakty (Brak formalnych procedur Change Request).
+* **Uzależnienie od Dostawcy (Vendor Lock-in).** Zbudowanie rdzenia swojego wielkiego systemu na niszowej, zamkniętej technologii małego Vendora, a po roku zderzenie się z uświadomieniem, że Vendor właśnie podniósł ceny o 500%, a nikt w waszej firmie nie potrafi przepisać tego na inny kod.
+* **Akceptacja na Słowo.** Przelanie 100 tysięcy złotych (Sign-off) zewnętrznemu dostawcy tylko dlatego, że zaprezentowali na spotkaniu wideo "Działającą aplikację", bez fizycznego sprawdzenia ich kodu, w którym kryją się katastrofalne luki bezpieczeństwa i spaghetti-code.
 
 ## Różnica między vendor a consultant
 

@@ -14,11 +14,13 @@ RFQ istnieje po to, by maksymalnie przyspieszyć i zautomatyzować proces zakup�
 
 ## Jak to działa w praktyce
 
-Klient wysyła RFQ zawierające dokładną listę pozycji (Line Items) oraz warunki dostawy. 
+W praktyce RFQ służy jako "Szybka Aukcja Towarowa", gdzie produkt jest odarty z marży za kreację i innowacje, a jedynym parametrem decyzyjnym jest ostra kwota na dokumencie.
 
-W IT RFQ stosuje się bardzo często w modelu **Body Leasingu / Staff Augmentation**. Klient przysyła zapytanie: „Potrzebujemy 2 deweloperów React Mid na 6 miesięcy od 1 czerwca. Wymagania: 3 lata expa, angielski C1, znajomość Redux. Proszę o podanie stawki godzinowej oraz przesłanie CV”. 
+Działanie dzieli się na trzy kroki:
 
-Dostawca sprawdza dostępność ludzi (Bench), weryfikuje ich dopasowanie profilowe i odsyła prosty formularz ze stawkami z cennika (Rate Card). Wybór następuje błyskawicznie – wygrywa ten, kto ma dostępnych ludzi od ręki i zaoferuje niższą stawkę.
+1. **Dekompozycja do Towaru (Commoditization):** Organizacja precyzuje zapotrzebowanie tak mocno, by nie zostawić miejsca na pomysły dostawców (np. "Kupuję twarde roboczogodziny 3 programistów Java na 4 miesiące", zamiast "Kupuję stworzenie aplikacji").
+2. **Wycięcie Poetyki (Cutting the Fluff):** Menedżer blokuje przyjmowanie 100-stronicowych wycen z uśmiechniętymi handlowcami. Oczekuje przysłania zwrotnego maila wyłącznie z jedną tabelką stawek (Rate Card).
+3. **Matematyczne Wyłonienie Zwycięzcy (Price-only Decision):** Weryfikacja ofert trwa minuty zamiast tygodni. Oferent o najniższym mnożniku stawki wygrywa zamówienie. Często wykorzystuje się tu w firmach elektroniczne aukcje na żywo, by dostawcy schodzili z ceny, widząc rywali.
 
 ## Przykład z projektu
 

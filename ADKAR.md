@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się ADKAR. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce ADKAR zapobiega najdroższemu błędowi wdrożeniowemu: zakupowi oprogramowania bez zarządzania psychologią ludzi, którzy mają go używać.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy ADKAR staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Diagnoza blokad:** PM nie ocenia zespołu grupowo. Podczas rozmów 1:1 identyfikuje u poszczególnych osób (lub zespołów), na której konkretnej literze frameworku utknęli (np. wiedzą po co to robimy (A), ale nie mają wiedzy technicznej (K)).
+2. **Punktowe działania:** Skierowanie budżetu dokładnie tam, gdzie jest luka. Jeśli brakuje litery (D - Desire), PM zatrzymuje produkcję szkoleń (K - Knowledge), a inwestuje w komunikację korzyści dla pracowników lub system premiowy.
+3. **Zapobieganie regresowi (Reinforcement):** Po technicznym starcie systemu PM weryfikuje adopcję. Jeśli ludzie wracają do "starego excela", oznacza to brak procedur wymuszających nowe zachowanie i brak litery (R).
 
 ## Przykład z projektu
 
@@ -49,25 +53,20 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Identyfikacja "wąskiego gardła" u opornych pracowników — sprawdzenie, na której konkretnie literze (np. Desire vs Ability) pracownik się blokuje.
 3. Ścisła współpraca z działem HR i komunikacji wewnętrznej w celu stworzenia skutecznego planu zarządzania zmianą.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Wdrożenia nowych systemów klasy Enterprise (np. CRM, ERP).
+* Reorganizacja struktury firmy (np. przejście na model Agile / skalowany Agile).
+* Fuzje i przejęcia (M&A), gdzie zespoły muszą zmienić nawyki operacyjne.
 
 ## Powiązania
 
-* [RIGC (Projektowy)](RIGC-Projektowy) - powiązane pojęcie z tego samego obszaru: Strategia, Zarządzanie i Prawo.
-* [SWOT](SWOT) - powiązane pojęcie z tego samego obszaru: Strategia, Zarządzanie i Prawo.
-* [ASK](ASK) - powiązane pojęcie z tego samego obszaru: Strategia, Zarządzanie i Prawo.
-* [ROI](ROI) - powiązane pojęcie z tego samego obszaru: Strategia, Zarządzanie i Prawo.
-* [KPI](KPI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
-* [ROI](ROI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
+* [RIGC (Projektowy)](RIGC-Projektowy)
+* [Change Management](Change-Management)
+* [Kotter (Model zmiany)](Kotter)
 
 ## Typowe błędy / nieporozumienia
 
-* **Używanie skrótu bez wspólnej definicji.** Ten sam termin może znaczyć coś innego dla sprzedaży, IT, marketingu i zarządu, dlatego warto dopisać roboczą interpretację w dokumentacji projektu.
-* **Traktowanie pojęcia jako celu samego w sobie.** ADKAR ma pomagać w decyzjach lub pracy operacyjnej, a nie zastępować analizę problemu, danych i odpowiedzialności.
-* **Brak przełożenia na działanie.** Jeśli po użyciu pojęcia nie wiadomo, kto co robi dalej, termin nie spełnił swojej funkcji.
+* **Traktowanie ADKAR jako liniowego procesu IT.** Założenie, że po szkoleniu (K) pracownicy automatycznie potrafią (A) używać systemu pod presją czasu na produkcji. Ability wymaga "piaskownicy" (sandbox) do treningu, a nie tylko certyfikatu.
+* **Rozwiązywanie problemu (D) za pomocą (K).** Pracownicy nie chcą używać narzędzia, ponieważ uważają je za zagrożenie dla swoich premii (brak Desire). Zamiast przeprojektować system prowizyjny, zarząd dokupuje im drogie szkolenia (Knowledge), co potęguje frustrację.
+* **Pominięcie litery (R).** Wdrożenie kończy się na etapie uruchomienia ("Go-Live"). Brak usunięcia starych systemów (tzw. "spalenia mostów") sprawia, że po 2 miesiącach zespół wraca do starych nawyków.

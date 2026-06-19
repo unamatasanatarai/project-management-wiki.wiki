@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się PPC. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce model PPC odcina działy marketingu od "przepalania budżetów" na wizerunkowe kampanie, wymuszając weryfikowalny i natychmiastowy zwrot z inwestycji (ROI).
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy PPC staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Definicja Intencji (Keyword Targeting):** Marketer konfiguruje kampanię pod konkretne słowo kluczowe wpisywane z intencją zakupu (np. "Kupię maszynę rolniczą").
+2. **Płatność za Interakcję (Pay for Action):** System pobiera pieniądze z karty kredytowej firmy wyłącznie w momencie, gdy zdesperowany klient faktycznie naciśnie w link i przejdzie na stronę z ofertą. Ominięcie reklamy nic nie kosztuje.
+3. **Optymalizacja Kosztów (Cost Per Lead Optimization):** PM widzi na liczbach, czy kliknięcie za 5 złotych przyniosło zamówienie. Jeśli tak – dorzuca budżetu, dolewając "paliwa" matematycznej maszynie sprzedażowej.
 
 ## Przykład z projektu
 
@@ -44,13 +48,11 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Badanie limitu intencji użytkownika (Search vs Display). Początkujący menedżerowie wrzucają model "PPC" do jednego worka dla całego internetu. Jednak płacenie 2 zł za kliknięcie na Facebooku (tzw. Social/Display) nie jest równe płaceniu 2 zł za kliknięcie w Google (tzw. Search/Intent). Ktoś kto klika baner ubezpieczeniowy na Facebooku (z nudów na kanapie, jedząc pizzę) nie ma silnego motywu zakupowego (Intencji). Ktoś kto wpisuje "Ubezpieczenie OC do wynajętego samochodu dzisiaj" w Google – jest już gotowy z kartą kredytową w dłoni, żeby zapłacić na pierwszym Landing Page'u, w który kliknie w modelu PPC.
 3. PPC jako narzędzie Badania Rynku (Testing the Water). Model Pay-Per-Click jest genialnym narzędziem "Hakerskim" dla PM-ów do testowania biznesu... który jeszcze nie powstał (tzw. Koncepcja MVP i Fake Door Test). Zanim wydasz 200 tysięcy na programistów, stwórz prosty, "fałszywy" zrzut ekranu tej aplikacji z jednym przyciskiem na Landing Page'u. Puść tam ruch z Google PPC (Wydaj na to 500 PLN). Jeśli nikt z tych osób, które weszły, nie kliknie "Zapisz się do nowej wspaniałej usługi", to dzięki testowi w trybie PPC uchroniłeś firmę przed spaleniem 200 tysięcy w piecu w pół roku.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* W kampaniach testujących popyt na MVP (tzw. "Fake Door Test", by sprawdzić ile osób kliknie zanim wyprodukujemy produkt).
+* Przy wspieraniu sprzedaży B2B/B2C przez platformy Search-owe takie jak Google Ads, w celu błyskawicznego sprowadzenia ostrego ruchu na Landing Page.
+* Podczas analizy wyników opłacalności działów marketingu przed zarządem (ROAS - Return On Ad Spend).
 
 ## Powiązania
 

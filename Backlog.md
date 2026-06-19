@@ -16,18 +16,13 @@ Dla PO backlog jest narzędziem zarządzania wartością. Dla PM-a jest źródł
 
 ## Jak to działa w praktyce
 
-Backlog zawiera elementy o różnym poziomie szczegółowości. Na górze powinny być tematy najbliższe realizacji, bardziej doprecyzowane i możliwe do estymacji. Niżej mogą być większe pomysły, epiki albo tematy wymagające analizy.
+W praktyce backlog to jedyne "źródło prawdy" o tym, czym aktualnie zajmuje się zespół. Jeśli zadania nie ma w backlogu — nie istnieje i nikt nad nim nie pracuje.
 
-Dobry backlog:
+Działanie dzieli się na trzy kroki:
 
-* ma ownera,
-* jest priorytetyzowany,
-* zawiera jasne opisy,
-* jest regularnie czyszczony,
-* ma elementy gotowe do refinement,
-* nie miesza pilnych decyzji z luźnymi pomysłami bez oznaczenia.
-
-Backlog nie powinien rosnąć bez końca. Stare, nieaktualne lub niskowartościowe elementy trzeba usuwać albo archiwizować.
+1. **Agregacja (Gromadzenie):** Product Owner zbiera wszystkie "chciejstwa", pomysły i błędy od interesariuszy, wrzucając je do backlogu, aby zapobiec wysyłaniu próśb bezpośrednio na Slacku do programistów.
+2. **Refinement (Czyszczenie):** PO regularnie przegląda listę, usuwa stare tematy i rozbija duże zadania (Epiki) na precyzyjne instrukcje z kryteriami akceptacji (User Stories).
+3. **Priorytetyzacja (Ranking):** Najważniejsze i najlepiej opisane biznesowo zadania lądują na samej górze listy. Zespół techniczny podczas planowania (Sprint Planning) pobiera zadania wyłącznie z samego szczytu.
 
 ## Przykład z projektu
 
@@ -52,34 +47,25 @@ Backlog nie powinien rosnąć bez końca. Stare, nieaktualne lub niskowartościo
 
 ## Gdzie to się pojawia
 
-Backlog pojawia się w:
-
-* pracy Agile,
-* produktach cyfrowych,
-* projektach z elastycznym zakresem,
-* refinement,
-* sprint planning,
-* zarządzaniu bugami i usprawnieniami,
-* planowaniu release.
-
-W codziennej pracy backlog jest miejscem, gdzie decyzje o zakresie i priorytecie stają się widoczne dla zespołu.
+* Codzienna praca w systemach klasy Jira, Azure DevOps lub Trello.
+* Sesje Refinementu (Grooming), gdzie zespół dyskutuje, czy rozumie zadania z backlogu.
+* Spotkania Sprint Planning, na których wybiera się wycinek backlogu do realizacji w najbliższych 2 tygodniach.
+* Rozmowy z interesariuszami, gdy trzeba udowodnić, że ich "pilna funkcja" zajmuje aktualnie 85. pozycję na liście priorytetów.
 
 ## Powiązania
 
-* [Product Backlog](Product-Backlog) - backlog produktu zarządzany przez PO.
-* [Sprint Backlog](Sprint-Backlog) - zakres pracy wybrany na sprint.
-* [Prioritization](Prioritization) - backlog wymaga decyzji o kolejności.
-* [Refinement / Grooming](Refinement-Grooming) - proces doprecyzowania elementów backlogu.
-* [Epic](Epic) - duży element backlogu wymagający podziału.
-* [User Story](User-Story) - typowy format elementu backlogu.
+* [Product Backlog](Product-Backlog)
+* [Sprint Backlog](Sprint-Backlog)
+* [Prioritization](Prioritization)
+* [Refinement / Grooming](Refinement-Grooming)
+* [Epic](Epic)
+* [User Story](User-Story)
 
 ## Typowe błędy / nieporozumienia
 
-* Backlog jako śmietnik pomysłów. Jeśli wszystko trafia do backlogu bez selekcji, priorytety przestają istnieć.
-* Brak ownera. Backlog bez właściciela szybko traci aktualność.
-* Za dużo elementów „na górze”. Zespół potrzebuje jasnej kolejności, nie listy równie ważnych tematów.
-* Brak refinement. Elementy niegotowe do pracy blokują planning i development.
-* Trzymanie nieaktualnych zadań. Stary backlog daje fałszywy obraz zakresu.
+* **Traktowanie backlogu jako kosza na śmieci.** Przyjmowanie każdego pomysłu od klienta bez selekcji. Jeśli backlog ma 3000 zadań z czego połowa ma ponad 2 lata, to przestaje być użytecznym narzędziem zarządzania.
+* **Praca z tzw. "brudnym" backlogiem.** Dopuszczanie na górę listy zadań, które składają się z jednego zdania w tytule i braku opisu. Programiści biorą to do sprintu, po czym przez tydzień próbują ustalić, co właściwie mają zrobić.
+* **Brak decyzyjności (Brak Ownera).** Sytuacja, w której o priorytetach w backlogu decyduje głośniej krzyczący dyrektor działu, a nie wyznaczony Product Owner. Prowadzi to do codziennej zmiany celów zespołu.
 
 ## Różnica między backlog a roadmap
 

@@ -16,13 +16,13 @@ PM ma ograniczony czas (Capacity). Nie może rozmawiać z setką pracowników kl
 
 ## Jak to działa w praktyce
 
-Na samym początku projektu (faza Kick-off) PM tworzy tzw. **Stakeholder Matrix** (macierz interesariuszy), oceniając każdą osobę pod kątem dwóch parametrów: **Wpływ (Power)** oraz **Zainteresowanie (Interest)**.
+W praktyce PM jest politykiem. Zarządzanie Key Stakeholderami to zarządzanie wpływami. Jeśli projekt dowiezie wszystkie funkcjonalności, zmieści się w budżecie, ale Key Stakeholder powie "Nie podoba mi się to" - projekt jest oceniany jako porażka.
 
-Osoby w ćwiartce **"Wysoki wpływ / Wysokie zainteresowanie"** to właśnie Key Stakeholders. 
-Zarządzanie nimi wymaga:
-* Regularnych spotkań 1-on-1 (Touchpoints).
-* Zbierania ich uwag i obaw (Expectation Management) przed podjęciem kluczowych decyzji.
-* Dedykowanej, bezpośredniej ścieżki komunikacji (nie tylko ogólny newsletter projektowy).
+Działanie dzieli się na trzy kroki:
+
+1. **Mapowanie (Power/Interest Grid):** PM organizuje warsztat z zespołem i na osiach "Wpływ" i "Zainteresowanie" umieszcza wszystkich dyrektorów. Ci z wysokim wpływem i wysokim zainteresowaniem to kluczowi interesariusze (Key Stakeholders).
+2. **Ustalenie Oczekiwań (Expectation Management):** PM pyta każdego z nich indywidualnie: "Co musi się wydarzyć za pół roku, żeby uznał Pan ten projekt za sukces?".
+3. **Pielęgnowanie Relacji:** PM wysyła do nich osobne, "VIP-owskie" raporty statusowe (często jednozdaniowe SMSy do CEO), dbając o to, by nigdy nie byli zaskoczeni złymi wiadomościami z innych źródeł.
 
 ## Przykład z projektu
 
@@ -48,13 +48,11 @@ Zarządzanie nimi wymaga:
 2. Definiowanie RACI. W korporacjach panuje "rozmycie odpowiedzialności" - 15 osób uważa, że ma prawo decydować. Rolą PM-a jest zbudowanie macierzy RACI i bezwzględne zmuszenie Key Stakeholderów do przypisania się do litery "A" (Accountable - ostateczny decydent). Jeśli na dokumencie "A" mają 3 osoby z różnych działów, PM ma gwarancję politycznej wojny na końcu projektu.
 3. Plan Komunikacji szyty na miarę. Nie zarządza się Key Stakeholderami masowym newsletterem. Jeśli prezes firmy jest Key Stakeholderem, PM nie wysyła mu dostępu do Jiry. PM wysyła mu raz na dwa tygodnie slajd z trzema punktami typu bullet-point na SMS lub WhatsApp, dopasowując się do "stylu konsumpcji danych" tej konkretnej, najważniejszej osoby.
 
-
 ## Gdzie to się pojawia
 
-* **Stakeholder Mapping / Matrix:** Narzędzie do analizy i kategoryzacji uczestników projektu.
-* **Steering Committee (Komitet Sterujący):** To tam zasiadają najważniejsi Key Stakeholderzy podejmujący decyzje strategiczne.
-* **Change Control Board (CCB):** Kluczowi interesariusze decydują o akceptacji lub odrzuceniu dużych zmian w zakresie (CR).
-* **Project Charter / Akt Powołania:** Zawiera listę kluczowych osób od początku zaangażowanych w inicjatywę.
+* Na spotkaniach Komitetu Sterującego (Steering Committee), gdzie zbierają się by głosować nad budżetem.
+* W rejestrze interesariuszy (Stakeholder Register) ze strategią zarządzania komunikacją z każdym z nich.
+* W procesie decyzyjnym dotyczącym dużych Zmian w Zakresie (Change Requests).
 
 ## Powiązania
 

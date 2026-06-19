@@ -16,16 +16,13 @@ Dla zespołu i klienta ten model jest językiem negocjacji. Jeśli termin jest s
 
 ## Jak to działa w praktyce
 
-PM używa Triple Constraint przy planowaniu, change control, eskalacjach i rozmowach o priorytetach. Model nie oznacza, że każdy parametr ma identyczną wagę. W niektórych projektach najważniejszy jest deadline, w innych budżet, a w innych pełny zakres.
+W praktyce Triple Constraint to "Żelazna Fizyka Zarządzania". To twarde uświadomienie sponsorom, że nie są w stanie posiadać oprogramowania wybitnej jakości, za darmowe pieniądze i oddanego do weekendu. Nikt nie oszuka tego równania.
 
-Typowe decyzje:
+Działanie dzieli się na trzy kroki:
 
-* klient dodaje funkcję - rośnie czas, koszt albo trzeba usunąć inny zakres,
-* sponsor skraca termin - trzeba zwiększyć zespół, zmniejszyć scope albo zaakceptować większe ryzyko,
-* budżet zostaje obcięty - trzeba ograniczyć deliverables lub zmienić podejście,
-* jakość jest krytyczna - nie można bezpiecznie skracać testów bez podniesienia ryzyka.
-
-W nowoczesnym delivery często dodaje się też jakość jako czwarty wymiar. Nawet jeśli model mówi o trzech ograniczeniach, jakość jest konsekwencją decyzji w tych trzech obszarach.
+1. **Ustalenie Sztywności (Fixed Point):** Na samym starcie projektu PM ustala z Zarządem, który wierzchołek Trójkąta jest ucięty z betonu – np. "Aplikacja na Mundial" ma stały Czas (Time), bo data olimpiady się nie przesunie, choćby wybuchła wojna.
+2. **Reagowanie Kosztem na Zakres (Trade-off Matrix):** Jeśli Zarząd przychodzi i każe "Dodać nowy moduł sztucznej inteligencji" (Zwiększenie Scope'a), PM przesuwa wierzchołek budżetu – odsyła e-mail: "Zgadzam się; załatwicie mi pół miliona dolarów na programistów i miesiąc opóźnienia, by zrównoważyć wagę na trójkącie".
+3. **Pochłanianie Wstrząsów (Dilution):** Jeśli Sponsor nie zgadza się na dosypanie pieniędzy ani na wydłużenie terminu (sztywne rogi), jedynym elementem pochłaniającym ciśnienie nowej funkcji staje się sam środek wierzchołka: potworny spadek Jakości wykonania (Quality).
 
 ## Przykład z projektu
 
@@ -54,17 +51,9 @@ W nowoczesnym delivery często dodaje się też jakość jako czwarty wymiar. Na
 
 ## Gdzie to się pojawia
 
-Triple Constraint pojawia się w:
-
-* estymacji i planowaniu projektu,
-* definiowaniu scope,
-* negocjacjach z klientem,
-* change control,
-* status reportach i eskalacjach,
-* analizie opóźnień i przekroczeń budżetu,
-* rozmowach o MVP i priorytetach.
-
-W codziennej pracy PM wraca do tego modelu za każdym razem, gdy ktoś chce zmienić jeden parametr bez rozmowy o pozostałych.
+* W formalnych radach nadzorczych zarządzających zmianą (Change Control Board), by uargumentować odmowę przyjęcia 5-tej małej wrzutki od klienta argumentując, że "Rozepcha to naszą ścieżkę kosztową do punktu braku powrotu".
+* Na trudnych zderzeniach negocjacyjnych z dyrektorami podczas audytu opóźnień (Status Report Escalation), chroniąc zespół deweloperski przed oskarżeniami o powolność, a kierując winę na błędy w zbalansowaniu zakresu (Over-scoping).
+* Podczas warsztatów kontraktowania dostawców zewnętrznych (Vendor Management), narzucając w umowie Fixed Price rygorystyczny gorset kar finansowych za złamanie ustalonego Trójkąta jakości i czasu.
 
 ## Powiązania
 
@@ -77,11 +66,9 @@ W codziennej pracy PM wraca do tego modelu za każdym razem, gdy ktoś chce zmie
 
 ## Typowe błędy / nieporozumienia
 
-* Zakładanie, że zespół „jakoś dowiezie” dodatkowy zakres. To zwykle kończy się ukrytym kosztem albo spadkiem jakości.
-* Brak rozmowy o trade-offach. Jeśli zmienia się zakres, PM powinien pokazać konsekwencje dla czasu i budżetu.
-* Traktowanie jakości jako darmowej zmiennej. Skrócenie czasu bez zmiany zakresu często oznacza mniej testów, więcej defektów i dług techniczny.
-* Używanie modelu jako wymówki. Triple Constraint nie służy do blokowania zmian, tylko do świadomego wyboru konsekwencji.
-* Brak baseline. Bez punktu odniesienia trudno pokazać, co realnie się zmieniło.
+* **Magiczne Zginanie Fizyki (Ugięcie Lidera).** PM, który boi się Prezesa, godzi się na rozszerzenie wielkości aplikacji o 30%, nie negocjując dodatkowego terminu ani budżetu i licząc potajemnie na to, że "Chłopaki zakodują to po nocach i nikt nie zauważy" (Gwarantowana eksplozja długu technicznego).
+* **Ukryte Opodatkowanie Jakością.** Sponsor zmuszający inżynierów do szybszego wdrożenia pod presją groźby utraty premii. Zespół tnie budżety i terminy wyrzucając absolutnie całe testowanie automatyczne (QA) do kosza. Oprogramowanie spełnia "Trójkąt Ograniczeń" wybuchając po tygodniu na produkcji ze stratami milionowymi wizerunku.
+* **Rozmiękczanie Kontraktu Zmianami.** Brak ustanowienia tzw. Twardego Punktu Odniesienia (Baseline), co w ciągu pół roku powoduje 50 małych, nieformalnych "rozszerzeń" w biurze. PM nagle po 6 miesiącach uświadamia sobie, że z uroczej wanny robi basen olimpijski za te same pieniądze (Scope Creep i utrata Trójkąta).
 
 ## Różnica między triple constraint a constraint
 

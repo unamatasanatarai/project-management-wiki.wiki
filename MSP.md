@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się MŚP. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+Dla Kierownika Projektu praca z sektorem MŚP to zmiana paradygmatu w porównaniu z pracą dla Enterprise. Zamiast nawigować przez działy compliance, proces decyzyjny sprowadza się do krótkich ustaleń z właścicielem firmy.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy MŚP staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Ocena Elastyczności (Agility):** PM analizuje, czy może pominąć tworzenie "Komitetów Sterujących" na rzecz szybkich, cotygodniowych spotkań weryfikacyjnych prosto z "Właścicielem-Sponsorem".
+2. **Lekka Architektura (Tailoring):** PM ucina kosztowny proces "Formalnej Analizy Biznesowej" wymagającej setek stron dokumentacji, zastępując go szybkimi prototypami.
+3. **Model Rozliczeń (Cash-flow):** Zamiast rocznych kontraktów z odroczonymi płatnościami (jak w przypadku korporacji z kapitałem zakładowym), PM dzieli prace na gęste, małe faktury (Milestone Billing), aby chronić budżet.
 
 ## Przykład z projektu
 
@@ -43,13 +47,11 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Unikanie "Korporacyjnego Piekła Wdrożeniowego" (Over-governance). W MŚP PM musi być chirurgiem: wyciąć każdy proces zarządzania, który nie przynosi wartości w małej skali. Skomplikowane rejestry ryzyka (Risk Register), macierze RACI czy grube dokumenty koncepcji to strata budżetu klienta. Najlepiej sprawdza się Kanban - prosta tablica Todo/Doing/Done udostępniona klientowi i błyskawiczne reakcje na zmieniające się potrzeby rynkowe, w których małe firmy są świetne.
 3. Wrażliwość przepływów pieniężnych (Cash-flow). Mała firma, w przeciwieństwie do korporacji, nie ma budżetu gwarantowanego z kapitału zakładowego na cały rok. Zapłacenie kilkudziesięciu tysięcy złotych za fakturę technologiczną często oznacza dla właściciela problem z wypłatami dla własnych pracowników w tym miesiącu. PM musi absolutnie dbać o ścisłe powiązanie fakturowania klienta (Milestones billing) z twardo zapisanymi w umowie dostarczeniami biznesowymi, unikając przerośniętych opłat z góry, z którymi MŚP może sobie nie poradzić na etapie startu.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Na spotkaniach zarządu Software House'u w momencie dywersyfikacji źródeł przychodów (np. "Musimy zdywersyfikować nasz portfel Enterprise i zdobyć klientów na mniejsze, zwinne projekty MŚP").
+* Podczas rekrutacji na stanowisko Project Managera (gdzie doświadczenie z Enterprise jest zupełnie inne niż doświadczenie zdobywane przy projektach dla małych, szybko ewoluujących firm).
+* Przy ustalaniu procesów i cenników (Rate Cards) oraz negocjowaniu długich vs. krótkich terminów płatności faktur.
 
 ## Powiązania
 

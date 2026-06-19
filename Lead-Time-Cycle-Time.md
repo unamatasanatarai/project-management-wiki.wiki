@@ -16,11 +16,13 @@ Dla PM-a długi Lead Time przy krótkim Cycle Time to jasny sygnał: „Nasza fa
 
 ## Jak to działa w praktyce
 
-Oba wskaźniki mierzy się automatycznie w systemach takich jak Jira za pomocą wykresów kontrolnych (Control Chart). 
-* **Lead Time** zegar startuje, gdy klient wrzuca ticket do kolumny „To Do” (lub Nowy), a zatrzymuje się, gdy ticket trafia do kolumny „Done” (Wdrożone).
-* **Cycle Time** zegar startuje dopiero wtedy, gdy developer przeciąga zadanie do kolumny „In Progress” (W toku), a kończy w kolumnie „Done”.
+W praktyce różnica między Lead Time a Cycle Time to odwieczna walka programistów z biznesem. Zespół mówi: "Ten formularz zakodowaliśmy w dwie godziny (Cycle Time)". Biznes krzyczy: "A my na niego na produkcji czekaliśmy dwa tygodnie! (Lead Time)". Skrócenie Lead Time wymaga od menedżera cięcia biurokracji i usuwania wąskich gardeł leżących często po stronie biznesu.
 
-Poprzez skrócenie Cycle Time zwiększamy zwinność zespołu. Poprzez skrócenie Lead Time zwiększamy satysfakcję klienta, bo szybciej widzi efekty swoich zgłoszeń.
+Działanie dzieli się na trzy kroki:
+
+1. **Ustalenie Zegara Klienta (Lead Time):** W Jira/Azure stoper startuje w momencie kliknięcia "Utwórz Ticketa" przez niezadowolonego użytkownika, a zatrzymuje się w momencie kliknięcia "Wdrożono na Produkcję".
+2. **Ustalenie Zegara Inżyniera (Cycle Time):** Stoper startuje dopiero, gdy koder przesunie ticket do "W Toku (In Progress)", a staje gdy zmieni status na "Gotowe do testów".
+3. **Walka z Kolejkami:** Agile Coach, widząc potężną przepaść między oboma wskaźnikami, udowadnia zarządowi, że pisanie kodu nie jest w tej firmie problemem, a główną barierą są na przykład procesy akceptacji dokumentacji (Governance), w których tikety gniją dniami.
 
 ## Przykład z projektu
 
@@ -46,12 +48,11 @@ Poprzez skrócenie Cycle Time zwiększamy zwinność zespołu. Poprzez skróceni
 2. Identyfikacja czasu oczekiwania. Największe straty czasu w procesach IT to nie czas pisania kodu, testowania czy projektowania. To momenty pomiędzy tymi krokami. Task zmienia kolumnę na "Gotowe do testów" i leży w niej przez tydzień, ponieważ brakuje testerów. PM śledzący Cycle Time widzi "wydajną fabrykę", PM obserwujący Lead Time widzi "zakorkowaną taśmę produkcyjną".
 3. Little's Law. Wiele zespołów uważa, że poprawią swój Lead Time, jeśli nabiorą więcej zadań do sprintu. Prawo Little'a i zasady Kanban brutalnie pokazują coś odwrotnego - im więcej rzeczy zespół ma rozpoczętych na raz (WIP), tym dłuższy jest czas realizacji każdej pojedynczej z nich (Lead Time rośnie w kosmos). Jeśli zespół IT chce dowodzić rzeczy szybciej, musi drastycznie ograniczyć liczbę zadań, które ma na tablicy ze statusem "W Trakcie".
 
-
 ## Gdzie to się pojawia
 
-* Retrospektywy zespołu (optymalizacja procesu).
-* Raporty efektywności operacyjnej dla managementu (Lean/Kanban metrics).
-* Planowanie SLA i estymowanie terminów dostarczenia nowych ficzerów dla biznesu.
+* Przy tablicach Kanban w raportach "Control Chart", gdzie kropki z ogromnym Lead Timem zapalają się na czerwono.
+* W negocjacjach kontraktów Service Level Agreement (SLA), kiedy klient wymaga twardych kar finansowych, jeśli rozwiązanie incydentu od zgłoszenia przekroczy np. 4 godziny (narzucony Lead Time).
+* Na retrospektywach, służąc do obrony zespołu deweloperskiego przed niesłusznymi oskarżeniami o "powolne pisanie kodu".
 
 ## Powiązania
 

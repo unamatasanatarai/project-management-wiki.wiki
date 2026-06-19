@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się HTML. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce HTML to "cegły i zaprawa" każdej aplikacji. PM nigdy nie kłóci się z UX-Designerem o HTML. HTML nie decyduje, czy aplikacja jest brzydka, czy ładna. Stanowi twardy fundament do tego, żeby czytnik Googla albo program dla niewidomych wiedział, co jest tytułem, a co obrazkiem.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy HTML staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Układanie Pudełek (Tagi/Znaczniki):** Deweloper bierze tekst biznesowy i "zamyka go" w specjalnych klamrach (np. `<h1>` dla tytułu, `<p>` dla akapitu). Mówi maszynie: "Od tej klamry, do tamtej, jest zawartość tego tekstu".
+2. **Nadawanie Etykiet (Klasy i Identyfikatory):** Pudełko otrzymuje naklejkę np. `id="Główny_Przycisk_Kupna"`. Dzięki temu grafika (CSS) będzie wiedziała, do którego elementu przypiąć zielony kolor, a algorytm (JS) co ma uruchomić płatność.
+3. **Semantyka dla Maszyn (Accessibility/SEO):** Używanie dobrych znaczników np. `<footer>` dla stopek zamiast pustego, nic nie mówiącego `<div>`. Umożliwia to robotom Google odpowiednie kategoryzowanie strony dla wyszukiwarki (SEO).
 
 ## Przykład z projektu
 
@@ -43,13 +47,11 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Rozdział Treści od Prezentacji. PM powinien dbać, aby zespół nie wrzucał (Hardcodował) definicji kolorów, czy rozmiarów czcionek prosto w dokument z treścią HTML. Taka praktyka zamienia projekt w koszmar do utrzymania. Treść trzyma się w jednym pliku, a styl w osobnym katalogu z arkuszami CSS.
 3. Standardy i "Walidatory". Narzędzia (takie jak W3C Validator) same w kilka sekund potrafią prześwietlić stworzony projekt i wyrzucić czerwoną listę miejsc, w których zespół napisał "Zepsuty" fundament HTML (np. niezamknięte tagi, czy 3 główne nagłówki `<h1>` na jednej stronie). PM często wprowadza ten darmowy test jako element "Akceptacji/QA" przed oddaniem aplikacji Sponsowi.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* W audytach Dostępności (A11y/WCAG), gdzie walidatory maszynowo wyłapują "Złe znaczniki", przez które niewidomi użytkownicy nie mogą nawigować na portalu firmowym.
+* Przy pisaniu szablonów e-mailingowych w dziale marketingu – gdzie proste tabele HTML to często jedyny sposób na poprawne wyrenderowanie wiadomości w przestarzałym Outlooku.
+* W procesach pozycjonowania (SEO), gdzie biznes domaga się od PM'a by jego programiści przepracowali układ nagłówków H1, H2 i H3.
 
 ## Powiązania
 

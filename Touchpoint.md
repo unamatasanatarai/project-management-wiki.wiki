@@ -14,11 +14,13 @@ W dynamicznym delivery IT czekanie na oficjalny, cotygodniowy status projektowy,
 
 ## Jak to działa w praktyce
 
-Touchpointy są planowane w kalendarzu jako spotkania cykliczne (np. w każdy wtorek i czwartek o 9:30 na MS Teams/Slack). 
+W praktyce Touchpoint to "Taktyczny Pół-Status". To odciążenie kalendarza wszystkich tych inżynierów, którzy nienawidzą godzinnych narad zarządu, a potrzebują 10 minut na odblokowanie konkretnych prac u drugiego człowieka.
 
-Nie wymagają przygotowywania prezentacji ani oficjalnych raportów. Agenda opiera się zazwyczaj na liście kilku punktów spisanych na gorąco na komunikatorze. Spotkanie prowadzone jest w formule konkretu: „Cześć, krótka synchronizacja: 1. Czy podpisałeś wniosek o dostęp dla DevOpsa? 2. Czy widziałeś maila od integratora? 3. Mamy problem z designem, potrzebuję Twojej decyzji do jutra”. 
+Działanie dzieli się na trzy kroki:
 
-Po spotkaniu nie wysyła się wielostronicowego MoM – wystarczy krótka notatka na Slacku podsumowująca ustalenia.
+1. **Ostre Cięcie Agendy (Focused Scope):** Umawianie spotkania bez ciężkiej prezentacji; wchodzisz i zadajesz trzy precyzyjne, zamknięte pytania, np. "Mamy blokadę na koncie serwera, kiedy wepniesz wtyczkę?".
+2. **Krótki Cykl (Short Cycle):** Synchronizacja odbywa się z zegarkiem w ręku, kończąc się po bezwzględnych 15 minutach; jeśli nie doszło do zgody, debata nie jest przeciągana, lecz eskalowana do formatu twardych warsztatów.
+3. **Decyzyjność bez Biurokracji (Instant Feedback):** Po usłyszeniu "Zgadzam się na to opóźnienie" lub "Dorzucam do budżetu" w 9 minucie spotkania, od razu następuje rozłączenie i spisanie na komunikatorze (Slack) jednego słowa "Zatwierdzone", całkowicie omijając formalne Minutes of Meeting.
 
 ## Przykład z projektu
 
@@ -47,9 +49,9 @@ Po spotkaniu nie wysyła się wielostronicowego MoM – wystarczy krótka notatk
 
 ## Gdzie to się pojawia
 
-* Bieżąca synchronizacja 1:1 na linii PM – Klient / PO,
-* Wewnętrzne statusy dostawcy (PM – Account Manager – Recruiter),
-* Krótkie zwięzłe omówienie spraw operacyjnych z liderami technicznymi.
+* Na twardym zderzeniu pomiędzy PM-em a Sponsorem (Dyrektorem), gdy PM musi podjąć decyzję finansową z godziny na godzinę i łapie Dyrektora telefonicznie między jego wylotami.
+* W cyklicznym przepinaniu priorytetów (Syncs) pomiędzy Architektami Danych z dwóch różnych departamentów korporacji, pracujących na tym samym, krzyżującym się kodzie.
+* W kryzysowych sytuacjach rozmytej odpowiedzialności (Micro-Issues), gdzie dwa e-maile nie przyniosły rozwiązania, więc zamiast pisania 3 e-maila odpala się 5-minutową konfrontację audio.
 
 ## Powiązania
 
@@ -58,5 +60,6 @@ Po spotkaniu nie wysyła się wielostronicowego MoM – wystarczy krótka notatk
 
 ## Typowe błędy / nieporozumienia
 
-* **„Scope Creep i przegadanie”:** Przekształcanie 15-minutowego, operacyjnego touchpointu w 2-godzinną, głęboką dyskusję nad nową architekturą systemu lub strategią firmy. Jeśli temat wymaga głębszej analizy, rolą PM-a jest twarde zaparkowanie dyskusji i powiedzenie: „Stop, to wykracza poza touchpoint. Umawiam na to osobny, dedykowany **Workshop**”.
-* **Brak agendy i marnowanie czasu:** Przychodzenie na spotkanie cykliczne z hasłem: „No cześć, w sumie to nie mam nic konkretnego, a co u Ciebie?”. Jeśli w danym dniu nie ma tematów operacyjnych do omówienia, touchpoint należy bezwzględnie i szybko odwołać, szanując czas obu stron.
+* **Transformacja w Workshop (Scope Creep).** Nieudolne zablokowanie stopera przez PM-a i pozwolenie, by z założenia szybkie spotkanie przerodziło się w godzinną debatę o architekturze serwerów bazodanowych – potworna kradzież czasu.
+* **Syndrom Sztuki dla Sztuki (Zombie Meeting).** Strach przed odwołaniem spotkania w kalendarzu z pustą agendą, co powoduje zmuszenie dwóch dyrektorów do zalogowania się tylko po to, by stwierdzić "U mnie nic nowego, u mnie też" (Brak prawa Cancel Without Guilt).
+* **Poszerzanie Widowni (Tłum Zamiast Szpicy).** Zapraszanie 8 dodatkowych młodszych inżynierów "żeby też posłuchali co ustalimy", podczas gdy spotkanie z definicji miało być snajperską synchronizacją typu "1 on 1", natychmiast zamieniając to w gigantyczny Komitet Wykonawczy i niszcząc decyzyjność.

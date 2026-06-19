@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się CLI. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce CLI to czarne okno terminala, w którym inżynier wpisuje komendy tekstowe. Jest to podstawowe narzędzie pracy w chmurze i przy wdrażaniu oprogramowania, ponieważ pozwala zautomatyzować czynności, które w interfejsie graficznym (GUI) zajęłyby godziny.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy CLI staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Autentykacja i Połączenie:** Administrator loguje się zdalnie na serwer wpisując np. komendę `ssh user@server_ip`.
+2. **Wykonywanie Poleceń (Commands):** Wpisuje ciąg znaków, np. `docker-compose up -d`, który natychmiast uruchamia całą architekturę mikroserwisów w tle.
+3. **Piping (Łączenie strumieni):** Wyniki jednego polecenia są często przekazywane do drugiego znakiem `|` (pipe), co pozwala na budowanie potężnych, jedno-linijkowych skryptów (np. "znajdź błędy w logach i wyślij je mailem").
 
 ## Przykład z projektu
 
@@ -41,25 +45,22 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Nie wchodzenie w mikrozarządzanie inżynierami pracującymi w CLI — z perspektywy nietechnicznego PM-a ekran terminala wydaje się chaotyczny, ale dla administratorów jest to najbezpieczniejsze narzędzie pracy.
 3. Wymaganie, by każde ustawienie konfiguracyjne serwera (zmienione przez CLI) zostało odzwierciedlone w plikach konfiguracyjnych (np. Terraform) i zapisane w repozytorium kodu.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Codzienna praca administratorów systemów i inżynierów DevOps.
+* Wdrażanie systemów (Deployment) na serwery chmurowe typu AWS, Azure, GCP.
+* Uruchamianie lokalnych środowisk deweloperskich przez programistów (np. za pomocą narzędzi Git, Docker).
+* Skrypty automatyzujące (Bash, PowerShell) podpinane do procesów Continuous Integration (CI/CD).
 
 ## Powiązania
 
-* [GPT](GPT) - powiązane pojęcie z tego samego obszaru: Technologie, Integracje i IT.
-* [GenAI](GenAI) - powiązane pojęcie z tego samego obszaru: Technologie, Integracje i IT.
-* [LLM](LLM) - powiązane pojęcie z tego samego obszaru: Technologie, Integracje i IT.
-* [RAG](RAG) - powiązane pojęcie z tego samego obszaru: Technologie, Integracje i IT.
-* [KPI](KPI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
-* [ROI](ROI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
+* [DevOps](DevOps)
+* [Git](Git)
+* [CI/CD](CI-CD)
+* [Cloud](Cloud)
 
 ## Typowe błędy / nieporozumienia
 
-* **Używanie skrótu bez wspólnej definicji.** Ten sam termin może znaczyć coś innego dla sprzedaży, IT, marketingu i zarządu, dlatego warto dopisać roboczą interpretację w dokumentacji projektu.
-* **Traktowanie pojęcia jako celu samego w sobie.** CLI ma pomagać w decyzjach lub pracy operacyjnej, a nie zastępować analizę problemu, danych i odpowiedzialności.
-* **Brak przełożenia na działanie.** Jeśli po użyciu pojęcia nie wiadomo, kto co robi dalej, termin nie spełnił swojej funkcji.
+* **Zmuszanie zespołu do używania "ładnego GUI".** Menadżer naciska na zakup narzędzia z interfejsem graficznym (bo sam go nie rozumie), mimo że inżynierowie pracując w surowym CLI wykonują tę samą pracę 5 razy szybciej.
+* **Klikanie po produkcji (ClickOps).** Zamiast używać zautomatyzowanych komend CLI i IaC (Infrastructure as Code), administratorzy "wyklikują" ustawienia w przeglądarce, przez co nie da się odtworzyć serwera po awarii.
+* **Brak logowania operacji.** Wpisywanie destrukcyjnych komend CLI (np. usunięcie tabeli z bazy danych) bezpośrednio na serwerze produkcyjnym bez wcześniejszego przygotowania skryptu, który przeszedłby weryfikację (Code Review).

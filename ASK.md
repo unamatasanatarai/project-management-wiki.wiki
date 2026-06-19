@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się ASK. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce model ASK służy do układania hierarchii szkoleń przed wdrażaniem jakiejkolwiek dużej zmiany technologicznej w firmie.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy ASK staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Adresowanie lęków (Attitude):** PM organizuje spotkania otwarte, by nazwać obawy (np. "AI zabierze nam etaty") i przekierować je na konkretne korzyści (np. "AI zlikwiduje konieczność ręcznego przepisywania danych").
+2. **Budowanie fundamentów (Knowledge):** Zespół szkoleniowy dostarcza pracownikom twardą wiedzę o tym, jak działają nowe mechanizmy pod spodem (np. dlaczego model AI halucynuje lub na czym polega RODO w chmurze).
+3. **Trening na żywym organizmie (Skills):** Dopiero w ostatnim kroku pracownicy siadają przed komputerami, trenując "klikanie" w systemie (np. pisanie pierwszych promptów w środowisku testowym).
 
 ## Przykład z projektu
 
@@ -41,25 +45,22 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Mierzenie sukcesu szkolenia nie tylko testem wiedzy (Knowledge), ale również ankietami gotowości do zmiany i satysfakcji użytkowników z nowego procesu.
 3. Współpraca z działem HR w celu identyfikacji naturalnych liderów w zespole, którzy swoją postawą (Attitude) najszybciej pociągną za sobą resztę grupy.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Planowanie strategii Change Management dla całej organizacji.
+* Konstruowanie matryc kompetencji (Competency Matrix) w zespołach HR i L&D.
+* Układanie agendy szkoleń stanowiskowych (Onboarding).
 
 ## Powiązania
 
-* [ADKAR](ADKAR) - powiązane pojęcie z tego samego obszaru: Strategia, Zarządzanie i Prawo.
-* [RIGC (Projektowy)](RIGC-Projektowy) - powiązane pojęcie z tego samego obszaru: Strategia, Zarządzanie i Prawo.
-* [SWOT](SWOT) - powiązane pojęcie z tego samego obszaru: Strategia, Zarządzanie i Prawo.
-* [ROI](ROI) - powiązane pojęcie z tego samego obszaru: Strategia, Zarządzanie i Prawo.
-* [KPI](KPI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
-* [ROI](ROI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
+* [ADKAR](ADKAR)
+* [RIGC (Projektowy)](RIGC-Projektowy)
+* [SWOT](SWOT)
+* [ROI](ROI)
+* [KPI](KPI)
 
 ## Typowe błędy / nieporozumienia
 
-* **Używanie skrótu bez wspólnej definicji.** Ten sam termin może znaczyć coś innego dla sprzedaży, IT, marketingu i zarządu, dlatego warto dopisać roboczą interpretację w dokumentacji projektu.
-* **Traktowanie pojęcia jako celu samego w sobie.** ASK ma pomagać w decyzjach lub pracy operacyjnej, a nie zastępować analizę problemu, danych i odpowiedzialności.
-* **Brak przełożenia na działanie.** Jeśli po użyciu pojęcia nie wiadomo, kto co robi dalej, termin nie spełnił swojej funkcji.
+* **Pominięcie litery 'A' (Attitude).** Narzucenie zespołowi warsztatów z pisania promptów, podczas gdy pracownicy aktywnie bojkotują narzędzie ze strachu przed zwolnieniami. Szkolenie techniczne bez zaadresowania nastawienia to przepalony budżet.
+* **Mylenie 'K' (Wiedzy) ze 'S' (Umiejętnościami).** Wysłanie pracownikom 100-stronicowej instrukcji PDF (Knowledge) i oczekiwanie, że od razu po przeczytaniu będą sprawnie operować w nowym systemie pod presją czasu (Skills).
+* **Zbyt późne wdrażanie programu ASK.** Uruchomienie szkoleń z postaw i wiedzy w dniu "Go-Live" systemu. Model ASK musi być realizowany w trakcie powstawania systemu, na długo przed jego finalnym wdrożeniem produkcyjnym.

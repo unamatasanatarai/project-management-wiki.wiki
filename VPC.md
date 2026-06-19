@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się VPC. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce VPC (Virtual Private Cloud) to "Cyfrowy Schron". Służy do ukrywania najcenniejszych baz danych i środowisk produkcyjnych przed całym internetem, w ten sposób, by aplikacja stała fizycznie w wynajętej serwerowni Amazona, ale była niewidoczna dla rosyjskich botów.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy VPC staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Izolacja Ogrodzenia (VPC Creation):** DevOps kupuje kawałek infrastruktury w chmurze (np. AWS) i obrysowuje ją "Murem" z wirtualnych routerów, tworząc prywatną przestrzeń adresów IP (np. 10.0.0.0/16), do której nikt z zewnątrz nie ma routingu.
+2. **Tworzenie Wewnętrznych Stref (Subnets):** W VPC dzieli się serwery na strefę publiczną (Front-end dla klientów w internecie) oraz strefę absolutnie prywatną (Głęboko ukryte Bazy Danych bez publicznego adresu IP).
+3. **Instalacja Śluz Bezpieczeństwa (NAT/VPN/Bastion):** Jeśli programista chce połączyć się z prywatną Bazą Danych, by ją naprawić, musi odpalić szyfrowany tunel VPN na swoim laptopie i "Wejść przez bramę" do VPC, autoryzując się firmowym certyfikatem.
 
 ## Przykład z projektu
 
@@ -47,10 +51,9 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Przy brutalnych audytach bezpieczeństwa (np. RODO / ISO 27001), gdzie Architekt musi udowodnić audytorom na diagramach, że loginy i hasła użytkowników nigdy nie dotykają otwartego połączenia publicznego, leżąc głęboko pod barierą VPC.
+* Podczas projektowania środowisk korporacyjnych dla banków lub branży zbrojeniowej, w których stosuje się ekstremalne połączenia rur światłowodowych (AWS Direct Connect) pomiędzy siedzibą banku a zaszyfrowanym VPC w Chmurze, z ominięciem zwykłego, globalnego internetu.
+* Na fakturach kosztowych infrastruktury miesięcznej, gdzie utrzymanie bramek wyjściowych (NAT Gateways) pozwalających serwerom prywatnym wewnątrz VPC pobierać aktualizacje, pochłania budżet projektowy idący w tysiące dolarów.
 
 ## Powiązania
 
@@ -63,6 +66,6 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Typowe błędy / nieporozumienia
 
-* **Używanie skrótu bez wspólnej definicji.** Ten sam termin może znaczyć coś innego dla sprzedaży, IT, marketingu i zarządu, dlatego warto dopisać roboczą interpretację w dokumentacji projektu.
-* **Traktowanie pojęcia jako celu samego w sobie.** VPC ma pomagać w decyzjach lub pracy operacyjnej, a nie zastępować analizę problemu, danych i odpowiedzialności.
-* **Brak przełożenia na działanie.** Jeśli po użyciu pojęcia nie wiadomo, kto co robi dalej, termin nie spełnił swojej funkcji.
+* **Goła Baza Danych (Publiczny Wstyd).** Młodzi programiści ignorujący konfigurację VPC i wystawiający bazę PostgreSQL bezpośrednio "Na świat" dla wygody programowania. Boty atakujące w nocy znajdują port w 15 sekund, szyfrują dane żądając Bitcoina, firma kończy w prokuraturze.
+* **Mieszanie Produkcji z Piaskownicą.** Stworzenie jednej potężnej sieci VPC dla całej firmy i trzymanie tam jednocześnie najważniejszego systemu produkcyjnego (Prod) i bazy do zabawy dla juniorów (Dev). Błąd juniora "Czyści tabele" wysadzając w powietrze całą produkcję firmy (Brak twardej izolacji VPC-Peering).
+* **Ukryty Przeciek (Złe Reguły Ruchu - Security Groups).** Postawienie środowiska w wyizolowanym VPC, ale bezkrytyczne otworzenie reguł "Zezwól na każdy ruch do wewnątrz na Port 22 (SSH)", udostępniając wejście dla hakerów z dowolnego punktu na ziemi z pominięciem bezpiecznych tuneli firmowych.

@@ -16,20 +16,13 @@ Dla PM-a i PO DoR pomaga oddzielić tematy gotowe do realizacji od tematów, kt�
 
 ## Jak to działa w praktyce
 
-DoR jest używane podczas refinement i planowania. Zespół sprawdza, czy element spełnia minimalne warunki wejścia do pracy.
+W praktyce DoR to tarcza, która chroni inżynierów przed rzucaniem im tzw. "wrytek" od biznesu. Blokuje rozpoczęcie jakichkolwiek prac programistycznych nad zadaniem, którego biznes nie przemyślał.
 
-Przykładowe warunki DoR:
+Działanie dzieli się na trzy kroki:
 
-* opis problemu lub potrzeby jest jasny,
-* acceptance criteria są zapisane,
-* priorytet jest znany,
-* zależności są zidentyfikowane,
-* projekt UX lub decyzje techniczne są gotowe, jeśli wymagane,
-* element jest wystarczająco mały,
-* zespół może go oszacować,
-* nie ma otwartych decyzji blokujących start.
-
-DoR nie powinno stać się bramką biurokratyczną. Ma pomagać w realnej gotowości, nie tworzyć checklisty dla samej checklisty.
+1. **Ustalenie Bramki Wejściowej:** PM ustala z klientem (PO), co fizycznie musi dostarczyć biznes (np. makiety UX, Kryteria Akceptacji, klucze do serwera), by zadanie w ogóle było rozpatrywane przez IT.
+2. **Odrzucanie Śmieci (Gatekeeping):** Na spotkaniu planistycznym zespół weryfikuje przygotowane zadania. Jeśli w zgłoszeniu brakuje decyzji np. o architekturze, inżynierowie odrzucają je, zmuszając Właściciela Produktu do odrobienia pracy domowej.
+3. **Płynna Produkcja:** Gdy wymaganie wejdzie do pracy (spełni DoR), jest szlifowane i jasne, dzięki czemu programiści nie zatrzymują się w połowie kodowania z pytaniem "jak to właściwie ma działać?".
 
 ## Przykład z projektu
 
@@ -59,19 +52,11 @@ DoR nie powinno stać się bramką biurokratyczną. Ma pomagać w realnej gotowo
 2. Twarda edukacja biznesu. Biznes musi zrozumieć, że czas spędzony na analizie i precyzowaniu wymagań (Grooming/Refinement) nie jest czasem zmarnowanym, lecz niezbędną inwestycją, aby proces produkcyjny (Development) przypominał taśmę w fabryce, a nie posiedzenie kółka dyskusyjnego.
 3. Elastyczność bez paraliżu. DoR to umowa, a nie kodeks karny. Jeśli brakuje tylko koloru jednego przycisku, a zespół zgadza się to zrobić z zastrzeżeniem "poprawimy w locie", PM może świadomie złamać DoR w drodze wyjątku (z pełną świadomością związanego z tym ryzyka powtórki pracy - Rework).
 
-
 ## Gdzie to się pojawia
 
-DoR pojawia się w:
-
-* backlog refinement,
-* sprint planning,
-* przygotowaniu user stories,
-* analizie wymagań,
-* pracy PO, BA i zespołu developerskiego,
-* zarządzaniu ryzykiem sprintu.
-
-W codziennej pracy DoR pomaga powiedzieć: „to jest ważne, ale jeszcze niegotowe do developmentu”.
+* Spotkania typu Backlog Refinement, na których zespół dopytuje o szczegóły analityczne i ocenia, czy mogą już estymować.
+* Etap weryfikacji tuż przed rozpoczęciem Sprintu (Sprint Planning), jako twardy warunek wpuszczenia tematu na tablicę prac.
+* Zatrzymywanie pracy nad nieprzemyślanymi wrzutkami ("Change Requests") w środku projektu.
 
 ## Powiązania
 

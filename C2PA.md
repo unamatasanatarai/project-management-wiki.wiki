@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się C2PA. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce C2PA służy inżynierom i wydawcom do wpinania w pliki (zdjęcia, wideo, teksty) niemożliwych do sfałszowania cyfrowych "metek" pokazujących całą historię zmian — włącznie z użyciem sztucznej inteligencji.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy C2PA staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Osadzenie Certyfikatu w Narzędziu:** Twórca używa oprogramowania wspierającego C2PA (np. Photoshop lub aparat cyfrowy). Przy tworzeniu zdjęcia system automatycznie doczepia kryptograficzny "ogon" (metadane).
+2. **Rejestracja Historii Edycji:** Gdy grafik przepuści to zdjęcie przez AI, aby wygenerować dodatkowe elementy w tle, system dopisuje do metadanych informację: "użyto generatywnej sztucznej inteligencji".
+3. **Weryfikacja przez Odbiorcę:** Użytkownik czytający artykuł w internecie widzi ikonę "Content Credentials" (CR). Po kliknięciu dowiaduje się, kto i w jaki sposób zmanipulował to zdjęcie, zyskując absolutną pewność co do jego autentyczności.
 
 ## Przykład z projektu
 
@@ -41,25 +45,22 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Zarządzanie ryzykiem dezinformacji. Budowanie procesów w aplikacji, które powstrzymają publikację plików z zamazanym lub usuniętym certyfikatem (np. twarde blokady w systemie CMS).
 3. Ścisła współpraca z działem prawnym, aby regulamin portalu jasno określał, jakie narzędzia AI dziennikarze mogą wykorzystywać i jak mają je oznaczać, aby nie złamać standardów C2PA.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Projekty wdrażania rozwiązań antydezinformacyjnych dla dużych portali informacyjnych i redakcji (Media & Entertainment).
+* Rozwój korporacyjnych systemów do zarządzania cyfrowymi zasobami (Digital Asset Management - DAM).
+* Oprogramowanie finansowe KYC (Know Your Customer), gdzie autentyczność dokumentów tożsamości przesyłanych przez klientów musi być kryptograficznie weryfikowalna.
 
 ## Powiązania
 
-* [Kwantyzacja](Kwantyzacja) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [Context docs](Context-docs) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [AI slop](AI-slop) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [Osobista rada nadzorcza AI](Osobista-rada-nadzorcza-AI) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [KPI](KPI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
-* [ROI](ROI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
+* [Kwantyzacja](Kwantyzacja)
+* [Context docs](Context-docs)
+* [AI slop](AI-slop)
+* [Osobista rada nadzorcza AI](Osobista-rada-nadzorcza-AI)
+* [GenAI](GenAI)
 
 ## Typowe błędy / nieporozumienia
 
-* **Używanie skrótu bez wspólnej definicji.** Ten sam termin może znaczyć coś innego dla sprzedaży, IT, marketingu i zarządu, dlatego warto dopisać roboczą interpretację w dokumentacji projektu.
-* **Traktowanie pojęcia jako celu samego w sobie.** C2PA ma pomagać w decyzjach lub pracy operacyjnej, a nie zastępować analizę problemu, danych i odpowiedzialności.
-* **Brak przełożenia na działanie.** Jeśli po użyciu pojęcia nie wiadomo, kto co robi dalej, termin nie spełnił swojej funkcji.
+* **Myślenie, że C2PA blokuje "kopiuj-wklej".** To nie jest DRM (ochrona przed kopiowaniem, jak w Netflixie). Jeśli ktoś zrobi zwykłego screena pulpitu ze zdjęciem C2PA, to po prostu straci historię pliku. C2PA nie blokuje kradzieży, tylko udowadnia "oryginalność" po stronie twórcy.
+* **Ignorowanie wymagań sprzętowych.** PM planujący wdrożenie C2PA w startupie zapomina, że wsparcie dla bezpiecznych metadanych musi istnieć już na poziomie matrycy używanego sprzętu, a nie tylko w prostym skrypcie JS na backendzie.
+* **Zrównywanie znaku wodnego z C2PA.** Traktowanie technologii C2PA jako widocznego napisu na zdjęciu (który można po prostu obciąć w Paincie). C2PA to integralny łańcuch podpisów kryptograficznych zapisanych w pliku (a nie na jego wierzchu).

@@ -18,15 +18,13 @@ RAID Log jest „polisą ubezpieczeniową” PM-a i kluczowym narzędziem utrzym
 
 ## Jak to działa w praktyce
 
-RAID Log to najczęściej ustrukturyzowany, współdzielony dokument (np. w Excelu, Confluence lub dedykowanym systemie). PM zakłada go pierwszego dnia projektu i aktualizuje przez cały cykl życia delivery.
+W praktyce RAID Log działa jako "Tabela Śledcza", która zamienia zbiór anonimowych lęków i opóźnień na wylistowane dowody z imieniem, nazwiskiem i deadline'em dla odpowiedzialnych.
 
-Każda z 4 sekcji rządzi się swoimi prawami:
-* Ryzyko musi mieć określone prawdopodobieństwo, wpływ i plan **mitigacji**.
-* Akcja musi mieć konkretnego właściciela i **due date**.
-* Problem musi mieć plan naprawczy i przypisany priorytet.
-* Zależność musi mieć określoną datę graniczna, do której druga strona musi dostarczyć swój element, aby nasz projekt nie zaliczył obsuwy.
+Działanie dzieli się na trzy kroki:
 
-Narzędzie to otwiera się na każdym tygodniowym statusie z klientem oraz na wewnętrznych przeglądach operacyjnych.
+1. **Wdrożenie Centralnej Księgi (The Master Ledger):** Utworzenie na pierwszej linii frontu dokumentu z 4 zakładkami (Risks, Actions, Issues, Dependencies) i zabicie tradycji "omawiania ustnego problemów na korytarzu".
+2. **Kwantyfikacja i Przypisanie Władzy (Assigning Owners):** Do każdej linii ryzyka lub akcji, PM bezlitośnie dokleja jedno konkretne "Nazwisko" i termin ostateczny (Due Date). Koniec z mglistym hasłem "Będziemy to robić".
+3. **Cotygodniowe Polowanie (The RAID Status Call):** PM wyciąga tablicę i "odpytuje zarząd i programistów" na żywo z tych wierszy, które palą się na czerwono. Eliminuje to ze spotkań chaos i skupia cały ogień projektowy tylko i wyłącznie na rozwiązywaniu tzw. "Wąskich Gardeł".
 
 ## Przykład z projektu
 

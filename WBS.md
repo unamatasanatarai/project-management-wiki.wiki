@@ -16,9 +16,13 @@ Dla PM-a to fundament projektu: jeśli czegoś nie ma na drzewie WBS, oznacza to
 
 ## Jak to działa w praktyce
 
-Projekt dzieli się kaskadowo od góry do dołu. Na samym szczycie (Poziom 1) jest nazwa projektu. Niżej (Poziom 2) są główne fazy lub kluczowe produkty dostarczane (Deliverables). Schodzi się tak w dół, aż do osiągnięcia tzw. Pakietów Prac (Work Packages) na najniższym poziomie.
+W praktyce WBS (Work Breakdown Structure) to "Siekanie Słonia". Służy do zniszczenia ogólnego hasła (np. "Budujemy Portal Bankowy") tnąc go powoli, strukturalnie na malutkie, operacyjne kawałki do momentu, w którym dany element da się wycenić co do dolara.
 
-Zasada operacyjna WBS to **Reguła 100%**: suma pracy na niższych poziomach musi w 100% odpowiadać pracy na poziomie nadrzędnym. Nie może tam być żadnych luk ani „luźnych”, nieprzypisanych zadań. WBS nie pokazuje chronologii (co po czym) – pokazuje wyłącznie strukturę zawartości.
+Działanie dzieli się na trzy kroki:
+
+1. **Podział na Główne Filary (Deliverables):** Podzielenie finalnego "Czegoś" na największe klocki fizyczne. Portal Bankowy dzieli się na: 1.0 Front-end, 2.0 Back-end bazy danych, 3.0 Integrację z ZUS, 4.0 Certyfikat Bezpieczeństwa.
+2. **Kaskadowe Rozdrabnianie (Decomposition):** Zejście w dół drzewa, rozbijając klocek "2.0 Back-end" na mniejsze części "2.1 Skrypt Rejestracji", "2.2 Baza SQL", upewniając się rygorystycznie (Zasada 100%), że gałęzie poniżej całkowicie i bezstratnie budują element wyżej.
+3. **Pakiety Robocze (Work Packages):** Zejście na sam dół liści (Zwykle zajmujące inżynierom nie dłużej niż 80h i nie mniej niż 8h pracy). PM przypisuje do najmniejszego klocka (Np. Kodowanie Formularza Rejestracji) nazwisko programisty, ramy czasowe oraz dokładny budżet finansowy do spalenia.
 
 ## Przykład z projektu
 
@@ -46,10 +50,9 @@ Zasada operacyjna WBS to **Reguła 100%**: suma pracy na niższych poziomach mus
 
 ## Gdzie to się pojawia
 
-* Faza inicjacji i planowania zakresu projektu (Scope Management).
-* Warsztaty techniczne i architektoniczne z zespołem deweloperskim.
-* Tworzenie SOW (Statement of Work) dla podwykonawców.
-* Szacowanie kosztów (Cost Estimation) i budowanie struktury kont kosztowych.
+* Przy podpisywaniu rygorystycznych kontraktów fixed-price, gdzie całe drzewo WBS staje się załącznikiem prawnym (Umowa o Dzieło) chroniącym firmę deweloperską przed zjawiskiem "Doróbcie nam jeszcze tylko ten mały darmowy przycisk" (Scope Creep).
+* W wycenie całego projektu, sumując wartości finansowe wyliczone od samego dna (Bottom-up Estimating), co jest najdokładniejszą i najnudniejszą metodą wyceniania kosztów w całym PMBOK-u.
+* Na pierwszych wejściach oprogramowania klasy MS Project czy Jira (Gdzie Struktura WBS to np. Epic -> Feature -> User Story -> Task), przenosząc teorię na tablice programistów.
 
 ## Powiązania
 
@@ -59,9 +62,9 @@ Zasada operacyjna WBS to **Reguła 100%**: suma pracy na niższych poziomach mus
 
 ## Typowe błędy / nieporozumienia
 
-* **Mylenie WBS z listą zadań (To-Do list) lub harmonogramem.** Wpisywanie do WBS czynności typu „Zadzwoń do klienta”, „Spotkanie statusowe”. WBS musi skupiać się na **rzeczownikach i rezultatach** (rzeczach, które powstaną), a nie na czasownikach (działaniach).
-* **Zbyt głębokie rozbijanie struktury.** Schodzenie do poziomu 8, gdzie pojedyncze pakiety prac trwają po pół godziny. Powoduje to paraliż zarządczy. Optymalna zasada to tzw. reguła 8/80 (pakiet prac nie powinien być mniejszy niż 8 godzin i większy niż 80 godzin).
-* **Łamanie reguły 100%.** Dodawanie do podpoziomów rzeczy, które wykraczają poza definicję elementu nadrzędnego, co drastycznie rozmywa budżet i zakres projektu.
+* **Rozbijanie Czasowników Zamiast Rzeczowników.** PM w panice tworzy gałęzie WBS z nazwami "Spotykanie się", "Rozmawianie", "Kodowanie", podczas gdy standard wymusza cięcie na *produkty*: "Zatwierdzony Dokument", "Zbudowany Moduł Logowania". WBS to inwentaryzacja rzeczy, nie kalendarz akcji.
+* **Ignorowanie Słownika (Brak WBS Dictionary).** Narysowanie pięknego drzewa z hasłem "Moduł Płatności" i oddanie go programistom. Brak osobnego dokumentu tekstowego z opisem do każdego klocka z dokładnymi wymogami (WBS Dictionary), powoduje natychmiastowe rozminięcie się z oczekiwaniami Sponsora.
+* **Rozbijanie do Granic Absurdu (Paraliż Mikrozarządzania).** Zejście w drzewie WBS tak nisko, że inżynier zarabiający 30k dostaje paczkę roboczą (Work Package) zwaną "Zmień kolor czcionki". Pakiety rzędu 15 minut zmuszają PM-a do całodniowego przesuwania karteczek zamiast zarządzania systemem (Zasada 8-80h).
 
 ## Różnica między WBS a Backlogiem Produktu
 

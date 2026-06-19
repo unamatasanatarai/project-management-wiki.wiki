@@ -16,17 +16,13 @@ Dla PM-a i PO to narzędzie ograniczania sporów przy odbiorze. Dobrze zapisane 
 
 ## Jak to działa w praktyce
 
-Acceptance Criteria powinny powstać przed rozpoczęciem pracy albo najpóźniej w refinement. Mogą mieć formę listy warunków, scenariuszy Given / When / Then albo prostych reguł biznesowych.
+W praktyce Acceptance Criteria (AC) to kontrakt między biznesem a zespołem wytwórczym, który bezwzględnie określa punkt zakończenia pracy nad danym wymaganiem.
 
-Dobre kryteria:
+Działanie dzieli się na trzy kroki:
 
-* są sprawdzalne,
-* opisują zachowanie z perspektywy użytkownika lub procesu,
-* uwzględniają ważne wyjątki,
-* nie opisują szczegółów implementacji, jeśli nie są konieczne,
-* są zrozumiałe dla biznesu, QA i developera.
-
-Acceptance Criteria nie zastępują pełnej analizy wymagań, ale pomagają zamienić wymaganie na testowalny zakres.
+1. **Wspólna definicja (Refinement):** PM, Tester i Programista wspólnie z klientem ustalają zestaw twardych warunków, jakie musi spełniać dany element (np. "Przycisk KUP ma kolor czerwony, a płatność BLIK przechodzi w 3 sekundy").
+2. **Przekucie na testy:** Dział QA przepisuje zapisane warunki wprost na scenariusze testowe (Test Cases) jeszcze przed napisaniem pierwszej linijki kodu.
+3. **Jedynkowa weryfikacja (0-1):** Podczas Review biznes ocenia gotowy produkt wyłącznie przez pryzmat tych kryteriów. Jeżeli chociaż jedno kryterium nie jest spełnione – funkcja zostaje odrzucona.
 
 ## Przykład z projektu
 
@@ -51,37 +47,22 @@ Acceptance Criteria nie zastępują pełnej analizy wymagań, ale pomagają zami
 
 ## Gdzie to się pojawia
 
-Acceptance Criteria pojawiają się w:
-
-* user stories,
-* wymaganiach funkcjonalnych,
-* backlog refinement,
-* sprint planning,
-* testach QA,
-* UAT,
-* odbiorze deliverables.
-
-W codziennej pracy developer i QA używają ich jako praktycznej odpowiedzi na pytanie: „co dokładnie ma działać?”.
+* Sesje Backlog Refinement i Sprint Planning w metodykach Agile.
+* Proces akceptacji (User Acceptance Testing - UAT) przed wydaniem na produkcję.
+* Sporządzanie formalnych kontraktów (SoW), gdzie AC stanowią podstawę odbioru finansowego.
+* Tworzenie biletów (Issue/Tickets) w narzędziach typu Jira, Trello, Asana.
 
 ## Powiązania
 
-* [User Story](User-Story) - najczęstszy kontekst użycia acceptance criteria.
-* [DoD](DoD) - szerszy zestaw warunków ukończenia pracy.
-* [QA / Tester](QA-Tester) - QA korzysta z kryteriów przy testach.
-* [Requirements](Requirements) - acceptance criteria doprecyzowują wymagania.
-* [Approval / Sign-off](Approval-Sign-off) - akceptacja często opiera się na spełnieniu kryteriów.
-* [Use Case](Use-Case) - scenariusze use case mogą dostarczać kryteriów odbioru.
+* [User Story](User-Story)
+* [DoD](DoD)
+* [QA / Tester](QA-Tester)
+* [Requirements](Requirements)
+* [Approval / Sign-off](Approval-Sign-off)
+* [Use Case](Use-Case)
 
 ## Typowe błędy / nieporozumienia
 
-* Kryteria zbyt ogólne, np. „działa poprawnie”. To nie daje podstawy do testów.
-* Brak przypadków negatywnych. System musi zachowywać się poprawnie także przy błędnych danych.
-* Pisanie kryteriów po implementacji. Wtedy służą bardziej obronie gotowego rozwiązania niż uzgodnieniu pracy.
-* Mylenie acceptance criteria z DoD. Acceptance Criteria dotyczą konkretnego elementu, DoD dotyczy standardu ukończenia pracy.
-* Brak wspólnego review z QA i developerem. Kryteria muszą być zrozumiałe dla osób, które będą budować i testować.
-
-## Różnica między Acceptance Criteria a Success Criteria
-
-Acceptance Criteria dotyczą odbioru konkretnej funkcji, user story lub deliverable. Success Criteria dotyczą oceny sukcesu całego projektu lub inicjatywy.
-
-Przykład: „link resetu hasła wygasa po 30 minutach” to acceptance criterion. „liczba zgłoszeń do supportu w sprawie resetu hasła spada o 50%” to success criterion.
+* **Subiektywne formułowanie warunków.** Używanie zwrotów typu "strona musi działać szybko" lub "interfejs ma być ładny". Należy używać twardych danych: "czas ładowania < 1,5s", "zgodność z makietą Figma v1.2".
+* **Pisanie AC po fakcie.** Dopisanie kryteriów akceptacji przez programistę dopiero wtedy, gdy kod został już napisany, po to, aby "zalegalizować" wykonaną pracę w oczach audytora.
+* **Mylenie AC z Definition of Done (DoD).** Wpisywanie do AC ogólników, które dotyczą wszystkich zadań (np. "kod przeszedł code review", "kod posiada testy jednostkowe"). Takie punkty należą do DoD, a nie do AC pojedynczego wymagania.

@@ -16,20 +16,13 @@ Dla klienta i sponsora PM jest punktem kontaktu oraz właścicielem przejrzysto�
 
 ## Jak to działa w praktyce
 
-PM planuje i monitoruje projekt, ale nie robi wszystkiego sam. Pracuje z BA, PO, architektem, developerami, QA, klientem, sponsorem i vendorami.
+W praktyce Project Manager (PM) jest twardą "Tarczą i Mieczem" projektu. Rozdziela decyzyjność, walczy o uwalnianie blokad (Blockers) i egzekwuje procedury wytwórcze.
 
-Typowe zadania PM-a:
+Działanie dzieli się na trzy kroki:
 
-* planowanie zakresu, czasu i budżetu,
-* prowadzenie statusów i raportowania,
-* zarządzanie ryzykami, problemami i zależnościami,
-* pilnowanie change control,
-* koordynacja komunikacji z klientem i interesariuszami,
-* eskalowanie blockerów,
-* organizacja governance,
-* zamykanie etapów i całego projektu.
-
-Dobry PM nie tylko pyta „czy zadanie jest zrobione?”. Pyta też, czy projekt nadal dowozi wartość, czy decyzje są jasne i czy zespół ma warunki do pracy.
+1. **Opanowanie Trójkąta Ograniczeń (The Iron Triangle):** PM żongluje Zakresem (Scope), Budżetem (Budget) i Czasem (Time). Zawsze dba o to, by zmiana jednego z tych elementów wymuszała zmianę innych (np. "Chcecie nową funkcję, to odkładamy Deadline o tydzień").
+2. **Centralny Punkt Escalacji (Blocker Resolution):** Zespół uderza o ścianę (np. brak licencji dla serwera). Zadaniem PMa jest opuścić zespół, pójść do zarządu, wyrwać tę licencję "siłą" z gardła działu finansów i "odmrozić" pracę inżynierów.
+3. **Formalne Dowodzenie Certyfikowane (Governance/Reporting):** Kiedy zespół koduje aplikację, PM równolegle tworzy ślad audytowy i raporty postępu w celu komunikowania tego do Key Stakeholders. Informuje sponsorów o odchyleniach, zanim małe rysy przekształcą się w wielką dziurę finansową.
 
 ## Przykład z projektu
 

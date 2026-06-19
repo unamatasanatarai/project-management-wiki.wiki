@@ -16,18 +16,13 @@ Dla PM-a phase daje naturalne punkty sprawdzenia: czy mamy wymagane decyzje, czy
 
 ## Jak to działa w praktyce
 
-Każda faza powinna mieć jasny cel i kryteria zakończenia. Przykładowe fazy w projekcie IT:
+W praktyce Faza pozwala Zarządowi uciąć finansowanie złego projektu na wczesnym etapie, zapobiegając utopieniu wielomilionowego budżetu.
 
-* discovery,
-* analiza wymagań,
-* projekt rozwiązania,
-* development,
-* testy,
-* wdrożenie,
-* stabilizacja,
-* zamknięcie.
+Działanie dzieli się na trzy kroki:
 
-W modelu waterfall fazy często następują po sobie formalnie. W Agile fazy mogą być lżejsze i bardziej iteracyjne, np. discovery, MVP, kolejne releasy. Ważne, żeby faza miała praktyczny sens, a nie była tylko nazwą w planie.
+1. **Rozkrojenie Wielkiego Kawałka (Decomposition):** PM dzieli gigantyczny projekt na np. 3 potężne bloki o konkretnym celu (np. Faza 1: "Zbadanie rynku przed uruchomieniem fabryki").
+2. **Definicja Kryteriów Wyjścia (Exit Criteria):** Dla każdej Fazy zdefiniowany jest twardy zestaw "Dowodów Rzeczowych" (np. "Musimy mieć podpisane 50 listów intencyjnych od rolników").
+3. **Bramkowanie Inwestycyjne (Stage Gate / Go-NoGo):** Na koniec Fazy Zarząd wykonuje posiedzenie. Jeżeli Exit Criteria zostały uwalone, projekt umiera na końcu tej Fazy. Tracimy mały budżet Fazy, a nie gigantyczny budżet całej inicjatywy.
 
 ## Przykład z projektu
 

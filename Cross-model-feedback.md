@@ -16,15 +16,19 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się Cross model feedback. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce Cross Model Feedback to wykorzystanie zaawansowanego modelu AI (np. GPT-4) do sprawdzania "pracy domowej" odrabianej masowo przez znacznie tańszy model AI (np. GPT-3.5), by ratować budżet bez utraty jakości.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy Cross model feedback staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Podział Ról (Generator i Recenzent):** PM konfiguruje architekturę, w której tani model służy jako "Generator" (pisze setki tysięcy słabych odpowiedzi z błędami), a najdroższy model ustawiony jest na końcu jako "Recenzent".
+2. **Zdefiniowanie Ram Oceny:** PM koduje precyzyjny prompt dla "Recenzenta" (np. "Jesteś lekarzem onkologiem. Sprawdź poniższą odpowiedź pod kątem błędów medycznych. Jeśli znajdziesz jakikolwiek, odrzuć tekst").
+3. **Pętla Samonaprawcza:** Gdy tani model popełnia błąd, drogi model go łapie i wysyła informację zwrotną (Feedback) bezpośrednio do taniego modelu ("Masz błąd w akapicie drugim. Popraw to"), zmuszając go do wygenerowania nowej, bezpiecznej wersji.
 
 ## Przykład z projektu
 
 ### Zabezpieczanie chatbota medycznego przed udzielaniem groźnych porad (Hallucinations)
 
-#### Krok 1: Architektura oparta na dwóch modelach (Generator i Ewaluator)
+#### Krok 1: Architektura oparta na dwóch models (Generator i Ewaluator)
 1. Firma medyczna uruchamia bota odpowiadającego na pytania pacjentów o dawkowanie suplementów.
 2. Model A (np. tańszy i szybszy GPT-3.5) jest "Generatorem". Słucha pytań pacjentów i pisze odpowiedzi w locie, co zajmuje ułamki sekund i generuje niskie koszty w chmurze.
 3. Istnieje ryzyko, że Model A zacznie halucynować, polecając przedawkowanie witaminy.
@@ -43,22 +47,20 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Prowadzenie precyzyjnych rejestrów (Logs) błędów wyłapanych przez Model B. Jeśli "Strażnik" blokuje 40% odpowiedzi "Generatora", PM wie, że trzeba przebudować główny prompt "Generatora" lub dostarczyć mu lepsze dane, ponieważ proces samokorekty staje się "wąskim gardłem" wydajności.
 3. Edukowanie klienta, że AI może "recenzować" AI. Kiedy biznes domaga się zatrudnienia 50 lekarzy do sprawdzania logów bota, PM udowadnia, że za ułamek tej ceny można zbudować pętlę weryfikacyjną "Cross-Model Feedback" i skierować lekarzy tylko do najtrudniejszych konfliktów.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Budowa systemów agentowych i autonomicznych obiegów pracy w AI (Agentic Workflows).
+* Próby drastycznej optymalizacji kosztów serwerowych w generowaniu tysięcy zapytań (Cost Optimization).
+* Konstruowanie "bramek jakości" (Quality Gates) przed wpuszczeniem odpowiedzi AI do konsumenta końcowego.
 
 ## Powiązania
 
-* [C2PA](C2PA) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [Kwantyzacja](Kwantyzacja) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [Context docs](Context-docs) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [AI slop](AI-slop) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [KPI](KPI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
-* [ROI](ROI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
+* [C2PA](C2PA)
+* [Kwantyzacja](Kwantyzacja)
+* [Context docs](Context-docs)
+* [AI slop](AI-slop)
+* [KPI](KPI)
+* [ROI](ROI)
 
 ## Typowe błędy / nieporozumienia
 

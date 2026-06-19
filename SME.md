@@ -16,19 +16,13 @@ Dla BA i PM-a SME jest źródłem prawdy dziedzinowej. Bez SME wymagania mogą w
 
 ## Jak to działa w praktyce
 
-SME uczestniczy w warsztatach, review wymagań, analizie wyjątków, walidacji rozwiązania i UAT. Może pochodzić z biznesu, operacji, compliance, technologii, finansów lub innego specjalistycznego obszaru.
+W praktyce SME to "Człowiek Z Linii Frontu". Niszczy założenia programistów, którzy pracują za biurkiem i nie mają pojęcia jak proces wygląda w fizycznej rzeczywistości fabryki czy banku.
 
-Typowe zadania:
+Działanie dzieli się na trzy kroki:
 
-* wyjaśnianie procesu i reguł biznesowych,
-* wskazywanie wyjątków i przypadków brzegowych,
-* walidacja wymagań,
-* udział w warsztatach,
-* ocena wpływu zmian,
-* wsparcie UAT,
-* wyjaśnianie decyzji dziedzinowych zespołowi.
-
-SME powinien być dostępny w kluczowych momentach, nie tylko na początku. Pytania dziedzinowe zwykle pojawiają się także w trakcie implementacji i testów.
+1. **Namierzenie (Expert Elicitation):** Project Manager ignoruje tytuły dyrektorskie w hierarchii firmy i znajduje fizycznego pracownika, który codziennie obsługuje proces, który ma zostać zautomatyzowany (np. operatora wózka widłowego).
+2. **Krótkie Wyciąganie Wiedzy (Focused Workshops):** Ze względu na to, że eksperci są bardzo zapracowani pracą operacyjną, PM zwołuje 30-minutowe sesje celowane, mające zderzyć makietę systemu wprost z prawami fizyki z życia eksperta.
+3. **Pieczęć Odbiorcza (SME Sign-off):** Pod koniec tworzenia kodu, przed wypuszczeniem na produkcję, SME zapraszany jest na krótkie "Jazdy próbne" (UAT), a bez jego autorytetu nikt w firmie nie może zalegalizować produktu.
 
 ## Przykład z projektu
 

@@ -16,8 +16,13 @@ Dla PM-a to kluczowe narzędzie do zachowania spokoju i stabilności – rezerwy
 
 ## Jak to działa w praktyce
 
-* **Contingency Reserve:** Wyliczana matematycznie na bazie rejestru ryzyk (np. „Mamy 20% szans, że integracja z kurierem się przedłuży, co kosztowałoby 10 000 PLN, więc odkładamy do Contingency 2000 PLN”). **Tym budżetem dysponuje samodzielnie PM**.
-* **Management Reserve:** Dodatkowy narzut procentowy na cały projekt (np. 5-10% wartości budżetu) na rzeczy, których nikt nie był w stanie przewidzieć (np. nagła zmiana prawa). **Ten budżet jest zamrożony na poziomie sponsora/zarządu** – PM musi złożyć formalny wniosek, aby z niego skorzystać.
+W praktyce Rezerwy to twarda gotówka odkładana na osobne "subkonta", chroniąca projekt przed nagłymi katastrofami. Bez rezerw każda awaria wymusza natychmiastowe zatrzymanie projektu i żebranie u Sponsora o budżet.
+
+Działanie dzieli się na trzy kroki:
+
+1. **Wycena Ryzyk Zdefiniowanych (Contingency Reserve):** PM matematycznie szacuje ryzyka ("Mamy 20% szans na opóźnienie wycenione na 10 tys. zł"). Odkłada do budżetu te kwoty jako "Contingency" i dysponuje nimi **samodzielnie** na wypadek zmaterializowania się tych znanych ryzyk.
+2. **Zabezpieczenie przed Katastrofą (Management Reserve):** Sponsor lub zarząd odkłada dodatkowy procent (np. 10% budżetu) na rzeczy całkowicie nieprzewidywalne (tzw. "Unknown-Unknowns" - np. bankructwo podwykonawcy). PM **nie ma** do niego dostępu bez zgody zarządu.
+3. **Uwalnianie lub Zwracanie Budżetu:** Kiedy ryzyko mija i zagrożenie się nie realizuje, niewykorzystana rezerwa Contingency wraca do firmy jako czysty zysk, zamiast być przejadana na dodatkowe "nice-to-have" funkcje.
 
 ## Przykład z projektu
 
@@ -39,18 +44,17 @@ Dla PM-a to kluczowe narzędzie do zachowania spokoju i stabilności – rezerwy
 2. Rozróżnianie "Paddingu" od rezerwy. "Padding" to ukrywanie kosztów (np. programista mówi, że robił coś 4 dni, podczas gdy zajęło mu to 2). PM musi zwalczać padding, przenosząc ten czas jako jawną i oficjalną rezerwę w budżecie.
 3. Bezwzględne przestrzeganie "Management Reserve". Jeśli dojdzie do eskalacji i PM użyje pieniędzy z puli "Management" bez zgody Sponsora, ryzykuje zwolnieniem, ponieważ narusza zasady autoryzacji wydatków korporacyjnych (Governance).
 
-
 ## Gdzie to się pojawia
 
-* Rejestr ryzyk projektu (Risk Register) jako kolumna z wyceną finansową skutków.
-* Kalkulacje budżetowe (Cost Baseline zawiera Contingency, ale nie zawiera Management Reserve).
-* Wnioski o dodatkowe fundusze kierowane do Komitetu Sterującego.
+* Oceny kosztorysów i tworzenie budżetów bazowych na etapie planowania projektu (Cost Baseline).
+* Zgłoszenia formalnych ryzyk i incydentów do Komitetu Sterującego.
+* Narzędzia śledzenia marży projektu (Margin Tracking) przed zakończeniem prac.
 
 ## Powiązania
 
-* [Risk Register](Risk-Register) - baza danych, która określa i uzasadnia wielkość Contingency Reserve.
-* [Cost Baseline](Cost-Baseline) - budżet bazowy, do którego dokleja się rezerwy celowe.
-* [Change Control](Change-Control) - proces wymagany do uwolnienia funduszy z Management Reserve.
+* [Risk Register](Risk-Register)
+* [Cost Baseline](Cost-Baseline)
+* [Change Control](Change-Control)
 
 ## Typowe błędy / nieporozumienia
 

@@ -16,21 +16,13 @@ Dla PM-a projekt jest jednostką zarządzania. Pozwala ustalić, co jest w zakre
 
 ## Jak to działa w praktyce
 
-Projekt zwykle zaczyna się od potrzeby biznesowej, business case albo decyzji sponsora. Potem powstaje zakres wysokiego poziomu, plan, zespół, governance i mechanizm raportowania.
+W praktyce Projekt izoluje zespół od bieżączki operacyjnej (BAU), skupiając budżet celowo wokół stworzenia czegoś, czego w organizacji wcześniej nie było.
 
-W praktyce projekt wymaga zarządzania:
+Działanie dzieli się na trzy kroki:
 
-* zakresem,
-* czasem,
-* budżetem,
-* jakością,
-* ryzykiem,
-* interesariuszami,
-* komunikacją,
-* zmianami,
-* zależnościami.
-
-Projekt nie musi być prowadzony waterfall. Może działać w Agile, hybrydowo albo iteracyjnie. Ważne jest to, że istnieje ograniczony cel i odpowiedzialność za dowiezienie zmiany.
+1. **Uruchomienie Puli Zasobów (Temporary Organization):** Powołuje się strukturę zarządzającą od zera, wyciągając konkretnych pracowników ze swoich codziennych obowiązków na z góry określony czas (np. na okres próbny 6 miesięcy).
+2. **Dowiezienie Wartości z Ograniczeniami (Iron Triangle constraints):** Menedżer bezlitośnie ściska trzy twarde wektory - Zakres (Nie budujemy niczego więcej!), Budżet (Musimy uciąć opłacanie tych testerów!) oraz Czas (Nie możemy programować 2 lata).
+3. **Oficjalne Uśmiercenie Projektu (Handover and Closure):** Projekt oddaje wdrożony system informatyczny z rąk deweloperów do rąk normalnych administratorów i jako "Tymczasowa Jednostka Wytwórcza" ulega natychmiastowemu i ostatecznemu zamknięciu.
 
 ## Przykład z projektu
 

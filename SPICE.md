@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się SPICE. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce SPICE jest programowaniem modelu sztucznej inteligencji, ale przy użyciu języka ludzkiego. Zamiast zadawać modelowi jedno proste pytanie (co skutkuje byle jaką odpowiedzią), obudowuje się polecenie rygorystycznym rygorem sytuacyjnym.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy SPICE staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Ustalenie Roli i Scenografii (Setting & Persona):** Zmuszenie modelu do wejścia w twarde ramy eksperckie (np. "Jesteś surowym inżynierem bezpieczeństwa na poziomie Seniorskim. Siedzisz w instytucji finansowej"). To obcina modelowi kreatywność i zmusza go do szukania odpowiedzi w konkretnych rejonach swojej wagi neuronowej.
+2. **Wstrzyknięcie Prawdy Obiektywnej (Information & Context):** Wrzucenie w treść prompta twardych dokumentów (np. całego raportu błędów z systemu logowania) i zablokowanie modelowi prawa do wymyślania odpowiedzi na nowo (tzw. halucynacji).
+3. **Formatowanie Zwracanych Danych (Execution):** Ostatnia faza to twarde żądanie formatu, którego oczekuje maszyna na końcu łańcucha technologicznego (np. "Zwróć odpowiedź WYŁĄCZNIE jako obiekt JSON, nie pisz nic innego"). Zapewnia to przewidywalność systemów informatycznych zagnieżdżających to AI.
 
 ## Przykład z projektu
 
@@ -49,10 +53,9 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Przy tworzeniu "Promptów Systemowych" w aplikacjach webowych, które w tle wysyłają do OpenAI polecenia od klientów.
+* Na warsztatach szkoleniowych dla programistów tworzących skrypty i agentów AI do automatyzacji firmy.
+* Podczas konstruowania skomplikowanych pytań dla Asystentów Copilot, aby uzyskać specjalistyczną dokumentację biznesową, na której polegać będzie Zarząd.
 
 ## Powiązania
 

@@ -16,13 +16,13 @@ Dla zarządu i klienta wiarygodny forecast to podstawa planowania biznesowego. J
 
 ## Jak to działa w praktyce
 
-Forecasting polega na odrzuceniu pobożnych życzeń („jakoś to dogonimy”) na rzecz twardej ekstrapolacji obecnych trendów wydajnościowych zespołu.
+W praktyce Forecast to zabijanie "pobożnych życzeń" matematyką. PM w raporcie nie polega na obietnicach zespołu ("nadrobimy to w weekend"). Rozciąga dotychczasową, twardą statystykę w przód i pokazuje Sponsorowi, w którym momencie uderzą w górę lodową.
 
-Typowe metody i obszary Forecastingu:
+Działanie dzieli się na trzy kroki:
 
-* **Prognoza harmonogramu (Schedule Forecast):** w projektach zwinnych opiera się na wskaźniku Velocity (wydajności). Jeśli zespół robi średnio 20 Story Points na sprint, a w backlogu zostało 100 punktów, forecast jasno wskazuje, że potrzeba jeszcze dokładnie 5 sprintów – niezależnie od tego, co zapisano w oryginalnym planie,
-* **Prognoza kosztowa (Financial Forecast / EAC - Estimate at Completion):** wyliczanie ostatecznego kosztu projektu w oparciu o aktualny Burn Rate (tempo przepalania budżetu) i wskaźniki EVM (CPI/SPI).
-* **Prognoza zasobowa (Resource Forecasting):** planowanie zapotrzebowania na specjalistów z wyprzedzeniem (np. forecast pokazuje, że za 2 miesiące w fazie testów będziemy potrzebować dodatkowych 3 testerów automatyzujących).
+1. **Zbieranie Twardych Faktów (Actuals):** PM podlicza bezwzględne liczby (ile wydaliśmy przez ostatnie 3 miesiące, jak wolno szło pisanie kodu). 
+2. **Brutalna Ekstrapolacja (Burn Rate):** Zakłada, że do końca projektu zespół będzie pracował w dokładnie tak samo (złym) tempie. Wylicza przewidywany koszt całkowity (EAC) i datę zamknięcia.
+3. **Prowokowanie Decyzji (Course Correction):** Pokazuje Zarządowi wyliczenia: "Nasz Forecast mówi, że zamiast wydać milion, wydamy dwa, a skończymy nie w maju, a w grudniu. Co tniemy z zakresu?".
 
 ## Przykład z projektu
 
@@ -47,17 +47,11 @@ Typowe metody i obszary Forecastingu:
 2. Odłączenie optymizmu od danych (Trend vs Nadzieja). Zespoły zawsze mówią "Zaczniemy pracować szybciej w przyszłym miesiącu, bo już się nauczyliśmy". Dobry PM odpowiada: "Zrobię Forecast w oparciu o waszą aktualną, słabą wydajność z ostatnich 3 sprintów. Jeśli przyspieszycie, skoryguję go w dół w przyszłym miesiącu. Nie prognozuję na bazie nadziei".
 3. Aktualizacja "ETC" (Estimate to Complete) przy każdej zmianie. Jeśli do zespołu dołącza drogi senior developer, koszt miesięczny rośnie. PM natychmiast wrzuca wyższą stawkę do arkusza i wysyła Zarządowi zaktualizowany Forecast całego projektu. Brak niespodzianek na koniec to główny cel prognozowania.
 
-
 ## Gdzie to się pojawia
 
-Forecast pojawia się w:
-
-* comiesięcznych przeglądach finansowych portfolio projektów (Portfolio Financial Reviews) dla PMO i CFO,
-* systemach raportowania statusu (sekcje prognozowanej daty zakończenia - Forecasted Go-Live Date),
-* planowaniu obciążenia zasobów w firmie (Resource Capacity Planning),
-* wykresach typu Burn-up i Burndown jako linia trendu pokazująca przewidywany moment przecięcia osi czasu.
-
-PM odpowiada za to, by forecast był aktualizowany cyklicznie i nie opierał się na ślepym optymizmie, lecz na faktach inżynieryjnych.
+* Raporty statusowe (RAG/Status Reports), gdzie Forecast zderza się z Celem (Target), by uruchomić czerwoną lampkę dla Sponsora.
+* Posiedzenia komitetów sterujących (Steering Committees) w połowie trwania projektu.
+* Na wykresach spalania (Burndown/Burnup Charts), gdzie linia trendu brutalnie pokazuje datę dowiezienia zawartości.
 
 ## Powiązania
 

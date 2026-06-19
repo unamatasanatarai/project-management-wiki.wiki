@@ -16,15 +16,13 @@ Dla Project Managera to podstawowe narzędzie egzekwowania odpowiedzialności (a
 
 ## Jak to działa w praktyce
 
-Log jest prowadzony w formie współdzielonej tabeli (np. w Confluence, Excelu lub SharePoincie), do której dostęp mają wszyscy kluczowi interesariusze. Dobrą praktyką jest uzupełnianie go na żywo podczas spotkań lub maksymalnie do kilku godzin po ich zakończeniu.
+W praktyce Action/Decision Log (ADL) wymusza odpowiedzialność za to, co dzieje się po zakończeniu spotkania, chroniąc projekt przed amnezją decyzyjną.
 
-Typowe zadania przy prowadzeniu Action / Decision Loga:
-* precyzyjne zapisywanie podjętych decyzji wraz z uzasadnieniem,
-* rozbijanie ustaleń na konkretne, mierzalne akcje (Action Items),
-* przypisywanie do każdej akcji wyłącznie jednego właściciela (Owner),
-* definiowanie sztywnych, realnych terminów (Due Date),
-* regularny przegląd statusów (np. na początku każdego status meetingu),
-* linkowanie wpisów do powiązanych zadań w Jirze lub maili decyzyjnych.
+Działanie dzieli się na trzy kroki:
+
+1. **Rejestracja Decyzji (Decision):** PM natychmiast po zamknięciu dyskusji zapisuje ustalony kierunek (np. "Wykresy analityczne przeniesione do V2.0") wraz z krótkim uzasadnieniem (Rationale), by nikt nie podważał tego za miesiąc.
+2. **Definiowanie Akcji (Action):** Rozbicie decyzji na mierzalne zadania. Zamiast ogólnego "Trzeba poprawić środowisko", PM wpisuje "Zwiększyć pamięć bazy na środowisku DEV o 30%".
+3. **Przypisanie Właściciela i Terminów:** Każda akcja dostaje wyłącznie jednego właściciela (z imienia i nazwiska) oraz precyzyjną datę realizacji (Due Date). Akcje bez przypisanej daty i osoby są traktowane jako nieważne.
 
 ## Przykład z projektu
 
@@ -47,29 +45,23 @@ Typowe zadania przy prowadzeniu Action / Decision Loga:
 2. Uzupełnianie wpisów "na żywo" udostępniając ekran podczas spotkania (screen share), co wymusza od razu korekty i zatwierdzenie treści przez wszystkich obecnych.
 3. Odnoszenie się do Decision Logu jako ostatecznej tarczy w momencie, gdy interesariusz klienta chce po kilku miesiącach wrócić do odrzuconej koncepcji, twierdząc, że "nigdy się na to nie godził".
 
-
 ## Gdzie to się pojawia
 
-Action / Decision Log pojawia się w:
-* cyklicznych spotkaniach statusowych,
-* Alignment Meetings i warsztatach z klientem,
-* spotkaniach komitetu sterującego (Steering Committee),
-* procesie przekazywania projektu (handover),
-* sytuacjach kryzysowych i eskalacjach jako punkt odniesienia.
-
-W codziennej pracy PM korzysta z niego po każdym spotkaniu, gdzie zapadają jakiekolwiek wiążące ustalenia, oraz podczas przygotowywania Status Reportu.
+* Spotkania komitetu sterującego (Steering Committee) i spotkania zarządów.
+* Złożone warsztaty z klientem dotyczące wymagań (Discovery Workshops).
+* Cotygodniowe spotkania statusowe w dużych programach transformacyjnych.
+* Dokumentacja projektowa przekazywana podczas zamknięcia etapu (Phase Gate).
 
 ## Powiązania
 
-* [MoM](MoM) – Action / Decision Log stanowi kluczową, ustrukturyzowaną część notatki ze spotkania.
-* [Status Report](Status-Report) – otwarte akcje z loga o krytycznym znaczeniu są bezpośrednio raportowane wyżej.
-* [Governance Model](Governance-Model) – log określa ramy tego, jak i przez kogo decyzje są rejestrowane i zatwierdzane.
-* [Alignment Meeting](Alignment-Meeting) – spotkania te kończą się serią wpisów do loga w celu ujednolicenia kierunku.
+* [MoM](MoM)
+* [Status Report](Status-Report)
+* [Governance Model](Governance-Model)
+* [Alignment Meeting](Alignment-Meeting)
 
 ## Typowe błędy / nieporozumienia
 
-* Brak właściciela lub przypisanie grupy (np. „Zespół IT”). Jeśli każdy odpowiada za zadanie, to nie odpowiada nikt.
-* Zbyt ogólne opisy. Wpis „Poprawić integrację” nic nie znaczy. Prawidłowy wpis to: „Wystawić endpoint X dla środowiska UAT”.
-* Brak aktualizacji. Log, który leży nieużywany między spotkaniami, staje się bezwartościowym archiwum.
-* Mylenie akcji z zadaniami z backlogu. Log to nie Jira. Wpisuje się tu kluczowe punkty zwrotne i działania blokujące, a nie codzienne zadania programistyczne.
+* **Rozproszona odpowiedzialność.** Wpisanie w rubryce Właściciel nazwy całego departamentu (np. "Zespół IT" lub "Zarząd"). Kiedy zadanie przypisane jest do wszystkich, nikt go nie realizuje.
+* **Brak systematycznego przeglądu.** Prowadzenie ADL, do którego nikt nigdy nie zagląda. PM musi rozpoczynać każde spotkanie statusowe od rozliczenia czerwonych (przeterminowanych) wpisów z ADL z poprzedniego tygodnia.
+* **Mylenie ADL z backlogiem (Jirą).** Wrzucanie do ADL drobnych ticketów programistycznych (np. "poprawa literówki na stronie"). Log służy wyłącznie do rejestracji kamieni milowych i ustaleń strategicznych na poziomie całego projektu.
 

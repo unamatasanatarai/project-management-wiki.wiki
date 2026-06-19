@@ -16,14 +16,13 @@ Dla wykonawcy warsztat to narzędzie demaskowania ukrytych założeń klienta. P
 
 ## Jak to działa w praktyce
 
-Warsztat nie może być improwizacją. Wymaga rygorystycznego przygotowania agendy, wyboru technik (np. Event Storming, User Story Mapping, Design Sprint) oraz wyznaczenia moderatora (Facilitatora) – najczęściej analityka biznesowego (BA) lub PM-a.
+W praktyce warsztat to wyciągnięcie klienta z jego "mailowej strefy komfortu" i zamknięcie z nim zespołu technicznego w jednym pokoju (lub na wirtualnej tablicy), aby w 2 dni ułożyć zakres, który normalnie zająłby 2 miesiące.
 
-Typowe kroki przy organizacji Client Workshop:
-* zdefiniowanie celu warsztatu i oczekiwanych produktów końcowych (artefaktów),
-* zaproszenie odpowiednich osób ze strony klienta (biznes, technologia, decydenci),
-* przygotowanie przestrzeni roboczej (np. tablice Miro, Mural, karteczki post-it),
-* aktywne moderowanie sesji, pilnowanie czasu (Timeboxing) i ucinanie pobocznych dyskusji,
-* zebranie wniosków i przetworzenie ich na ustrukturyzowane wymagania (np. backlog).
+Działanie dzieli się na trzy kroki:
+
+1. **Agenda i Obecność Wymuszona:** PM wysyła twardą agendę z nakazem obecności osób decyzyjnych. ("Jeśli nie ma dyrektora magazynu od 10:00 do 12:00, nie omawiamy magazynu, bo i tak jego ludzie niczego bez niego nie zatwierdzą").
+2. **Moderacja Tablicy (Facilitation):** Podczas warsztatu, prowadzący (np. Analityk) fizycznie lub wirtualnie przesuwa karteczki (User Story Mapping) odzwierciedlające proces. Kiedy dział sprzedaży zaczyna kłócić się z działem IT u klienta, PM pozwala im zidentyfikować blokadę, a poboczne tematy ucina i wyrzuca do tzw. "Parking Lot".
+3. **Przekucie Artefaktów na Backlog:** Po warsztacie zespół wykonawcy zbiera dziesiątki karteczek z rozrysowanym procesem biznesowym i przekłada je na surowe, inżynieryjne zadania do wyceny w Jirze, wysyłając klientowi do twardej akceptacji jako wynik spotkania.
 
 ## Przykład z projektu
 
@@ -47,27 +46,22 @@ Typowe kroki przy organizacji Client Workshop:
 2. Zastosowanie techniki "Timeboxing". PM dyscyplinuje grupę, stawiając fizyczny lub wirtualny zegar i mówiąc: "Na moduł zwrotów mamy równe 45 minut. Jeśli nie zdecydujemy, parkujemy temat i przesuwamy harmonogram".
 3. Twarde bronienie czasu przerw (Breaks). Warsztat to olbrzymi wysiłek mentalny. Bez przerw na kawę co 90 minut, wydajność Klienta spada do zera, a podpisywane zgody stają się bezwiedne (co zemści się na etapie UAT).
 
-
 ## Gdzie to się pojawia
 
-Client Workshop pojawia się w:
-* fazie przedwdrożeniowej i analizie wstępnej (Discovery Phase),
-* procesie Pre-sales przy doprecyzowywaniu zapytań ofertowych (RFP),
-* starcie nowego, dużego etapu projektu (Kick-off),
-* sytuacjach kryzysowych, gdy projekt utknął i wymaga całkowitego przedefiniowania priorytetów (Pivot / Realignment).
-
-PM dba o to, by warsztat był efektywny biznesowo, a koszty jego organizacji (czas ekspertów) były uwzględnione w rozliczeniach handlowych.
+* Fazy analityczne na samym początku budowy systemu (Discovery Phase).
+* Sytuacje, gdzie dostawca ratuje projekt konkurencji, przejmując kod i próbując zrozumieć architekturę od klienta (Rescue Mission).
+* Duże planowania kwartalne w skalowanych zwinnych metodykach (PI Planning).
 
 ## Powiązania
 
-* [BA (Business Analyst)](BA) – analityk jest zazwyczaj merytorycznym liderem i projektantem ćwiczeń warsztatowych.
-* [Discovery Phase](Discovery-Phase) – warsztaty z klientem to podstawowa technika i esencja trwania fazy odkrycia.
-* [Alignment Meeting](Alignment-Meeting) – warsztat to rozbudowana, głęboka forma spotkania alignmentowego nakierowana na wypracowanie artefaktów.
-* [User Story Mapping](User-Story-Mapping) – jedna z najpopularniejszych zwinnych technik mapowania zakresu stosowana na warsztatach.
+* [BA (Business Analyst)](BA)
+* [Discovery Phase](Discovery-Phase)
+* [Alignment Meeting](Alignment-Meeting)
+* [User Story Mapping](User-Story-Mapping)
 
 ## Typowe błędy / nieporozumienia
 
-* Brak facylitacji. Pozwolenie na to, by warsztat zamienił się w chaotyczną kłótnię uczestników lub monolog jednej, najgłośniejszej osoby w pokoju. Moderator musi pilnować agendy i dawać przestrzeń każdemu ekspertowi.
-* Brak jasnego celu. Rozpoczynanie warsztatu bez określenia, co ma być jego efektem (np. „porozmawiajmy ogólnie o nowym systemie”). Kończy się to zmęczeniem ludzi i brakiem konkretnych wniosków.
-* Niewłaściwi uczestnicy. Sytuacja, w której na warsztat o wymaganiach biznesowych klient przysyła wyłącznie administratorów sieci, którzy nie znają procesów sprzedażowych firmy.
-* Brak podsumowania i akcji (Follow-up). Pozostawienie wypracowanych tablic Miro samym sobie. Po warsztacie PM musi przekształcić luźne notatki i rysunki w oficjalny dokument ustaleń lub strukturę zadań.
+* **Brak facylitacji.** Pozwolenie na to, by warsztat zamienił się w chaotyczną kłótnię uczestników lub monolog jednej, najgłośniejszej osoby w pokoju. Moderator musi pilnować agendy i dawać przestrzeń każdemu ekspertowi.
+* **Brak jasnego celu.** Rozpoczynanie warsztatu bez określenia, co ma być jego efektem (np. „porozmawiajmy ogólnie o nowym systemie”). Kończy się to zmęczeniem ludzi i brakiem konkretnych wniosków.
+* **Niewłaściwi uczestnicy.** Sytuacja, w której na warsztat o wymaganiach biznesowych klient przysyła wyłącznie administratorów sieci, którzy nie znają procesów sprzedażowych firmy.
+* **Brak podsumowania i akcji (Follow-up).** Pozostawienie wypracowanych tablic Miro samym sobie. Po warsztacie PM musi przekształcić luźne notatki i rysunki w oficjalny dokument ustaleń lub strukturę zadań.

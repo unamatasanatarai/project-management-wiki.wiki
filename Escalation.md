@@ -16,13 +16,13 @@ Wbrew powszechnej opinii, eskalacja to nie „donoszenie” ani przyznanie się 
 
 ## Jak to działa w praktyce
 
-Skuteczna eskalacja musi być ustrukturyzowana, obiektywna i pozbawiona emocji. Uruchamia się ją w oparciu o wcześniej uzgodnione poziomy i kryteria (np. przekroczenie progu tolerancji budżetu, brak odpowiedzi od innej linii biznesowej przez x dni).
+W praktyce Eskalacja to wyciągnięcie zawleczki z granatu, ale zrobione w białych rękawiczkach. Nie polega na rzuceniu problemu na biurko prezesa, lecz na zmuszeniu decydentów do wyboru jednej z przygotowanych przez Ciebie opcji.
 
-Dobre praktyki przy przeprowadzaniu eskalacji:
+Działanie dzieli się na trzy kroki:
 
-* **Zasada „No surprises” (brak zaskoczenia):** przed formalnym eskalowaniem problemu na wyższy poziom, poinformuj drugą stronę konfliktu, że podejmujesz taki krok,
-* **Przygotowanie opcji:** eskalacja nie polega na zrzuceniu problemu na managera z pytaniem „i co teraz?”. PM powinien przyjść z jasnym opisem sytuacji, analizą wpływu na projekt oraz rekomendowanymi 2-3 scenariuszami wyjścia,
-* **Forma pisemna:** eskalacja powinna mieć jasny ślad w dokumentacji (e-mail, RAID log) wraz z określeniem wymaganego czasu na decyzję.
+1. **Ostrzeżenie (Heads-up):** Zanim wyślesz maila piętro wyżej, mówisz drugiej stronie: "Nie mamy porozumienia, więc zgodnie z procedurą jutro przenoszę ten temat na dyrekcję, żeby nas odblokowali". Unikasz "donoszenia".
+2. **Pakowanie Problemu (Executive Summary):** Szef nie czyta 20 maili historii. PM pisze 3 zdania: Co stoi? Ile tracimy pieniędzy dziennie? Czego od Ciebie wymagam?
+3. **Zmuszenie do Wyboru (Bring Options):** PM kończy eskalację zdaniem: "Rekomenduję zatrudnić zewnętrznego konsultanta (Opcja A) lub obciąć zakres (Opcja B). Proszę o decyzję, inaczej zatrzymujemy prace". 
 
 ## Przykład z projektu
 
@@ -50,17 +50,11 @@ Dobre praktyki przy przeprowadzaniu eskalacji:
 2. Oddzielenie emocji od twardych faktów. Dobra eskalacja uderza w interesy, nie w ludzi. PM nie pisze: "Ten kierownik drugiego działu jest złośliwy". Pisze: "Mamy w firmie konflikt dwóch kluczowych priorytetów biznesowych. Proszę o wytyczne, który cel jest ważniejszy z punktu widzenia całej strategii".
 3. Wybór odpowiedniego momentu (Timing). Zbyt wczesna eskalacja uczy przełożonych, że PM nic nie potrafi sam załatwić w projekcie. Zbyt późna eskalacja kończy się katastrofą (Gdy urosną nieodwracalne kary umowne, prezes pyta: "Dlaczego mówisz mi o tym dopiero dziś?!").
 
-
 ## Gdzie to się pojawia
 
-Eskalacja pojawia się w:
-
-* codziennym zarządzaniu problemami (Issue Management) i usuwaniu blockerów,
-* raportach statusowych (gdzie punkty eskalowane są specjalnie oznaczane, np. kolor czerwony w systemie RAG),
-* posiedzeniach komitetów sterujących (Steering Committees), gdzie zarząd podejmuje decyzje eskalowane przez PM-ów,
-* zarządzaniu konfliktami personalnymi i zasobowymi w organizacji macierzowej.
-
-PM monitoruje stan projektu i decyduje o uruchomieniu eskalacji, zanim problem operacyjny przekształci się w niekontrolowany kryzys niszczący projekt.
+* Spotkania Komitetów Sterujących (Steering Committee), zbudowanych wprost do przepychania politycznych blokad.
+* Rejestry Ryzyka (RAID Logi), gdzie eskalacja jest formalną akcją przypisaną do właściciela po stronie Klienta.
+* Codzienne blokady (Blockers), gdy zespół developerski w Scrumie żąda od Scrum Mastera zdjęcia przeszkody z poziomu innej jednostki biznesowej.
 
 ## Powiązania
 

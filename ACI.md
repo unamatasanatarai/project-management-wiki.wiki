@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się ACI. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce ACI to całkowite oddanie kontroli nad miejscem i stawką za kliknięcie w ręce algorytmów uczenia maszynowego (Machine Learning) firmy Google.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy ACI staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie sprowadza się do trzech kroków:
+
+1. **Wgrywanie zasobów:** PM lub Marketer dostarcza surowe materiały (odseparowany tekst, filmy, pojedyncze grafiki) zamiast gotowych, posklejanych banerów.
+2. **Ustalenie limitów finansowych:** Skonfigurowanie docelowego kosztu konwersji (np. tCPI - Target Cost Per Install) lub kosztu akcji (tCPA).
+3. **Automatyczne testowanie A/B/X:** Algorytm sam składa z wrzuconych surowców miliony kombinacji reklam i wyświetla je w Google Play, YouTube czy wyszukiwarce. Na bieżąco promuje te mutacje, które przynoszą najtańszą instalację.
 
 ## Przykład z projektu
 
@@ -41,25 +45,20 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Zapewnienie bezbłędnej integracji narzędzi śledzących (SDK), aby algorytm otrzymywał poprawne sygnały o tym, jacy użytkownicy po instalacji faktycznie korzystają z aplikacji.
 3. Unikanie ręcznego modyfikowania kampanii (stawek, budżetu) częściej niż co kilkanaście dni, by nie zaburzać procesu "uczenia się" maszyny (Machine Learning).
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Kampanie skalujące bazę użytkowników w aplikacjach mobilnych (Mobile App Marketing).
+* Fazy wdrożenia nowego produktu na rynek mobilny (Go-to-Market Strategy).
+* Strategie User Acquisition prowadzonych przez agencje Performance Marketingu.
 
 ## Powiązania
 
-* [SPIN](SPIN) - powiązane pojęcie z tego samego obszaru: Marketing i Reklama.
-* [Kwiat lotosu](Kwiat-lotosu) - powiązane pojęcie z tego samego obszaru: Marketing i Reklama.
-* [AIDA](AIDA) - powiązane pojęcie z tego samego obszaru: Marketing i Reklama.
-* [PAS](PAS) - powiązane pojęcie z tego samego obszaru: Marketing i Reklama.
-* [KPI](KPI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
-* [ROI](ROI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
+* [KPI](KPI)
+* [ROI](ROI)
+* [LTV](LTV)
 
 ## Typowe błędy / nieporozumienia
 
-* **Używanie skrótu bez wspólnej definicji.** Ten sam termin może znaczyć coś innego dla sprzedaży, IT, marketingu i zarządu, dlatego warto dopisać roboczą interpretację w dokumentacji projektu.
-* **Traktowanie pojęcia jako celu samego w sobie.** ACI ma pomagać w decyzjach lub pracy operacyjnej, a nie zastępować analizę problemu, danych i odpowiedzialności.
-* **Brak przełożenia na działanie.** Jeśli po użyciu pojęcia nie wiadomo, kto co robi dalej, termin nie spełnił swojej funkcji.
+* **Zbyt szybkie ocenianie wyników.** Zatrzymywanie lub drastyczna zmiana budżetu kampanii po dwóch dniach. ACI potrzebuje minimum 7-14 dni tzw. "fazy nauki", podczas której system przepala trochę budżetu, by zbudować model statystyczny.
+* **Zbyt wąski wybór kreacji.** Dostarczenie systemowi tylko 1 grafiki i 1 nagłówka. Algorytm pozbawiony wariantów nie ma na czym pracować i nie będzie optymalizował kosztów instalacji.
+* **Nadmierne zawężanie stawek (tCPI).** Ustalenie zaporowo niskiej ceny za instalację (np. 1 PLN, podczas gdy rynkowa to 10 PLN). Kampania ACI w ogóle nie wystartuje, ponieważ algorytm uzna, że nie wygra żadnej aukcji reklamowej w tym budżecie.

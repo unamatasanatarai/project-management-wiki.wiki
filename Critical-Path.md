@@ -16,9 +16,13 @@ Dzięki temu PM może priorytetyzować monitoring, eskalacje i działania napraw
 
 ## Jak to działa w praktyce
 
-Najpierw identyfikuje się zadania, czas trwania i zależności. Potem ustala się najdłuższą sekwencję zadań prowadzącą do zakończenia projektu. Zadania na tej sekwencji mają zwykle zero lub minimalny float.
+W praktyce Critical Path pozwala PM-owi zignorować 80% zadań w projekcie i skupić całą swoją uwagę na tych 20%, których opóźnienie choćby o jeden dzień bezpowrotnie zniszczy ostateczny termin dostawy.
 
-Ścieżka krytyczna może się zmieniać, gdy zmienia się harmonogram, zakres albo rzeczywiste postępy.
+Działanie dzieli się na trzy kroki:
+
+1. **Mapowanie Zależności (Dependencies):** PM układa zadania w łańcuch. ("Testy nie ruszą bez Kodu, Kod nie ruszy bez Architektury, Architektura nie ruszy bez Wymagań").
+2. **Kalkulacja Najdłuższej Ścieżki:** PM oblicza, która ścieżka zadań zajmie najwięcej czasu. Ta ścieżka staje się "Krytyczna" – ma zapas czasu (Float) równy zero. Oznacza to, że choroba analityka piszącego Wymagania wprost opóźni datę oddania Kodu.
+3. **Ciągłe Monitorowanie i Kruszenie (Crashing):** Kiedy zadanie na Ścieżce Krytycznej opóźnia się, PM musi natychmiast wrzucić tam więcej ludzi (Crashing) lub spróbować robić zadania równolegle (Fast Tracking), aby nie dopuścić do przesunięcia daty Go-Live.
 
 ## Przykład z projektu
 
@@ -43,37 +47,27 @@ Najpierw identyfikuje się zadania, czas trwania i zależności. Potem ustala si
 2. Zrozumienie, że "Critical Path" jest ścieżką czasową, a nie priorytetową dla biznesu. Wstawienie luksusowego "Złotego Pudełka" z edycji kolekcjonerskiej może leżeć na ścieżce krytycznej (bo fabryka rzeźbi to 3 miesiące w Chinach), podczas gdy kluczowy moduł płatności ma krótki czas realizacji i leży poza nią.
 3. Aktualizowanie ścieżki w trakcie trwania projektu. Kiedy zadania poboczne (np. grafika) opóźnią się bardzo mocno, zużyją swój zapas czasowy i same staną się nową Ścieżką Krytyczną, zmieniając całą dynamikę zarządzania czasem przez PM-a.
 
-
 ## Gdzie to się pojawia
 
-Critical Path pojawia się w:
-
-* planowaniu harmonogramu,
-* Gantt chart,
-* analizie zależności,
-* status reportach,
-* eskalacjach opóźnień,
-* planowaniu działań naprawczych,
-* projektach waterfall i hybrydowych.
-
-W codziennej pracy pomaga odpowiedzieć: „które opóźnienie przesuwa datę końcową?”.
+* Tworzenie i optymalizowanie wykresów Gantta podczas startu projektu.
+* Dyskusje ze Sponsorem o tym, dlaczego nie można przyspieszyć dostawy ("Bo 9 kobiet nie urodzi dziecka w 1 miesiąc").
+* Planowanie działań ratunkowych (Recovery Plan) podczas dużych opóźnień.
 
 ## Powiązania
 
-* [Dependency](Dependency) - ścieżka krytyczna wynika z zależności.
-* [Float / Slack](Float-Slack) - zadania poza ścieżką krytyczną mogą mieć rezerwę.
-* [Gantt Chart](Gantt-Chart) - często pokazuje ścieżkę krytyczną.
-* [Schedule Baseline](Schedule-Baseline) - ścieżka krytyczna jest analizowana wobec planu bazowego.
-* [Timeline](Timeline) - pokazuje kluczowe terminy, choć mniej szczegółowo.
-* [Risk](Risk) - zadania krytyczne generują wysokie ryzyko harmonogramowe.
+* [Dependency](Dependency)
+* [Float / Slack](Float-Slack)
+* [Gantt Chart](Gantt-Chart)
+* [Schedule Baseline](Schedule-Baseline)
+* [Timeline](Timeline)
+* [Risk](Risk)
 
 ## Typowe błędy / nieporozumienia
 
-* Monitorowanie wszystkich zadań tak samo. PM powinien szczególnie pilnować ścieżki krytycznej.
-* Brak aktualizacji po zmianach. Ścieżka krytyczna może się przesunąć.
-* Mylenie ważności biznesowej z krytycznością harmonogramową. Ważne zadanie nie zawsze jest na ścieżce krytycznej.
-* Ignorowanie zależności zewnętrznych. Vendor lub klient może być elementem ścieżki krytycznej.
-* Brak planu reakcji. Samo oznaczenie ścieżki krytycznej nie usuwa ryzyka.
+* **Monitorowanie wszystkich zadań tak samo.** PM musi bezwzględnie priorytetyzować monitorowanie i "odblokowywanie" zadań zidentyfikowanych na Ścieżce Krytycznej, ignorując chwilowo pomniejsze zadania.
+* **Brak aktualizacji po zmianach.** Ścieżka krytyczna jest żywa. Jeśli PM nie nanosi rzeczywistych danych (Actuals) z Jira do narzędzia do planowania, traci wiedzę o tym, co obecnie blokuje projekt.
+* **Mylenie ważności biznesowej z krytycznością harmonogramową.** Stworzenie "ładnego logotypu" może być kluczowe dla prezesa (ważność biznesowa), ale wdrożenie nudnego skryptu migracji bazy danych może powstrzymywać uruchomienie 20 innych funkcji (Critical Path).
+* **Ignorowanie zależności zewnętrznych.** Ścieżką krytyczną nie kieruje tylko zespół deweloperski – może to być np. czekanie 60 dni na fizyczną dostawę sprzętu (Hardware) od vendora zewnętrznego.
 
 ## Różnica między Critical Path a milestone
 

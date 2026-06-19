@@ -16,15 +16,13 @@ Bez tych spotkań projekt szybko zderza się ze ścianą, ponieważ każdy reali
 
 ## Jak to działa w praktyce
 
-Spotkanie to nie jest zwykłym monologiem statusowym. To interaktywna sesja, na której zderza się różne perspektywy i szuka wspólnego mianownika. Sukces zależy od dobrego przygotowania agendy i zaproszenia osób decyzyjnych.
+W praktyce Alignment Meeting zdejmuje blokady wywołane sprzecznymi priorytetami między silosami w dużej organizacji. 
 
-Typowe zadania w ramach Alignment Meeting:
-* zdefiniowanie punktów spornych lub obszarów braku jasności przed spotkaniem,
-* prezentacja obecnego stanu wiedzy i propozycji rozwiązań,
-* moderowanie dyskusji tak, aby nie utknąć w detalach technicznych,
-* mapowanie zależności między zespołami,
-* zbieranie feedbacku i natychmiastowe adresowanie obaw (np. działu Compliance czy Security),
-* formalne przypieczętowanie wybranego kierunku działania.
+Działanie dzieli się na trzy kroki:
+
+1. **Wizualizacja konfliktu (Fact-finding):** PM organizuje spotkanie wyłącznie dla decydentów zwaśnionych działów (np. Marketing vs IT) i prezentuje twarde fakty bez emocji (np. ryzyko wycieku danych kontra straty ze wstrzymanej kampanii).
+2. **Budowa kompromisu (Trade-offs):** Facylitacja rozmowy mająca na celu wypracowanie rozwiązania pomostowego (np. zdjęcie restrykcji tylko z mało ważnej bazy), pozwalającego obu stronom osiągnąć część swoich celów.
+3. **Zablokowanie "My kontra Oni" (Sign-off):** Wymuszenie na uczestnikach potwierdzenia ustaleń na koniec spotkania. PM sporządza wspólny Action Plan (One-pager), pod którym podpisują się obaj dyrektorzy.
 
 ## Przykład z projektu
 
@@ -47,27 +45,21 @@ Typowe zadania w ramach Alignment Meeting:
 2. Przyjęcie roli bezstronnego facylitatora, który sprowadza dyskusję do cyfr, faktów i ryzyk, a nie próbuje "kibicować" któremuś z zespołów.
 3. Podsumowanie spotkania sformułowaniem: "Czy wszyscy tu obecni potwierdzają, że zgadzają się na to rozwiązanie i będą go bronić na zewnątrz?", aby zablokować ewentualny brak lojalności ustaleń po spotkaniu.
 
-
 ## Gdzie to się pojawia
 
-Alignment Meeting pojawia się w:
-* fazie inicjacji projektu i zbierania wymagań biznesowych,
-* momentach startu nowych etapów (Phases) lub dużych programów transformacyjnych,
-* sytuacjach, gdy dochodzi do Scope Creep lub zgłoszenia dużego Change Requestu (CR),
-* planowaniu kwartalnym (np. w ramkach SAFe / OKR).
-
-PM organizuje je zawsze wtedy, gdy widzi, że maile lub wiadomości na Slacku przestają wystarczać do wypracowania wspólnego stanowiska.
+* Start dużych programów (np. transformacja cyfrowa, migracja do chmury), gdzie ścierają się wizje Architektury, Biznesu i Bezpieczeństwa.
+* Reakcja na duży Scope Creep lub zgłoszenie Change Requestu mocno ingerującego w harmonogram.
+* Kwartalne planowanie priorytetów (PI Planning w SAFe lub ustalanie OKR-ów).
 
 ## Powiązania
 
-* [Action / Decision Log](Action-Decision-Log) – każde Alignment Meeting musi zakończyć się wpisami do rejestru akcji i decyzji.
-* [Stakeholder Management](Stakeholder-Management) – kluczowe narzędzie do zarządzania relacjami i oczekiwaniami trudnych interesariuszy.
-* [Kick-off Meeting](Kick-off-Meeting) – specyficzny, startowy rodzaj alignmentu dla całego zespołu i klienta.
-* [Scope](Scope) – alignment bezpośrednio definiuje i porządkuje granice tego, co wchodzi w zakres projektu.
+* [Action / Decision Log](Action-Decision-Log)
+* [Stakeholder Management](Stakeholder-Management)
+* [Kick-off Meeting](Kick-off-Meeting)
+* [Scope](Scope)
 
 ## Typowe błędy / nieporozumienia
 
-* Spotkanie bez osób decyzyjnych. Jeśli na spotkanie przyjdą osoby, które „muszą to skonsultować ze swoim szefem”, alignment jest fikcją i stratą czasu.
-* Brak jasnej agendy. Spotkanie zamienia się w ogólną debatę o architekturze, z której nic nie wynika.
-* Brak spisanych wniosków. Jeśli po spotkaniu nie wyjdzie podsumowanie, po tygodniu uczestnicy wrócą do swoich starych założeń.
-* Mylenie z Daily lub Status Meetingiem. Tu nie rozmawia się o postępie prac, ale o kierunku, priorytetach i usuwaniu rozbieżności biznesowo-technicznych.
+* **Spotkania bez decydentów.** Zaproszenie na Alignment osób operacyjnych, które na każdą propozycję odpowiadają: "Muszę to skonsultować z dyrektorem". Wypacza to sens spotkania i marnuje czas.
+* **Pozwolenie na dygresje techniczne.** Brak trzymania dyskusji w ryzach. Kiedy spór biznesowy przeradza się w 40-minutową dyskusję dwóch inżynierów o wyższości jednego protokołu API nad drugim.
+* **Brak notatki z ustaleniami.** Zakończenie trudnego spotkania "pozytywnym wnioskiem", z którego nie wynika żaden zapisany ślad. Po dwóch dniach dyrektorzy wracają do swoich pierwotnych stanowisk, udając, że "inaczej zrozumieli".

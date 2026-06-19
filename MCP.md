@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się MCP. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce MCP (Model Context Protocol) to "przewód", przez który narzędzie AI wysysa wiedzę z zamkniętych silosów firmowych. Zamiast budować dedykowane integracje dla każdego narzędzia AI z każdą bazą danych, MCP standaryzuje ten proces – wystarczy stworzyć jeden Serwer MCP dla bazy danych, z którym dogada się dowolny nowoczesny Klient AI.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy MCP staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Uruchomienie Serwera MCP:** Inżynier uruchamia program, który ma bezpośredni dostęp np. do lokalnych plików, GitHuba, czy Jiry. Serwer czeka na połączenie.
+2. **Podłączenie Klienta AI:** PM konfiguruje swoje narzędzie AI (np. aplikację desktopową Claude), wskazując mu, gdzie znajduje się Serwer MCP.
+3. **Płynna Praca z Kontekstem:** Programista prosi model o przeanalizowanie błędu, a model automatycznie nakazuje Serwerowi MCP przeszukanie lokalnych logów i przesłanie odpowiednich fragmentów bezpośrednio do okna czatu.
 
 ## Przykład z projektu
 
@@ -44,13 +48,11 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Bezpieczeństwo i uprawnienia (Permissions). GenAI samo w sobie jest niebezpieczne, jeśli da się mu dostęp "do wszystkiego". Siłą MCP jest rozdzielenie Modelu (który "myśli") od Serwera MCP (który "ma dostęp do danych"). PM wdrażający takie rozwiązanie w korporacji może łatwo uzyskać zgodę działu Security, udowadniając: "Model jest w chmurze, ale pliki wyciąga tylko nasz lokalny, zablokowany serwer MCP, który może wejść tylko do jednego folderu i to w trybie Read-Only".
 3. Jedno połączenie, wiele narzędzi. Przed MCP każda aplikacja AI (np. ChatGPT, Claude) wymagała osobnego, dedykowanego podłączenia (API/Pluginu) do każdej bazy danych (np. do GitHuba i Jiry osobno). PM zarządzający architekturą IT uczy się teraz, że tworząc JEDEN serwer MCP dla Jiry, może do niego łatwo podpiąć dowolne, nowoczesne oprogramowanie AI używane w firmie bez konieczności kupowania lub pisania nowych integracji.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* W nowoczesnych edytorach kodu (np. Cursor, Windsurf), gdzie AI potrzebuje dostępu do całego repozytorium kodu naraz.
+* Podczas budowy wewnętrznych "Czatbotów z firmową wiedzą", by ominąć problem kopiowania i wklejania procedur.
+* W procesach automatyzacji DevOps, gdzie Agent AI może samodzielnie pobierać statusy zadań z Jiry przed napisaniem raportu z postępów prac.
 
 ## Powiązania
 

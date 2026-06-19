@@ -16,20 +16,13 @@ Dla PM-a DoD pomaga ocenić realny postęp. Zadanie bez testów, review albo dok
 
 ## Jak to działa w praktyce
 
-Zespół ustala DoD i stosuje je konsekwentnie do backlog items, user stories lub innych elementów pracy. DoD powinno być znane przed rozpoczęciem pracy.
+W praktyce DoD to filtr jakości chroniący zespół przed udawaniem, że "zrobili zadanie", gdy tak naprawdę ukryli błędy pod dywan. Bez silnego DoD zespół kumuluje defekty, które uderzają w klienta na środowisku produkcyjnym.
 
-Przykładowe elementy DoD:
+Działanie dzieli się na trzy kroki:
 
-* kod jest zaimplementowany,
-* code review zakończone,
-* testy jednostkowe i regresyjne przeszły,
-* acceptance criteria są spełnione,
-* brak defektów krytycznych,
-* dokumentacja została zaktualizowana,
-* funkcja wdrożona na uzgodnione środowisko,
-* monitoring lub logowanie są gotowe, jeśli wymagane.
-
-DoD może różnić się między zespołami, ale nie powinno być ukryte ani negocjowane przy każdym zadaniu od nowa.
+1. **Ustalenie Żelaznych Zasad:** PM i zespół techniczny ustalają jednorodną checklistę dla całego projektu (np. "Nic nie wchodzi na produkcję bez napisania testu jednostkowego i zatwierdzenia przez kogoś innego w ramach Code Review").
+2. **Bezlitosne Weryfikowanie:** Jeśli zadanie ma "zrobiony kod", ale "nie zaktualizowano dokumentacji" (a dokumentacja jest w DoD), zadanie ma status "0% Gotowe". Zespół musi cofnąć je na tablicy z powrotem do pracy.
+3. **Ewolucja Kontraktu:** Wraz z dojrzałością projektu zespół podnosi poprzeczkę (np. dodaje do DoD wymóg skanowania kodu pod kątem bezpieczeństwa, gdy system wejdzie w fazę integracji z bankowością).
 
 ## Przykład z projektu
 
@@ -58,20 +51,11 @@ DoD może różnić się między zespołami, ale nie powinno być ukryte ani neg
 2. Traktowanie DoD jako narzędzia bezlitosnej weryfikacji. Zadanie w 95% gotowe to nadal zadanie w "0% Done". PM musi wyrzucać takie zadania ze Sprintu, nie pozwalając na kumulowanie się długów jakościowych.
 3. Ustanowienie DoD przez zespół techniczny, a nie tylko narzucenie z góry przez menedżera. Jeśli programiści i testerzy sami podpiszą się pod stworzonymi zasadami, będą ich znacznie chętniej przestrzegać, a proces Code Review przestanie być fikcją.
 
-
 ## Gdzie to się pojawia
 
-DoD pojawia się w:
-
-* Scrum i Agile,
-* sprint planning,
-* daily i review,
-* QA,
-* release readiness,
-* raportowaniu postępu,
-* rozmowach o jakości.
-
-W codziennej pracy DoD jest filtrem: czy element naprawdę jest ukończony, czy tylko przeszedł przez część pracy.
+* Codzienna praca z tablicą zadań (Kanban/Scrum Board) przy decydowaniu, czy przesunąć "Task" do kolumny "Done".
+* Odbiory pod koniec Sprintu (Sprint Review), gdzie PM brutalnie odrzuca tematy niespełniające standardu jakości.
+* Narzędzia ciągłej integracji (CI/CD), gdzie automatyzacja blokuje kod, który nie spełnia wymagań jakościowych z DoD.
 
 ## Powiązania
 

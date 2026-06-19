@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się LLM. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce LLM (Large Language Model) to silnik potrafiący przewidzieć następne słowo z gigantyczną trafnością, ale nieposiadający świadomości ani wbudowanej wiedzy operacyjnej firmy. Dlatego używa się go rzadko jako bazy wiedzy, a częściej jako zaawansowanego "tłumacza" poleceń.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy LLM staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Wybór modelu (Foundation Model):** Zespół wybiera gotowy model od wielkiego dostawcy (np. GPT-4 od OpenAI, Claude od Anthropic lub LLaMA od Meta).
+2. **Dokarmianie wiedzą (RAG/Fine-Tuning):** LLM jest "czysty". Aby dawał dobre odpowiedzi, trzeba do każdego zapytania dokleić dokumenty z firmowego Wiki, w przeciwnym razie model zacznie zmyślać (Halucynować).
+3. **Inżynieria Promptów (Prompting):** PM lub architekt steruje modelem poprzez twarde instrukcje (System Prompts), ograniczając mu możliwość ucieczki w dygresje, np. "Jesteś asystentem prawnym. Masz zakaz odpowiadania na tematy programistyczne".
 
 ## Przykład z projektu
 
@@ -44,13 +48,11 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Projektowanie "Human-in-the-Loop". Największym błędem PM-a jest podłączenie LLM-a bezpośrednio do klienta końcowego (Autopilot). Dobre wdrożenie zaczyna się od tzw. trybu "Copilot": LLM pisze maila (Draft), a człowiek na infolinii musi kliknąć przycisk "Wyślij", żeby go zatwierdzić. Dopiero gdy człowiek poprawi błędy modelu 1000 razy, a dokładność wzrośnie z 50% do 99%, można dyskutować o puszczeniu modelu w pełni autonomicznie.
 3. Inżynieria Promptów jako kluczowa kompetencja. Samo wysłanie do modelu komendy "Napisz raport z projektu" wygeneruje generyczny, korporacyjny tekst, który nic nie wnosi. Jakość wyniku z LLM zależy w 100% od jakości wejścia. PM powinien sam tworzyć tzw. Prompty, w których daje LLM-owi: Rolę (np. "Jesteś bezlitosnym edytorem kodu"), Kontekst ("Pracujemy w bankowości"), Zadanie ("Znajdź luki bezpieczeństwa") i Format Wyjściowy ("Odpowiedz w postaci tabeli JSON").
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* W projektowaniu architektury czatbotów nowej generacji, które porzucają sztywne drzewa decyzyjne (IVR) na rzecz elastycznego rozumienia języka.
+* Przy analizie milionów logów błędów IT, gdzie model LLM podpowiada, z którym serwerem jest problem.
+* Na biurku niemal każdego pracownika korporacji w postaci Copilotów wspierających pisanie kodu, maili i dokumentacji technicznej.
 
 ## Powiązania
 

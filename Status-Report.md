@@ -14,14 +14,13 @@ Status Report istnieje po to, aby utrzymać stałe, spójne i udokumentowane wyr
 
 ## Jak to działa w praktyce
 
-PM przygotowuje raport w stałe dni (np. w każdy czwartek po południu). Dobry raport jest zwięzły, pisany prostym, operacyjnym językiem i mieści się na jednej, maksymalnie dwóch stronach. 
+W praktyce Status Report to nie dziennik z "co robili programiści", ale "Twarda Tablica Rozdzielcza" (Dashboard). Służy on tylko trzem rzeczom: chłodnej ocenie faktów, wywołaniu decyzji Sponsora i prawnemu kryciu PM-a.
 
-Struktura profesjonalnego status reportu:
-1. **Metadane:** Nazwa projektu, PM, Data, podsumowanie **RAG** (ogólne + dla budżetu/zakresu/czasu).
-2. **Executive Summary:** 3-4 zdania podsumowania dla Dyrektora, który nie ma czasu czytać reszty.
-3. **Key Achievements (Co dowieziono):** Twarda lista zamkniętych zadań lub kamieni milowych w tym tygodniu.
-4. **Next Steps (Plany):** Co zespół realnie zamierza skończyć w kolejnym okresie.
-5. **Top Risks/Issues:** Spis 2-3 najważniejszych tematów z RAID logu, które mogą wywalić projekt, wraz z informacją, kto za nie odpowiada.
+Działanie dzieli się na trzy kroki:
+
+1. **Świecenie Lampkami (RAG Indicators):** Bezwzględna kwalifikacja każdego strumienia prac w tryb: Zielony (Lecimy), Żółty (Zaczynamy krwawić budżetem), Czerwony (Wszystko stoi, błagamy o pomoc zarządu).
+2. **Kondensacja Wyników (Achievements vs Plans):** Wylistowanie twardych Rzeczowników dowiezionych (np. "Baza danych wdrożona"), w opozycji do obietnic na kolejny tydzień, unikając mglistego "Kontynuujemy prace".
+3. **Wymuszenie Decyzji (Action Required):** Kluczowy paragraf, w którym PM rzuca odpowiedzialność wyżej: "Aby utrzymać zielony status, do środy potrzebuję podpisu dyrektora na zakupie 5 serwerów".
 
 ## Przykład z projektu
 
@@ -53,9 +52,9 @@ Struktura profesjonalnego status reportu:
 
 ## Gdzie to się pojawia
 
-* Regularna komunikacja z klientem zewnętrznym i wewnętrznym,
-* Przeglądy operacyjne wewnątrz softwarehouse / PMO,
-* Podstawa do rozliczeń etapów projektowych i fakturowania.
+* Co piątek po południu ląduje w skrzynkach odbiorczych zarządu, stanowiąc najważniejszy punkt odniesienia do wypłaty premii lub kar dla dostawcy.
+* Na posiedzeniach Komitetu Sterującego (Steering Committee) gdzie wyświetlony jako "One-Pager" (1 slajd) definiuje agendę kłótni dyrektorów.
+* W procesach sądowych lub audytowych, gdy po zawalonym projekcie prawnicy odkopują stare raporty szukając, kiedy PM oficjalnie zgłosił opóźnienie po raz pierwszy.
 
 ## Powiązania
 
@@ -65,6 +64,6 @@ Struktura profesjonalnego status reportu:
 
 ## Typowe błędy / nieporozumienia
 
-* **„Projektowy pamiętniczek”:** Opisywanie emocji, konfliktów personalnych i szczegółów technicznych („Janek pokłócił się z Piotrem o architekturę bazy danych”). Raport ma operować faktami i decyzjami biznesowymi.
-* **Brak konkretu w planach:** Wpisywanie w sekcji *Next Steps* ogólników typu „kontynuacja prac deweloperskich”. Zamiast tego powinno być: „Zakończenie integracji z bramką Stripe, przygotowanie builda do testów UAT”.
-* **Brak ciągłości:** Jeśli w zeszłym tygodniu zadanie X było raportowane jako zablokowane, w tym tygodniu musi pojawić się informacja, czy zostało odblokowane. Raporty nie mogą być oderwanymi od siebie wyspami.
+* **Arbuzowy Projekt.** Świecenie wszystkiego miesiącami na zielono (na zewnątrz), podczas gdy projekt od środka krwawi na czerwono z powodu bugów i długu technologicznego.
+* **Pamiętnik Programisty.** Zapisywanie operacyjnych drobnostek typu "Jasiu spędził dwie godziny nad debugowaniem pętli", z czego Sponsor rozumie absolutnie nic, poza tym że traci czas na czytanie bzdur.
+* **Brak Powiązania Ryzyk.** Zgłaszanie opóźnień "bo tak", bez konkretnego podpięcia ich pod problemy z Głównego Rejestru Ryzyk (RAID Logu).

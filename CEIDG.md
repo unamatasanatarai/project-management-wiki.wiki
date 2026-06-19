@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się CEIDG. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce CEIDG to jedyne pewne, państwowe źródło prawdy dla HR i PM-ów weryfikujące, czy współpracownik (kontraktor B2B) legalnie prowadzi swoją jednoosobową firmę i może wystawiać faktury.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy CEIDG staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Pobranie Danych:** Przed podpisaniem umowy o współpracę (B2B), rekruter lub dział prawny prosi o numer NIP (lub po prostu PESEL) kandydata.
+2. **Weryfikacja Statusu w CEIDG:** Pracownik wchodzi do ogólnodostępnej bazy w internecie i sprawdza "Status działalności" (musi być: Aktywny) oraz kody PKD (czy zgadzają się z zakresem usług w IT).
+3. **Pobranie Adresu do Umowy:** Dane adresowe widniejące w systemie są kopiowane i wpisywane jako oficjalne dane Strony w kontraktach (np. Non-Disclosure Agreement).
 
 ## Przykład z projektu
 
@@ -37,25 +41,21 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Zrozumienie relacji prawnej z "Contractorami". Jeśli współpracownik z CEIDG idzie na tzw. "urlop", formalnie nie jest to urlop kodeksowy (z Prawa Pracy), lecz "przerwa w świadczeniu usług". PM musi umieć odróżniać "pracownika" (Etat) od "Dostawcy" (B2B z CEIDG) z perspektywy procedur firmowych.
 3. Korzystanie z publicznej bazy do pobierania adresów do umów NDA (Non-Disclosure Agreement), bez konieczności długiej wymiany mailowej, ponieważ wpis do CEIDG ma zawsze aktualne dane kontaktowe przedsiębiorcy.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Procesy onboardingu (zatrudniania) nowych kontraktorów (programistów, testerów) współpracujących w modelu B2B.
+* Weryfikacja danych do faktur przez dział księgowości (Finance).
+* Przygotowywanie aneksów do umów i weryfikacja adresów do doręczeń korespondencji prawnej.
 
 ## Powiązania
 
-* [ADKAR](ADKAR) - powiązane pojęcie z tego samego obszaru: Strategia, Zarządzanie i Prawo.
-* [RIGC (Projektowy)](RIGC-Projektowy) - powiązane pojęcie z tego samego obszaru: Strategia, Zarządzanie i Prawo.
-* [SWOT](SWOT) - powiązane pojęcie z tego samego obszaru: Strategia, Zarządzanie i Prawo.
-* [ASK](ASK) - powiązane pojęcie z tego samego obszaru: Strategia, Zarządzanie i Prawo.
-* [KPI](KPI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
-* [ROI](ROI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
+* [B2B](B2B)
+* [NDA](NDA)
+* [Onboarding](Onboarding)
+* [Contractor](Contractor)
 
 ## Typowe błędy / nieporozumienia
 
-* **Używanie skrótu bez wspólnej definicji.** Ten sam termin może znaczyć coś innego dla sprzedaży, IT, marketingu i zarządu, dlatego warto dopisać roboczą interpretację w dokumentacji projektu.
-* **Traktowanie pojęcia jako celu samego w sobie.** CEIDG ma pomagać w decyzjach lub pracy operacyjnej, a nie zastępować analizę problemu, danych i odpowiedzialności.
-* **Brak przełożenia na działanie.** Jeśli po użyciu pojęcia nie wiadomo, kto co robi dalej, termin nie spełnił swojej funkcji.
+* **Brak weryfikacji zawieszenia.** Dział finansowy próbuje zapłacić fakturę za dany miesiąc, nie sprawdzając w CEIDG, że programista miesiąc wcześniej formalnie zawiesił swoją działalność i technicznie nie ma prawa świadczyć usług B2B.
+* **Ignorowanie kodów PKD.** Podpisanie kontraktu programistycznego z firmą, która w CEIDG ma wpisane wyłącznie "Usługi budowlane", co powoduje ryzyko na gruncie podatkowym u obu stron.
+* **Traktowanie przedsiębiorcy jak pracownika.** PM zapomina, że osoba z CEIDG to zewnętrzna firma, i w komunikacji e-mail używa słów "urlop wypoczynkowy", "kierownictwo" lub "nadgodziny", co rodzi ryzyko ustalenia stosunku pracy przez inspektora Państwowej Inspekcji Pracy.

@@ -16,11 +16,13 @@ Governance to kręgosłup organizacyjny. Zabezpiecza on interesy zarówno klient
 
 ## Jak to działa w praktyce
 
-Model governance projektuje się przed startem prac i opisuje w dokumencie (np. Project Governance Plan) lub w odpowiedniej sekcji kontraktu. Obejmuje on trzy główne filary:
+W praktyce Governance to konstytucja projektu, wymuszająca jasne reguły na politykach w korporacji. PM używa tego, by ukrócić podejmowanie decyzji "na korytarzu" i chronić zespół przed chaotycznymi wrzutkami od ludzi z zewnątrz projektu.
 
-1. **Struktura ról i odpowiedzialności (Org Chart / RAM):** jasne rozpisanie, kto jest kim w projekcie (np. przy użyciu macierzy RACI) zarówno po stronie dostawcy, jak i klienta.
-2. **Matryca spotkań i rytuałów (Cadence):** kalendarz cyklicznych interakcji (np. codzienne stand-upy dla zespołu deweloperskiego, cotygodniowe statusy dla PM-ów, comiesięczne Komitety Sterujące dla zarządu).
-3. **Procesy decyzyjne i eskalacyjne:** określenie progów tolerancji (np. PM może sam podjąć decyzję o zmianie w budżecie do 5 000 EUR, powyżej tego wymagana jest zgoda Sponsora) oraz ścieżek eskalacji blockerów.
+Działanie dzieli się na trzy kroki:
+
+1. **Definicja Władzy (Struktura Ról):** Na twardo wpisujemy do umowy ramy autorytetów, stosując macierz RACI (Kto jest wykonawcą, a kto ma ostateczne prawo veta). Eliminujemy tzw. decyzyjność rozmytą (Gdzie w spotkaniu bierze udział 10 dyrektorów i nikt nie chce decydować).
+2. **Żelazny Rytm Spotkań (Cadence):** Planujemy w kalendarzu na najbliższy rok spotkania Steering Committee. PM blokuje terminy VIP-om tak, by na 100% mieć moment, kiedy prezes przybije pieczątkę na wniosek o budżet (Zero spotkań "ad-hoc").
+3. **Bramki Tolerancji (Tolerances):** Ustalamy sztywne liczby, by nie zawracać głowy biznesowi błahostkami. "Jeśli koszt wzrasta o mniej niż 10,000 PLN, PM zatwierdza sam. Jeśli więcej - wymaga podpisu Sponsora".
 
 ## Przykład z projektu
 
@@ -47,17 +49,11 @@ Model governance projektuje się przed startem prac i opisuje w dokumencie (np. 
 2. Zmniejszanie liczby osób decyzyjnych. Częstym błędem korporacji jest wpisywanie do "Komitetu Sterującego" 20 osób (bo nikt nie chciał czuć się pominięty). 20 osób nigdy nic nie ustali. Twardy Governance Model ogranicza decyzyjnych "Sponsorów" do maksymalnie 3-5 osób, z wyraźnie zapisanym mandatem "Kto ma weto".
 3. Rytm spotkań (Cadence). Model nie działa bez kalendarza. PM wysyła z góry "cykliczne spotkania" (np. SteerCo w każdy ostatni czwartek kwartału). Bez tych żelaznych dat w kalendarzach zapracowanych dyrektorów próba zebrania zarządu na spotkanie decyzyjne i przepchnięcie ważnej zmiany do projektu zazwyczaj zajmuje tygodnie.
 
-
 ## Gdzie to się pojawia
 
-Governance Model pojawia się w:
-
-* planach zarządzania projektem i programem (Project/Program Management Plan),
-* prezentacjach na spotkania inauguracyjne (Kick-off Deck),
-* załącznikach organizacyjnych do umów ramowych (MSA/SoW),
-* audytach dojrzałości projektowej organizacji prowadzonych przez PMO.
-
-Project Manager jest strażnikiem wdrożonego modelu governance – dba o to, by spotkania odbywały się zgodnie z agendą, raporty były wysyłane w ustalonym rytmie, a decyzje nie były podejmowane z pominięciem oficjalnych kanałów.
+* Przy "Kick-Offach" (Otwieraniu Projektu), gdzie PM przedstawia na jednym ze slajdów drzewko spotkań, by ukrócić chęć wtrącania się mikromanagementu.
+* W tzw. SoW (Statement of Work) jako wiążący prawnie załącznik decyzyjny (z podpisami kto jest akceptantem po stronie klienta - Accountable).
+* Przy audytach korporacyjnych (PMO), które weryfikują czy projekt ugrzązł, bo brakuje mu jasno ustalonego Komitetu Sterującego (SteerCo).
 
 ## Powiązania
 

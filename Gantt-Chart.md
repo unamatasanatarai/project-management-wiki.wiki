@@ -16,9 +16,13 @@ Dla PM-a to kluczowe narzędzie do zarządzania oczekiwaniami klienta i obrony s
 
 ## Jak to działa w praktyce
 
-Zadania są prezentowane jako poziome paski. Długość paska to czas trwania, a linie łączące paski to zależności (np. zadanie B może ruszyć dopiero po zakończeniu zadania A). W miarę postępu prac, paski są zapełniane kolorem odzwierciedlającym procentowe wykonanie.
+W praktyce Gantt to obrona przed chaosem i jedyny twardy dowód w kłótniach z klientem o to, dlaczego czegoś "nie da się zrobić szybciej". Zamienia listę życzeń w wizualną matematykę na osi czasu.
 
-PM regularnie aktualizuje stan zadań. Jeśli rzeczywisty czas pracy różni się od planu, oprogramowanie automatycznie przesuwa powiązane zadania, pokazując nowy, realny termin końcowy.
+Działanie dzieli się na trzy kroki:
+
+1. **Rozbicie na Pakiety (Work Breakdown):** PM bierze wielki projekt i dzieli go na atomowe klocki trwające np. 1-2 tygodnie (Work Packages). Definiuje długość każdego klocka.
+2. **Kaskadowe Zależności (Dependencies):** Łączy paski logiką żelazną: "Nie zaczniemy malować ścian (Zadanie B), póki nie wyschnie tynk (Zadanie A)". W tym kroku Gantt buduje tzw. "Ścieżkę Krytyczną".
+3. **Symulacja Opóźnień (Impact Analysis):** Kiedy dostawca tynku spóźnia się o 3 dni, PM wydłuża pasek A w systemie. Narzędzie natychmiast przesuwa wszystkie kolejne paski w prawo, bezlitośnie pokazując Zarządowi nową datę oddania projektu.
 
 ## Przykład z projektu
 
@@ -44,13 +48,11 @@ PM regularnie aktualizuje stan zadań. Jeśli rzeczywisty czas pracy różni si�
 2. Aktualizowanie zależności, a nie tylko dat. Gdy zadanie się opóźnia, słaby PM po prostu wydłuża jego "pasek" w kalendarzu. Dobry PM sprawdza na Wykresie, czy opóźnienie nie przesunęło tzw. Ścieżki Krytycznej i czy nie spowodowało to zmiany w całym planie zwolnień (Resource Allocation).
 3. "Gantt" to nie wróg w świecie Agile. Choć popularne jest twierdzenie, że "Gantt to zły Waterfall", w rzeczywistości programy Agile na poziomie dużych firm i tak planuje się na zwinnych osiach czasu (np. Jira Advanced Roadmaps). Zespoły mogą pracować w 2-tygodniowych sprintach pod spodem, ale Sponsora i tak ostatecznie interesuje, w jakim miesiącu "wejdzie ustawa", a Wykres Gantta pokazuje to najdobitniej.
 
-
 ## Gdzie to się pojawia
 
-* Raporty statusowe dla Komitetu Sterującego i sponsora.
-* Spotkania kick-off oraz alignment meetings z klientem.
-* Planowanie fazowe w projektach typu Fixed Price.
-* Analiza ścieżki krytycznej i rezerw czasowych (Float/Slack).
+* W formalnych umowach z dostawcami (SoW / Fixed Price), stanowiac twardy załącznik harmonogramowy.
+* W raportach RAG dla Sponsora, służąc do wizualizacji, które zadania przekroczyły już czerwoną linię dopuszczalnego opóźnienia ("Baseline").
+* W systemach takich jak MS Project, Jira Advanced Roadmaps, Smartsheet używanych do planowania alokacji zespołów programistycznych w skali roku.
 
 ## Powiązania
 

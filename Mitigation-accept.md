@@ -14,11 +14,13 @@ Strategia akceptacji istnieje po to, aby optymalnie zarządzać budżetem i zaso
 
 ## Jak to działa w praktyce
 
-Akceptacja ryzyka może mieć dwie formy:
-1. **Akceptacja pasywna:** Zespół odnotowuje ryzyko w rejestrze, ale nie robi nic. Jeśli ryzyko się zmaterializuje, zespół poradzi sobie z nim w momencie wystąpienia (reaktywnie).
-2. **Akceptacja aktywna:** Zespół akceptuje ryzyko, ale zabezpiecza rezerwę finansową lub czasową (np. [Contingency / Management Reserve](Contingency-Management-Reserve)) na wypadek jego wystąpienia, nie wykonując jednak żadnych ruchów wyprzedzających.
+W praktyce PM kalkuluje koszt walki z ryzykiem przeciwko uderzeniu samego błędu. Jeśli zapobieganie pożarowi kosztuje milion, a ubezpieczenie fabryki kosztuje pięćset tysięcy, PM wybiera stratę fabryki, dokonując świadomej "Akceptacji".
 
-Każda akceptacja ryzyka, zwłaszcza o średnim lub wysokim wpływie, musi być formalnie zatwierdzona przez sponsora projektu lub klienta.
+Działanie dzieli się na trzy kroki:
+
+1. **Obliczenie "Koszty Przeciwdziałania vs Skutki":** Zespół zderza twarde wartości. Jeśli naprawa długu technicznego przed release'em potrwa dwa miesiące, a błąd zdarza się raz na 100 000 prób - koszt naprawy wielokrotnie przekracza ryzyko wdrożenia.
+2. **Zablokowanie Strategii "Aktywnej Akceptacji":** PM odkłada do szuflady gotówkę (Rezerwę Zarządczą), aby w momencie ewentualnego materializowania się ryzyka zapłacić z nawiązką za godziny w dziale wsparcia (Helpdesk).
+3. **Podpis pod "Accept" i Raportowanie Sponsora:** Prezes lub Sponsor zostaje zmuszony do fizycznego lub cyfrowego podpisania zdania "Godzę się na start z brakami". Chroni to plecy PM-a przed zwolnieniem.
 
 ## Przykład z projektu
 
@@ -46,12 +48,11 @@ Każda akceptacja ryzyka, zwłaszcza o średnim lub wysokim wpływie, musi być 
 2. Ustanowienie rezerwy (Contingency Reserve). Kiedy PM dokonuje aktywnej akceptacji ryzyka finansowego (np. "akceptujemy, że z powodu zmiany dostawcy kabli 5% wyprodukowanych u nas drukarek może wrócić w ramach reklamacji w pierwszym miesiącu"), nie może po prostu o tym zapomnieć. Musi odłożyć tzw. budżet awaryjny (Rezerwę na ryzyko / Contingency Reserve). Skoro godzi się na potencjalną katastrofę na poziomie 5%, musi zapewnić w budżecie projektu pieniądze lub czas na szybką wymianę tych kabli w razie wystąpienia problemu, tzw. Plan Awaryjny (Fall-back Plan).
 3. Akceptacja a eskalacja w górę. O ile Project Manager ma prawo samodzielnie akceptować ryzyka, które dotyczą przesunięcia zadania podrzędnego o dwa dni lub opóźnienia drobnego raportu dla klienta wewnętrznego, to nie wolno mu "zaakceptować w imieniu klienta" zepsucia krytycznego zabezpieczenia (Security) albo przekroczenia kontraktowej daty wejścia na rynek. Każda decyzja o akceptacji ryzyka, która przekracza twarde granice narzucone PM-owi przez Komitet Sterujący, nazywane mądrze (Risk Tolerance - Tolerancją na Ryzyko), musi być udokumentowana, sformułowana na piśmie i formalnie podpisana własnoręcznie przez Sponsora Projektu.
 
-
 ## Gdzie to się pojawia
 
-* [Risk Register](Risk-Register) – w kolumnie „Strategia” wpisuje się „Accept”.
-* Negocjacje budżetowe – przy ustalaniu rezerw projektowych ([Contingency / Management Reserve](Contingency-Management-Reserve)).
-* Warsztaty przeglądu ryzyk – gdy PM rekomenduje komitetowi sterującemu rezygnację z walki z danym ryzykiem z powodów ekonomicznych.
+* W głównym dokumencie Risk Register z dopiskiem "Aktywna (Active)" lub "Pasywna (Passive)".
+* W architekturze systemów e-commerce przy podejmowaniu decyzji "Go-Live" ze wskaźnikami Technical Debt (dług techniczny) oznaczonymi na kolor pomarańczowy.
+* W raportach zarządzających w trakcie planowania zapasowych rezerw (Contingency Reserves) mających chronić przed takimi uderzeniami.
 
 ## Powiązania
 

@@ -16,18 +16,13 @@ Wskaźniki te eliminują subiektywizm i dają PM-owi oraz zarządowi precyzyjną
 
 ## Jak to działa w praktyce
 
-PM co miesiąc lub co dwa tygodnie wylicza wskaźniki na podstawie wartości **EV, PV i AC**:
+W praktyce SPI i CPI są obiektywnym "Licznikiem Prędkości". Zabijają poezję w prezentacjach inżynierów i Project Managerów pod nazwą "Projekt przebiega pomyślnie", sprowadzając tę pomyślność do twardych cyfr od 0 do 1.
 
-* **Interpretacja CPI:**
-  * CPI = 1.0: Wydajemy dokładnie tyle, ile zaplanowaliśmy za wykonaną pracę.
-  * CPI = 0.8: Za każdą wydaną złotówkę projekt otrzymuje tylko 80 groszy realnej wartości (Projekt jest przepłacony o 20%).
-  * CPI = 1.2: Projekt działa taniej niż zakładał budżet.
+Działanie dzieli się na trzy kroki:
 
-* **Interpretacja SPI:**
-  * SPI = 1.0: Idziemy idealnie z czasem.
-  * SPI = 0.7: Projekt realizuje zadania w tempie 70% planowanej prędkości (mamy 30% opóźnienia).
-
-Wskaźniki te służą bezpośrednio do prognozowania ostatecznego kosztu projektu (Forecast). Jeśli budżet całkowity (BAC) wynosi 500k, a nasze CPI po 3 miesiącach to stale 0.8, to realny koszt końcowy wyniesie 500k / 0.8 = 625 000 PLN.
+1. **Obliczanie Prędkości Kosztowej (CPI - Cost Performance Index):** Zestawienie faktycznie wydanych przez księgowość pieniędzy z "Ilością działającego kodu" da nam odpowiedź: Czy każda zainwestowana w projekt złotówka rodzi 100% wartości, czy też może przez przepalone pensje programistów generuje tylko marne 75 groszy (Wskaźnik 0.75)?
+2. **Obliczanie Prędkości Czasowej (SPI - Schedule Performance Index):** Zestawienie ilości czasu spalonego przez zespół na etaty z gotowym produktem i odpowiedź: Czy jedziemy z prędkością 100% tego co obiecaliśmy inwestorom, czy nasz licznik czasu pokazuje opóźnienie i indeks w okolicach 0.5 (Jesteśmy do tyłu o połowę terminów)?
+3. **Prorokowanie Katastrofy Finansowej (EAC Forecasting):** Mając cykl SPI z ostatnich paru miesięcy na poziomie 0.8 można matematycznie, nie czekając na koniec umowy o dzieło udowodnić Inwestorowi: Projekt który kosztował 10 Milionów, wykrwawi nas dzisiaj na całe 12,5 miliona - musimy zmienić układ zespołu już dziś rano.
 
 ## Przykład z projektu
 

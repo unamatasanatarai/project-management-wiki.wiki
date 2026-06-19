@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się RIA. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce RIA to "Inżynierski Format Sterujący", który zamienia gadatliwą Sztuczną Inteligencję w przewidywalną i ustrukturyzowaną maszynę do wykonywania jednego zadania biznesowego.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy RIA staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Wstrzyknięcie Pancerza Psychologicznego (Role Framing):** Narzuca się modelowi twardą identyfikację (np. "Jesteś Audytorem Systemów Bankowych"), co wycina jego potoczne słownictwo i ogranicza odpowiedzi tylko do wysoce specjalistycznych pojęć z jego bazy.
+2. **Określenie Bezwarunkowej Operacji (Instruction Execution):** Dyktuje się AI tylko jedno konkretne działanie ("Przeanalizuj umowę pod kątem 3 błędów"), zabijając jego pokusę na udzielanie nieproszonych ogólnych porad.
+3. **Zamknięcie Systemu Kształtem (Output Attributes):** Wymusza się surowy format wyplucia tekstu (np. "Tylko lista punktowana, na początku każdego myślnika musi być gwiazdka"). To pozwala na podpięcie odpowiedzi AI wprost pod inne narzędzia API jako ustrukturyzowane dane wyjściowe.
 
 ## Przykład z projektu
 
@@ -50,10 +54,9 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Podstawa w budowie profesjonalnych Custom-GPT dla korporacji czy departamentów (Gdzie "Osobowość Bota" określa jego przydatność).
+* W kodzie backendowym (Backend AI Orchestration), gdzie instrukcje muszą wracać pod postacią doskonałego formatu JSON pod rygorem zepsucia się aplikacji klienta.
+* W pracy ekspertów (Prompt Engineers), jako standard testowania różnic jakościowych przy przesiadkach na kolejne duże modele językowye (LLM Updates).
 
 ## Powiązania
 

@@ -16,14 +16,13 @@ Jasne zdefiniowanie roli klienta i jego struktury decyzyjnej pozwala uniknąć s
 
 ## Jak to działa w praktyce
 
-W środowisku enterprise klient rzadko jest jedną, monolityczną osobą. Najczęściej występuje jako struktura złożona z różnych ról: Sponsora (który daje budżet), Product Ownera (który definiuje wymagania na co dzień) oraz Użytkowników Końcowych (End-users, którzy będą korzystać z systemu).
+W praktyce PM nigdy nie traktuje klienta jako jednolitej masy. Rozbija stronę zamawiającą na odrębne siły polityczne, ponieważ często dyrektor, który płaci (Sponsor), ma zupełnie inne cele niż pracownik, który będzie systemu używał.
 
-Typowe zasady współpracy z Klientem:
-* mapowanie struktury interesariuszy po stronie klienta (Stakeholder Mapping),
-* ustalenie oficjalnej ścieżki komunikacji i raportowania,
-* ciągłe zarządzanie oczekiwaniami (Expectation Management) i edukowanie klienta w zakresie ograniczeń technologicznych,
-* angażowanie klienta w regularne przeglądy (Demos / Sprint Reviews) w celu zbierania wczesnego feedbacku,
-* formalne odbieranie prac na podstawie wcześniej uzgodnionych kryteriów.
+Działanie dzieli się na trzy kroki:
+
+1. **Mapowanie Wpływów (Stakeholder Matrix):** PM identyfikuje, kto decyduje o pieniądzach, kto wymaga funkcji, a kto może projekt zablokować (np. dyrektor ds. bezpieczeństwa IT klienta).
+2. **Ustalenie Jednego Głosu (SPOC):** PM wymusza na kliencie wskazanie jednej decyzyjnej osoby (Single Point of Contact). Jeśli z działu marketingu przychodzą trzy sprzeczne wytyczne, PM nie programuje "jakiegoś środka", lecz odsyła ich z powrotem do ustalenia wspólnego frontu.
+3. **Zarządzanie Oczekiwaniami:** PM regularnie pokazuje klientowi małe kawałki działającego softu (Dema), aby ten mógł na wczesnym etapie skorygować swoje często błędne wyobrażenia o systemie.
 
 ## Przykład z projektu
 
@@ -46,28 +45,22 @@ Typowe zasady współpracy z Klientem:
 2. Ochrona Zespołu Deweloperskiego przed tzw. "HiPPO" (Highest Paid Person's Opinion). Kiedy Klient upiera się przy złym technicznie rozwiązaniu "bo on tak chce", rolą PM-a i Architekta jest ostrzec na piśmie o konsekwencjach, zamiast ślepo wykonywać rozkaz.
 3. W projektach Agile, dbanie o to, by Product Owner (często reprezentujący Klienta) miał twarde i codzienne wsparcie od zespołu, ponieważ to on nosi ciężar łączenia wizji biznesowej z technologią.
 
-
 ## Gdzie to się pojawia
 
-Klient / Customer pojawia się w:
-* procesie Pre-sales i zbieraniu wymagań (Discovery Phase),
-* planach zarządzania komunikacją (Communication Plan),
-* testach akceptacyjnych użytkowników (UAT),
-* odbiorach etapów (Sign-off) i procesach fakturowania,
-* ankietach satysfakcji i ewaluacji powdrożeniowej (Post-mortem).
-
-Dla PM-a sprawne zarządzanie relacją z klientem i jego oczekiwaniami to najważniejszy czynnik decydujący o tym, czy projekt zostanie uznany za sukces, czy porażkę.
+* Spotkania zapoznawcze i ofertowe (Discovery Phase).
+* Odbiory oficjalne stworzonego oprogramowania i podpisywanie protokołów (UAT / Sign-off).
+* Posiedzenia zarządcze podczas kryzysów, gdy trzeba renegocjować budżet projektu.
 
 ## Powiązania
 
-* [Sponsor](Sponsor) – kluczowa rola po stronie klienta, posiadająca ostateczną władzę nad budżetem.
-* [Expectation Management](Expectation-Management) – proces psychologicznego prowadzenia klienta przez projekt w celu uniknięcia rozczarowań.
-* [Client Communication](Client-Communication) – ustrukturyzowany proces i matryca wymiany informacji z klientem.
-* [Sign-off](Approval-Sign-off) – formalny moment, w którym klient pieczętuje odbiór dostarczonych prac.
+* [Sponsor](Sponsor)
+* [Expectation Management](Expectation-Management)
+* [Client Communication](Client-Communication)
+* [Approval / Sign-off](Approval-Sign-off)
 
 ## Typowe błędy / nieporozumienia
 
-* Traktowanie klienta jak wroga. Budowanie muru i komunikowanie się z klientem wyłącznie językiem paragrafów z umowy. Taka postawa zabija partnerstwo i uniemożliwia elastyczne rozwiązywanie problemów.
-* Ślepe posłuszeństwo (efekt „klient nasz pan”). Zgadzanie się na każdą, nawet technicznie destrukcyjną prośbę klienta bez pokazania mu konsekwencji dla budżetu i stabilności systemu. Rolą dostawcy jest doradzanie, a nie bezrefleksyjne kodowanie błędnych pomysłów.
-* Mylenie użytkownika ze sponsorem. Słuchanie wyłącznie narzekań osób operacyjnych i zmienianie systemu pod ich dyktando, z pominięciem celów biznesowych człowieka, który ten projekt finansuje.
-* Ukrywanie prawdy przed klientem. Zatajanie opóźnień lub problemów technicznych w nadziei, że „jakoś to dociągniemy”. Gdy prawda wychodzi na jaw (a wychodzi zawsze), zaufanie klienta jest niemożliwe do odbudowania.
+* **Traktowanie klienta jak wroga.** Budowanie muru i komunikowanie się z klientem wyłącznie językiem paragrafów z umowy. Taka postawa zabija partnerstwo i uniemożliwia elastyczne rozwiązywanie problemów.
+* **Ślepe posłuszeństwo (efekt „klient nasz pan”).** Zgadzanie się na każdą, nawet technicznie destrukcyjną prośbę klienta bez pokazania mu konsekwencji dla budżetu i stabilności systemu. Rolą dostawcy jest doradzanie, a nie bezrefleksyjne kodowanie błędnych pomysłów.
+* **Mylenie użytkownika ze sponsorem.** Słuchanie wyłącznie narzekań osób operacyjnych i zmienianie systemu pod ich dyktando, z pominięciem celów biznesowych człowieka, który ten projekt finansuje.
+* **Ukrywanie prawdy przed klientem.** Zatajanie opóźnień lub problemów technicznych w nadziei, że „jakoś to dociągniemy”. Gdy prawda wychodzi na jaw (a wychodzi zawsze), zaufanie klienta jest niemożliwe do odbudowania.

@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się AP2. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce AP2 pozwala zautomatyzować najwęższe gardło w procesach cyfrowych — oczekiwanie na ludzką autoryzację płatności.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy AP2 staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Ustanowienie portfela:** Zespół IT konfiguruje dla danego agenta zaufany "portfel" lub system tokenów przedpłaconych z określonym budżetem (np. 500 USD).
+2. **Definicja reguł (Smart Contracts):** PM definiuje twarde reguły wydatkowania: np. agent może zapłacić za serwer tylko, jeśli obciążenie przekroczyło 90%, a cena nie wzrosła o więcej niż 10%.
+3. **Autonomiczna egzekucja:** Kiedy warunki są spełnione, maszyna nawiązuje sesję z dostawcą przez protokół AP2 i realizuje mikropłatność, otrzymując z powrotem usługę i kryptograficzny paragon do księgowości.
 
 ## Przykład z projektu
 
@@ -41,25 +45,20 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Ustalenie alertów dla zespołu finansowego w przypadku wykrycia nietypowych wzorców wydatków realizowanych przez bota.
 3. Współpraca z dostawcami usług pod kątem weryfikacji, czy w pełni wspierają integrację z wybranym standardem płatności maszynowych.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Utrzymanie i skalowanie chmury (Cloud FinOps).
+* Handel algorytmiczny (Algorithmic Trading) i arbitraż cenowy na giełdach.
+* Systemy Smart City i IoT (np. autonomiczny dron opłacający zasilanie na stacji ładowania).
 
 ## Powiązania
 
-* [GPT](GPT) - powiązane pojęcie z tego samego obszaru: Technologie, Integracje i IT.
-* [GenAI](GenAI) - powiązane pojęcie z tego samego obszaru: Technologie, Integracje i IT.
-* [LLM](LLM) - powiązane pojęcie z tego samego obszaru: Technologie, Integracje i IT.
-* [RAG](RAG) - powiązane pojęcie z tego samego obszaru: Technologie, Integracje i IT.
-* [KPI](KPI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
-* [ROI](ROI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
+* [A2A](A2A)
+* [GenAI](GenAI)
+* [API](API)
 
 ## Typowe błędy / nieporozumienia
 
-* **Używanie skrótu bez wspólnej definicji.** Ten sam termin może znaczyć coś innego dla sprzedaży, IT, marketingu i zarządu, dlatego warto dopisać roboczą interpretację w dokumentacji projektu.
-* **Traktowanie pojęcia jako celu samego w sobie.** AP2 ma pomagać w decyzjach lub pracy operacyjnej, a nie zastępować analizę problemu, danych i odpowiedzialności.
-* **Brak przełożenia na działanie.** Jeśli po użyciu pojęcia nie wiadomo, kto co robi dalej, termin nie spełnił swojej funkcji.
+* **Brak "wyłącznika awaryjnego" (Kill Switch).** Uruchomienie agenta zakupowego bez limitu wydatków ("karty no limit"). Może to doprowadzić do wyzerowania konta firmowego w 5 minut, jeśli model wpadnie w pętlę zakupową.
+* **Ignorowanie logów transakcyjnych.** Brak wdrożenia systemu monitorującego decyzje agenta, przez co dział finansowy nie jest w stanie uzasadnić audytorowi z urzędu skarbowego 10 000 drobnych wydatków wygenerowanych z firmowego konta.
+* **Próba adaptacji AP2 do procesów subiektywnych.** Zlecenie botowi autonomicznych zakupów usług kreatywnych (np. tekstów na bloga) bez wcześniejszej oceny ich jakości przez człowieka.

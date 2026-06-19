@@ -16,14 +16,13 @@ Dla PM-a to kluczowy wyzwalacz do uruchomienia procedur eskalacji lub planów na
 
 ## Jak to działa w praktyce
 
-Formuła matematyczna jest banalnie prosta: `VAC = BAC - EAC`
-* **BAC (Budget at Completion):** Nasz pierwotny budżet bazowy (np. 500k).
-* **EAC (Estimate at Completion):** Bieżąca prognoza kosztu końcowego (np. 540k).
+W praktyce VAC to "Wróżba Katastrofy Budżetowej". Służy do matematycznego udowodnienia Zarządowi już w połowie projektu, że pomimo tego, że dzisiaj mamy jeszcze na koncie pieniądze, to fizycznie i z całą pewnością braknie nam kasy w grudniu na dokończenie wdrożenia.
 
-Interpretacja wyniku:
-* **VAC = 0:** Projekt skończy się idealnie co do grosza z pierwotnym planem.
-* **VAC > 0 (np. +20 000 PLN):** Sukces. Prognozujemy, że zamkniemy projekt, zostawiając w kasie 20 tysięcy oszczędności.
-* **VAC < 0 (np. -40 000 PLN):** Kryzys. Prognoza pokazuje, że na koniec projektu przekroczymy budżet o 40 tysięcy złotych.
+Działanie dzieli się na trzy kroki:
+
+1. **Klamra Bazowa (BAC - Budget At Completion):** PM zakuwa w beton pierwotną kwotę, za którą zespół miał dowieźć projekt (Np. Równe 1 000 000 PLN).
+2. **Obliczenie Cienia (EAC - Estimate at Completion):** Na podstawie obecnego spowolnienia i pożarów (Zła wydajność zespołu - CPI), PM przelicza, że realnie ten projekt zamknie się na kwocie 1 200 000 PLN. 
+3. **Zderzenie Rzeczywistości (Wyliczenie VAC):** PM wykonuje brutalne odejmowanie (BAC minus EAC = -200 000 PLN). Ta ujemna liczba (Variance) natychmiast detonuje czerwony alarm (RAG) i wymusza drastyczne cięcia zakresu, by uchronić firmę przed wejściem pod wodę.
 
 ## Przykład z projektu
 
@@ -52,9 +51,9 @@ Interpretacja wyniku:
 
 ## Gdzie to się pojawia
 
-* Raporty statusowe i pulpity menedżerskie PMO (jako główny finansowy KPI obok CPI).
-* Analizy kondycji finansowej portfela projektów (Portfolio health check).
-* Spotkania komitetów sterujących podsumowujące dany etap prac.
+* Na twardych cyklicznych Radach Nadzorczych (Steering Committee), jako jedyny prawdziwy język zarządu, informujący z wielomiesięcznym wyprzedzeniem o gigantycznej "Dziurze", którą trzeba będzie zasypać.
+* W raportach wielkich portfeli inwestycyjnych (PMO Dashboard), służąc do "Zabijania" najgorszych projektów, których trend VAC od trzech miesięcy nieustannie spada w dół bez szans na regenerację.
+* Przy decydowaniu o Uruchomieniu Rezerw (Management Reserve) – jeśli ujemny VAC wyniesie -50 tysięcy, a w rezerwach na nieprzewidziane ryzyka ukryto 60 tysięcy, to firma nadal potrafi spiąć budżetowo ostateczny kontrakt.
 
 ## Powiązania
 
@@ -64,9 +63,9 @@ Interpretacja wyniku:
 
 ## Typowe błędy / nieporozumienia
 
-* **Mylenie VAC z CV (Cost Variance).** CV mówi o tym, jak wygląda sytuacja finansowa *dzisiaj* (stan historyczny). VAC to spojrzenie w przyszłość – mówi o tym, jak uderzy nas to po kieszeni *na samej mecie*, jeśli nie zmienimy efektywności zespołu.
-* **Brak reakcji na drobny, ale stały trend spadkowy.** Ignorowanie faktu, że VAC co miesiąc pogarsza się o kilka tysięcy (np. z -5k na -15k, potem -30k), licząc na to, że pod koniec projektu deweloperzy zaczną pracować dwa razy szybciej za te same pieniądze.
-* **Sztuczne pudrowanie wskaźnika EAC.** PM zaniża ręcznie prognozę EAC, aby wartość VAC w raportach dla zarządu nie świeciła na czerwono, co jest zwykłym oszukiwaniem sponsora i ukrywaniem długu finansowego.
+* **Patrzenie Pod Nogi zamiast na Horyzont (Mylenie VAC z CV).** PM upewnia Sponsora, że "Dziś jesteśmy w budżecie", raportując wskaźnik historyczny CV (Cost Variance), podczas gdy wskaźnik VAC krzyczy, że na samym końcu braknie mu 100 tysięcy. To gwarancja wpadnięcia na ścianę przy pełnej prędkości.
+* **Nadzieja Zamiast Matematyki (Pudrowanie EAC).** Kiedy EAC (Koszt szacowany) zaczyna rosnąć, niedoświadczony PM mówi: "Dobra, w grudniu jakoś przyspieszymy, chłopaki siądą po nocach", wpisując zmyślone, fałszywe mniejsze liczby by ukryć czerwone, ujemne wskaźniki VAC przed Radą Nadzorczą (Fałszowanie budżetowe).
+* **Ignorowanie Lawiny (Trend Negatywny).** Obserwowanie przez PM-a, jak VAC maleje w pierwszych miesiącach o małe kwoty (np. z -5k PLN na -10k PLN) i bagatelizowanie tego, nie rozumiejąc, że błędy architektoniczne we wczesnej fazie spowodują na końcu ujemny mnożnik idący w setki tysięcy złotych długu technicznego.
 
 ## Różnica między VAC a CV (Cost Variance)
 

@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się A2UI. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce A2UI polega na zastąpieniu sztywnych, predefiniowanych ekranów i dashboardów systemem, który buduje interfejs "w locie" w odpowiedzi na polecenie użytkownika.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy A2UI staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Interpretacja intencji:** Agent analizuje prompt użytkownika (np. "pokaż mi zestawienie kosztów per departament"), rozpoznając, jakich danych brakuje i jakiej wizualizacji potrzeba.
+2. **Składanie komponentów (Rendering):** System wybiera z biblioteki UI odpowiednie klocki (tabelę, suwaki, wykresy słupkowe) i wstrzykuje do nich pobrane z bazy dane.
+3. **Pętla zwrotna na UI:** Zamiast odpisywać czystym tekstem, agent wyświetla interaktywny widżet (Micro-Frontend). Użytkownik może w niego klikać, co generuje nowe zapytania do agenta bez opuszczania danego widoku.
 
 ## Przykład z projektu
 
@@ -41,25 +45,20 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Zaprojektowanie mechanizmów bezpieczeństwa (tzw. "Human-in-the-loop"), by agent nie mógł wygenerować UI wykonującego akcje niszczące (np. usunięcie bazy) bez wyraźnej autoryzacji.
 3. Regularne testowanie i zbieranie opinii od użytkowników, aby ocenić, czy generowane interfejsy faktycznie ułatwiają pracę, czy tylko spowalniają ładowanie odpowiedzi.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Projektowanie nowoczesnych aplikacji analitycznych (Dashboardów BI) wspomaganych AI.
+* Wdrażanie systemów wsparcia klienta (Customer Support), gdzie bot generuje formularz dopasowany do opisywanego problemu.
+* Budowa asystentów dla developerów i inżynierów (np. dynamicznie tworzone logi i wykresy po wystąpieniu incydentu).
 
 ## Powiązania
 
-* [C2PA](C2PA) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [Kwantyzacja](Kwantyzacja) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [Context docs](Context-docs) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [AI slop](AI-slop) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [KPI](KPI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
-* [ROI](ROI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
+* [A2A](A2A)
+* [GenAI](GenAI)
+* [MCP](MCP)
 
 ## Typowe błędy / nieporozumienia
 
-* **Używanie skrótu bez wspólnej definicji.** Ten sam termin może znaczyć coś innego dla sprzedaży, IT, marketingu i zarządu, dlatego warto dopisać roboczą interpretację w dokumentacji projektu.
-* **Traktowanie pojęcia jako celu samego w sobie.** A2UI ma pomagać w decyzjach lub pracy operacyjnej, a nie zastępować analizę problemu, danych i odpowiedzialności.
-* **Brak przełożenia na działanie.** Jeśli po użyciu pojęcia nie wiadomo, kto co robi dalej, termin nie spełnił swojej funkcji.
+* **Traktowanie A2UI jak zwykłego chatbota.** Generowanie przez AI długich bloków markdown zamiast renderowania prawdziwych komponentów z biblioteki (np. React). A2UI musi dawać użytkownikowi elementy, w które można "klikać", a nie tylko je czytać.
+* **Brak ograniczeń wydajnościowych przy renderowaniu.** Próba wygenerowania przez agenta tabeli mającej milion wierszy na żywo, co powoduje natychmiastowy "crash" przeglądarki użytkownika.
+* **Ignorowanie bezpieczeństwa (Injection).** Przekazywanie surowych odpowiedzi z LLM prosto do kodu HTML wygenerowanego interfejsu bez sanityzacji. Grozi to lukami typu XSS, jeśli atakujący zmanipuluje prompt.

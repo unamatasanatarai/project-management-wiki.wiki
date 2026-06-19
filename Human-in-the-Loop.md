@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się Human in the Loop. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce Human in the Loop to ustawienie człowieka przy ogromnej taśmie produkcyjnej z napisem "Akceptuję / Odrzucam". PM projektuje system tak, że algorytmy robią wszystko całkowicie automatycznie z zawrotną prędkością, ale zanim informacja trafi do klienta/na zewnątrz - zamarza, czekając na pieczątkę żywego pracownika.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy Human in the Loop staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Maszynowa Pętla (Automation):** System np. OCR (Rozpoznawania tekstu) masowo skanuje 10,000 faktur dziennie, odczytując daty i nazwy, odwalając 99% czarnej roboty.
+2. **Kwarantanna (Checkpoint):** Wyciągnięte przez maszynę dane lądują w buforze "Do Przejrzenia", zanim trafią do formalnej księgowości.
+3. **Akceptacja lub Korekta (Human Gate):** Pracownik na infolinii dostaje powiadomienie. Patrzy na lewo (oryginał faktury), patrzy na prawo (wynik działania algorytmu). Klika przycisk "Zatwierdzam" puszczając dane dalej, albo wpisuje z klawiatury "Nie, tu jest inna kwota", natychmiast zamykając system przed tragiczną pomyłką.
 
 ## Przykład z projektu
 
@@ -44,13 +48,11 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Ciągłe uczenie modelu (Active Learning). "Człowiek w pętli" to nie tylko bezpiecznik przed prawnikiem, to też najlepszy nauczyciel dla maszyny. PM projektuje panel tak, że za każdym razem, gdy tłumacz poprawi błąd (np. złą dawkę), system zapisuje tę poprawkę do specjalnej bazy. Wieczorem system "dotrenowuje" (Fine-Tuning) samego siebie na błędach znalezionych przez człowieka. W efekcie AI staje się z miesiąca na miesiąc coraz mądrzejsza.
 3. Koszt Człowieka w Pętli. PM musi uwzględnić ten model w budżecie. Koszt API (Sztucznej Inteligencji) za tysiące tłumaczeń mógł wynosić 100 dolarów. Ale do sprawdzenia wyników na "taśmie" potrzeba 5 pracowników pełnoetatowych. System "Human-in-the-loop" nie oznacza redukcji kosztów zatrudnienia do zera i Sponsor musi być tego świadomy przed startem projektu.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* W systemach Machine Learningu (Fine Tuning), gdzie korekty dokonane przez "Człowieka w pętli" trafiają jako karma do douczania maszyny, zmniejszając ilość błędów na przyszłość.
+* W procesach automatycznej weryfikacji tożsamości (KYC) w bankowości (np. zdjęcia dowodów z algorytmu trafiają do konsultanta).
+* Przy testowaniu potężnych chatbotów dla klientów VIP, gdzie bot generuje "Drafy", ale konsultant wysyła je ręcznie.
 
 ## Powiązania
 

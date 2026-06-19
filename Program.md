@@ -16,19 +16,13 @@ Dla Program Managera najważniejsze jest koordynowanie zależności, ryzyk, bud�
 
 ## Jak to działa w praktyce
 
-Program ma wspólny cel biznesowy, governance i roadmapę wysokiego poziomu. Poszczególne projekty mają swoich PM-ów, zakresy i harmonogramy, ale są synchronizowane na poziomie programu.
+W praktyce Program to mechanizm łączenia izolowanych projektów w jeden łańcuch produkcyjny, chroniący organizację przed dostarczeniem "artefaktów bez wartości biznesowej".
 
-Program zwykle zarządza:
+Działanie dzieli się na trzy kroki:
 
-* zależnościami między projektami,
-* wspólnymi ryzykami,
-* budżetem programu,
-* komunikacją do sponsorów,
-* zmianą organizacyjną,
-* benefits realization,
-* priorytetami i konfliktami zasobów.
-
-Program powinien mieć sens tylko wtedy, gdy wspólne zarządzanie daje realną wartość. Jeśli projekty nie mają istotnych powiązań, prawdopodobnie należą do portfolio, a nie programu.
+1. **Osadzenie Nadrzędnego Celu (Benefits Alignment):** Program definiuje twardy zysk (np. "Spadek odejść klientów o 15%"). Każdy pojedynczy projekt jest weryfikowany tylko pod kątem tego jednego, scentralizowanego celu.
+2. **Synchronizacja Kamieni Milowych (Roadmap Sync):** Rozproszone na 3 budynki zespoły dostają nakaz ukończenia testów co do dnia, by uruchomienie na rynek nastąpiło jako potężne zintegrowane uderzenie (Big Bang Release).
+3. **Weryfikacja Korzyści (Benefits Realization):** W przeciwieństwie do Projektu (który po prostu robi oprogramowanie i umiera), Program trwa jeszcze miesiącami, aż księgowość korporacji potwierdzi napływ nowych pieniędzy wypracowanych przez wdrożoną zmianę.
 
 ## Przykład z projektu
 

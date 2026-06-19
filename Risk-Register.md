@@ -16,20 +16,13 @@ W środowisku enterprise rejestr ryzyk stanowi dokument wykazujący, że PM kont
 
 ## Jak to działa w praktyce
 
-Prawidłowo prowadzony Risk Register zawiera następujące obowiązkowe kolumny:
-1. **ID:** Unikalny numer ryzyka.
-2. **Data zgłoszenia:** Kiedy ryzyko zostało zidentyfikowane.
-3. **Opis ryzyka:** Według struktury Przyczyna $\rightarrow$ Zdarzenie $\rightarrow$ Skutek.
-4. **Prawdopodobieństwo (1–5):** Ocena szansy na wystąpienie.
-5. **Wpływ (1–5):** Ocena skutków dla projektu.
-6. **Waga (Score):** Wynik $P \times I$, ustalający priorytet.
-7. **Strategia (Risk Response):** Np. Avoid, Reduce, Transfer, Accept.
-8. **Plan mitygacji (Mitigation Plan):** Opis konkretnych działań zapobiegawczych.
-9. **Plan awaryjny (Contingency Plan):** Co robimy, gdy ryzyko jednak się wydarzy.
-10. **Właściciel ryzyka (Risk Owner):** Jedna, konkretna osoba odpowiedzialna za to ryzyko.
-11. **Status:** Otwarte / Zamknięte / Zmaterializowane.
+W praktyce Risk Register jest "Księgą Potencjalnych Katastrof". To tarcza ochronna dla Project Managera (CYA - Cover Your Ass), wymuszająca na Zarządzie zabezpieczenie pieniędzy na awarie jeszcze przed ich wystąpieniem.
 
-PM przegląda i aktualizuje Risk Register minimum raz na dwa tygodnie (lub w cyklach sprintu).
+Działanie dzieli się na trzy kroki:
+
+1. **Audyt Strachu i Matematyka (Identification & Scoring):** Wynotowanie obaw (np. Awaria głównego serwera) i ujęcie ich w liczby: "Szanse to 20%, a straty dla biznesu wyniosą Pół Miliona złotych".
+2. **Ustanowienie Zarządcy (Risk Owner Assignment):** Twarde zmuszenie poszczególnych Dyrektorów do wzięcia winy i odpowiedzialności: "Kowalski, Ty jesteś w tym rejestrze wymieniony jako osoba, która zabezpiecza serwery. Jeśli spadną i nie zrobisz Backupów – to oficjalnie Twoja wina".
+3. **Wymuszenie Działania Zapobiegawczego (Mitigation Implementation):** Rejestr wymusza twardy zapis kroków: "Żeby obniżyć szansę do zera, dokupujemy dodatkowy serwer zapasowy już dzisiaj" (Krok mitygacyjny na poziomie planowania).
 
 ## Przykład z projektu
 

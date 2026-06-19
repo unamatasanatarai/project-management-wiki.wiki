@@ -16,19 +16,13 @@ Dla PM-a Team Lead jest partnerem w rozmowach o postępie, ryzykach zespołu, za
 
 ## Jak to działa w praktyce
 
-Team Lead może koordynować pracę, wspierać technicznie, pomagać w podziale zadań, pilnować standardów i reprezentować zespół w rozmowach z PM-em lub managementem.
+W praktyce Team Lead to "Oficer Polowy". Nie jest dyrektorem za biurkiem, ale seniorem kodującym ramię w ramię z zespołem, który przejmuje twarde uderzenia z zewnątrz i organizuje inżynierów do ataku na zadania.
 
-Typowe zadania:
+Działanie dzieli się na trzy kroki:
 
-* codzienna koordynacja zespołu,
-* pomoc w usuwaniu przeszkód,
-* wsparcie mniej doświadczonych osób,
-* monitorowanie ryzyk delivery,
-* udział w refinement i estymacji,
-* pilnowanie jakości pracy zespołu,
-* komunikacja z PM, PO i innymi zespołami.
-
-Team Lead nie powinien być jedyną osobą, która wszystko wie i wszystko zatwierdza. Jego rola powinna wzmacniać zespół, nie tworzyć wąskie gardło.
+1. **Przejęcie Ciosów (Shielding):** Kiedy klient wpada z krzykiem żądając "ficzera na wczoraj", Team Lead wyrzuca go z pokoju programistów, bierze dyskusję na siebie i chroni bezcenne skupienie (Flow) reszty inżynierów.
+2. **Skalpel Decyzyjny (Technical Dispatch):** Zamiast demokratycznej dyskusji nad każdym biletem w Jirze, Team Lead jako najbardziej doświadczony autorytet przydziela najtrudniejsze fragmenty kodu specjalistom, a łatwiejsze taski oddaje Juniorom.
+3. **Ratunek na Linii (Unblocking):** Gdy szeregowy programista utkwi na nierozwiązywalnym błędzie bazy danych na 3 dni (Blocker), Team Lead porzuca własne zadania, siada obok niego (Pair Programming) i fizycznie pomaga mu napisać poprawny kod aż do wypchnięcia go dalej.
 
 ## Przykład z projektu
 
@@ -57,17 +51,9 @@ Team Lead nie powinien być jedyną osobą, która wszystko wie i wszystko zatwi
 
 ## Gdzie to się pojawia
 
-Team Lead pojawia się w:
-
-* zespołach delivery,
-* codziennej koordynacji pracy,
-* estymacji i planowaniu sprintu,
-* rozwiązywaniu blockerów,
-* komunikacji między zespołami,
-* onboardingu nowych osób,
-* utrzymaniu standardów jakości.
-
-W codziennej pracy PM często pyta Team Leada o realny stan pracy, ryzyka techniczne i potrzeby zespołu.
+* Codziennie rano na szybkich synchronizacjach (Daily Standup), gdzie łapie od zespołu zadania oznaczone flagą "Blocked" i deklaruje ich natychmiastowe zdjęcie.
+* Na zażartych negocjacjach architektonicznych (Refinement), występując jako twardy głos zespołu programistów przed Product Ownerem ("Nie zrobimy tego w dwa dni, tu trzeba przepisać cały backend").
+* W momentach weryfikacji jakości (Code Review), często sprawując funkcję ostatecznego bezpiecznika (Bramki), bez którego akceptacji żaden słaby kod nie ma prawa wejść na główną gałąź systemu.
 
 ## Powiązania
 
@@ -80,11 +66,9 @@ W codziennej pracy PM często pyta Team Leada o realny stan pracy, ryzyka techni
 
 ## Typowe błędy / nieporozumienia
 
-* Team Lead jako mini-manager od kontroli zadań. Rola powinna pomagać zespołowi, nie tylko pilnować ludzi.
-* Wszystkie decyzje przez Team Leada. To tworzy wąskie gardło i ogranicza samodzielność zespołu.
-* Brak jasności między Team Leadem a PM-em. PM zarządza projektem, Team Lead wspiera pracę zespołu.
-* Pomijanie pracy mentoringowej. Wsparcie ludzi jest częścią skuteczności zespołu.
-* Team Lead przeciążony własnymi zadaniami. Jeśli ma wspierać zespół, musi mieć na to capacity.
+* **Pusty Menedżer-Biurokrata.** Awansowanie świetnego programisty i całkowite zablokowanie mu możliwości pisania kodu na rzecz "zatwierdzania urlopów", przez co zespół traci najlepszego inżyniera, a zyskuje sfrustrowanego i słabego kierownika HR.
+* **Samotny Wilk (Brak Delegacji).** Team Lead, który nikomu nie ufa, bierze wszystkie najtrudniejsze zadania na własne barki i odmawia tłumaczenia ich młodszym inżynierom, stając się Wąskim Gardłem całego projektu, bez którego wdrożenie upada.
+* **Zarządzanie Strachem.** Użycie nowej władzy nie do wspierania zespołu (Servant Leadership), ale do terroryzowania podwładnych punktowaniem najdrobniejszych błędów w Pull Requestach z pozycji nieomylnego dyktatora.
 
 ## Różnica między Team Lead a Engineering Manager
 

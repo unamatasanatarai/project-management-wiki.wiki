@@ -16,9 +16,13 @@ Dla sponsora i CFO to najważniejsza informacja zarządcza – odpowiada na kryt
 
 ## Jak to działa w praktyce
 
-PM (lub system PMO) wylicza EAC regularnie (np. co miesiąc). Istnieje kilka metod matematycznych, ale najpopularniejsza formuła operacyjna to: `EAC = BAC / CPI`.
+W praktyce EAC to brutalny budzik finansowy. Odrzuca pobożne życzenia (planowany budżet) i zmusza menedżerów do spojrzenia w oczy matematyce, która pokazuje, że projekt zmierza ku katastrofie kosztowej.
 
-Jeśli pierwotny budżet (BAC) wynosił 200 000 PLN, a nasza efektywność kosztowa (CPI) wynosi obecnie 0.8, to: `EAC = 200 000 / 0.8 = 250 000 PLN`. System czarno na białym pokazuje, że na mecie przestrzelimy budżet o 50 000 PLN, o ile natychmiast nie poprawimy efektywności.
+Działanie dzieli się na trzy kroki:
+
+1. **Zebranie Wskaźnika Wydajności (CPI):** PM bada z jaką efektywnością pieniężną (CPI - Cost Performance Index) zespół pracował w ostatnich 3 miesiącach. 
+2. **Kalkulacja Prognozy Matematycznej (Forecast):** PM przemnaża plan przez rzeczywistą biedę. Jeśli pierwotnie projekt miał kosztować 1 milion, ale CPI wynosi 0.5 (przepalamy budżet dwa razy szybciej), to nową prognozą (EAC) jest 2 miliony.
+3. **Twarda Komunikacja Zarządcza:** PM wpisuje nową liczbę EAC na pierwszą stronę raportu do Sponsora i zmusza do podjęcia działań (ucięcie zakresu / zwiększenie finansowania / zamknięcie projektu).
 
 ## Przykład z projektu
 
@@ -44,9 +48,9 @@ Jeśli pierwotny budżet (BAC) wynosił 200 000 PLN, a nasza efektywność koszt
 
 ## Gdzie to się pojawia
 
-* Raporty finansowe i prognozy cash flow dla zarządu.
-* Miesięczne przeglądy portfolio projektów (Portfolio Reviews).
-* Analizy Earned Value Management (EVM).
+* Przeglądy portfela inwestycyjnego dla Zarządu, gdy brakuje gotówki na wypłaty.
+* Raportowanie Earned Value Management (EVM) na długoterminowych kontraktach rządowych/zbrojeniowych.
+* Prognozy rentowności na projektach o "Stałej Cenie" (Fixed-Price) by zapobiec zjedzeniu marży firmy IT.
 
 ## Powiązania
 

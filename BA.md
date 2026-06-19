@@ -16,19 +16,13 @@ Dla PM-a BA zmniejsza ryzyko scope creep, błędnych założeń i kosztownych po
 
 ## Jak to działa w praktyce
 
-BA pracuje z interesariuszami, SME, PO, PM-em, architektem, developerami i QA. Zbiera informacje, prowadzi warsztaty, analizuje procesy, zadaje pytania o wyjątki i dokumentuje uzgodnienia.
+W praktyce Business Analyst (BA) staje się tłumaczem pomiędzy abstrakcyjnymi wizjami biznesu a twardymi rygorami programowania, redukując ryzyko budowy niewłaściwego produktu.
 
-Typowe zadania BA:
+Działanie dzieli się na trzy kroki:
 
-* zbieranie i doprecyzowanie wymagań,
-* mapowanie procesów AS-IS i TO-BE,
-* opisywanie use case'ów i user stories,
-* definiowanie acceptance criteria,
-* analiza wpływu zmian,
-* wyjaśnianie wymagań zespołowi technicznemu,
-* wsparcie testów UAT i odbioru rozwiązania.
-
-Dobry BA nie przepisuje wypowiedzi biznesu jeden do jednego. Sprawdza spójność, szuka luk i pomaga ustalić, co naprawdę ma zostać zbudowane.
+1. **Eksploracja Problemu:** BA nie pyta klienta "jakiego przycisku potrzebujesz", lecz drąży głębiej (techniką 5 Whys), by odkryć prawdziwy problem (np. konieczność ręcznego przepisywania danych z magazynu do księgowości).
+2. **Modelowanie i Zapis (Mapowanie):** Analityk rozrysowuje zebrane informacje w formie schematów procesów (np. BPMN) oraz definiuje je jako precyzyjne wymagania (User Stories).
+3. **Przekazanie i Walidacja:** BA przekazuje te wytyczne programistom w zrozumiałym dla nich języku, a następnie przy odbiorze sprawdza, czy stworzone rozwiązanie rzeczywiście usuwa początkowy ból biznesowy.
 
 ## Przykład z projektu
 
@@ -51,40 +45,24 @@ Dobry BA nie przepisuje wypowiedzi biznesu jeden do jednego. Sprawdza spójnoś�
 2. Wymaganie od Analityka Biznesowego dbania o rejestr wymagań (Backlog) tak, by zawsze spełniały one standard jakościowy "Definition of Ready".
 3. Chronienie BA przed nadmiernym obciążeniem pracą administracyjną (np. organizowaniem kalendarzy) — analityk ma być "strażnikiem wartości biznesowej", a nie asystentem kierownika projektu.
 
-
 ## Gdzie to się pojawia
 
-BA pojawia się w:
-
-* discovery i analizie wymagań,
-* warsztatach z klientem lub biznesem,
-* refinement backlogu,
-* projektach integracyjnych i procesowych,
-* UAT,
-* analizie change requestów,
-* dokumentacji funkcjonalnej.
-
-W codziennej pracy BA jest szczególnie ważny tam, gdzie problem biznesowy jest bardziej złożony niż pojedyncza funkcja w systemie.
+* Fazy Discovery (Inception) na początku duż projects informatycznych.
+* Warsztaty z interesariuszami mające na celu zbieranie wymagań i rozwiązywanie problemów procesowych.
+* Spotkania Refinement Backlogu, gdzie przygotowuje się zadania (Tickety) dla programistów.
+* Testy Akceptacyjne (UAT), weryfikujące poprawność wykonanej pracy ze spisanymi regułami biznesowymi.
 
 ## Powiązania
 
-* [Requirements](Requirements) - główny obszar pracy BA.
-* [Business Requirements](Business-Requirements) - potrzeby biznesowe, które BA pomaga doprecyzować.
-* [Functional Requirements](Functional-Requirements) - opis zachowań systemu wynikający z analizy.
-* [Use Case](Use-Case) - jeden ze sposobów opisu scenariuszy.
-* [Acceptance Criteria](Acceptance-Criteria) - warunki odbioru wymagań.
-* [SME](SME) - ekspert dziedzinowy, z którym BA często pracuje.
+* [Requirements](Requirements)
+* [Business Requirements](Business-Requirements)
+* [Functional Requirements](Functional-Requirements)
+* [Use Case](Use-Case)
+* [Acceptance Criteria](Acceptance-Criteria)
+* [SME](SME)
 
 ## Typowe błędy / nieporozumienia
 
-* Traktowanie BA jako stenotypisty. BA powinien analizować sens, spójność i konsekwencje wymagań.
-* Pomijanie wyjątków procesu. To one często generują najwięcej defektów i sporów przy odbiorze.
-* Dokumentacja bez decyzji. Ładny dokument nie pomaga, jeśli nie rozstrzyga, jak system ma działać.
-* BA odłączony od zespołu technicznego. Wymagania muszą być zrozumiałe dla developerów i QA.
-* Zbyt późne włączenie BA. Jeśli analiza zaczyna się po estymacji, projekt często ma błędny budżet i harmonogram.
-
-## Różnica między BA a PO
-
-BA skupia się na analizie problemu, wymaganiach, procesach i doprecyzowaniu rozwiązania. PO odpowiada za wartość produktu, priorytety backlogu i decyzje produktowe.
-
-W praktyce BA może przygotować opcje i konsekwencje, ale PO decyduje, co ma najwyższy priorytet w produkcie.
+* **Traktowanie BA jako stenotypisty.** Sytuacja, w której BA bezmyślnie spisuje "życzenia" klienta jako wymagania bez sprawdzania ich sensu, spójności i opłacalności finansowej.
+* **Zbyt późne wdrażanie BA do projektu.** Zespół programistyczny zostaje zakontraktowany, a BA dołącza dopiero w momencie startu developmentu, co powoduje, że deweloperzy siedzą bezczynnie czekając na wytyczne.
+* **Ignorowanie wyjątków (Edge Cases).** Rozpisanie przez BA tylko pozytywnej ścieżki działania systemu (tzw. "Happy Path") i brak zdefiniowania, co program ma zrobić, gdy serwer zwróci błąd lub użytkownik wpisze zły znak.

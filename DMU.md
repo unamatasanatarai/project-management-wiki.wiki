@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się DMU. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce DMU to brutalne uświadomienie sobie, że w świecie korporacyjnym (B2B) nikt nie podejmuje decyzji sam, a zignorowanie choćby jednej osoby z komitetu decyzyjnego może zatopić projekt po wielu miesiącach pracy.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy DMU staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Mapowanie Uczestników:** PM i sprzedaż rysują mapę interesariuszy po stronie klienta, identyfikując: kto zapłaci (Sponsor), kto będzie z tego korzystał (User), kto może to zablokować (Gatekeeper, np. dział prawny) oraz kto doradza technologicznie (Influencer).
+2. **Rozdzielenie Komunikatów:** Tworzy się osobny przekaz dla każdej roli. Sponsor dostaje 1-stronicowe ROI, Inżynier otrzymuje 50 stron dokumentacji bezpieczeństwa, a użytkownik dostaje prosty interfejs testowy.
+3. **Pacyfikacja Sabotażystów (Detractors):** Zespół aktywnie identyfikuje w DMU osoby, które stracą na wdrożeniu nowego systemu (np. stary administrator, który nie umie nowej technologii) i izoluje je biznesowo lub przeciąga na swoją stronę.
 
 ## Przykład z projektu
 
@@ -46,22 +50,20 @@ PM razem z zespołem rozpisuje układ sił u klienta na stole rozwijając uczest
 2. Zapytanie wprost o strukturę decyzyjną. PM lub Handlowiec nie powinien zgadywać, tylko zapytać wprost: "Kto oprócz Pana musi podpisać się pod tą decyzją na etapie prawnym i finansowym?". Brak świadomości o ukrytym prawniku, który nagle pojawia się w 9 miesiącu rozmów, zatapia wiele projektów B2B.
 3. Dopasowanie języka do persony. PM nie opowiada na spotkaniu komitetu sterującego (C-level) o "świetnej architekturze mikroserwisów", lecz o "skalowalności biznesowej i oszczędnościach", ponieważ do Decydentów mówi się twardym językiem finansów i ryzyk.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Działania Pre-Sales (przedsprzedażowe) przy wielomilionowych kontraktach.
+* Rozwiązywanie konfliktów eskalacyjnych, gdy po stronie klienta nie ma jednej osoby decyzyjnej.
+* Odbiory projektów (Sign-off), gdzie nagle ujawniają się nowi interesariusze żądający zmian.
 
 ## Powiązania
 
-* [B2B](B2B) - powiązane pojęcie z tego samego obszaru: Sprzedaż, Negocjacje i Customer Success.
-* [B2C](B2C) - powiązane pojęcie z tego samego obszaru: Sprzedaż, Negocjacje i Customer Success.
-* [BANT](BANT) - powiązane pojęcie z tego samego obszaru: Sprzedaż, Negocjacje i Customer Success.
-* [MEDDIC](MEDDIC) - powiązane pojęcie z tego samego obszaru: Sprzedaż, Negocjacje i Customer Success.
-* [KPI](KPI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
-* [ROI](ROI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
+* [B2B](B2B)
+* [B2C](B2C)
+* [BANT](BANT)
+* [MEDDIC](MEDDIC)
+* [KPI](KPI)
+* [ROI](ROI)
 
 ## Typowe błędy / nieporozumienia
 

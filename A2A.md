@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się A2A. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce A2A to rezygnacja z interfejsów użytkownika (UI) na rzecz bezpośredniego komunikowania się maszyn.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy A2A staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie sprowadza się do trzech kroków:
+
+1. **Zdefiniowanie ról i uprawnień:** PM określa, które systemy mogą podejmować decyzje autonomicznie (np. Agent Magazynowy może zamówić towar) i nadaje im odpowiednie tokeny dostępowe.
+2. **Ustanowienie protokołów komunikacji:** Programiści wdrażają standard wymiany danych (np. strukturyzowany JSON, API REST/GraphQL), który jest w 100% czytelny dla obu stron komunikacji bez ludzkiej interpretacji.
+3. **Wdrożenie logiki negocjacji i warunków brzegowych (Guardrails):** Konfiguracja maksymalnych limitów finansowych i decyzyjnych, po przekroczeniu których agent A2A musi zwrócić się do człowieka o zatwierdzenie (Human in the Loop).
 
 ## Przykład z projektu
 
@@ -41,25 +45,22 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Ustalenie wspólnych protokołów komunikacyjnych i formatów danych (np. JSON/XML), które oba agenty będą bezbłędnie interpretować.
 3. Wdrożenie szczegółowego systemu logowania decyzji obu agentów, by w razie błędu móc przeprowadzić audyt i ustalić przyczynę.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Projektowanie architektur systemów B2B oraz łańcuchów dostaw (Supply Chain).
+* Wdrażanie systemów automatycznego pricingu (np. systemy linii lotniczych negocjujące z botami agregatorów cen).
+* Konfiguracja rozwiązań w obszarze IoT (Internet of Things), gdzie maszyny zgłaszają i realizują zapotrzebowanie serwisowe.
+* Automatyzacja rynków finansowych (Algorithmic Trading).
 
 ## Powiązania
 
-* [C2PA](C2PA) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [Kwantyzacja](Kwantyzacja) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [Context docs](Context-docs) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [AI slop](AI-slop) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [KPI](KPI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
-* [ROI](ROI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
+* [API](API)
+* [Human in the Loop](Human-in-the-Loop)
+* [LLM](LLM)
+* [C2PA](C2PA)
 
 ## Typowe błędy / nieporozumienia
 
-* **Używanie skrótu bez wspólnej definicji.** Ten sam termin może znaczyć coś innego dla sprzedaży, IT, marketingu i zarządu, dlatego warto dopisać roboczą interpretację w dokumentacji projektu.
-* **Traktowanie pojęcia jako celu samego w sobie.** A2A ma pomagać w decyzjach lub pracy operacyjnej, a nie zastępować analizę problemu, danych i odpowiedzialności.
-* **Brak przełożenia na działanie.** Jeśli po użyciu pojęcia nie wiadomo, kto co robi dalej, termin nie spełnił swojej funkcji.
+* **Brak sztywnych limitów (Guardrails).** Pozostawienie agentom pełnej swobody negocjacyjnej lub budżetowej. Skutkuje to ryzykiem wygenerowania gigantycznych strat finansowych w ułamki sekund z powodu błędu logicznego jednego z botów.
+* **Próba stosowania A2A w procesach subiektywnych.** Zlecanie systemom oceny jakości designu lub wartości artystycznej. A2A sprawdza się wyłącznie w procesach o twardej, matematycznej logice (cena, czas, ilość).
+* **Niewystarczające logowanie zdarzeń (Observability).** Wymiana danych między agentami odbywa się błyskawicznie. Brak pełnego zapisu transakcji i logiki podjętej decyzji uniemożliwia audyt, gdy po miesiącu system zamówi nieprawidłowy towar.

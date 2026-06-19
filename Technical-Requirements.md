@@ -16,18 +16,13 @@ Dla PM-a są ważne, bo wpływają na estymację, ryzyka, zależności i plan wd
 
 ## Jak to działa w praktyce
 
-Wymagania techniczne powinny być uzgadniane z architektem, developerami, DevOps, security i właścicielami systemów. Część może być obowiązkowa, część rekomendowana.
+W praktyce Technical Requirements to "Betonowe Ramy Piaskownicy". Biznes opisuje, jakim pięknym zamkiem z piasku (Funkcją) chciałby się pobawić, a dokument wymagań technicznych mówi: "Zamek zbudujesz z cementu, ma przetrwać trzęsienie ziemi o sile 7 Richtera i wytrzymać skok tysiąca ludzi naraz".
 
-Przykłady:
+Działanie dzieli się na trzy kroki:
 
-* aplikacja musi używać centralnego IAM,
-* integracja z ERP odbywa się przez wskazaną warstwę API,
-* deployment musi działać przez CI/CD,
-* system musi działać w zatwierdzonej chmurze organizacji,
-* logi muszą trafiać do centralnego narzędzia monitoringu,
-* baza danych musi być zgodna ze standardem backupu.
-
-Technical Requirements powinny być widoczne w backlogu i planie, bo często generują dodatkową pracę.
+1. **Rozbicie Poezji na Zbrojenia (Translation):** Kiedy biznes marzy "System ma być super bezpieczny i nowoczesny", Architekt wpisuje w kontrakt wymóg: "Całość ruchu idzie po szyfrowaniu TLS 1.3 z użyciem protokołu uwierzytelniania oAuth2".
+2. **Kaganiec Infrastrukturalny (Constraints Check):** Narzucenie na programistów absolutnego zakazu używania wymyślnych nowości na serwerze i wymuszenie np. "Zewnętrzna integracja następuje tylko przez szynę banku RabbitMQ, a dane przechowuje serwer Oracle, a nie darmowy Postgres z internetu".
+3. **Brutalna Egzekucja (Technical UAT):** Na koniec program może mieć ładne guziki (Odbiór Biznesowy), ale jeśli zawali symulację ładowania strony dla 10 000 jednoczesnych procesów (Requirement NFR – Availability), system jest odrzucany, ucinana jest premia i wraca do przeprogramowania.
 
 ## Przykład z projektu
 
@@ -59,17 +54,9 @@ Technical Requirements powinny być widoczne w backlogu i planie, bo często gen
 
 ## Gdzie to się pojawia
 
-Technical Requirements pojawiają się w:
-
-* analizie technicznej,
-* solution design,
-* architecture review,
-* backlogu technicznym,
-* DevOps i deployment,
-* security review,
-* integracjach.
-
-W codziennej pracy pomagają zespołowi podejmować decyzje zgodne ze standardami organizacji.
+* Przy budowaniu wycen dla rządu lub banków w umowach o twardej cenie (Fixed Price), by uświadomić Zarządowi, że sam proces spełniania testów penetracyjnych NFR kosztuje pod spodem pół miliona złotych więcej niż sam widoczny "kod".
+* W potężnych doktrynach o nazwie Solution Architecture Document (SAD), rygorystycznie podających inżynierom parametry przepustowości z którymi mają wyjść na produkcję.
+* Na wejściu każdego PBI (Itemu w Backlogu) jako bezduszne, ukryte "Definition of Done", które zabrania oddania funkcji bez odpowiednio napisanego testu jednostkowego sprawdzającego parametry użycia RAM-u.
 
 ## Powiązania
 
@@ -82,11 +69,9 @@ W codziennej pracy pomagają zespołowi podejmować decyzje zgodne ze standardam
 
 ## Typowe błędy / nieporozumienia
 
-* Traktowanie wymagań technicznych jako wewnętrznych szczegółów bez wpływu na plan. One często mają duży koszt.
-* Brak udziału architekta lub DevOps. Wtedy łatwo pominąć środowiska, monitoring i deployment.
-* Nieodróżnianie wymagań od preferencji. „Chcemy użyć X” to nie zawsze wymaganie.
-* Odkrywanie standardów security na końcu. To grozi redesignem.
-* Brak śledzenia w backlogu. Niewidoczna praca techniczna nie znika, tylko wraca jako opóźnienie.
+* **Półśrodki bez Metryk.** Opisanie wymagań technicznych jako "System będzie szybki i responsywny", co kończy się brutalną porażką w Sądzie, ponieważ nie można zmierzyć słowa "Szybki" – dobrym podejściem jest wyłącznie inżynierski standard: "Odpowiedź bazy na zapytanie poniżej 120 milisekund".
+* **Klejone na Koniec (Afterthought).** Zbudowanie aplikacji do końca skupiając się tylko na guzikach z makiet od UX Designera, i przypomnienie sobie na trzy dni przed oddaniem, że trzeba dospawać Moduł Zgodności RODO, co wymusza bolesne niszczenie połowy rdzenia gotowej bazy danych.
+* **Architektura od Sprzedawcy.** Zaufanie handlowcom dostarczającym oprogramowanie, że "Wszystko będzie idealnie zintegrowane" bez spisania tego na twardo w wymogach, przez co lądujesz z oprogramowaniem, które wewnątrz firmy wymienia dane na ręcznym wczytywaniu Exceli (bo zapomniano o warstwie wymogu integracji po API).
 
 ## Różnica między Technical Requirements a NFR
 

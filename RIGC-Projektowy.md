@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się RIGC (Projektowy). Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce RIGC to "Szlaban Kwalifikacyjny", który zabija pomysły na innowacje "AI dla samego AI", odsiewając inicjatywy nieposiadające danych, sensu i podkładu biznesowego.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy RIGC (Projektowy) staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Weryfikacja "Znaczenia" (Relevant & Impactful):** Odpowiada na bolesne pytania: "Czy my tego naprawdę potrzebujemy w core biznesie?" oraz "Czy koszt nauki maszyny nie zje naszego budżetu w stosunku do oszczędności z procesu?". To ucina wymysły na potężne AI, tam gdzie wystarczy zwykła formuła w Excelu.
+2. **Audyt Pamięci (Grounded in Data):** Brutalne i twarde zajrzenie do piwnicy korporacji. Nieważne jak wybitny jest inżynier – jeśli firma nie ma oznaczonych historycznych wierszy z Excela by "nakarmić model", rozwiązanie upadnie (Fail-Fast).
+3. **Ocena Wdrożeniowa (Compatible):** To starcie "Lotu w kosmos z betonową ziemią". Architekt sprawdza, czy to doskonałe rozwiązanie AI z chmury będzie miało w ogóle jakikolwiek techniczny sposób, żeby połączyć się rurą (API/FTP) ze starymi serwerami na hali produkcyjnej.
 
 ## Przykład z projektu
 
@@ -49,10 +53,9 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* W procesach oceny budżetowej na inicjatywy Innowacyjne (Pre-Sales / PoC Funding).
+* Podczas rozmów "Uświadamiających" z Zarządem (Executive Alignment), który ma ogromne parcie na rynkowy trend w sztuczną inteligencję (GenAI FOMO).
+* Jako pierwsza brama walidacyjna we wszelkiego rodzaju projektach Data Science czy Data Engineering (Kwalifikacja do Backlogu Inwestycyjnego).
 
 ## Powiązania
 

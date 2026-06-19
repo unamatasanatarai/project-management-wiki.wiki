@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się NCA. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce NCA (New Customer Acquisition) służy do uszczelnienia budżetu marketingowego. Metryka ma uniemożliwić agencjom reklamowym przypisywanie sobie sukcesów sprzedażowych wynikających z zakupów, których dokonali już lojalni, starzy użytkownicy bazy.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy NCA staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Definicja Unikalności (Deduplikacja):** PM lub analityk twardo wkodowuje regułę bazy danych – zakup nie kwalifikuje się jako "NCA", jeśli numer telefonu, IP, NIP lub email wystąpiły kiedykolwiek na serwerze w ciągu ostatnich 5 lat.
+2. **Kalkulacja Kosztu (CAC):** Budżet reklamowy dzieli się wyłącznie przez liczbę "czystych, unikalnych" sprowadzeń, dzięki czemu Cost of Customer Acquisition jest brutalnie prawdziwy, a nie zaniżony transakcjami stałych klientów.
+3. **Analiza Długoterminowa (LTV vs NCA):** Zespół bada opłacalność. Jeśli sprowadzenie obcego klienta kosztowało 200 zł, to w ciągu następnych kilkunastu miesięcy ten klient musi przynieść w zyskach (LTV) co najmniej trzykrotność tej kwoty, żeby model biznesowy miał sens.
 
 ## Przykład z projektu
 
@@ -44,13 +48,11 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Powiązanie z LTV (Lifetime Value). Mierzenie samej skuteczności pozyskania Nowego Klienta (NCA/CAC), bez patrzenia na jego przyszłe życie (Customer Lifetime Value - LTV) w portfelu firmy to pułapka. Płacenie za Nowego Klienta (NCA) 200 zł za ściągnięcie aplikacji to dużo, gdy kupuje on chleb za 5 zł, po czym odinstalowuje program. Ale to koszt groszowy, gdy ta osoba weźmie na platformie leasing warty setki tysięcy na dwa lata. Dobry PM zawsze zestawia metrykę NCA w duecie na raportach (Dashboardach) z LTV. Prawidłowy złoty wskaźnik proporcji u zdrowego Startupu ubiegającego się o rundę Inwestycyjną, powinien wynosić minimum stosunek 1 do 3. Na jedną złotówkę wydaną na ściągnięcie (NCA), nowy klient powinien nam odpracować statystycznie 3 złote "czystego zysku w swoim życiu", by opłacało się odpalać marketingowe koła zębate do łowienia takich jednostek.
 3. Obowiązek Wykluczania Grup w algorytmach. Najszybszą i najkrótszą drogą dla Managera Projektu (np. Wdrożenie Platformy Reklamowej w Facebook Ads), by naprawić przeciekający budżet – nie jest wcale rzucanie pieniędzy z Google na Tiktoka. Najważniejszym taskiem dla developerów jest zbudowanie API (integracji w locie), które potajemnie wrzuca aktualną Listę Klientów Biznesowych na serwery zewnętrznych algorytmów Facebooka i krzyczy "Nigdy pod żadnym pozorem nie pokazuj naszej drogiej i opłacanej reklamy osobom na tej ukrytej liście!" (tzw. Lista Custom Exclusion). Reklamy omijają własnych użytkowników łukiem i idą naturalnie w kierunku "nowej puli krwi". To techniczne działanie automatycznie maksymalizuje wyniki z definicji "NCA", na samym poziomie oprogramowania (Hard-coded efficiency).
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Przy rozliczaniu agencji marketingowych z modelu "Performance/Success Fee", aby nie dopłacać im gigantycznych prowizji za kanibalizowanie stałej sprzedaży sklepu.
+* W raportach (Dashboardach) spływających prosto do inwestorów (np. Funduszy VC) pokazujących faktyczny, zdrowy, organiczny przyrost nowych użytkowników (Scale-up).
+* W kodzie backendowym jako warunek przydzielania drogich kodów rabatowych "Za pierwszy zakup" z zabezpieczeniami (Fraud Prevention).
 
 ## Powiązania
 

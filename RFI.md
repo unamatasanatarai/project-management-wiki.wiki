@@ -14,14 +14,13 @@ Duże korporacje i instytucje publiczne przed wydaniem milionów na projekt musz
 
 ## Jak to działa w praktyce
 
-Klient wysyła krótki kwestionariusz RFI, opisując ogólny kontekst (np. „Planujemy migrację systemów ERP do chmury w ciągu najbliższych 2 lat”). 
+W praktyce RFI służy jako "Darmowy Wywiad Gospodarczy" pozwalający klientowi zablokować i przesortować bezużytecznych lub małych dostawców, zanim dopuści ich do ciężkiego ofertowania finansowego.
 
-Dostawca w odpowiedzi przygotowuje zwięzły dokument, w którym chwali się:
-* Liczbą zatrudnionych inżynierów i certyfikatami (np. AWS Premier Partner),
-* Opisami podobnych projektów zrealizowanych w przeszłości (Case Studies),
-* Stabilnością finansową organizacji.
+Działanie dzieli się na trzy kroki:
 
-Z punktu widzenia pre-sales, odpowiedź na RFI powinna być sprawna, profesjonalna, ale nienakładowa – nie inwestuje się tu czasu architektów w rysowanie dedykowanych schematów, bo szansa na kontrakt na tym etapie jest czysto statystyczna.
+1. **Wypuszczenie Pytania w Eter (Broadcasting):** Szpital (lub Korporacja) rozsyła ogólne zapytanie do rynku: "Hej, mamy chory proces obsługi zamówień, kto z was w ogóle potrafi z tym walczyć?".
+2. **Zebranie Weryfikacji (Capability Checking):** Firmy IT wysyłają w odpowiedzi gotowe prezentacje firmowe z udokumentowaną liczbą inżynierów, stanem finansowym, ISO oraz przykładami poprzednich prac (Case-Studies).
+3. **Odcięcie "Firm Krzaków" (Shortlisting):** Klient eliminuje brutalnie jednostki z trzema pracownikami. Z 20 firm wyłuskuje twardą 5-tkę faworytów "O Potwierdzonej Zdolności Bojowej", do której dopiero wtedy strzeli ciężkim dokumentem z wyceną projektu (RFP).
 
 ## Przykład z projektu
 

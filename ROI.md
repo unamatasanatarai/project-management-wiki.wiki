@@ -16,10 +16,13 @@ Dla PM-a zrozumienie ROI projektu jest kluczowe, aby podczas cięcia budżetu lu
 
 ## Jak to działa w praktyce
 
-Podstawowy wzór na ROI wygląda następująco: `ROI = (Zysk Netto z Inwestycji / Koszt Inwestycji) * 100%`
+W praktyce ROI działa jako bezwzględny strażnik przed "Budowaniem pomników", czyli wydawaniem pieniędzy korporacyjnych dla prestiżu zamiast dla zysku.
 
-Jeśli firma wydaje 100 000 PLN na automatyzację obsługi faktur, a dzięki temu wdrożeniu zaoszczędzi na roboczogodzinach 150 000 PLN w ciągu roku, to zysk netto wynosi 50 000 PLN.
-`ROI = (50 000 / 100 000) * 100% = 50%`. Wynik powyżej 0% oznacza, że inwestycja przynosi zysk.
+Działanie dzieli się na trzy kroki:
+
+1. **Ustalenie Kompletnego Kosztu (Total Cost of Ownership):** Przed startem projektu sumuje się nie tylko to "Ile kosztuje programista", ale także koszt serwerów, utrzymania (Maintenance) przez 5 lat, licencji oprogramowania oraz szkoleń.
+2. **Wyliczenie Prognozy Zysków (Benefit Estimation):** Twardo kalkuluje się nową sprzedaż (Hard Savings), mniejsze zwroty czy zwolnienia operacyjne. "Miękkie oszczędności czasu" są ignorowane.
+3. **Kwalifikacja przez Stopę Zwrotu (Hurdle Rate Check):** Organizacja zderza ułamek procentowy ROI z tzw. "Progiem akceptacji", decydując twardo (np. >15% akceptowane, w przeciwnym razie projekt leci do kosza).
 
 ## Przykład z projektu
 

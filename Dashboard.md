@@ -16,13 +16,13 @@ Dla wyższej kadry zarządzającej oraz klientów dashboard to podstawowe źród
 
 ## Jak to działa w praktyce
 
-Dobry dashboard jest zautomatyzowany i dostosowany do odbiorcy. Innych informacji potrzebuje kierownik zespołu deweloperskiego (wykres burndown, liczba otwartych bugów), a innych sponsor projektu (procent zużycia budżetu, realizacja kamieni milowych). Najczęściej konfiguruje się go w narzędziach takich jak Jira, Confluence, PowerBI lub Tableau.
+W praktyce Dashboard to agregator prawdy, który zabija wymówki. Pokazuje gołe dane finansowe i czasowe (wyciągnięte automatycznie z systemów), zmuszając zarząd do natychmiastowego podejmowania decyzji o losie projektu.
 
-Typowe dobre praktyki przy tworzeniu dashboardów:
-* ograniczenie liczby metryk do najważniejszych (zasada: mniej znaczy więcej),
-* używanie standardowych oznaczeń kolorystycznych (np. system RAG: zielony, żółty, czerwony),
-* zapewnienie automatycznego odświeżania danych bezpośrednio ze źródła,
-* umożliwienie przejścia od ogółu do szczegółu (tzw. drill-down do konkretnych zadań).
+Działanie dzieli się na trzy kroki:
+
+1. **Wybór Źródła (Single Source of Truth):** PM podłącza pulpit do żywego systemu (np. Jira, PowerBI), tak aby nie było możliwości fałszowania wyników w Excelu (koniec z ręcznym kolorowaniem wskaźników przed spotkaniem ze Sponsorem).
+2. **Określenie "Killer Metrics":** PM usuwa z pulpitu wszystko, co nie jest niezbędne (zasada "Mniej znaczy więcej"). Zostawia 3-4 kluczowe metryki: Wykorzystanie budżetu, Opóźnienie (Critical Path), Ilość defektów oraz Dostępność zespołu.
+3. **Wymuszenie Decyzyjności na Ekranie:** Na spotkaniach Komitetu Sterującego nikt nie prezentuje tekstowych slajdów. Wszyscy patrzą na wyświetlony Dashboard i dyskutują wyłącznie o polach, które świecą się na "Czerwono".
 
 ## Przykład z projektu
 
@@ -47,27 +47,22 @@ Typowe dobre praktyki przy tworzeniu dashboardów:
 2. Definiowanie "kolorów" (RAG). Dashboard jest bezużyteczny, jeśli PM nie zdefiniuje twardo, co oznacza czerwony status. (np. "Czerwony = opóźnienie > 10% budżetu"). W przeciwnym razie jeden PM da żółty, bo ma katar, a drugi da zielony, pomimo że spłonęła mu serwerownia.
 3. Automatyzacja zasilania. Jeśli PM musi spędzać 4 godziny w tygodniu na ręcznym kopiowaniu danych do Dashboardu (robienie tzw. "Dashboardu z Excela wklejonego do PowerPointa"), to nie jest to Dashboard, lecz tylko bardzo drogi obrazek.
 
-
 ## Gdzie to się pojawia
 
-Dashboard pojawi się w:
-* codziennej pracy zespołów zwinnych (Agile/Scrum/Kanban) jako tablica zadań,
-* spotkaniach statusowych i przeglądach portfolio (Portfolio Reviews),
-* raportowaniu kondycji finansowej projektów dla PMO,
-* centrach operacyjnych (SOC/NOC) monitorujących stabilność systemów po wdrożeniu.
-
-PM spędza czas na konfigurowaniu i dbaniu o to, by dane zasilające dashboard były rzetelne i aktualne – nie ma nic gorszy niż dashboard pokazujący nieprawdę.
+* Panele sterowania PMO i zarządu podczas cyklicznych przeglądów portfela (Portfolio Reviews).
+* Codzienne spotkania zespołu (Daily Stand-up) używające tablicy zwinnej (Scrum/Kanban Board).
+* Centra dowodzenia podczas dużych kryzysów wdrożeniowych (tzw. "War Rooms").
 
 ## Powiązania
 
-* [KPI](KPI) – dashboard wizualizuje i śledzi kluczowe wskaźniki efektywności wybrane dla projektu.
-* [RAG Status](RAG-Status) – kolory RAG są najpopularniejszą formą alarmowania na panelach menedżerskich.
-* [Status Report](Status-Report) – dashboard może stanowić interaktywną formę raportu statusowego lub być jego uzupełnieniem.
-* [Burndown / Burnup Chart](Burndown-Burnup-Chart) – podstawowe typy wykresów zasilające dashboardy w metodykach zwinnych.
+* [KPI](KPI)
+* [RAG Status](RAG-Status)
+* [Status Report](Status-Report)
+* [Burndown / Burnup Chart](Burndown-Burnup-Chart)
 
 ## Typowe błędy / nieporozumienia
 
-* Przeładowanie informacjami (tzw. „choinka”). Umieszczenie na jednym ekranie 50 różnych wykresów. Dashboard staje się wtedy nieczytelny, a kluczowe problemy giną w szumie informacyjnym.
-* Ręczne sterowanie danymi. Dashboard, który wymaga od PM-a ręcznego przepisywania danych z Excela do Jiry w każdy piątek. To marnowanie czasu, a dane szybko stają się nieaktualne.
-* „Watermelons” (efekt arbuza). Dashboard świeci się na zielono na zewnątrz (bo zadania są zamykane), ale w środku projekt krwawi na czerwono (bo kluczowe integracje nie działają). Metryki muszą odzwierciedlać realną jakość, a nie tylko statystyki.
-* Brak działań po alarmie. Ignorowanie czerwonych wskaźników na dashboardzie przez management. Panel, który tylko pokazuje błędy, ale nie wymusza decyzji, staje się bezużyteczną dekoracją.
+* **Przeładowanie informacjami (tzw. „choinka”).** Umieszczenie na jednym ekranie 50 różnych wykresów. Dashboard staje się wtedy nieczytelny, a kluczowe problemy giną w szumie informacyjnym.
+* **Ręczne sterowanie danymi.** Dashboard, który wymaga od PM-a ręcznego przepisywania danych z Excela do Jiry w każdy piątek. To marnowanie czasu, a dane szybko stają się nieaktualne.
+* **„Watermelons” (efekt arbuza).** Dashboard świeci się na zielono na zewnątrz (bo zadania są zamykane), ale w środku projekt krwawi na czerwono (bo kluczowe integracje nie działają). Metryki muszą odzwierciedlać realną jakość, a nie tylko statystyki.
+* **Brak działań po alarmie.** Ignorowanie czerwonych wskaźników na dashboardzie przez management. Panel, który tylko pokazuje błędy, ale nie wymusza decyzji, staje się bezużyteczną dekoracją.

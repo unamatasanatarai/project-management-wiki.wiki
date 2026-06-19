@@ -14,14 +14,13 @@ Tradycyjne spotkania (Meetings) służą do informowania lub podejmowania prosty
 
 ## Jak to działa w praktyce
 
-Warsztat nie uda się bez rygorystycznego przygotowania i facylitacji (prowadzenia). Za organizację odpowiada zazwyczaj PM, Analityk Biznesowy lub Agile Coach / Scrum Master.
+W praktyce Workshop (Warsztat) to "Katalizator Zgody". Służy do zmuszenia najdroższych ekspertów w firmie, by przez 8 godzin wyłączyli telefony i wspólnie fizycznie rozrysowali na ścianie system IT, niszcząc problemy komunikacyjne, które trwałyby miesiącami przez e-mail.
 
-Kluczowe elementy udanego warsztatu:
-1. **Precyzyjny Cel (Goal):** Np. „Wypracowanie MVP i mapy drogowej (Roadmap) systemu lojalnościowego”.
-2. **Wyselekcjonowani Uczestnicy:** Tylko osoby, które wnoszą wartość lub mają moc decyzyjną (maksymalnie 8-10 osób, powyżej tej liczby warsztat zamienia się w wiec).
-3. **Agenda i Metodyka:** Podział na bloki czasowe (Timeboxing) z użyciem konkretnych technik (np. Event Storming, User Story Mapping, MoSCoW prioritization).
-4. **Facylitator:** Osoba, która pilnuje czasu, dba o to, by każdy doszedł do głosu, i ucina bezowocne dyskusje.
-5. **Artefakt Końcowy:** Wynik prac (np. ustrukturyzowana tablica w Miro z zakontraktowanym zakresem).
+Działanie dzieli się na trzy kroki:
+
+1. **Bezwzględna Facylitacja (Facilitation):** PM nie jest szefem, tylko Sędzią. Rozdaje dyrektorom z IT i Biznesu samoprzylepne karteczki (lub tablice Miro), wymuszając tworzenie procesów poprzez naklejanie, ucierając ego i dygresje za pomocą tzw. "Parking Lot" (odkładanie pobocznych dyskusji na bok).
+2. **Eksploracja Architektury (Event Storming / Story Mapping):** Wszyscy rzucają problemy na ścianę. Biznes mówi: "Tu klient płaci", od razu obok IT przykleja czerwoną kartkę: "Tu nasza baza danych padnie od obciążenia". Problemy są namierzane na żywo w mikrosekundach.
+3. **Twardy Plon z Pokoju (Artefact Lock):** Zebranie wypracowanych map, sfotografowanie ściany (lub zablokowanie tablicy Miro przed edycją) i w 24 godziny przekucie fizycznych karteczek na inżynieryjne User Stories do wdrożenia.
 
 ## Przykład z projektu
 
@@ -50,10 +49,9 @@ Kluczowe elementy udanego warsztatu:
 
 ## Gdzie to się pojawia
 
-* Faza przedwdrożeniowa i odkrywcza (Discovery / Inception Phase),
-* Warsztaty startowe (Kick-off Workshops),
-* Projektowanie architektury i sesje Product Design (UX/UI),
-* Retrospektywy połączone z mapowaniem procesów naprawczych (Root Cause Analysis).
+* W brutalnej fazie Discovery / Inception, by po tygodniu zderzania ze sobą analityków wygenerować architekturę systemu, bez której programiści spaliłoby 5 sprintów na błędnym programowaniu.
+* Podczas skomplikowanych sesji Event Stormingu, gdzie programiści Domain-Driven Design (DDD) budują skomplikowane zdarzenia mikrousług na podstawie opowieści eksperta od obsługi klienta.
+* Na wielkich kwartalnych planowaniach (np. PI Planning w SAFe), w ogromnych halach, w których 100 inżynierów w podzespołach rozwiązuje "Na czerwonych nitkach na tablicy" zależności blokujące system na najbliższe trzy miesiące.
 
 ## Powiązania
 
@@ -63,5 +61,6 @@ Kluczowe elementy udanego warsztatu:
 
 ## Typowe błędy / nieporozumienia
 
-* **Brak przygotowania (Let's just talk):** Zwołanie warsztatów bez agendy, bez przygotowanych narzędzi i bez określonego celu z założeniem, że „jakoś to będzie i pogadamy”. Takie spotkanie błyskawicznie zamienia się w chaotyczną, wielogodzinną dyskusję o wszystkim i o niczym, generując olbrzymią frustrację uczestników i marnując drogie roboczogodziny ekspertów.
-* **Brak twardego podsumowania (No Follow-up):** Spędzenie dwóch dni na genialnej pracy twórczej, oklejanie ścian setkami post-itów, a następnie rozejście się do domów bez zrobienia zdjęć, bez przepisania karteczek do Jiry/Confluence i bez przypisania odpowiedzialności za wypracowane punkty. Po tygodniu nikt nie pamięta ustaleń, a praca idzie na marne.
+* **Prezentacja Udająca Warsztat (Zwykłe Spotkanie).** Zapędzenie 10 inżynierów i biznesu na salę pod nazwą "Warsztat 4-godzinny", podczas którego PM po prostu... puszcza 80 slajdów na rzutniku. Ludzie tracą uwagę, nikt nie wstaje do tablicy z makiem - to gigantyczne przepalenie pieniędzy (Koszty roboczogodzin w sali) na zwykły wykład.
+* **Dopuszczenie Pasażerów (Brak Obowiązkowej Obecności).** Pozwolenie Głównemu Architektowi i Sponsorowi na podłączenie się "Tylko na odsłuch w samochodzie, z wyciszonym mikrofonem", niszcząc całkowicie proces podejmowania decyzji wymagający ich fizycznego, rygorystycznego zaangażowania (Brak egzekucji skupienia).
+* **Rozmycie i Demencja Karteczek (Brak Artefaktu).** Skończenie świetnego 2-dniowego warsztatu z całą ścianą pełną rozwiązań biznesowych, rozejście się do domów by odpocząć i ociąganie się przez tydzień z wpisaniem tego do Jiry / Confluence. Po tygodniu nikt z uczestników nie pamięta o czym dyskutowano, a ściana jest sprzątana przez serwis sprzątający.

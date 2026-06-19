@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się RODO. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce RODO nakłada na organizację potężny reżim inżynieryjno-organizacyjny, wymuszający zabezpieczanie danych od momentu kliknięcia przez klienta w serwisie.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy RODO staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Implementacja Świadomej Zgody (Opt-in Architecture):** PM projektuje interfejs, w którym checkboxy nie mogą być "Z góry zaznaczone". Użytkownik musi wykonać świadomy ruch by wpuścić firmę w swoje dane, w przeciwnym razie jest to nielegalne.
+2. **Szyfrowanie i Rejestry (Data Encryption & Logs):** Inżynierowie zabezpieczają twarde dyski (Bazy danych) przed odczytaniem ich w postaci czystego tekstu. Narzuca się monitoring kto i kiedy pobierał z bazy imiona pacjentów (Logowanie dostępów).
+3. **Mechanika Trwałego Usunięcia (Right to be Forgotten):** Programiści muszą zostawić "Otwartą furtkę destrukcyjną", dzięki której klient jednym mailem żąda usunięcia z serwera wszystkich swoich śladów, a firma bezpowrotnie wymazuje go z systemów w ciągu 30 dni.
 
 ## Przykład z projektu
 
@@ -47,10 +51,9 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Na samym początku prac analitycznych (zbieranie Wymagań Niefunkcjonalnych / Non-Functional Requirements).
+* W wytycznych dla zespołów bazodanowych i bezpieczeństwa.
+* W potężnych audytach przed wydaniem oprogramowania na rynki Unii Europejskiej, pod nadzorem oficera ochrony (DPO).
 
 ## Powiązania
 

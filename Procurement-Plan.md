@@ -14,15 +14,13 @@ W złożonych projektach IT rzadko kiedy zespół dowozi wszystko własnymi sił
 
 ## Jak to działa w praktyce
 
-PM tworzy Plan Zakupów w fazie inicjacji i planowania projektu, współpracując z działem zakupów (Procurement Department) oraz architektem.
+W praktyce Plan Zakupów (Procurement Plan) funkcjonuje jako zapora ratująca przed paraliżem projektów spowodowanym np. miesięcznym oczekiwaniem przez deweloperów na dostęp do zewnętrznego serwera.
 
-Plan odpowiada na pytania:
-* **Co kupujemy, a co robimy sami?** (Analiza Make or Buy).
-* **Kiedy to jest potrzebne?** (W powiązaniu z kamieniami milowymi projektu).
-* **Jak wybierzemy dostawcę?** (Np. poprzez zapytanie RFP do 3 firm czy bezpośredni zakup z wolnej ręki).
-* **Jaki typ kontraktu zastosujemy?** (Fixed Price dla zamkniętych paczek prac czy Time & Materials dla podwykonawców).
+Działanie dzieli się na trzy kroki:
 
-Dokument ten jest stale monitorowany – opóźnienie w procedurze zakupowej automatycznie staje się ryzykiem w RAID logu.
+1. **Egzekucja dylematu Make-or-Buy (Analiza własności):** Architekt i PM przed napisaniem pierwszej linijki kodu decydują: "Budujemy własny silnik powiadomień SMS za 50 tysięcy, czy kupujemy abonament od Twilio za 3 tysiące?". Tnie to zbędny wynalazek ("Reinventing the wheel").
+2. **Zestawienie Procesu Przetargowego (Vendor Selection):** Jeśli PM uderza do rynku zewnętrznego, rozsyła RFI i RFP. Uruchamia z góry określone procedury uwiarygodniające, by uciąć kupowanie "licencji od szwagra w piwnicy".
+3. **Synchronizacja Kamieni Milowych (Timeline Alignment):** Wdrożenie zapisanego w planie kontraktu "Fixed Price" na serwery sprzęga się z osią czasu w wykresie Gantta tak, by zakupiony sprzęt dojechał na halę fizycznie 3 dni przed wejściem testerów, a nie po fakcie.
 
 ## Przykład z projektu
 
@@ -51,9 +49,9 @@ Dokument ten jest stale monitorowany – opóźnienie w procedurze zakupowej aut
 
 ## Gdzie to się pojawia
 
-* Plany zarządzania projektem (Project Management Plan),
-* Procesy budżetowania i audyty finansowe,
-* Współpraca z działem Procurement/Purchasing w korporacjach.
+* Przy zlecaniu skomplikowanych kontraktów infrastrukturalnych dla Data Center, w których "Czas to pieniądz" i kara umowna to podstawa.
+* Podczas fazy Inicjacji Projektu (Planning Phase) jako kluczowy, formalny załącznik do potężnego Master Planu dla Zarządu.
+* Na posiedzeniach komitetu do spraw przetargów publicznych, narzucając reżim i rygor ustawy do wszystkich wdrożeń informatycznych u państwowego Sponsora.
 
 ## Powiązania
 

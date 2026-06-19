@@ -16,19 +16,13 @@ Dla PM-a team jest podstawową jednostką delivery. Jeśli zespół nie ma jasne
 
 ## Jak to działa w praktyce
 
-Team może być stały, projektowy, produktowy, cross-functional albo złożony z osób alokowanych częściowo. Ważne, żeby było jasne, kto jest w zespole, kto decyduje, kto dostarcza i kto wspiera.
+W praktyce Team to nie "grupa ludzi przypisanych do tego samego budżetu", to jednostka szturmowa ze współdzieloną odpowiedzialnością (Zero-Silos). Jeśli projekt tonie, to toną wszyscy, a nie tylko ci "od bazy danych".
 
-Dobry team ma:
+Działanie dzieli się na trzy kroki:
 
-* wspólny cel,
-* jasne role i odpowiedzialności,
-* dostęp do decyzji,
-* przejrzysty backlog lub plan pracy,
-* realne capacity,
-* sposób komunikacji i eskalacji,
-* wspólne standardy jakości.
-
-Zespół nie staje się skuteczny automatycznie przez przypisanie ludzi w planie. Potrzebuje kontekstu, priorytetów i współpracy.
+1. **Uformowanie Więzi (Forming & Storming):** Przydzieleni analitycy, programiści i testerzy w zamkniętym pokoju przechodzą trudny etap brutalnego docierania charakterów, wypracowując sztywne zasady (np. "Nie krzyczymy na siebie, gdy padnie serwer testowy").
+2. **Fuzja Operacyjna (Cross-Functionality):** Frontendowiec nie kończy o 17:00, zostawiając zablokowanego Backendowca. Ludzie o skrajnie różnej wiedzy uzupełniają się na bieżąco bez czekania na "oficjalnego maila" – działają jak jeden, biologiczny organizm.
+3. **Samostanowienie (Self-Organization):** W dojrzałej fazie PM przestaje przydzielać palcem pojedyncze zadania. Rzuca na środek stołu wymóg ("Potrzebuję logowania"), a zespół sam rozdziela pracę między sobą tak, by optymalnie dowieźć to do piątku.
 
 ## Przykład z projektu
 
@@ -56,17 +50,9 @@ Zespół nie staje się skuteczny automatycznie przez przypisanie ludzi w planie
 
 ## Gdzie to się pojawia
 
-Team pojawia się w:
-
-* planowaniu projektu,
-* Agile i Scrum,
-* capacity planning,
-* delivery management,
-* statusach i synchronizacji,
-* rozwiązywaniu blockerów,
-* retrospektywach i lessons learned.
-
-W codziennej pracy PM powinien patrzeć nie tylko na zadania, ale też na to, czy zespół ma warunki do wspólnego dowiezienia celu.
+* W nowoczesnych rygorach metodyk zwinnych (Scrum), w których pojęcie "Ja" oficjalnie nie istnieje, a każda porażka lub nagroda ląduje wspólnie na koncie słowa "My".
+* Podczas Retrospektyw, gdzie cała grupa w rygorze brutalnej szczerości wygarnia sobie potknięcia techniczne, by w kolejnym cyklu wspólnie uleczyć złe procesy komunikacyjne.
+* Przy kalkulowaniu wydajności (Velocity), która jako mierzalna prędkość dowożenia zawsze określa przepustowość "Cioła (Zespołu)", a nie sumę poszczególnych "Osobników".
 
 ## Powiązania
 
@@ -79,11 +65,9 @@ W codziennej pracy PM powinien patrzeć nie tylko na zadania, ale też na to, cz
 
 ## Typowe błędy / nieporozumienia
 
-* Mylenie teamu z listą nazwisk. Zespół potrzebuje wspólnego celu i sposobu pracy.
-* Brak decyzyjności. Jeśli każda decyzja wymaga zewnętrznej akceptacji, zespół traci tempo.
-* Ukryte częściowe alokacje. Osoba przypisana na 50% często nie jest dostępna wtedy, gdy zespół jej potrzebuje.
-* Brak wspólnej odpowiedzialności. Jeśli każdy pilnuje tylko swojego fragmentu, problemy wpadają między role.
-* Pomijanie komunikacji. Nawet dobry skład osobowy nie wystarczy bez rytmu współpracy.
+* **Zbiór Zleceniobiorców (Grupa).** Naiwne przekonanie, że wynajęcie pięciu świetnych freelancerów automatycznie tworzy wydajny "Team", ignorując fakt, że każdy z nich ucieka od problemu krzycząc "To nie mój bilet w Jirze, moje działa!".
+* **Rotacja Zarzynająca Zgranie.** Menedżment przerzucający inżynierów z projektu do projektu na tydzień ("Strażacy"). Niszczy to wytworzone więzi chemiczne, powodując dramatyczne spadki wydajności wynikające z wiecznego powrotu do fazy zapoznawczej (Forming).
+* **Ukryte Alokacje Częściowe.** Budowanie zespołu z ludzi, którzy mają wpisane "20% na ten projekt, 80% na tamten". Taka fikcyjna struktura powoduje, że "częściowy" inżynier zawsze brakuje na najważniejszych spotkaniach i zrywa ciągłość myślenia (Context Switching).
 
 ## Różnica między team a resource pool
 

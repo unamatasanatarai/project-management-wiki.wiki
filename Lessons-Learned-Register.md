@@ -16,12 +16,13 @@ Bez Lessons Learned Register każdy nowy projekt startuje od zera i wpada w dok�
 
 ## Jak to działa w praktyce
 
-Wnioski powinny być zbierane **w trakcie całego projektu**, a nie tylko na jego zakończenie (gdy nikt już nic nie pamięta, a zespół chce jak najszybciej rozejść się do nowych zadań). Dobrymi momentami na uzupełnienie rejestru są zakończenia faz (Stage Gates), sytuacje po rozwiązaniu dużego kryzysu (Issue) lub cykliczne retrospektywy.
+W praktyce Lessons Learned Register to zbroja, która chroni organizację przed przepalaniem pieniędzy dwa razy na ten sam błąd. Najgorszym błędem PM-a jest zostawienie tworzenia "Lekcji" na sam koniec, gdy cały zespół chce tylko iść świętować albo zająć się nowym projektem.
 
-Wpis w rejestrze nie może być ogólny. Musi zawierać:
-1. Kontekst/Opis sytuacji (Co się wydarzyło?).
-2. Wyciągnięty wniosek (Co z tego zrozumieliśmy?).
-3. Rekomendację na przyszłość (Co dokładnie ma zrobić inny PM w podobnej sytuacji?).
+Działanie dzieli się na trzy kroki:
+
+1. **Rejestracja w Trakcie Błędu:** Gdy zmaterializuje się ryzyko, PM rozwiązuje pożar, a do twardego rejestru wpisuje zdarzenie (Event). "Serwer pod obciążeniem nie zadziałał."
+2. **Definiowanie Ograniczenia i Rekomendacji:** Zespół spisuje, dlaczego to się wydarzyło i buduje proces: "Od teraz na środowisku produkcyjnym zakazujemy wdrożeń w piątek przed 16:00, bez wbudowanego auto-skalowania".
+3. **Przekazywanie Wiedzy (Knowledge Transfer):** PMO utrzymuje i dystrybuuje te procedury, tak by przed startem nowego projektu nowy PM obowiązkowo przeczytał błędy starego PM-a.
 
 ## Przykład z projektu
 
@@ -46,12 +47,11 @@ Wpis w rejestrze nie może być ogólny. Musi zawierać:
 2. Forma wpisu to twarda rekomendacja, a nie żal. Najgorszy wpis to "Aplikacja działała wolno, zespół był zmęczony". To nikomu nie pomoże za dwa lata. Dobry wpis to precyzyjny zapis: 1) Jaki był problem, 2) Jaki miało to skutek na trójkąt projektowy (np. 15 tys. PLN dodatkowych kosztów z tytułu nadgodzin), 3) Co należy zrobić następnym razem (Rekomendacja).
 3. Kiedy aktualizować Rejestr? Powszechnie uważa się, że Lessons Learned spisuje się na samym końcu w fazie zamknięcia. PM musi pamiętać, że nikt pod koniec wyczerpującego projektu nie ma siły ani ochoty pamiętać porażek sprzed roku. Najlepsi Project Managerowie dodają punkt "Lessons Learned Update" jako stały, 5-minutowy slot przy kamieniach milowych (Milestones) lub podczas prezentacji statusu na poziomie zarządu. Wpisy muszą odbywać się "Na bieżąco".
 
-
 ## Gdzie to się pojawia
 
-* **Faza zamknięcia projektu (Project Closure):** Obowiązkowy punkt agendy podsumowującej projekt i warunek formalnego rozliczenia prac.
-* **Przeglądy fazowe (Stage Gate Reviews):** Weryfikacja, czy wnioski z poprzedniego etapu zostały wdrożone w bieżącym.
-* **Inicjacja nowego projektu:** PM analizuje historyczne wpisy w rejestrze dotyczące podobnych technologii lub tego samego klienta w celu lepszego oszacowania ryzyk.
+* Na twardym bramkowaniu przed-startowym, kiedy PMO wymusza podpisanie przez Kierownika Projektu zadeklarowania, że zapoznał się z historycznymi błędami przy danym Kliencie.
+* Podczas cyklicznych sesji domykania projektów, stając się jednym z nielicznych dokumentów, na podstawie których dyrektor wypłaca programistom ich roczne bonusy.
+* W korporacyjnym "Wiki" / Sharepoincie, działającym jak globalna wyszukiwarka problemów dla młodszych, niedoświadczonych deweloperów.
 
 ## Powiązania
 

@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się FAB. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce FAB to translator, który tłumaczy inżynieryjny bełkot ("Mamy tu Kubernetes i REST API") na język wartości zrozumiały dla Sponsora, który wyciąga portfel ("Będzie Pan zarabiał o milion więcej w każdy weekend"). 
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy FAB staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Identyfikacja Cechy (Feature):** Inżynier podaje twardy techniczny konkret. Np. "Stworzyliśmy integrację z bramką płatniczą P24 trwającą poniżej 200 milisekund".
+2. **Przekład na Zaletę (Advantage):** PM tłumaczy to na język funkcjonalności: "Dzięki temu logowanie i płatność odbywa się w tle, bez przeładowywania strony w przeglądarce klienta".
+3. **Uderzenie w Korzyść (Benefit):** PM uderza w to, co boli biznes: "Co w efekcie obniży nam odsetek porzucanych koszyków o 15% i przyniesie dodatkowe 50 000 PLN zysku w każdym miesiącu". 
 
 ## Przykład z projektu
 
@@ -42,13 +46,11 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Budowanie person. Kiedy piszesz User Story (wymagania), pisz je jako konkretny użytkownik (Benefit), a nie jako "System". (Złe: "System ma generować raport PDF"). (Dobre: "Jako Księgowy chcę wygenerować PDF za 1 kliknięciem, abym mógł pójść do domu godzinę wcześniej w trakcie zamknięcia miesiąca").
 3. Unikanie "klątwy wiedzy" podczas demówek (Sprint Reviews). Gdy zespół techniczny prezentuje aplikację Sponsorowi, nie powinien pokazywać tabel w bazie danych, ani logów z serwera. Prezentacja FAB wygląda tak: (Włącza ekran aplikacji) -> "Stworzyliśmy ten przycisk (F), on powoduje ułożenie trasy kuriera w 10 sekund (A), dzięki temu oszczędzają Państwo 50 tys. PLN na paliwie miesięcznie (B)".
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Podczas przeglądów projektu (Sprint Reviews / Demos), kiedy zespół musi obronić zasadność wykonanej przez ostatnie 2 tygodnie pracy przed Sponsorem.
+* W procesach sprzedażowych i analizach przedsprzedażowych (Pre-Sales / Discovery), gdy decydują się losy budżetowania projektu.
+* Podczas pisania User Stories w backlogu produktowym, by nie pisać "System ma mieć cache", lecz "Jako klient chcę by strona lądowała w 1 sekundę, bym nie tracił czasu".
 
 ## Powiązania
 

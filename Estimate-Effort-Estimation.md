@@ -16,20 +16,13 @@ Dobra estymacja pokazuje nie tylko liczbę, ale też poziom niepewności i zało
 
 ## Jak to działa w praktyce
 
-Estymować można godzinami, dniami, story points, T-shirt sizes albo zakresem wartości. Wybór metody zależy od kontekstu projektu.
+W praktyce Estymacja to prognoza pogody, a nie rozkład jazdy pociągu. PM używa jej po to, by ochronić zespół przed wymuszaniem "obietnic" przez biznes, który nie ma pojęcia o technicznym długu.
 
-W estymacji warto uwzględnić:
+Działanie dzieli się na trzy kroki:
 
-* zakres pracy,
-* złożoność techniczną,
-* zależności,
-* ryzyka,
-* testy,
-* review,
-* dokumentację,
-* deployment i wsparcie po wdrożeniu.
-
-Im mniej wiadomo o wymaganiu, tym większa powinna być niepewność estymacji.
+1. **Wyrównanie Zrozumienia (Refinement):** PM zamyka inżynierów w pokoju i nie pozwala rzucać liczbami, dopóki wszyscy nie zgodzą się, co tak naprawdę jest do zbudowania (usuwanie niewiadomych).
+2. **Szybkie Szacowanie Relatywne (np. Planning Poker):** Zamiast wymuszać deklarację "Zrobię to w 14 godzin", pyta: "Czy to jest dwa razy trudniejsze, czy łatwiejsze niż ten moduł, który robiliśmy w zeszłym miesiącu?".
+3. **Nałożenie Marginesu Błędu (Bufor):** PM nakłada "Stożek Niepewności". Jeśli to początek projektu, komunikuje sponsorowi wynik z mnożnikiem, mówiąc: "Szacujemy to na 3 do 5 tygodni, z założeniem, że nie zmienią się wymagania bezpieczeństwa".
 
 ## Przykład z projektu
 
@@ -54,20 +47,11 @@ Im mniej wiadomo o wymaganiu, tym większa powinna być niepewność estymacji.
 2. Estymowanie przy użyciu "Stożka Niepewności" (Cone of Uncertainty). PM musi uczyć Sponsora, że wycena podana w fazie "Analizy" ma błąd rzędu +/- 50%. Wymuszanie twardych, co do dnia wycen przed rozpoczęciem projektowania, jest powodem większości projektowych katastrof budżetowych.
 3. Estymowanie w Story Pointach (w środowisku Agile). Zmuszanie programistów do mówienia "Zajmie mi to 14 godzin i 30 minut" często mija się z celem w pracy kreatywnej. Warto używać jednostek abstrakcyjnych (Story Points), estymując "stopień skomplikowania" zamiast "czasu" (np. "To zadanie jest 2x trudniejsze niż poprzednie").
 
-
 ## Gdzie to się pojawia
 
-Estymacja pojawia się w:
-
-* pre-sales,
-* planowaniu projektu,
-* refinement,
-* sprint planning,
-* budżetowaniu,
-* change control,
-* forecastowaniu.
-
-W codziennej pracy pomaga odpowiedzieć: „ile kosztuje ta decyzja?”.
+* W procesie przedsprzedaży (Pre-Sales), gdzie tworzone są budżety ramowe dla Klienta.
+* Pod koniec każdego Sprintu w Agile (Backlog Refinement), kiedy zespół zgaduje wielkość przyszłych paczek zadań.
+* Podczas zgłaszania zmian w projekcie (Change Control), by uzmysłowić Klientowi, "ile będzie kosztowała go ta dodatkowa funkcja".
 
 ## Powiązania
 

@@ -16,10 +16,13 @@ Dla dostawcy to szansa na wysokie zyski (jeśli zespół zadziała efektywnie i 
 
 ## Jak to działa w praktyce
 
-1. Klient dostarcza bardzo szczegółową specyfikację wymagań.
-2. Zespół techniczny i PM analizują ją „do spodu” i estymują każdy element, dorzucając do ceny solidny bufor na ryzyko (tzw. Risk Premium – zazwyczaj 20-40% do ceny bazowej).
-3. Podpisywana jest umowa na sztywną kwotę i sztywny zakres.
-4. Każda próba zmiany choćby jednego przycisku w aplikacji przez klienta musi przejść przez restrykcyjną ścieżkę Change Requestu i osobną wycenę. PM musi tu działać jak strażnik teksasu – bezkompromisowo bronić granic zakresu.
+W praktyce Fixed Price to okopy z I wojny światowej. Kiedy zapadnie umowa, nikt nie może się cofnąć bez gigantycznych strat finansowych. PM pełni rolę prokuratora, który interpretuje każde wypowiedziane zdanie w kontekście specyfikacji prawno-technicznej i broni marży swojej firmy własnym ciałem.
+
+Działanie dzieli się na trzy kroki:
+
+1. **Paraliż Analiz (Specyfikacja do spodu):** Zanim podpiszą umowę, PM i inżynierowie muszą przewidzieć i opisać każdy skrajny przypadek. Wrzucają gigantyczny bufor bezpieczeństwa (Risk Premium) na rzeczy nieprzewidziane.
+2. **Zamrożenie Zakresu (Scope Lock):** Podpis zostaje złożony. Z tą chwilą zamrażają się wymagania. Żaden programista nie ma prawa bez zgody PM-a dodać nawet jednego uśmiechniętego guziczka na życzenie klienta, bo klient za to "nie płaci".
+3. **Walka na Noże o Zmiany (Change Request Battle):** Kiedy klient mimo wszystko chce "małej zmiany", PM wytacza formalne działa "Change Requestu", prosząc o dopłatę poza ramy budżetu sztywnego, na co klient zazwyczaj reaguje furią i powoływaniem się na "ducha umowy".
 
 ## Przykład z projektu
 
@@ -43,12 +46,11 @@ Dla dostawcy to szansa na wysokie zyski (jeśli zespół zadziała efektywnie i 
 2. Bardzo wolny i zbiurokratyzowany start. Skoro cena jest ustalona przed startem, to faza "Design/Discovery" jest absolutnie kluczowa. PM żąda precyzyjnych, prawniczych podpisów od klienta pod każdym pikselem makiet. Klient podpisuje = mrozimy zakres.
 3. Unikanie "Fixed-Price" z "Agile". Łączenie kontraktu o Sztywnej Cenie ze Zmiennym zakresem ("Scrum") to proszenie się o koszmar. Klient uważa, że ma prawo zmieniać priorytety co sprint, a dostawca nie ma prawa wystawić na to faktury. Agile w czystej postaci niemal zawsze wymaga modeli "Time & Material".
 
-
 ## Gdzie to się pojawia
 
-* Przetargi publiczne (Government / Public sector procurement).
-* Projekty budowy powtarzalnych rozwiązań (np. proste strony produktowe, standardowe sklepy e-commerce).
-* Umowy z nowymi klientami enterprise, którzy dopiero budują zaufanie do dostawcy IT.
+* Ustawa prawo zamówień publicznych (PZP) i ogromne, wieloletnie przetargi rządowe.
+* Tworzenie "prostych", bardzo powtarzalnych, pudełkowych stron WWW, przy których Software House korzysta ze 100% gotowych szablonów.
+* Budowanie silników dla klienta enterprise, w których "nieufny" Zarząd nakłada absolutny zakaz elastyczności, by uchronić spółkę przed zrujnowaniem wkładu.
 
 ## Powiązania
 

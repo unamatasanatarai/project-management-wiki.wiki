@@ -16,9 +16,13 @@ W praktyce pozwala zarządzać portfelem produktów i unikać sytuacji, w które
 
 ## Jak to działa w praktyce
 
-Najpierw identyfikuje się produkty lub linie biznesowe, które mają zostać przeanalizowane. Następnie dla każdego z nich określa się udział w rynku oraz tempo wzrostu rynku.
+W praktyce PM, PO lub zarząd używają Macierzy BCG, by brutalnie uciąć sentymenty do starych projektów i przesunąć budżety tam, gdzie generują one największy zwrot.
 
-Na podstawie tych danych produkty trafiają do jednej z czterech kategorii. Każda kategoria sugeruje inny sposób zarządzania inwestycjami, rozwojem i alokacją zasobów.
+Działanie dzieli się na trzy kroki:
+
+1. **Gromadzenie twardych danych:** Zebranie metryk o udziale w rynku i dynamice wzrostu dla każdego z produktów z portfolio firmy.
+2. **Kategoryzacja (Mapowanie):** Rozdzielenie inicjatyw na: "Dojne Krowy" (generują stabilny zysk na utrzymanie), "Gwiazdy" (rosną, wymagają inwestycji), "Znaki Zapytania" (ryzykowne, wymagają testowania hipotez) oraz "Psy" (nierentowne, przeznaczone do ubicia).
+3. **Egzekucja (Alokacja zasobów):** Przeniesienie najlepszych programistów i budżetów marketingowych z "Psów" do "Gwiazd" i "Znaków Zapytania".
 
 ## Przykład z projektu
 
@@ -43,25 +47,22 @@ Na podstawie tych danych produkty trafiają do jednej z czterech kategorii. Każ
 2. Akceptacja faktu, że projekt w fazie "Znak Zapytania" będzie przepalał gotówkę, a rola PM-a to szybkie walidowanie hipotez (Fail Fast), a nie szlifowanie kodu do perfekcji.
 3. Zastosowanie Macierzy BCG jako tarczy przy odmowie interesariuszom domagającym się dodawania drogich "ficzerów" do produktów typu "Pies".
 
-
 ## Gdzie to się pojawia
 
-* Zarządzanie portfelem produktów.
-* Planowanie strategiczne przedsiębiorstw.
-* Analizy inwestycyjne.
-* Ocena jednostek biznesowych.
-* Przygotowanie budżetów i priorytetów rozwojowych.
+* Cykliczne (np. kwartalne) przeglądy portfela projektów w Software House'ach produktowych lub korporacjach (Portfolio Review).
+* Moment planowania budżetów rocznych, gdy zarząd decyduje komu obciąć finansowanie, a komu dołożyć.
+* Analiza zasadności rekrutacji dodatkowych zespołów na konkretne strumienie biznesowe.
 
 ## Powiązania
 
-* [Portfolio](Portfolio) - dotyczy zarządzania grupą inicjatyw lub produktów.
-* [ROI](ROI) - pomaga ocenić efektywność inwestycji w poszczególne obszary.
-* [SWOT](SWOT) - może uzupełniać ocenę strategiczną produktów.
-* [Roadmap](Roadmap) - wspiera planowanie rozwoju produktów o największym potencjale.
-* [Business Case](Business-Case) - pomaga uzasadnić decyzje inwestycyjne wynikające z analizy.
+* [Portfolio](Portfolio)
+* [ROI](ROI)
+* [SWOT](SWOT)
+* [Roadmap](Roadmap)
+* [Business Case](Business-Case)
 
 ## Typowe błędy / nieporozumienia
 
-* **Ocenianie produktów wyłącznie na podstawie macierzy.** Analiza nie uwzględnia wszystkich czynników biznesowych.
-* **Pomijanie zmian rynkowych.** Produkt może szybko zmienić swoją pozycję wraz ze zmianą rynku.
-* **Traktowanie kategorii jako etykiety na zawsze.** Pozycja produktu może zmieniać się w czasie.
+* **Ochrona "Piesków" z sentymentu.** PM lub Prezes broni projektu, który od lat traci pieniądze i nie rośnie, tłumacząc to "przywiązaniem dawnych klientów" lub tym, że "to był pierwszy produkt firmy".
+* **Głodzenie "Dojnych Krów".** Całkowite odcięcie finansowania starym, rentownym systemom na rzecz nowych startupów, co prowadzi do awarii i utraty głównego źródła dochodu firmy.
+* **Traktowanie macierzy statycznie.** Zespół zapomina, że "Gwiazda" po kilku latach staje się "Dojną Krową" (rynek przestaje rosnąć), a jeśli nie będzie pilnowana — szybko spadnie do kategorii "Psa".

@@ -16,21 +16,13 @@ Dla PM-a i QA to narzędzie kontroli zakresu, jakości i gotowości do odbioru.
 
 ## Jak to działa w praktyce
 
-Macierz może być arkuszem, tabelą w narzędziu ALM albo zestawem linków w Jira. Ważne jest powiązanie, nie format.
+W praktyce Traceability Matrix to "Pajęczyna Audytora". Służy do matematycznego powiązania wymysłów biznesu (Co) z konkretnym kodem (Gdzie), żeby nie okazało się, że programiści piszą funkcje, o które nikt nie prosił, albo pominęli kluczowy, zapisany w umowie wymóg.
 
-Typowe kolumny:
+Działanie dzieli się na trzy kroki:
 
-* ID wymagania,
-* opis wymagania,
-* źródło lub owner,
-* powiązane user stories lub tasks,
-* test cases,
-* status implementacji,
-* status testów,
-* defekty,
-* decyzje lub CR.
-
-W projektach regulowanych traceability bywa obowiązkowe. W mniejszych projektach wystarczy lżejsza forma, jeśli nadal pozwala śledzić wpływ zmian.
+1. **Kodyfikacja Wymogu (Tagowanie):** Prezes mówi "System ma logować PESEL". Analityk wpisuje do systemu unikalny, atomowy identyfikator: [REQ-001], a następnie tworzy powiązane powiadomienie [TASK-001] u programistów.
+2. **Krycie Testami (Coverage):** Każdy kod ma swojego strażnika; tester dopina do tej linii kodu przypisany skrypt [TEST-001], dając gwarancję, że jeśli programista zepsuje to jutro przy innym wdrożeniu, zapali się czerwona lampka "Fail".
+3. **Analiza Uderzenia (Impact Analysis):** Kiedy prezes dzwoni i każe wyrzucić PESEL i wpisać NIP [REQ-001], PM nie panikuje. Wyrzuca na matrycy wiersz i od razu wie (po strzałkach połączonych relacji), które konkretne testy musi skasować, i którym programistom uciąć nadgodziny, bez grzebania w tysiącach linii obcego kodu.
 
 ## Przykład z projektu
 
@@ -59,17 +51,9 @@ W projektach regulowanych traceability bywa obowiązkowe. W mniejszych projektac
 
 ## Gdzie to się pojawia
 
-Traceability Matrix pojawia się w:
-
-* projektach regulowanych,
-* test management,
-* UAT,
-* audytach,
-* change impact analysis,
-* dużych projektach z wieloma wymaganiami,
-* odbiorach formalnych.
-
-W codziennej pracy pomaga sprawdzić, czy nic ważnego nie wypadło między wymaganiami, developmentem i testami.
+* Przy brutalnych Odbiorach Systemu (UAT - User Acceptance Testing), gdzie Matryca służy jako tarcza ochronna – przed uderzeniem klienta chcącego zwrotu pieniędzy udowadniamy, że zbudowaliśmy kropka-w-kropkę to, na co się umówiliśmy na początku (Pełne Pokrycie [Coverage]).
+* W sektorze bankowym i zbrojeniowym (Compliance), jako twardy dokument do certyfikacji (np. ISO), by udowodnić bezwzględnym audytorom państwowym, że każda linijka oprogramowania wybuchowego ma swój rygorystyczny zestaw kontroli bezpieczeństwa.
+* W narzędziach typu Jira (wtyczki Xray / Zephyr), gdzie robi się to cyfrowo – wymuszając blokadę wypychania kodu na produkcję, dopóki z Matrycy RTM nie zaświeci się zielone światło powiązanych, zautomatyzowanych testów.
 
 ## Powiązania
 
@@ -82,11 +66,9 @@ W codziennej pracy pomaga sprawdzić, czy nic ważnego nie wypadło między wyma
 
 ## Typowe błędy / nieporozumienia
 
-* Macierz tworzona tylko dla audytu. Jeśli nie jest aktualna, nie pomaga zespołowi.
-* Zbyt ciężki format. Traceability ma wspierać decyzje, nie blokować pracy.
-* Brak ownera aktualizacji. Macierz szybko się dezaktualizuje.
-* Linkowanie wszystkiego ze wszystkim. Powiązania muszą być realne i użyteczne.
-* Brak statusów testów. Samo powiązanie wymagania z testem nie mówi, czy działa.
+* **Matrix Ekranowy z Excela (Zombie Table).** Trzymanie Macierzy Śledzenia w statycznym pliku .xlsx, w którym 15 analityków codziennie modyfikuje numerki ręcznie, przez co tablica w 3 dni staje się bezwartościową kłamliwą daną rozjeżdżającą się z fizycznym kodem.
+* **Głuche Linkowanie (Bez Kontekstu Testu).** Złączenie Tasków i Wymagań na poziomie ogólników (np. linkowanie całej Epiki do całego Modułu Testowego), gdzie niby jest pociągnięta kreska pokrycia, ale gdy "Coś pęka" w środku, Matryca nie wskazuje precyzyjnie winnego.
+* **Wybiórcze Pokrycie (Orphan Code).** Tworzenie przepotężnych partii kodu i budowanie funkcji w oprogramowaniu tylko dlatego, "Bo programista uważał, że będzie to fajne", podczas gdy ta funkcja pozostaje Sierotą (Orphan) nie mając matrycowego powiązania z żadnym wycenionym wymaganiem Sponsora.
 
 ## Różnica między Traceability Matrix a backlogiem
 

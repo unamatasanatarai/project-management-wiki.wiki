@@ -16,19 +16,13 @@ Dla PM-a Enterprise Architect jest ważnym interesariuszem przy decyzjach, któr
 
 ## Jak to działa w praktyce
 
-Enterprise Architect definiuje kierunek i zasady architektoniczne na poziomie enterprise. Może uczestniczyć w architecture review, opiniować rozwiązania, zatwierdzać wyjątki od standardów i wskazywać zależności między projektami.
+W praktyce Enterprise Architect to główny inżynier miasta. Nie interesuje go kształt okien w pojedynczym bloku (projekcie), ale decyduje, czy cała dzielnica używa gazu, czy prądu, aby zapobiec katastrofom pożarowym i paraliżowi komunikacyjnemu w przyszłości.
 
-Typowe zadania:
+Działanie dzieli się na trzy kroki:
 
-* utrzymanie mapy systemów i integracji,
-* definiowanie standardów technologicznych,
-* ocena zgodności projektów z architekturą docelową,
-* wskazywanie ryzyk architektonicznych,
-* wsparcie decyzji build vs buy,
-* ograniczanie duplikacji systemów i danych,
-* współpraca z security, compliance i governance.
-
-Enterprise Architect nie projektuje każdego ekranu ani każdej klasy w kodzie. Jego poziom decyzji jest szerszy: spójność, kierunek i konsekwencje dla organizacji.
+1. **Ustawienie Technologicznych Granic (Guidelines):** Publikuje żelazne standardy (np. "Cała firma musi migrować do chmury Azure", "Nie kupujemy systemów on-premise").
+2. **Audyt Nowych Inicjatyw (Gatekeeping):** Zanim projekt dostanie finansowanie, EA wymusza na PM-ie obronę decyzji technologicznych podczas tzw. Architecture Review Board.
+3. **Zarządzanie Portfelem (Landscape Management):** Analizuje setki istniejących aplikacji i nakazuje likwidację 5 starych CRM-ów, zmuszając organizację do używania jednego, uniwersalnego rozwiązania, by obniżyć dług technologiczny.
 
 ## Przykład z projektu
 
@@ -53,20 +47,11 @@ Enterprise Architect nie projektuje każdego ekranu ani każdej klasy w kodzie. 
 2. Patrzenie "szerzej niż projekt". O ile PM chce "zamknąć projekt w budżecie", EA dba o "koszt całkowity" (TCO) utrzymania tego projektu przez 10 lat. EA często celowo utrudnia życie PM-owi w krótkim terminie, aby ratować organizację w długim.
 3. Katalogowanie zasobów (Portfolio Management). Główne narzędzie EA to nie edytor kodu, ale zaawansowane narzędzia do zarządzania portfelem IT (np. LeanIX), gdzie ewidencjonuje, kiedy konkretny system bazodanowy straci wsparcie producenta (End of Life) i będzie wymagał wymiany we wszystkich projektach firmy.
 
-
 ## Gdzie to się pojawia
 
-Enterprise Architect pojawia się w:
-
-* dużych organizacjach enterprise,
-* projektach integracyjnych,
-* wyborze platform i technologii,
-* programach transformacyjnych,
-* architecture review board,
-* projektach z wymaganiami security i compliance,
-* decyzjach o danych, systemach core i standardach.
-
-W codziennej pracy PM powinien angażować Enterprise Architecta wcześnie, jeśli projekt dotyka systemów krytycznych, wielu integracji albo wyjątków od standardów.
+* Przedprojektowe fazy analiz (Discovery), podczas których wybierani są główni dostawcy chmurowi lub technologii.
+* Obrady Komitetów Sterujących (Architecture Review Board), które wetują błędnie zaprojektowane aplikacje PM-ów.
+* Wielkie fuzje spółek (M&A), gdzie trzeba podjąć brutalną decyzję, które z dublujących się systemów zabić.
 
 ## Powiązania
 

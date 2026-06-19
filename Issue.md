@@ -16,14 +16,13 @@ Wprowadzenie tej kategoryzacji pozwala PM-owi na natychmiastowe przełączenie s
 
 ## Jak to działa w praktyce
 
-Gdy zmaterializuje się ryzyko (np. kluczowy deweloper odchodzi z pracy) lub wydarzy się coś niespodziewanego (np. awaria serwerowni niszczy kod testowy), sytuacja ta zostaje wpisana do rejestru problemów (**Issue Log** lub sekcja w **RAID Log**).
+W praktyce zarządzanie Issues to gaszenie pożarów. Dobry PM nie wpada w panikę, tylko systematycznie rejestruje incydenty, przypisuje im odpowiednie priorytety i znajduje właścicieli, którzy są odpowiedzialni za dowiezienie rozwiązania, podczas gdy PM osłania ich przed chaosem i komunikuje postępy do interesariuszy.
 
-Każde Issue musi mieć:
-1. Jasny opis wpływu na projekt (Impact).
-2. Osobę odpowiedzialną za rozwiązanie (Owner).
-3. Plan działania (Action Plan) z konkretnym terminem (Due Date).
+Działanie dzieli się na trzy kroki:
 
-Jeśli PM nie jest w stanie rozwiązać problemu na swoim poziomie (np. potrzebuje dodatkowych 50 tys. euro na opłacenie nowego serwera), uruchamia ścieżkę eskalacji do Sponsora lub Komitetu Sterującego.
+1. **Rejestracja i Kategoryzacja (Log & Triage):** Incydent zostaje wpisany do rejestru z priorytetem (np. "P1 - Krytyczny, system stoi").
+2. **Przypisanie Właściciela (Ownership):** Wskazywana jest JEDNA osoba (Issue Owner), która ma fizycznie usunąć problem lub znaleźć obejście (Workaround). PM koordynuje działania, ale nie koduje sam.
+3. **Komunikacja i Zamknięcie (Resolution):** PM zapewnia ciągłą łączność z biznesem, raportując o spodziewanym czasie usunięcia usterki (ETA). Po zażegnaniu kryzysu problem zostaje oznaczony jako rozwiązany i omawiany na Lessons Learned.
 
 ## Przykład z projektu
 
@@ -49,13 +48,11 @@ Jeśli PM nie jest w stanie rozwiązać problemu na swoim poziomie (np. potrzebu
 2. Nienaganna komunikacja przy Issue (Status Update). Gdy płonie produkcja, zespół IT potrzebuje ciszy do kodowania. Najgorsze, co może się stać, to dyrektorzy dzwoniący co 5 minut do programistów z pytaniem "I jak?". Zadaniem PM-a jest zbudowanie tarczy: wzięcie na siebie całej komunikacji z interesariuszami, ustalenie rytmu (np. mail statusowy co pełną godzinę) i uwolnienie zespołu od presji z góry.
 3. Śledzenie problemów w rejestrze (Issue Log). Trzymanie problemów w mailach to gwarancja katastrofy. Każdy powazny projekt musi mieć jeden plik (lub tablicę w Jirze), gdzie wpisane jest ID problemu, Opis, Osoba Odpowiedzialna (Owner) i Data Spodziewanego Rozwiązania (Target Date). Bez przypisanego "właściciela", każdy "Issue" zginie w gąszczu korporacyjnej spychologii.
 
-
 ## Gdzie to się pojawia
 
-* **RAID Log / Issue Register:** Oficjalny rejestr, w którym śledzi się otwarte problemy.
-* **Status Report:** Sekcja "Kluczowe problemy i eskalacje" w raportach dla zarządu i klienta.
-* **Spotkania Komitetu Sterującego (Steering Committee):** Gdzie prezentuje się Issues wymagające decyzji biznesowych lub finansowych.
-* **Daily Standup / Pomiędzy zespołami:** Gdy deweloperzy zgłaszają problem o skali przekraczającej ich kompetencje.
+* W systemach śledzenia incydentów (jak Jira Service Desk czy ServiceNow), w postaci tzw. "Ticketów" priorytetowych.
+* W narzędziach typu RAID Log, jako twarda sekcja "Issues", wymagająca natychmiastowej obsługi podczas spotkań operacyjnych.
+* W raportach RAG dla Sponsora, gdzie krytyczne Issue z automatu zapala na projekcie czerwoną flagę i ściąga uwagę wyższego zarządu.
 
 ## Powiązania
 

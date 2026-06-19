@@ -14,11 +14,13 @@ RFP to serce procesów zakupowych i przetargowych w świecie B2B enterprise. Ist
 
 ## Jak to działa w praktyce
 
-Otrzymanie RFP uruchamia w firmie pełnowymiarowy, intensywny proces **Pre-sales**. 
+W praktyce RFP jest "Zbroją Ochronną" dla firmy zamawiającej. Wymusza na rynku dostawców IT dostosowanie się do sztywnych ram, zabijając sprzedażowe sztuczki oparte o PowerPoint.
 
-RFP od klienta to często paczka dokumentów: specyfikacja funkcjonalna, wymagania cyberbezpieczeństwa, wzór umowy prawnej (MSA) oraz arkusz Excel do wpisania wyceny (Pricing Template). Dostawca ma określony twardy termin (np. 3 tygodnie) na złożenie kompletnej odpowiedzi. Spóźnienie o 5 minut w przesłaniu plików na platformę zakupową klienta oznacza automatyczną dyskwalifikację z przetargu.
+Działanie dzieli się na trzy kroki:
 
-PM wraz z architektem rozbijają RFP na czynniki pierwsze, szukając ryzyk i niejasności, zadają klientowi pytania doprecyzowujące (Q&A session), a następnie budują dokument **Proposal**.
+1. **Stworzenie Architektury Wymagań (Requirements Engineering):** Klient wypisuje twarde tabele funkcji (np. w Excelu), wymuszając od 5 dostawców zadeklarowania się na piśmie "TAK/NIE", czy dany moduł jest w ich pakiecie standardowym.
+2. **Mechanika Jabłka do Jabłek (Apples-to-Apples Pricing):** Dostawcy nie mogą wysłać własnych ofert cenowych. Muszą wpisać swoje liczby dokładnie w komórki narzuconego arkusza finansowego (Pricing Template), co ułatwia automatyczne porównanie kto wygrywa.
+3. **Oficjalne Pytania i Odpowiedzi (Formal Q&A Sessions):** Wszystkie techniczne pytania od firm informatycznych są kierowane w ustandaryzowany sposób, a odpowiedzi publikowane równocześnie dla wszystkich uczestników, ucinając potajemne "układy korytarzowe" (Fair-play Procurement).
 
 ## Przykład z projektu
 

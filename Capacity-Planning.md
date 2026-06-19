@@ -16,9 +16,13 @@ Dla PM-a capacity jest podstawą planowania terminu i ryzyka. Dla zespołu to oc
 
 ## Jak to działa w praktyce
 
-Najpierw określa się dostępność osób, potem odejmuje czas niedostępny: urlopy, święta, spotkania, support, szkolenia, rekrutacje i inne projekty. Dopiero z tej liczby planuje się zakres.
+W praktyce Capacity Planning to ochrona zespołu przed przepaleniem. Zamiast zakładać, że 5 programistów będzie kodować przez równe 40 godzin w tygodniu (co jest matematyczną fikcją), PM wylicza czas, który jest *faktycznie* dostępny na pracę projektową po odjęciu "życia korporacyjnego".
 
-W Agile capacity może być liczone na sprint. W projektach waterfall lub hybrydowych może dotyczyć miesiąca, fazy albo całego planu.
+Działanie dzieli się na trzy kroki:
+
+1. **Wyliczenie Pojemności Brutto:** Zespół 5 osób * 8 godzin dziennie * 10 dni w sprincie = 400 godzin teoretycznych.
+2. **Odjęcie "Podatków" (Deductions):** PM odejmuje zaplanowane urlopy, święta, dni szkoleniowe, narzut na maile oraz obowiązkowe spotkania organizacyjne (tzw. overhead).
+3. **Zaplanowanie Pojemności Netto:** Okazuje się, że na realne pisanie kodu zostaje 218 godzin. Zespół bierze do sprintu tylko tyle zadań, ile mieści się w wyliczonym limicie Netto.
 
 ## Przykład z projektu
 
@@ -42,37 +46,27 @@ W Agile capacity może być liczone na sprint. W projektach waterfall lub hybryd
 2. Wliczanie "Ramp-up time" (czasu na rozruch) dla nowych członków zespołu. Nowy Senior przez pierwszy miesiąc ma ujemne capacity (nie dość, że dowozi 0, to jeszcze zabiera czas doświadczonym programistom na tłumaczenie projektu).
 3. Używanie twardych danych historycznych zespołu (Velocity) jako ostatecznej weryfikacji. Jeśli matematyczne capacity wyszło 218 godzin, a w poprzednich 5 sprintach zespół zawsze dowoził max 150 godzin, plan należy ściąć do 150h.
 
-
 ## Gdzie to się pojawia
 
-Capacity Planning pojawia się w:
-
-* sprint planning,
-* planowaniu projektu,
-* resource allocation,
-* forecastowaniu,
-* rozmowach o deadline,
-* planowaniu release,
-* zarządzaniu utilization.
-
-W codziennej pracy pomaga odpowiedzieć: „ile pracy możemy realnie wziąć?”.
+* Spotkania planujące w metodykach zwinnych (Sprint Planning).
+* Tworzenie harmonogramów bazowych (Baseline) w metodykach tradycyjnych (Waterfall).
+* Długoterminowe planowanie zasobów w narzędziach klasy PPM (Portfolio Project Management).
+* Planowanie wydań i wdrożeń (Release Planning).
 
 ## Powiązania
 
-* [Resource Planning / Allocation](Resource-Planning-Allocation) - alokacja ludzi wpływa na capacity.
-* [Utilization](Utilization) - pokazuje wykorzystanie dostępnego czasu.
-* [Sprint Backlog](Sprint-Backlog) - zakres sprintu powinien pasować do capacity.
-* [Estimate / Effort Estimation](Estimate-Effort-Estimation) - effort trzeba zestawić z dostępnością.
-* [Team](Team) - capacity dotyczy realnego zespołu, nie abstrakcyjnych ról.
-* [Forecast](Forecast) - prognozy wymagają danych o dostępności.
+* [Resource Planning / Allocation](Resource-Planning-Allocation)
+* [Utilization](Utilization)
+* [Sprint Backlog](Sprint-Backlog)
+* [Estimate / Effort Estimation](Estimate-Effort-Estimation)
+* [Team](Team)
+* [Forecast](Forecast)
 
 ## Typowe błędy / nieporozumienia
 
-* Liczenie 100% czasu jako pracy projektowej. Spotkania, support i przerwy kontekstowe też kosztują.
-* Pomijanie częściowych alokacji. Osoba na 50% nie jest dostępna jak pełny etat.
-* Brak bufora na nieplanowane zdarzenia. Szczególnie przy support i utrzymaniu.
-* Mylenie capacity z velocity. Capacity mówi o dostępności, velocity o historycznym tempie dowożenia.
-* Planowanie bez zespołu. Osoby wykonujące pracę najlepiej znają realne ograniczenia.
+* **Liczenie 100% czasu jako pracy projektowej.** Zakładanie, że programista jest w stanie kodować 8h dziennie. W rzeczywistości spotkania, support i przełączanie kontekstów zjadają około 2-3h z każdego dnia roboczego.
+* **Pomijanie częściowych alokacji.** Osoba zatrudniona na 50% czasu projektu nie dowiezie 50% kodu. Jej narzut komunikacyjny (maile, spotkania z całym zespołem) wciąż zjada pełen wymiar czasu (tzw. penalty of context switching).
+* **Brak bufora na pożary.** Nie wliczenie rezerwy na krytyczne błędy (hotfixy). Gdy serwer pada, cały zespół zajmuje się awarią, co z dnia na dzień drastycznie obcina capacity zaplanowane na robienie nowych funkcjonalności.
 
 ## Różnica między capacity a utilization
 

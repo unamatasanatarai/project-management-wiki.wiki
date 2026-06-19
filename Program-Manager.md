@@ -16,19 +16,13 @@ Dla PM-ów Program Manager jest punktem koordynacji i eskalacji. Pomaga rozwiąz
 
 ## Jak to działa w praktyce
 
-Program Manager utrzymuje widok programu: roadmapę, zależności, ryzyka przekrojowe, budżet, statusy projektów i benefits. Nie zastępuje PM-ów, ale spina ich pracę.
+W praktyce Program Manager to "Szeryf Koordynacji". Skupia się na punktach styku między projektami, reagując bezlitośnie na opóźnienia, które wywołują efekt domina.
 
-Typowe zadania:
+Działanie dzieli się na trzy kroki:
 
-* koordynacja zależności między projektami,
-* prowadzenie governance programu,
-* zarządzanie ryzykami przekrojowymi,
-* eskalowanie decyzji do sponsorów,
-* pilnowanie wspólnych benefits,
-* synchronizacja harmonogramów,
-* raportowanie statusu programu.
-
-Program Manager powinien widzieć, kiedy lokalnie dobry plan projektu szkodzi celowi całego programu.
+1. **Rysowanie Linii Zależności (Dependency Mapping):** Identyfikuje na tablicy twarde miejsca styku (np. "Projekt B musi poczekać 2 tygodnie na API z Projektu A").
+2. **Transferowanie Zasobów w Kryzysie (Cross-Resource Allocation):** Gdy Projekt A ulega potężnej awarii, Program Manager wchodzi z prawem nadrzędnym i zabiera programistów z Projektu C, by natychmiast ugasić pożar ratując Oś Czasu (Critical Path).
+3. **Zarządzanie Eskalacjami (Single Point of Contact):** Staje się buforem dla politycznych sporów. Kiedy 5 projektów kłóci się o priorytety serwerowe, to on wydaje wyrok i melduje Komitetowi Sterującemu jednolity status, filtrując szum od pojedynczych kierowników.
 
 ## Przykład z projektu
 

@@ -16,18 +16,13 @@ Dla PM-a constraint jest sygnałem: „tego parametru nie możemy swobodnie zmie
 
 ## Jak to działa w praktyce
 
-Constraints powinny być zidentyfikowane na początku projektu i regularnie weryfikowane. Niektóre są jawne, np. „go-live musi być przed 1 grudnia”. Inne wychodzą dopiero w rozmowach, np. „klient może testować tylko dwa dni w tygodniu” albo „system musi działać na istniejącej infrastrukturze”.
+W praktyce Constraint to betonowy mur, w który uderzają ambicje Klienta. Jeśli projekt ma rzucone twarde ograniczenie finansowe lub czasowe, PM używa go jako narzędzia do wycinania "nice-to-have" z zakresu.
 
-Typowe constraints:
+Działanie dzieli się na trzy kroki:
 
-* fixed deadline, np. wymóg prawny lub kampania marketingowa,
-* fixed budget, np. zatwierdzony limit finansowania,
-* ograniczona dostępność SME lub zespołu klienta,
-* narzucona technologia albo standard architektury,
-* compliance, security lub wymagania regulatora,
-* kontrakt fixed price z ograniczoną tolerancją na zmianę zakresu.
-
-Gdy constraint wpływa na delivery, PM powinien pokazać konsekwencję. Przykład: jeśli termin nie może się przesunąć, a klient dodaje zakres, trzeba usunąć inne elementy, zwiększyć zespół albo zaakceptować ryzyko jakości.
+1. **Wykrycie Warunków Brzegowych:** PM analizuje kontrakt i specyfikę branży, nazywając ograniczenia, z którymi się nie dyskutuje (np. "Budżet to max 200 tys. PLN", "Projekt wymusza użycie starej bazy Oracle klienta").
+2. **Kalkulacja Trójkąta Żelaznego (Iron Triangle):** Kiedy Klient chce dodać nowe funkcje, PM opiera się na Ograniczeniu: "Mamy Fixed Deadline (31 grudnia). Jeśli dodajemy 5 nowych ekranów, musimy wyrzucić 5 innych ekranów. Czego nie robimy?".
+3. **Zarządzanie Oczekiwaniami:** PM weryfikuje każdą prośbę o zmianę (Change Request) weryfikując, czy nie łamie ona zdefiniowanych na początku ograniczeń technologicznych lub budżetowych.
 
 ## Przykład z projektu
 
@@ -51,36 +46,27 @@ Gdy constraint wpływa na delivery, PM powinien pokazać konsekwencję. Przykła
 2. Wykrywanie "ukrytych ograniczeń" (Implicit Constraints), o których nikt nie mówi na głos. Np. system musi działać na starych komputerach z Windows 7 w magazynie klienta (Technological Constraint).
 3. Zarządzanie oczekiwaniami. PM nie jest od łamania ograniczeń (tworzenia magii), lecz od transparentnego pokazywania Klientowi, co można zrobić "wewnątrz pudełka", w którym się wspólnie zamknęli.
 
-
 ## Gdzie to się pojawia
 
-Constraints pojawiają się w:
-
-* project charter i inicjacji projektu,
-* estymacji i planowaniu harmonogramu,
-* rozmowach o scope, budżecie i zasobach,
-* risk register, jeśli ograniczenie zwiększa prawdopodobieństwo problemu,
-* change control, gdy zmiana narusza warunki brzegowe,
-* status reportach, jeśli constraint zaczyna blokować delivery.
-
-W codziennej pracy PM używa constraints do obrony realności planu. To nie jest wymówka, tylko sposób pokazania, że każda decyzja ma koszt.
+* Dokument inicjujący projekt (Project Charter) jako definicja "pudełka", w którym działa zespół.
+* Negocjacje zakresu z klientem podczas Sprint Planningów lub Change Control.
+* Architektoniczne decyzje technologiczne wymuszone starym środowiskiem (Legacy Infrastructure).
 
 ## Powiązania
 
-* [Triple Constraint](Triple-Constraint) - pokazuje zależność między zakresem, czasem i kosztem.
-* [Scope](Scope) - zakres często musi być dopasowany do ograniczeń czasu lub budżetu.
-* [Budget / BAC](Budget-BAC) - zatwierdzony budżet może być głównym ograniczeniem projektu.
-* [Timeline](Timeline) - deadline albo okno wdrożeniowe mogą tworzyć ograniczenia harmonogramu.
-* [Risk](Risk) - constraint może generować ryzyko, jeśli ogranicza opcje reakcji.
-* [Dependency](Dependency) - zależność od innego zespołu może działać jak ograniczenie planu.
+* [Triple Constraint](Triple-Constraint)
+* [Scope](Scope)
+* [Budget / BAC](Budget-BAC)
+* [Timeline](Timeline)
+* [Risk](Risk)
+* [Dependency](Dependency)
 
 ## Typowe błędy / nieporozumienia
 
-* Mylenie constraint z ryzykiem. Constraint już istnieje jako warunek projektu; risk to potencjalne zdarzenie.
-* Ignorowanie ograniczeń miękkich. Dostępność klienta, proces akceptacji albo polityka security potrafią opóźnić projekt tak samo jak brak developerów.
-* Traktowanie każdego życzenia jako constraint. „Chcielibyśmy szybciej” nie jest constraintem, dopóki nie ma realnej konsekwencji biznesowej lub formalnej.
-* Brak komunikacji wpływu. Samo zapisanie ograniczenia nic nie daje, jeśli PM nie pokazuje, jak wpływa ono na scope, koszt i termin.
-* Próba „obejścia” compliance lub security. Takie constraints zwykle wymagają planowania, a nie negocjowania na końcu.
+* **Mylenie constraint z ryzykiem.** Constraint już istnieje jako twardy warunek projektu (np. brak zewnętrznych baz danych). Ryzyko to zdarzenie, które dopiero może wystąpić (np. pracownik odejdzie z pracy).
+* **Ignorowanie ograniczeń miękkich.** Skupianie się tylko na budżecie, zapominając, że np. wymóg dostępności Głównego Księgowego tylko na 2 godziny w tygodniu zablokuje testy i opóźni projekt.
+* **Traktowanie każdego życzenia jako constraint.** Klient mówi: „Fajnie by było skończyć to na jesień” – to cel, a nie Constraint. Constraint jest wtedy, gdy prawo wymusza wdrożenie przed 1 października pod groźbą milionowej kary.
+* **Próba „obejścia” compliance.** Zespół zignorował wymóg bezpieczeństwa RODO (Security Constraint), tworząc oprogramowanie szybciej, po czym dostał zakaz wdrożenia na produkcję od działu bezpieczeństwa w ostatnim dniu projektu.
 
 ## Różnica między constraint a dependency
 

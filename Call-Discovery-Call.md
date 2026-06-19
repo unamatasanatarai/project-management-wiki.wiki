@@ -16,14 +16,13 @@ Ta pierwsza, bezpośrednia rozmowa pozwala zrzucić korporacyjną maskę i dowie
 
 ## Jak to działa w praktyce
 
-Rozmowę inicjuje dział sprzedaży (Pre-sales / Account Management), ale kluczowe jest zaangażowanie osoby z delivery (PM-a, Solution Architecta lub BA). To nie jest prezentacja sprzedażowa – tutaj dostawca w 80% słucha i zadaje pytania naprowadzające.
+W praktyce to nie jest prezentacja sprzedażowa (z pokazywaniem slajdów), lecz wywiad detektywistyczny. Dostawca w 80% słucha, starając się zrozumieć ukryte motywacje, a nie tylko to, co klient zapisał w dokumencie przetargowym.
 
-Typowe działania w ramach Discovery Call:
-* zadawanie pytań o cele biznesowe (np. „Co się stanie, jeśli tego systemu nie wdrożycie do końca roku?”),
-* badanie ograniczeń technologicznych i integracyjnych klienta,
-* ustalenie ram budżetowych i czasowych (tzw. qualification – czy klienta w ogóle stać na nasze usługi),
-* zidentyfikowanie procesu decyzyjnego po stronie klienta,
-* ustalenie kolejnych kroków (np. warsztaty, przesłanie materiałów, estymacja).
+Działanie dzieli się na trzy kroki:
+
+1. **Przygotowanie (Research):** PM lub handlowiec sprawdza firmę klienta na LinkedIn, uczy się jego modelu biznesowego i przygotowuje listę celowanych pytań (zamiast standardowych formułek).
+2. **Kwalifikacja (BANT):** Podczas spotkania zadawane są twarde pytania o Budżet, Osobę Decyzyjną, Potrzebę i Harmonogram. Cel: odfiltrować klientów, którzy tylko "badają rynek" i nie mają pieniędzy.
+3. **Decyzja (Go / No-Go):** Po spotkaniu wewnętrzny zespół analizuje notatki i decyduje, czy klient jest warty inwestowania kilkudziesięciu godzin pracy analityków w stworzenie dla niego darmowej oferty celowanej.
 
 ## Przykład z projektu
 
@@ -46,27 +45,22 @@ Typowe działania w ramach Discovery Call:
 2. Zastosowanie zasady 70/30 — na Discovery Call to klient mówi przez 70% czasu, a zespół dostawcy przez 30% (tylko nawigując rozmowę).
 3. Podsumowanie spotkania jasnym, konkretnym mailem z ustalonymi kolejnymi krokami (MoM - Minutes of Meeting) i twardą wyceną tego, czy temat przechodzi do etapu ofertowania, czy ląduje w koszu.
 
-
 ## Gdzie to się pojawia
 
-Call / Discovery Call pojawia się w:
-* procesie Pre-sales (przedkontraktowym),
-* kwalifikacji leadów sprzedażowych,
-* przygotowaniu do odpowiedzi na RFP / RFI,
-* onboardingu nowych klientów w software house'ach i agencjach.
-
-Dla PM-a uczestnictwo w Discovery Callu to szansa na uratowanie własnej skóry w przyszłości – pozwala zablokować nierealne obietnice sprzedawców, zanim trafią one do oficjalnego kontraktu.
+* Procesy Pre-sales (przedkontraktowe) w firmach B2B.
+* Kwalifikowanie napływających zapytań ofertowych (Lead Qualification).
+* Spotkania przygotowujące przed oficjalną odpowiedzią na duży przetarg (RFP / RFI).
 
 ## Powiązania
 
-* [RFP](RFP) – zapytanie ofertowe, które stanowi podstawę do przygotowania pytań na Discovery Call.
-* [Scope](Scope) – informacje zebrane podczas calla bezpośrednio definiują wstępne ramy zakresu projektu.
-* [Solution Architect](Solution-Architect) – kluczowa rola wspierająca PM-a podczas calla w celu wyłapania ryzyk technicznych.
-* [Client Workshop](Client-Workshop) – pogłębione, często wielodniowe warsztaty, które są naturalnym kolejnym krokiem po udanym Discovery Callu.
+* [RFP](RFP)
+* [Scope](Scope)
+* [Solution Architect](Solution-Architect)
+* [Client Workshop](Client-Workshop)
 
 ## Typowe błędy / nieporozumienia
 
-* Agresywna sprzedaż zamiast słuchania. Zdominowanie rozmowy przez handlowca, który przez godzinę pokazuje slajdy o „naszych sukcesach”, zamiast pozwolić klientowi opowiedzieć o jego problemie.
-* Brak przygotowania. Zadawanie pytań o rzeczy, które klient jasno opisał w przesłanym wcześniej pliku PDF. Pokazuje to brak szacunku i profesjonalizmu.
-* Obiecywanie terminów i cen „z głowy”. Padnięcie ofiarą nacisku klienta: „No ale tak mniej więcej, ile to będzie kosztować?”. Rzucenie kwoty na tym etapie zawsze kończy się konfliktem podczas właściwej wyceny.
-* Brak notatki (MoM) po rozmowie. Niezapisanie kluczowych ustaleń (np. deklaracji klienta o posiadanym budżecie), co pozwala mu na zmianę wersji w późniejszych etapach negocjacji.
+* **Agresywna sprzedaż zamiast słuchania.** Zdominowanie rozmowy przez handlowca, który przez godzinę pokazuje slajdy o „naszych sukcesach”, zamiast pozwolić klientowi opowiedzieć o jego problemie.
+* **Brak przygotowania.** Zadawanie pytań o rzeczy, które klient jasno opisał w przesłanym wcześniej pliku PDF. Pokazuje to brak szacunku i profesjonalizmu.
+* **Obiecywanie terminów i cen „z głowy”.** Padnięcie ofiarą nacisku klienta: „No ale tak mniej więcej, ile to będzie kosztować?”. Rzucenie kwoty na tym etapie zawsze kończy się konfliktem podczas właściwej wyceny.
+* **Brak notatki (MoM) po rozmowie.** Niezapisanie kluczowych ustaleń (np. deklaracji klienta o posiadanym budżecie), co pozwala mu na zmianę wersji w późniejszych etapach negocjacji.

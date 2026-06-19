@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się B2C. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce w projektach B2C proces decyzyjny jest skrajnie krótki, dlatego PM musi skupić się na niezawodności i szybkości infrastruktury, a nie na budowaniu relacji z pojedynczym klientem.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy B2C staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Zoptymalizowanie Ścieżki Zakupowej (User Journey):** PM i zespół UX upraszczają interfejs do absolutnego minimum, aby czas od zobaczenia produktu do płatności wyniósł maksymalnie kilkadziesiąt sekund.
+2. **Zabezpieczenie Skalowalności:** Architekci i DevOps konfigurują systemy (np. chmurę z auto-skalowaniem) tak, by aplikacja nie "przewróciła się" podczas nagłego skoku ruchu (np. w Black Friday).
+3. **Zarządzanie Danymi (Analityka):** Uruchomienie śledzenia zdarzeń (np. w Google Analytics), co pozwala zespołowi natychmiast zobaczyć, w którym momencie (np. podsumowanie koszyka) użytkownicy masowo porzucają transakcję.
 
 ## Przykład z projektu
 
@@ -43,22 +47,21 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Budowa sklepów internetowych (e-commerce), platform VOD czy aplikacji mobilnych dla szerokiego grona konsumentów.
+* Masowe akcje promocyjne (np. Black Friday, Cyber Monday).
+* Przeprowadzanie testów A/B na dziesiątkach tysięcy użytkowników dziennie.
 
 ## Powiązania
 
-* [B2B](B2B) - powiązane pojęcie z tego samego obszaru: Sprzedaż, Negocjacje i Customer Success.
-* [BANT](BANT) - powiązane pojęcie z tego samego obszaru: Sprzedaż, Negocjacje i Customer Success.
-* [MEDDIC](MEDDIC) - powiązane pojęcie z tego samego obszaru: Sprzedaż, Negocjacje i Customer Success.
-* [BATNA](BATNA) - powiązane pojęcie z tego samego obszaru: Sprzedaż, Negocjacje i Customer Success.
-* [KPI](KPI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
-* [ROI](ROI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
+* [B2B](B2B)
+* [BANT](BANT)
+* [MEDDIC](MEDDIC)
+* [BATNA](BATNA)
+* [KPI](KPI)
+* [ROI](ROI)
 
 ## Typowe błędy / nieporozumienia
 
-* **Używanie skrótu bez wspólnej definicji.** Ten sam termin może znaczyć coś innego dla sprzedaży, IT, marketingu i zarządu, dlatego warto dopisać roboczą interpretację w dokumentacji projektu.
-* **Traktowanie pojęcia jako celu samego w sobie.** B2C ma pomagać w decyzjach lub pracy operacyjnej, a nie zastępować analizę problemu, danych i odpowiedzialności.
-* **Brak przełożenia na działanie.** Jeśli po użyciu pojęcia nie wiadomo, kto co robi dalej, termin nie spełnił swojej funkcji.
+* **Ignorowanie czasu ładowania (Performance).** Zbudowanie aplikacji naszpikowanej ciężkimi animacjami, która ładuje się przez 4 sekundy. W sektorze konsumenckim każda sekunda opóźnienia to drastyczny spadek konwersji i utrata zysków.
+* **Wymaganie od konsumentów cierpliwości.** Ustawienie skomplikowanych formularzy rejestracji (np. pytania o nazwę firmy w sklepie odzieżowym), które powodują natychmiastowe porzucenie koszyka zakupowego.
+* **Rozwiązywanie problemów przez infolinię.** Skierowanie błędów w aplikacji na support telefoniczny zamiast ich naprawy. Przeciętny klient detaliczny nie dzwoni zgłosić usterki — po prostu usuwa aplikację i przechodzi do konkurencji.

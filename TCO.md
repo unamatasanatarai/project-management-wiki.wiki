@@ -16,15 +16,13 @@ Dla PM-a i Architekta TCO to główne narzędzie do obiektywnego porównywania r
 
 ## Jak to działa w praktyce
 
-Podczas planowania systemu PM rozpisuje koszty w horyzoncie czasowym np. 3 lub 5 lat:
-`TCO = Koszty Początkowe (CAPEX) + Koszty Bieżące przez X lat (OPEX)`
+W praktyce TCO to wycena "Góry Lodowej". PM ostrzega Zarząd, że wyprodukowanie kodu przez programistów to tylko 20% kosztów wystających nad wodę, a reszta to 5 lat utrzymania aplikacji, dopłacania do serwerów i pensji administratorów.
 
-W skład TCO wchodzą:
-* Koszt analizy, zakupu sprzętu, dewelopmentu i wdrożenia.
-* Roczne opłaty subskrypcyjne i licencyjne.
-* Koszty utrzymania chmury (AWS/Azure) i transferu danych.
-* Wynagrodzenia zespołu supportu (L1/L2/L3).
-* Koszty szkoleń dla użytkowników i administratorów.
+Działanie dzieli się na trzy kroki:
+
+1. **Podliczenie Budowy (CAPEX):** Precyzyjne zsumowanie wydatków inwestycyjnych "Dnia Zero" – np. kupno sprzętu i faktury za stworzenie pierwszej wersji systemu przez zespół inżynierów (1 M PLN).
+2. **Kalkulacja Utrzymania (OPEX):** Bezlitosne zasymulowanie nadchodzących 5 lat: koszty licencji od zewnętrznych dostawców, odnawiania certyfikatów SSL, kosztów AWS i pensji 2 ludzi w supporcie (np. 500k PLN / rok).
+3. **Agregacja Pełnego Rachunku (TCO):** PM dodaje (1 M) + (5 x 500k) i staje przed komitetem finansowym komunikując: "Panowie, ten darmowy system nie kosztuje nas 0 zł, tylko 3,5 Miliona w perspektywie pięciolatki".
 
 ## Przykład z projektu
 
@@ -53,9 +51,9 @@ W skład TCO wchodzą:
 
 ## Gdzie to się pojawia
 
-* Analizy przedwdrożeniowe i studia wykonalności (Feasibility Study).
-* Przypadki biznesowe (Business Case) uzasadniające start inwestycji.
-* Procesy zakupowe i przetargowe (RFP / RFI evaluation).
+* Przy pisaniu wkładu do strategicznego Studia Wykonalności (Feasibility Study) lub Karty Projektu w momencie ubiegania się o pieniądze inwestorów.
+* Podczas zażartych kłótni "Make or Buy", gdy Architekt woli napisać własny silnik bazy danych (ukrywając koszty utrzymania inżynierów przez dekadę), a PM woli kupić abonament w chmurze (gdzie ryzyko utrzymania bierze AWS).
+* W wielkich przetargach zbrojeniowych czy infrastrukturalnych (RFP), by odfiltrować dostawców obiecujących dostawę rozwiązania "za grosze", ale doliczających kosmiczne "Opłaty za pomoc techniczną" po instalacji.
 
 ## Powiązania
 
@@ -65,9 +63,9 @@ W skład TCO wchodzą:
 
 ## Typowe błędy / nieporozumienia
 
-* **Efekt góry lodowej (Ignorowanie kosztów ukrytych).** Zwracanie uwagi tylko na koszt deweloperów, a pomijanie kosztów utrzymania infrastruktury, baz danych, certyfikatów SSL oraz wsparcia technicznego po wdrożeniu.
-* **Nieuwzględnienie kosztów szkolenia zespołu.** Wdrożenie skomplikowanego systemu bez doliczenia setek godzin, które pracownicy muszą spędzić na szkoleniach zamiast na swojej regularnej, płatnej pracy.
-* **Zbytnie skracanie horyzontu czasowego.** Liczenie TCO tylko na 1 rok do przodu. W IT standardem dla systemów klasy Enterprise jest kalkulacja na minimum 3 do 5 lat.
+* **Zaślepienie Metką z Ceną.** Radosny zakup platformy od pierwszego sprzedawcy bo "Dają darmową instalację", ignorując gigantyczne faktury za coroczne odnowienia licencji i wymuszone aktualizacje.
+* **Brak Kosztów Szkoleń.** Policzony perfekcyjnie serwer i kod, połączony z zapomnieniem, że wstrzymanie w pracy fabryki by nauczyć 500 inżynierów klikać w nowy interfejs będzie firmę kosztowało miliony strat operacyjnych.
+* **Zapomnienie o Kostnicy (Exit Cost).** Brak uwzględnienia w kalkulacji bolesnych wydatków za 10 lat, gdy firma będzie zmuszona zmigrować potężne terabajty danych z tego systemu do innego, gdy system całkowicie technologicznie umrze.
 
 ## Różnica między Ceną Zakupu (Purchase Price) a TCO
 

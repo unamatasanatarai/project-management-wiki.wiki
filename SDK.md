@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się SDK. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce SDK to udostępnienie zewnętrznym programistom "Gotowych Narzędzi z Twojego Garażu", by nie musieli pisać od zera kodu integrującego się z Twoim systemem.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy SDK staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Pakowanie Bibliotek (Packaging):** Platforma matka (np. Facebook) kompiluje kod łączenia ze swoimi serwerami, funkcje logowania oraz przyciski logowania, do wygodnych bibliotek i paczek dystrybucyjnych.
+2. **Instalacja (Dependency Import):** Obcy inżynier projektujący swoją, małą grę na komórki pobiera "Facebook SDK" i importuje je jedną linijką komendy do własnego kodu źródłowego.
+3. **Bezpośrednie Użycie (Function Calling):** Programista uruchamia we własnej małej aplikacji wbudowany "guzik" Logowania od Facebooka bez konieczności roztrząsania matematyki i protokołów bezpieczeństwa – zrzucił ciężar na SDK twórców.
 
 ## Przykład z projektu
 
@@ -47,10 +51,9 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Przy tworzeniu Aplikacji Mobilnych (Używanie oficjalnych systemów Android SDK i iOS SDK od twórców systemów).
+* Podczas wdrażania zaawansowanych usług powiadomień lub śledzenia zachowań użytkownika (np. Firebase SDK czy Google Analytics SDK).
+* W integracjach z potężnymi chmurami publicznymi (AWS SDK), przez które inżynierowie manipulują serwerami z poziomu wiersza poleceń.
 
 ## Powiązania
 

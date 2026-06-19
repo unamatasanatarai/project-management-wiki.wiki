@@ -14,11 +14,13 @@ RAG istnieje po to, aby wyższy management (Sponsorzy, Dyrektorzy), zarządzają
 
 ## Jak to działa w praktyce
 
-Aby RAG spełniał swoją rolę, kolory nie mogą być przyznawane „na wyczucie” PM-a. Organizacja musi posiadać twarde, operacyjne definicje każdego statusu:
+W praktyce RAG (Red-Amber-Green) funkcjonuje jako brutalnie obiektywny algorytm świetlny, ratujący dyrektorów przed czytaniem 10-stronicowych raportów i słuchaniem "że u nas wszystko w porządku".
 
-* **Green (Zielony):** Projekt idzie zgodnie z planem bazowym (Baseline). Tolerancja budżetowa i harmonogramowa w normie (np. odchylenie < 5%). Brak krytycznych blokad. Nie są wymagane działania managementu.
-* **Amber (Żółty/Bursztynowy):** Pojawiły się problemy, które zagrażają terminom lub budżetowi (np. odchylenie 5-15%), ALBO kluczowe ryzyko się materializuje. Zespół projektowy ma plan naprawczy i próbuje opanować sytuację wewnętrznie. Management powinien monitorować temat.
-* **Red (Czerwony):** Projekt przekroczył progi tolerancji (np. opóźnienie > 15%, budżet przepalony), wystąpiła krytyczna blokada (Blocker), której zespół nie jest w stanie usunąć sam. Plan naprawczy nie działa lub go nie ma. **Wymagana natychmiastowa interwencja ze strony Sponsora / Zarządu** (np. dosypanie budżetu, cięcie zakresu, decyzja o eskalacji).
+Działanie dzieli się na trzy kroki:
+
+1. **Powołanie Twardych Progów (Tolerances):** Organizacja wpisuje do polityki definicję na sztywno, np.: Zielony to budżet < 5% nadwyżki. Żółty to < 10% nadwyżki. Czerwony to pożar. Odbiera to PM-owi możliwość swobodnego koloryzowania raportu.
+2. **Mechanika Światła Żółtego (Amber with a Plan):** Żółty wskaźnik informuje o wpadnięciu projektu w poślizg, jednak ma wbudowaną zasadę: "Mam problem, ale ugaszę to swoimi siłami" (Wymagany jest zawsze plan naprawczy).
+3. **Wystrzelenie Racy (Czerwony jako Eskalacja):** Gdy zapala się status RED, zdejmuje się ochronę i uruchamia interwencję sztabu kryzysowego. "Pieniędzy i władzy zabrakło. Zarząd musi wkroczyć z pomocą z zewnątrz z dodatkowymi programistami, inaczej leżymy".
 
 ## Przykład z projektu
 

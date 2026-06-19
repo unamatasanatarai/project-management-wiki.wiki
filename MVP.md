@@ -16,18 +16,13 @@ Dla PO MVP jest narzędziem walidacji wartości. Dla PM-a jest sposobem ogranicz
 
 ## Jak to działa w praktyce
 
-Przy definiowaniu MVP zespół wybiera minimalny zestaw funkcji potrzebny do osiągnięcia konkretnego celu. Trzeba ustalić, jakie założenie chcemy sprawdzić i jaki feedback będzie wystarczający do dalszej decyzji.
+W praktyce MVP służy brutalnemu zderzeniu wizji z rynkiem zanim przepali się budżet. Zamiast pytać ludzi "Czy użylibyście tego?", daje im się ograniczony, ale działający produkt i sprawdza, czy faktycznie za niego płacą.
 
-Dobre MVP ma:
+Działanie dzieli się na trzy kroki:
 
-* jasny cel,
-* konkretną grupę użytkowników,
-* minimalny, ale użyteczny zakres,
-* sposób pomiaru feedbacku,
-* świadomie odłożone funkcje,
-* plan kolejnych kroków po walidacji.
-
-MVP nie zwalnia z jakości. Produkt może mieć mały zakres, ale musi działać stabilnie w tym, co obiecuje.
+1. **Wybór Hipotezy Biznesowej (Core Value):** Zespół decyduje, jakie JEDNO założenie chce przetestować. Np. "Czy ludzie kupią buty na podstawie samego zdjęcia w internecie?".
+2. **Brutalne Cięcie Zakresu (Scope Slicing):** PM usuwa wszystkie moduły "nice-to-have" (Konta Użytkownika, System Poleceń, Koszyk), budując np. pojedynczą stronę lądowania (Landing Page) z jednym formularzem zamówienia.
+3. **Pomiar (Build-Measure-Learn):** Wypuszczenie produktu do wczesnych użytkowników i zbieranie metryk. Niezależnie czy pomysł chwyci, cykl zamyka się twardą decyzją o ewentualnym "Pivocie" (zmianie kierunku).
 
 ## Przykład z projektu
 
@@ -55,17 +50,9 @@ MVP nie zwalnia z jakości. Produkt może mieć mały zakres, ale musi działać
 
 ## Gdzie to się pojawia
 
-MVP pojawia się w:
-
-* product discovery,
-* roadmapie,
-* priorytetyzacji backlogu,
-* projektach startupowych,
-* wdrożeniach etapowych,
-* release planning,
-* rozmowach o ograniczeniu scope.
-
-W codziennej pracy MVP pomaga rozstrzygać, co musi wejść do pierwszego wydania, a co może poczekać.
+* W metodologiach "Lean Startup" (Eric Ries) jako fundamentalny sposób weryfikowania pomysłów.
+* Na spotkaniach Komitetu Sterującego z Biznesem, gdy brakuje budżetu lub czasu i trzeba uratować projekt przez zmianę harmonogramu (np. "Wypuszczamy w grudniu MVP, resztę dowieziemy w Q2").
+* Przy projektowaniu tzw. "Fake Door Testing" lub "Concierge MVP" (udawanie działania skomplikowanego systemu przez ludzką, ręczną pracę na zapleczu).
 
 ## Powiązania
 

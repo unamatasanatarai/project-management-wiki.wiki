@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się BIM. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce BIM całkowicie eliminuje pracę na odseparowanych od siebie płaskich rzutach, zmuszając wszystkie branże (konstrukcja, instalacje, architektura) do pracy w czasie rzeczywistym na jednym pliku w chmurze (CDE).
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy BIM staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Ustalenie środowiska CDE (Common Data Environment):** Uruchomienie platformy chmurowej, gdzie wszystkie pliki, modele 3D i zatwierdzenia są scentralizowane. Nikt nie wysyła plików DWG mailem.
+2. **Budowa Parametrycznego Modela 3D:** Architekci i inżynierowie nanoszą swoje warstwy (ściany, rury, kable). Elementy modelu nie są tylko kreskami — to małe bazy danych (zawierają informacje o cenie, wadze, producencie).
+3. **Wykrywanie Kolizji (Clash Detection):** Przed rozpoczęciem wylewania betonów oprogramowanie automatycznie wykrywa błędy inżynieryjne (np. rura wodna przechodzi przez kanał wentylacyjny) i pozwala skorygować model na monitorze, co w realnym świecie kosztowałoby tysiące złotych za poprawki.
 
 ## Przykład z projektu
 
@@ -41,25 +45,23 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Wykorzystanie "wymiarów" BIM: 4D (harmonogramowanie powiązane z modelem) oraz 5D (automatyczne kosztorysowanie), co dramatycznie przyspiesza raportowanie dla zarządu.
 3. Organizowanie tzw. "Clash Detection Meetings" (spotkań koordynacyjnych), na których omawia się wykryte przez oprogramowanie kolizje i rozdziela zadania na ich usunięcie.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Wielkopowierzchniowe i infrastrukturalne projekty budowlane i inżynieryjne (wieżowce, tunele, szpitale).
+* Fazy projektowania wykonawczego przed wejściem na plac budowy.
+* Etapy ofertowania podwykonawców, gdzie kosztorys powstaje automatycznie z wyeksportowanych zestawień materiałów (tzw. Quantity Take-off).
 
 ## Powiązania
 
-* [GPT](GPT) - powiązane pojęcie z tego samego obszaru: Technologie, Integracje i IT.
-* [GenAI](GenAI) - powiązane pojęcie z tego samego obszaru: Technologie, Integracje i IT.
-* [LLM](LLM) - powiązane pojęcie z tego samego obszaru: Technologie, Integracje i IT.
-* [RAG](RAG) - powiązane pojęcie z tego samego obszaru: Technologie, Integracje i IT.
-* [KPI](KPI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
-* [ROI](ROI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
+* [GPT](GPT)
+* [GenAI](GenAI)
+* [LLM](LLM)
+* [RAG](RAG)
+* [KPI](KPI)
+* [ROI](ROI)
 
 ## Typowe błędy / nieporozumienia
 
-* **Używanie skrótu bez wspólnej definicji.** Ten sam termin może znaczyć coś innego dla sprzedaży, IT, marketingu i zarządu, dlatego warto dopisać roboczą interpretację w dokumentacji projektu.
-* **Traktowanie pojęcia jako celu samego w sobie.** BIM ma pomagać w decyzjach lub pracy operacyjnej, a nie zastępować analizę problemu, danych i odpowiedzialności.
-* **Brak przełożenia na działanie.** Jeśli po użyciu pojęcia nie wiadomo, kto co robi dalej, termin nie spełnił swojej funkcji.
+* **"Kupiliśmy oprogramowanie 3D, mamy BIM".** Błędne traktowanie BIM jako programu do modelowania trójwymiarowego, podczas gdy to przede wszystkim proces pracy i obieg dokumentacji i decyzji w chmurze (CDE).
+* **Ukrywanie kolizji w modelu.** Unikanie uruchamiania modułu wykrywania kolizji przez inżynierów z obawy przed wytknięciem im błędów. Ujawnianie kolizji w BIM nie służy ocenie, tylko zapobieganiu katastrofom na budowie.
+* **Zamknięte "silosy".** Każdy branżysta (np. architekt i inżynier sanitarny) pracuje na własnej kopii pliku u siebie na komputerze, po czym po miesiącu wszyscy próbują nałożyć to na siebie — z tragicznym efektem synchronizacji.

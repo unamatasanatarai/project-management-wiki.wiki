@@ -16,14 +16,13 @@ Posiadanie uzgodnionej Escalation Path chroni relacje między dostawcą a klient
 
 ## Jak to działa w praktyce
 
-Ścieżka eskalacji najczęściej przyjmuje formę tabeli lub diagramu włączanego do planu zarządzania projektem (Project Management Plan) lub kontraktu (SoW). Mapuje ona symetrycznie role po stronie wykonawcy i po stronie klienta na odpowiednich poziomach ważności.
+W praktyce Escalation Path to projektowa polisa ubezpieczeniowa, która zdejmuje z sytuacji odium personalnych pyskówek. Gdy spór utknie na niższym szczeblu, PM nie "donosi do szefa", tylko uruchamia oficjalny, wcześniej zatwierdzony mechanizm włączający dyrekcję do podjęcia decyzji.
 
-Typowa struktura Escalation Path w projektach Enterprise:
+Działanie dzieli się na trzy kroki:
 
-* **Poziom 1 (Operacyjny):** Deweloper / Tester / Analityk ↔ Inżynier po stronie klienta (Czas na rozwiązanie: np. 24h),
-* **Poziom 2 (Zarządzanie Projektem):** Project Manager / Scrum Master ↔ Product Owner / Project Manager klienta (Czas na rozwiązanie: np. 48h),
-* **Poziom 3 (Zarządzanie Programem / Kontem):** Delivery Manager / Engagement Manager ↔ Program Manager / Dyrektor pionu klienta (Czas na rozwiązanie: np. 3 dni),
-* **Poziom 4 (Strategiczny / Executive):** VP of Delivery / Zarząd ↔ Executive Sponsor / C-level po stronie klienta (Ostateczna instancja).
+1. **Mapowanie Hierarchii (Mirroring):** Jeszcze przed startem projektu PM ustala symetryczną tabelę. Ustala po obu stronach kto rozmawia z kim na poziomie operacyjnym (PM vs PO), taktycznym (Dyrektor vs Dyrektor) i strategicznym (Zarząd vs Zarząd).
+2. **Definicja Progów Bólu (SLA):** Do każdego poziomu przypisuje się maksymalny czas. Jeżeli spór między inżynierami blokuje pracę przez np. 48 godzin, temat automatycznie wędruje piętro wyżej.
+3. **Bezemocjonalna Interwencja (Escalating up):** Kiedy mija dany czas (SLA) i praca stoi, PM odpala maila "Zgodnie z wdrożoną Ścieżką Eskalacji przenosimy ten problem na Poziom 2", deeskalując emocjonalną winę jednostek i sprowadzając dyskusję do rozwiązania problemu przez autorytety.
 
 ## Przykład z projektu
 
@@ -50,17 +49,11 @@ Typowa struktura Escalation Path w projektach Enterprise:
 2. Kaskadowe (sekwencyjne) przekazywanie problemów. PM uczy zespół, że nie wolno "eskalować do zarządu" od razu pierwszego dnia. To zaburza pracę i irytuje szczebel wyższy ("Dlaczego zawracasz mi głowę błahostką?"). Trzeba przechodzić poziomy (L1 -> L2 -> L3).
 3. "Eskalacja" to nie wulgaryzm. W kulturach o niskim poziomie otwartości, eskalacja traktowana jest jako ostateczna, agresywna broń atomowa ("naskarżę na ciebie"). Rolą PM-a jest zbudowanie atmosfery, w której "eskaluję to na zarząd" oznacza po prostu "nie mamy na tym poziomie budżetu/mandatu do podjęcia decyzji, potrzebujemy pomocy z góry, aby ruszyć z pracą".
 
-
 ## Gdzie to się pojawia
 
-Escalation Path pojawia się w:
-
-* sekcjach umów ramowych (MSA) i wykonawczych (SoW),
-* planach komunikacji (Communication Management Plan),
-* dokumentacji startowej projektu (Kick-off Deck),
-* kontraktach wsparcia i utrzymania (SLA) jako kluczowy element czasu reakcji na awarie.
-
-PM dba o to, aby Escalation Path została uzgodniona i zatwierdzona przez obie strony na samym początku projektu – zanim pojawią się pierwsze realne problemy.
+* Załączniki operacyjne do ogromnych umów outsourcingowych (Master Services Agreement).
+* Spotkania otwierające projekt (Kick-off Meetings), by "odczarować" pojęcie eskalacji z samego początku.
+* Plan zarządzania komunikacją (Communication Management Plan) jako formalny model radzenia sobie z pożarami.
 
 ## Powiązania
 

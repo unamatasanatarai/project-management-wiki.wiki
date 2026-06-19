@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się Multimodalność. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce Multimodalność to dla zespołu ucieczka od projektowania tradycyjnych klawiatur i formularzy. Pozwala Agentom AI na jednoczesne przetworzenie wielu źródeł ludzkiego zachowania (obrazu, głosu) i podejmowanie błyskawicznych decyzji na ich podstawie.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy Multimodalność staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Agregacja Wejścia (Multi-Input):** Zespół ustawia ścieżki w chmurze tak, aby AI w jednym zapytaniu przyjmowało różne pliki naraz (np. "Spójrz na ten PDF ze zdjęciem rury (Vision) i posłuchaj logu audio od montera (Audio)").
+2. **Krzyżowe Wnioskowanie (Cross-modal Inference):** Model nakłada wnioski. Widzi ułożenie rury ze zdjęcia, a z notatki głosowej wie, że "to po lewej wibruje", odnajdując anomalię w instrukcji naprawy.
+3. **Wielowymiarowe Wyjście (Multi-Output):** Model nie odpisuje tylko suchym tekstem. Multimodalne AI generuje pracownikowi na smartfona narysowaną od zera na zdjęciu czerwoną strzałkę z opisem "Dokręć tę konkretną śrubkę o 15 stopni".
 
 ## Przykład z projektu
 
@@ -44,13 +48,11 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Zarządzanie zbiorem kosztów danych (Cloud Cost / Token limits). Multimodalność jest niesamowicie zasobożerna i potężnie obciąża serwery. Wysyłanie tekstowego polecenia do OpenAI to koszt miligroszy. Wymaganie od modelu przetwarzania minuty nagrania wideo do przeanalizowania na klatki (Video-To-Text/Vision) za każdym uderzeniem użytkownika uderzy portfelem projektu z siłą czołgu o mur. Profesjonalny PM w projektach opartych o LLM zarządza limitami. Tworzy bramki twardych kosztów (Cost-caps), ograniczając pracownikom możliwość wrzucania np. 10 minutowego filmu 4K tam, gdzie wystarczyłoby zwykłe, tanie zdjęcie o rozdzielczości 400x400 pikseli.
 3. Budowa interfejsów bez tarć (Frictionless UX/UI). Ograniczenie interfejsu aplikacji tylko do pól tekstowych (TextBoxes), gdy pod spodem działa sztuczna inteligencja czwartej generacji - to marnowanie technologicznego budżetu korporacji. PM-owie tworząc projekty dla konsumentów wejściowych (Front-End) muszą zmusić deweloperów oraz UI Designerów do porzucenia mentalności klawiatury. Jeśli silnik AI potrafi czytać, słuchać, i patrzeć na świat, to projekt menedżer na każdym makiecie Wireframe musi zadbać, aby przyciski "Dodaj mikrofon", "Udostępnij aparat" stanowiły najszybszą i centralną drogę użycia, a stare wpisywanie haseł stało się dopiero tłem awaryjnym (Fallback method).
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* W procesach obsługi szkód ubezpieczeniowych (Claims Management), gdzie bot potrafi jednocześnie oceniać treść oświadczenia i "patrzeć" na zdjęcia wgiętego zderzaka.
+* Przy automatyzacji medycznej, gdzie model OCR (Optical Character Recognition) zderzany jest bezpośrednio ze skanami RTG i dyktafonem lekarza prowadzącego.
+* Na warsztatach User Experience (UX), by tworzyć "Frictionless UI" – zastępując skomplikowane menu na rzecz jednego pola wprowadzania dźwięku i obrazu.
 
 ## Powiązania
 

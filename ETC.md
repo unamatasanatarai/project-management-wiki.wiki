@@ -16,9 +16,13 @@ Dla PM-a ETC to podstawowe narzędzie do operacyjnego planowania wydatków do ko
 
 ## Jak to działa w praktyce
 
-Istnieją dwie główne metody wyliczania ETC:
-1. **Metoda matematyczna (odgórna):** `ETC = EAC - AC` (Prognozowany koszt całkowity minus to, co już fizycznie wydaliśmy). Lub przy założeniu, że reszta projektu pójdzie zgodnie z planem: `ETC = BAC - EV`.
-2. **Metoda ekspercka (oddolna - Bottom-up):** PM ignoruje stare wyceny, bierze pozostały do zrobienia backlog, prosi zespół o ponowne, świeże wyestymowanie zadań i wycenia je po aktualnych stawkach. To najbardziej precyzyjna, choć czasochołonna metoda.
+W praktyce ETC to brutalne rozliczenie z pytaniem "ile jeszcze muszę dopłacić, żeby wyjść z tego bagna?". Nie obchodzi go, ile już wydałeś – uważa tamte pieniądze za utopione (Sunk Costs). Służy tylko po to, by poprosić zarząd o nowy budżet niezbędny na dobiegnięcie do mety.
+
+Działanie dzieli się na trzy kroki:
+
+1. **Uśmiercenie starych założeń (Wygaszenie BAC):** PM całkowicie zamyka drzwi do analizy historycznej. Jeśli w budżecie (BAC) zostało 100 tysięcy, uważa to za fikcję i nie opiera o to żadnej twardej decyzji budżetowej do czasu ponownej oceny.
+2. **Re-Estymacja Zadania po Zadaniu (Bottom-Up):** Zespół wykonuje audyt tego "co zostało zepsute lub jeszcze niezrobione" i na świeżo (często wyższymi aktualnie stawkami lub nowym tempem zespołu) liczy, ile te konkretne zadania pochłoną pieniędzy w nowej rzeczywistości.
+3. **Konfrontacja (Gap Analysis):** PM stawia nowe ETC wprost do dostępnej puli pieniędzy. Jeśli Zarząd mówi "mamy 50 tys. PLN", a z wyliczenia Bottom-Up ETC wynika "na to potrzeba 80 tys. PLN", PM automatycznie ogłasza ucięcie zakresu (Scope Drop).
 
 ## Przykład z projektu
 
@@ -45,9 +49,9 @@ Istnieją dwie główne metody wyliczania ETC:
 
 ## Gdzie to się pojawia
 
-* Comiesięczne prognozowanie i rewizje budżetowe (Re-forecasting).
-* Analizy opłacalności kontynuowania projektów ratunkowych (Turnaround projects).
-* Raporty finansowe EVM (Earned Value Management).
+* Spotkania komitetu ratunkowego (Steering Committee) przy renegocjacji budżetu lub pożegnaniu Sponsora.
+* Proces zwalniania dotychczasowego dostawcy w ramach "Project Recovery" i zatrudnianiu nowej firmy ubezpieczającej dowiezienie go-live.
+* Kwadratura wskaźników i twarde zarządzanie EVM w portfelach dużej skali.
 
 ## Powiązania
 

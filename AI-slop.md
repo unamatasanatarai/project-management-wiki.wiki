@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się AI slop. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce zarządzanie ryzykiem "AI Slop" to projektowanie filtrów jakościowych (bramek), które blokują zalew bezwartościowych, maszynowych tekstów/grafik na rynek.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy AI slop staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Ustalenie twardych kryteriów jakości (Baseline):** PM określa, że wygenerowany materiał musi zawierać np. unikalny przypadek z firmy lub cytat eksperta, a nie tylko przeredagowaną wiedzę z Wikipedii.
+2. **Wdrożenie automatycznej ewaluacji (Cross-Model Feedback):** Zespół programuje mniejszy, bardzo restrykcyjny model (Critic), który ocenia i odrzuca słabe generacje z głównego modelu przed wysłaniem ich do ludzkiej akceptacji.
+3. **Weryfikacja rynkowa:** Analiza wskaźników po stronie klienta (np. zaangażowanie, retencja). Jeśli metryki spadają mimo wzrostu liczby publikacji, zespół diagnozuje produkcję AI Slop i modyfikuje proces (prompty).
 
 ## Przykład z projektu
 
@@ -41,25 +45,20 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Edukacja zespołu marketingowego z zagrożeń związanych z publikowaniem AI slop (m.in. spadki w rankingach wyszukiwarek, utrata wiarygodności marki).
 3. Pilnowanie balansu pomiędzy automatyzacją a jakością — czasem lepiej wygenerować 10 świetnych artykułów wspartych AI niż 100 bezwartościowych zapychaczy.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Skalowanie kampanii Content Marketingowych (blogi, SEO, SoMe).
+* Utrzymanie i generowanie oficjalnej dokumentacji projektowej lub API.
+* Tworzenie bazy wiedzy wsparcia technicznego (Baza artykułów dla Supportu).
 
 ## Powiązania
 
-* [C2PA](C2PA) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [Kwantyzacja](Kwantyzacja) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [Context docs](Context-docs) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [Osobista rada nadzorcza AI](Osobista-rada-nadzorcza-AI) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [KPI](KPI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
-* [ROI](ROI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
+* [Human in the Loop](Human-in-the-Loop)
+* [LLM](LLM)
+* [C2PA](C2PA)
 
 ## Typowe błędy / nieporozumienia
 
-* **Używanie skrótu bez wspólnej definicji.** Ten sam termin może znaczyć coś innego dla sprzedaży, IT, marketingu i zarządu, dlatego warto dopisać roboczą interpretację w dokumentacji projektu.
-* **Traktowanie pojęcia jako celu samego w sobie.** AI slop ma pomagać w decyzjach lub pracy operacyjnej, a nie zastępować analizę problemu, danych i odpowiedzialności.
-* **Brak przełożenia na działanie.** Jeśli po użyciu pojęcia nie wiadomo, kto co robi dalej, termin nie spełnił swojej funkcji.
+* **Metryki ilościowe zamiast jakościowych.** Motywowanie zespołu lub algorytmu poprzez zliczanie wygenerowanych znaków lub artykułów na dzień. System AI natychmiast optymalizuje pracę produkując AI Slop, co niszczy pozycjonowanie SEO i reputację marki.
+* **Brak unikalnego kontekstu.** Wysyłanie do modelu generycznych promptów typu "napisz artykuł o zarządzaniu". Bez wstrzyknięcia do pamięci firmowych "Context Docs" model wyprodukuje bezwartościową papkę słowną.
+* **Publikowanie bez filtru.** Usuwanie człowieka (edytora/recenzenta) z pętli produkcyjnej celem oszczędności finansowych, co prowadzi do publikacji absurdalnych porad lub halucynacji pod szyldem firmy.

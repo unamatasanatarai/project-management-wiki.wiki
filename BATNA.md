@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się BATNA. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce BATNA to mechanizm obronny przed uleganiem szantażowi klienta lub dostawcy z powodu strachu przed utratą kontraktu.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy BATNA staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Identyfikacja opcji (Burza mózgów):** Zespół przed wejściem na spotkanie wypisuje wszystkie scenariusze: "Co zrobimy, jeśli jutro stracimy tego klienta?".
+2. **Kalkulacja Kosztów (Wybór Najlepszej):** Zespół wybiera jedną, najbardziej opłacalną alternatywę (np. "Przerzucamy 10 deweloperów do projektu wewnętrznego"). To jest właśnie BATNA.
+3. **Ustalenie Punktu Odcięcia (Walk-away point):** Na podstawie wyliczeń PM określa twardy limit (np. "Nie schodzimy z marżą poniżej 15%"). Jeśli klient żąda więcej, zespół uruchamia BATNA i wychodzi z negocjacji.
 
 ## Przykład z projektu
 
@@ -47,22 +51,21 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Trudne renegocjacje umów w trakcie trwania projektu (np. przy Change Requestach).
+* Negocjacje z podwykonawcami, którzy żądają wyższych stawek za kontynuowanie prac.
+* Zmiany zakresu (Scope Creep), gdy klient grozi karami umownymi, jeśli PM nie dowiezie darmowych funkcji.
 
 ## Powiązania
 
-* [B2B](B2B) - powiązane pojęcie z tego samego obszaru: Sprzedaż, Negocjacje i Customer Success.
-* [B2C](B2C) - powiązane pojęcie z tego samego obszaru: Sprzedaż, Negocjacje i Customer Success.
-* [BANT](BANT) - powiązane pojęcie z tego samego obszaru: Sprzedaż, Negocjacje i Customer Success.
-* [MEDDIC](MEDDIC) - powiązane pojęcie z tego samego obszaru: Sprzedaż, Negocjacje i Customer Success.
-* [KPI](KPI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
-* [ROI](ROI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
+* [B2B](B2B)
+* [B2C](B2C)
+* [BANT](BANT)
+* [MEDDIC](MEDDIC)
+* [KPI](KPI)
+* [ROI](ROI)
 
 ## Typowe błędy / nieporozumienia
 
-* **Używanie skrótu bez wspólnej definicji.** Ten sam termin może znaczyć coś innego dla sprzedaży, IT, marketingu i zarządu, dlatego warto dopisać roboczą interpretację w dokumentacji projektu.
-* **Traktowanie pojęcia jako celu samego w sobie.** BATNA ma pomagać w decyzjach lub pracy operacyjnej, a nie zastępować analizę problemu, danych i odpowiedzialności.
-* **Brak przełożenia na działanie.** Jeśli po użyciu pojęcia nie wiadomo, kto co robi dalej, termin nie spełnił swojej funkcji.
+* **Blefowanie bez BATNA.** Grożenie klientowi przerwaniem projektu, gdy w rzeczywistości firma nie ma alternatywy i jeśli klient powie "Sprawdzam", zespół zostaje bez pracy.
+* **Zakochiwanie się w jednym scenariuszu.** Negocjowanie "za wszelką cenę", ponieważ firma założyła z góry, że ten konkretny projekt jest jedyną szansą na przetrwanie kwartału (tzw. syndrom "One-itis").
+* **Ustalanie BATNA w trakcie spotkania.** Próba wymyślenia opcji zapasowej pod presją klienta przy stole negocjacyjnym. BATNA musi być zimno wyliczona w biurze przed spotkaniem.

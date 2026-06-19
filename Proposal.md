@@ -14,15 +14,13 @@ Proposal to kluczowe narzędzie sprzedaży doradczej w IT. Nie jest to zwykły c
 
 ## Jak to działa w praktyce
 
-Proposal jest tworzony w fazie **Pre-sales** jako praca zbiorowa handlowców, architektów, analityków i PM-a.
+W praktyce Proposal to wiążąca inżynieryjna odpowiedź (często setki stron wyliczeń i grafów), stająca się potężną tarczą obronną Software House'u przed wściekłym żądaniem darmowych nowości przez klienta na późniejszym etapie.
 
-Standardowy układ profesjonalnego Proposal zawiera:
-1. **Executive Summary:** Streszczenie menedżerskie pokazujące, że rozumiemy cele biznesowe klienta.
-2. **Proposed Solution:** Opis architektury, technologii (stack technologiczny) oraz sposobu realizacji wymagań.
-3. **Project Governance & Methodology:** Jak będziemy zarządzać projektem (statusy, raportowanie, role).
-4. **Timeline & Milestones:** Kiedy i co dostarczymy (wysokopoziomowy harmonogram).
-5. **Team Composition / Resourcing:** Profile (CV) kluczowych ekspertów przypisanych do projektu.
-6. **Commercials:** Model rozliczenia (np. Fixed Price vs Time & Materials), stawki (Rate Card) oraz całkowity koszt.
+Działanie dzieli się na trzy kroki:
+
+1. **Decyzja Inwestycyjna o Napisaniu Dokumentu (Bid/No-Bid Decision):** Organizacja zanim wpompuje setki darmowych godzin swoich inżynierów w wyceny serwerów (Tworząc Bid Team), ocenia twardo, czy ten konkretny RFP to realna szansa, czy fałszywa prośba o "Darmową Analizę Technologiczną z rynku".
+2. **Wytwarzanie "Zakresu Wyłączeń" (Assumptions / Out of Scope):** PM wspólnie z inżynierami zapisuje w ofercie bezlitosne czerwone klauzule prawne "Jeśli nie dacie nam API do marca - nie bierzemy opóźnienia na swoje ryzyko". 
+3. **Sztywna Oferta Cenowa (Commercials & Timeline Lock):** Dokument nakłada obietnice "Czystego Prawa" (Szwajcarskie RODO) połączone z technologią (Chmura Prywatna AWS) oraz wiąże to z wyceną ryzyka narzutów na zespół (np. 5 Milionów Złotych na Fixed Price).
 
 ## Przykład z projektu
 
@@ -55,9 +53,9 @@ Standardowy układ profesjonalnego Proposal zawiera:
 
 ## Gdzie to się pojawia
 
-* Procesy przetargowe i konkursy ofert,
-* Spotkania sprzedażowe (Pitch Meetings),
-* Jako załącznik i punkt wyjścia do przygotowania formalnej umowy (Contract/SoW).
+* W startach w rygorystycznych zamówieniach publicznych i wielkich przetargach budżetowych.
+* Na stanowiskach Pre-sales, będąc podstawową amunicją do "Wysadzania ofert konkurentów" podczas spotkań "Pitch Meetings" z Zarządami firm i Banków.
+* W procesach formułowania ostatecznej Umowy Prawnej (SoW - Statement of Work), do której ten wielki PDF dołącza jako techniczny, wiążący Załącznik Numer 1.
 
 ## Powiązania
 

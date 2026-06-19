@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się RSS. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce RSS to "Prywatny Informator", który zamienia konieczność ręcznego wchodzenia na setki portali, w strumień czystego tekstu płynący do jednego oprogramowania.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy RSS staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Wystawienie Feedu (Syndication):** Wydawca na swojej stronie internetowej udostępnia dynamiczny plik XML (strumień), który zawsze wyświetla najnowsze 10 artykułów po odpytaniu przez serwer.
+2. **Subskrybowanie Kanału (Subscription without Email):** Użytkownik kopiuje specjalny adres URL kanału i wkleja go do czytnika wiadomości, zachowując 100% anonimowości (nie oddając swojego maila do redakcji).
+3. **Agregacja i Wstrzykiwanie (Content Aggregation):** Aplikacja lub automatyzacja, co kilka minut, w tle pyta plik serwerowy. Gdy pojawi się nowa pozycja - "wstrzykuje" ją do skrzynki, na komunikator Slack zespołu, czy jako nowy odcinek w aplikacji do podcastów.
 
 ## Przykład z projektu
 
@@ -47,10 +51,9 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Jako cichy standard w branży publikacji Audio (Platformy od podcastów opierają się na RSS od dekad).
+* W zautomatyzowanych procesach przesyłania prasy branżowej na wewnętrzne narzędzia korporacyjne (Intranety, Microsoft Teams, Slack).
+* Na stronach systemów prawnych / dzienników ustaw służąc jako maszynowe informowanie obywateli o nagłych zmianach przepisów.
 
 ## Powiązania
 

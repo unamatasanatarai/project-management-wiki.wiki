@@ -14,15 +14,13 @@ Faza ta istnieje po to, aby przełożyć ogólne i często chaotyczne życzenia 
 
 ## Jak to działa w praktyce
 
-W proces pre-sales zaangażowany jest interdyscyplinarny zespół: Solution Architect, Business Analyst, Account Executive oraz doświadczony PM/Delivery Manager.
+W praktyce faza Pre-sales chroni dział inżynieryjny (Delivery) przed radosną twórczością i obietnicami bez pokrycia ze strony handlowców polujących na prowizje.
 
-Proces krok po kroku:
-1. **RFI/RFP:** Klient przysyła zapytanie ofertowe.
-2. **Kwalifikacja:** Zespół ocenia, czy firma ma kompetencje i wolne zasoby (Capacity), by podjąć ten projekt.
-3. **Discovery Call / Workshops:** Architekt i BA rozmawiają z klientem, mapując wymagania niefunkcjonalne (NFR) i zakres wysokopoziomowy.
-4. **Estymacja:** Zespół inżynieryjny wycenia pracochłonność (np. w Story Points lub roboczogodzinach).
-5. **Pricing i Proposal:** PM nakłada na estymacje marżę, ryzyka i buduje harmonogram. Powstaje oferta.
-6. **Pitch:** Prezentacja oferty przed klientem i obrona rozwiązań technicznych.
+Działanie dzieli się na trzy kroki:
+
+1. **Uderzenie z Zespołem Technicznym (Discovery Phase):** Handlowiec nie idzie na spotkanie z klientem sam. Od pierwszego dnia zabiera ze sobą Architekta IT i PM-a, którzy asertywnie blokują szalone pomysły po stronie biznesu.
+2. **Budowa Matematyki (Tech Estimation):** To inżynier (a nie sprzedawca) szacuje w Excelu liczbę roboczogodzin i koszt środowiska serwerowego potrzebnego do dowiezienia zlecenia na bazie RFI/RFP.
+3. **Twarde Ofertowanie (Proposal & SOW):** Po wyliczeniu realnych kosztów z narzutem marży, dokument ląduje u klienta do podpisu. Zespół Delivery ma pewność, że dostał budżet zgodny z rynkową grawitacją.
 
 ## Przykład z projektu
 
@@ -50,9 +48,9 @@ Proces krok po kroku:
 
 ## Gdzie to się pojawia
 
-* Zapytania przetargowe (RFP/RFQ),
-* Warsztaty z potencjalnymi klientami,
-* Wewnętrzne spotkania estymacyjne i przeglądy ofert (Bid Reviews).
+* Przed startem jakiegokolwiek potężnego projektu B2B na zasadach Time & Materials lub Fixed Price dla zewnętrznego inwestora.
+* Na wielogodzinnych warsztatach architektonicznych (Workshops), służących obdzieraniu pomysłu klienta z iluzji technologicznych.
+* Przy wewnętrznych przeglądach Go/No-Go (Bid Reviews), oceniających czy organizacja w ogóle chce dotykać danego przetargu.
 
 ## Powiązania
 

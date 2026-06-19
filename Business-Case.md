@@ -23,19 +23,13 @@ Dobrze napisany business case odpowiada na pytania:
 
 ## Jak to działa w praktyce
 
-Business Case powstaje przed pełnym startem projektu albo przed większą decyzją inwestycyjną. Może mieć formę dokumentu, prezentacji lub wpisu w narzędziu portfolio, ale musi prowadzić do decyzji.
+W praktyce Business Case to dokument analityczny zmuszający firmę do brutalnej oceny: "Ile wydamy, ile zarobimy i co się stanie, jeśli nie zrobimy niczego".
 
-Typowe elementy business case:
+Działanie dzieli się na trzy kroki:
 
-* opis problemu lub szansy biznesowej,
-* oczekiwane outcome'y i korzyści,
-* szacowany koszt wdrożenia i utrzymania,
-* ROI albo inny sposób oceny opłacalności,
-* główne ryzyka i założenia,
-* warianty rozwiązania, np. build, buy, outsource, no-go,
-* rekomendacja i kryteria sukcesu.
-
-Po starcie projektu business case nie powinien znikać. PM i sponsor wracają do niego przy dużych zmianach zakresu, wzroście kosztów, opóźnieniach albo zmianie priorytetów. Jeśli projekt przestaje bronić się biznesowo, trzeba go zmienić, ograniczyć albo zatrzymać.
+1. **Zdefiniowanie Problemu i Alternatyw:** Przed wydaniem pierwszej złotówki opisuje się ból biznesowy (np. "Tracimy 20% klientów przez wolny system") i opcje (np. "Napisać od nowa", "Kupić gotowe", "Nic nie robić").
+2. **Kalkulacja Kosztów i Korzyści:** Zebranie twardych liczb z rynku — koszt zakupu licencji vs. liczba odzyskanych klientów. Wyliczenie spodziewanego ROI.
+3. **Decyzja Inwestycyjna (Go/No-Go):** Prezentacja przed zarządem (Steering Committee). W oparciu o Business Case zapada ostateczna decyzja: projekt otrzymuje finansowanie i startuje, lub trafia do niszczarki.
 
 ## Przykład z projektu
 
@@ -60,39 +54,24 @@ Po starcie projektu business case nie powinien znikać. PM i sponsor wracają do
 2. Zadbanie, aby w dokumencie znalazły się wyraźne miary sukcesu (np. mierzalne oszczędności finansowe lub redukcja godzin etatowych), z których można będzie rozliczyć projekt na koniec (Benefits Realization).
 3. Przedstawianie opcji "Nie róbmy nic" jako jednej z pełnoprawnych ścieżek decyzyjnych, ze spisanymi jasnymi konsekwencjami finansowymi. Zmusza to zarząd do podejmowania przemyślanych akcji.
 
-
 ## Gdzie to się pojawia
 
-Business Case pojawia się w:
-
-* inicjowaniu projektu,
-* decyzjach portfolio i priorytetyzacji inwestycji,
-* rozmowach ze sponsorem o finansowaniu,
-* stage gate, gdy projekt przechodzi do kolejnej fazy,
-* change control, gdy zmiana istotnie wpływa na koszt lub korzyści,
-* benefits realization po wdrożeniu.
-
-W codziennej pracy PM używa business case jako filtra. Jeśli jakaś decyzja nie wspiera zakładanej wartości, trzeba zapytać, czy nadal jest potrzebna.
+* Fazy inicjacji i analizy przedprojektowej (Discovery / Inception).
+* Spotkania inwestycyjne zarządu przydzielające budżety na kolejny rok finansowy.
+* Etapy decyzyjne przy bramkach kontrolnych (Stage-Gate Reviews).
+* Oceny poprojektowe weryfikujące, czy faktycznie osiągnięto zakładane korzyści.
 
 ## Powiązania
 
-* [Benefits Realization](Benefits-Realization) - sprawdza, czy korzyści z business case faktycznie się pojawiły.
-* [ROI](ROI) - pomaga ocenić opłacalność inwestycji.
-* [Outcome](Outcome) - opisuje efekt biznesowy, który business case obiecuje.
-* [Project Charter](Project-Charter) - formalnie uruchamia projekt po decyzji biznesowej.
-* [Sponsor](Sponsor) - odpowiada za utrzymanie sensu biznesowego projektu.
-* [Risk](Risk) - business case powinien uwzględniać ryzyka wpływające na wartość.
+* [Benefits Realization](Benefits-Realization)
+* [ROI](ROI)
+* [Outcome](Outcome)
+* [Project Charter](Project-Charter)
+* [Sponsor](Sponsor)
+* [Risk](Risk)
 
 ## Typowe błędy / nieporozumienia
 
-* Pisanie business case jako uzasadnienia z góry podjętej decyzji. Wtedy dokument nie pomaga wybrać, tylko legalizuje pomysł.
-* Brak wariantu „nie robimy nic”. Bez niego trudno ocenić, czy projekt jest naprawdę potrzebny.
-* Skupienie tylko na kosztach wdrożenia. Utrzymanie, licencje, support i zmiana procesu też wpływają na decyzję.
-* Korzyści bez metryk. „Poprawa efektywności” nic nie znaczy, jeśli nie wiadomo, jak ją zmierzyć.
-* Niewracanie do business case po starcie projektu. Jeśli koszty rosną, a korzyści maleją, decyzja inwestycyjna powinna zostać ponownie oceniona.
-
-## Różnica między Business Case a Project Charter
-
-Business Case odpowiada na pytanie: „czy warto uruchomić ten projekt?”. Project Charter odpowiada na pytanie: „co formalnie uruchamiamy i kto ma mandat, żeby to prowadzić?”.
-
-Business Case jest podstawą decyzji inwestycyjnej. Project Charter jest podstawą startu projektu i pracy PM-a.
+* **Traktowanie Business Case'a jako formalności "pod tezę".** Pisanie dokumentu tylko po to, by potwierdzić na papierze to, co Prezes i tak już zdecydował, dopasowując liczby do żądanego wyniku.
+* **Brak scenariusza "Nie robimy niczego" (Do Nothing).** Pomijanie w wariantach najbardziej podstawowej opcji. Czasami najtańszym i najrozsądniejszym wyjściem biznesowym jest po prostu nie wdrażać nowego systemu.
+* **Półka w archiwum po uzyskaniu budżetu.** Całkowite zapomnienie o Business Case po wystartowaniu projektu. Dokument powinien być żywy – jeśli w połowie prac koszty drastycznie rosną, należy go zrewidować i ew. zamknąć nierentowny projekt.

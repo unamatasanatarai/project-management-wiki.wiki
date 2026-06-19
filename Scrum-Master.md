@@ -16,19 +16,13 @@ Dla PM-a lub organizacji Scrum Master jest ważny tam, gdzie trzeba poprawić pr
 
 ## Jak to działa w praktyce
 
-Scrum Master facylituje wydarzenia Scrum, obserwuje dynamikę zespołu, pomaga identyfikować impedimenty i wspiera zespół w ich usuwaniu. Pracuje też z PO nad jakością backlogu i z organizacją nad przeszkodami poza zespołem.
+W praktyce Scrum Master to "Tarcza i Buldożer". Jego absolutnie krytycznym zdaniem inżynieryjnym nie jest przepisywanie kartek na tablicy, a usuwanie biurokratycznych oraz ludzkich przeszkód, które tamują prędkość pracy programistów.
 
-Typowe zadania:
+Działanie dzieli się na trzy kroki:
 
-* facylitacja Scrum events,
-* usuwanie impedimentów,
-* wspieranie retrospektyw i usprawnień,
-* praca nad transparentnością backlogu i postępu,
-* ochrona zespołu przed niekontrolowanym wrzucaniem pracy,
-* coaching Scrum i Agile,
-* wspieranie samoorganizacji zespołu.
-
-Dobry Scrum Master nie robi pracy za zespół. Pomaga zespołowi zobaczyć problem, ustalić akcję i brać odpowiedzialność za zmianę.
+1. **Egzekucja Prawa Iteracji (Sprint Protection):** Kiedy podczas 2-tygodniowego cyklu kodowania prezes firmy wbija do zespołu żądając darmowej funkcji na "za godzinę", SM staje między nim a zespołem wyrzucając prośbę na Backlog (ochrona Architektury i Przepływu).
+2. **Niszczenie Blokad (Impediment Removal):** Jeżeli zespół zgłasza na porannym spotkaniu (Daily), że serwery testowe nie działają, inżynier wraca do kodowania a to SM idzie do dyrektorów korporacji walczyć (czasem godzinami) o natychmiastowe przywrócenie systemów na produkcję.
+3. **Eliminacja Toksyn (Retrospective Actionables):** Obserwuje zmęczenie i problemy techniczne grupy na dłuższą metę, narzucając w czasie przeglądów wstecznych twarde decyzje o usunięciu toksycznych długów (np. wyrzucamy przestarzałą bibliotekę X bo zżera wam 10% czasu na łatki).
 
 ## Przykład z projektu
 
@@ -57,17 +51,9 @@ Dobry Scrum Master nie robi pracy za zespół. Pomaga zespołowi zobaczyć probl
 
 ## Gdzie to się pojawia
 
-Scrum Master pojawia się w:
-
-* zespołach Scrum,
-* sprint planning,
-* daily scrum,
-* sprint review,
-* retrospektywach,
-* pracy nad impedimentami,
-* usprawnianiu procesu delivery.
-
-W codziennej pracy Scrum Master powinien reagować nie tylko na widoczne blokery, ale też na wzorce, które powtarzalnie psują pracę zespołu.
+* Na twardych spotkaniach komitetów sterujących (Steering Committees), broniąc zespołów inżynieryjnych przed narzucaniem niemożliwych do zrealizowania terminów "Z góry".
+* Przy wdrożeniach frameworków skalujących (np. SAFe, LeSS) w organizacjach przechodzących bolesną transformację z "Podejścia Tradycyjnego / Kaskadowego".
+* Podczas Retrospektyw, projektując z zespołem inżynieryjnym nowe, automatyczne kanały komunikacyjne niwelujące tarcie (Friction) pomiędzy Działem Deweloperskim a Operacyjnym.
 
 ## Powiązania
 
@@ -80,11 +66,9 @@ W codziennej pracy Scrum Master powinien reagować nie tylko na widoczne blokery
 
 ## Typowe błędy / nieporozumienia
 
-* Scrum Master jako prowadzący spotkania. Facylitacja to tylko część roli.
-* Scrum Master jako project manager zespołu. W Scrum odpowiedzialność za delivery jest rozłożona inaczej.
-* Usuwanie wszystkich problemów za zespół. Celem jest wzmacnianie samodzielności, nie zależności od Scrum Mastera.
-* Brak pracy z organizacją. Wiele impedimentów leży poza zespołem.
-* Mechaniczne pilnowanie Scruma. Ważniejszy jest sens praktyk niż rytuał.
+* **Sekretarka Projektu.** Redukcja tej funkcji do osoby od klikania w kalendarzu, przynoszenia kanapek na planowanie i odświeżania ticketów w Jirze w imieniu programistów.
+* **Dowódca Polowy (Mikrozarządzanie).** Wchodzenie w buty PM-a i nakazywanie programistom ile kodu mają dostarczyć do jutra, niszcząc ich naturalną autoorganizację (Self-Management).
+* **Ślepe Pilnowanie Rytuałów.** Odhaczanie 15-minutowych Daily jako pustego procesu biurokratycznego, z którego deweloperzy nie mają absolutnie żadnego zysku poza stratą czasu (Zombie Scrum).
 
 ## Różnica między Scrum Master a PM
 

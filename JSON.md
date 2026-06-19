@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się JSON. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce JSON to uniwersalny język, w którym "gadają" do siebie nowoczesne systemy informatyczne na całym świecie. Jest szybki, lekki i w przeciwieństwie do starego standardu XML, nie posiada "nadmiaru znaków", więc serwery mogą trawić tysiące zapytań na sekundę.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy JSON staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Definicja Modelu (Schema):** Architekci decydują, jak będzie "ubrany" komunikat (np. pole `pesel` musi być ciągiem znaków a `age` musi być liczbą, bez tego wystąpi błąd).
+2. **Serializacja/Deserializacja:** Aplikacja po stronie klienta pakuje paczkę (zamienia lokalny obiekt w JSON), a serwer u siebie ją odpakowuje, wyciągając zmienne prosto do bazy danych.
+3. **Walidacja w Locie:** Przed wysłaniem do bazy kod sprawdza, czy JSON nie jest "zatruty" (np. czy we wpisanej nazwie nie przemycono złośliwego kodu SQL Injection).
 
 ## Przykład z projektu
 
@@ -45,13 +49,11 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. "Wielkość" payloadu. Czasem PM oczekuje, że "Aplikacja natychmiast wygeneruje listę 10 000 klientów z całą historią". Zespół odpowiada: "Zrobimy to, ale Payload (czyli objętość JSON-a) będzie miał 50 Megabajtów. To zatnie telefon". PM musi wiedzieć, że JSON mimo swej lekkości rośnie przy gigantycznych ilościach danych i czasem biznes musi zgodzić się na opcję paginacji (Stronicowanie), zamiast żądać pobierania całych baz.
 3. Wyłapywanie braków w typach danych. Jako format, JSON wymaga dyscypliny w typach (String, Integer, Boolean). Poważne błędy rodzą się, gdy system A wysyła wiek jako liczbę `35`, a po przebudowie wysyła jako tekst `"35"`. Dla biznesu to bez różnicy, a dla serwera kończy się to błędem HTTP 500 (Błąd krytyczny). Dobry PM w takich transformacjach technologicznych zawsze kładzie ogromny nacisk na dokładne testy integracyjne, które sprawdzają właśnie formatowanie JSON-ów.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* W kontraktach architektonicznych między Frontend i Backend API.
+* W niemal każdym systemie NoSQL, gdzie całe bazy oparte są na obiektach typu "Dokument" w notacji zblizonej do JSON (np. MongoDB).
+* Podczas spotkań z QA, gdzie testerzy pokazują błędy z logów systemowych ("dostaliśmy status HTTP 500 z malformowanym JSONem w Response").
 
 ## Powiązania
 

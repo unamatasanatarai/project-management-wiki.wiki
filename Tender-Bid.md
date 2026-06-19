@@ -15,15 +15,13 @@ Przetargi istnieją po to, aby zapewnić maksymalną uczciwość konkurencji, tr
 
 ## Jak to działa w praktyce
 
-Dla organizacji IT udział w Tenderze to operacja o najwyższym stopniu rygoru formalnego. Procesem zarządza dedykowany **Bid Manager** wspólnie z inżynierami i prawnikami.
+W praktyce start w Przetargu to "Batalia Sztabowa". Firma oddelegowuje komandosów z działu technicznego i prawnego, zamyka ich w wirtualnym pokoju (War Room) i zmusza do znalezienia idealnej wyceny marży ucinającej konkurentów, jednocześnie zabezpieczając firmę przed gigantyczną karą kontraktową.
 
-Proces po stronie dostawcy (Bid Management):
-1. **Wykrycie ogłoszenia:** Monitorowanie platform zakupowych (np. TED dla projektów unijnych).
-2. **Analiza Warunków (SWZ/RFP):** Sprawdzenie, czy firma spełnia warunki udziału (np. wymagany roczny obrót finansowy > 5 mln PLN, posiadanie w zespole 3 architektów z konkretnymi certyfikatami).
-3. **Powołanie Bid Teamu:** Architekci rysują rozwiązanie, PM układa harmonogram, a dział finansowy liczy marżę i ustala cenę ostateczną (Bid Price).
-4. **Złożenie dokumentacji:** Przygotowanie setek stron oświadczeń, podpisanie ich kwalifikowanym podpisem elektronicznym, wpłacenie wadium (zabezpieczenie finansowe) i wysłanie przed twardym deadlinem.
+Działanie dzieli się na trzy kroki:
 
-Kryteria oceny są jawne. Komisja przetargowa przyznaje punkty, a wygrywa ten, kto zbierze ich najwięcej.
+1. **Odsiew Fikcji (Go/No-Go Decision):** Analiza potężnego tomu Specyfikacji Zamówienia (RFP/SIWZ). Lider (Bid Manager) twardo decyduje, czy w ogóle pisać rozwiązanie – "Nie spełniamy wymogu wykazania zrealizowania 5 projektów dla Ministerstwa, odpuszczamy, nie marnujemy czasu".
+2. **Strojenie Ceny Ostatecznej (Costing & Pricing):** Architekt rzuca parametry serwerów, inżynierzy wyliczają godziny programistów na czysto. Dział Finansowy dorzuca twardy mnożnik 40% na rezerwę (Contingency) i marżę dla firmy. Powstaje sztywna, nienegocjowalna cyfra.
+3. **Złożenie (Submission & Compliance):** Prawnicy spinają grube ryzy papieru certyfikatami ISO, inżynierowie dodają próbki kodu, wpłacane jest milionowe zabezpieczenie na konto rządu i koperta (cyfrowa) trafia z uderzeniem młotka na stół komisji zamawiającej 5 sekund przed ostatecznym uderzeniem zegara.
 
 ## Przykład z projektu
 
@@ -52,9 +50,9 @@ Kryteria oceny są jawne. Komisja przetargowa przyznaje punkty, a wygrywa ten, k
 
 ## Gdzie to się pojawia
 
-* Sektor zamówień publicznych (GovTech, administracja państwowa),
-* Projekty finansowane z dotacji unijnych,
-* Duże przetargi infrastrukturalne w sektorach takich jak energetyka, bankowość, telekomunikacja.
+* W gigantycznym przemyśle GovTech i sektorze zamówień publicznych, gdzie każda zakupiona dla szkół płytka CD, czy nowy gigantyczny system liczenia głosów wyborczych, muszą przejść śmiertelnie rygorystyczne tory konkursowe i finansowe (PZP).
+* W potężnych bankach, gdzie zamiast ogłaszać start oprogramowania, wysyłają do dziesięciu preferowanych gigantów IT Zapytania o Propozycję Rozwiązania (RFP - Request For Proposal) licząc na podbicie rabatów.
+* W pracy Bid Managera, który zawodowo czyta regulaminy państwowe wyszukując szans (i pomyłek urzędniczych) na wygranie walki formalnej nawet o jedno oczko.
 
 ## Powiązania
 
@@ -64,5 +62,6 @@ Kryteria oceny są jawne. Komisja przetargowa przyznaje punkty, a wygrywa ten, k
 
 ## Typowe błędy / nieporozumienia
 
-* **„Walka cenowa do spodu” (Underbidding):** Świadome, drastyczne zaniżanie ceny oferty przetargowej tylko po to, by wygrać kryterium „100% cena”. Po podpisaniu umowy w modelu Fixed Price okazuje się, że budżet nie wystarcza na opłacenie programistów. Dostawca próbuje oszczędzać na jakości, projekt zalicza gigantyczne opóźnienia, co kończy się sprawami sądowymi i naliczeniem kar umownych przez klienta.
-* **Brak weryfikacji warunków wykluczenia:** Przystąpienie do pracy nad ofertą bez dokładnego sprawdzenia wymagań formalnych (np. ubezpieczenia OC na odpowiednią kwotę). Firma wydaje zasoby na projektowanie rozwiązania, po czym okazuje się, że i tak zostanie zdyskwalifikowana na starcie z przyczyn formalnych.
+* **Samobójstwo Cenowe (Underbidding).** Rozpaczliwe wpisanie śmiesznie niskiej ceny tylko po to "żeby złapać ten logotyp do portfolio na stronę główną", co powoduje krwawienie finansowe firmy operacyjnej przez najbliższe dwa lata bez możliwości podniesienia tej ryczałtowej stawki z przetargu.
+* **Sprzedaż Wiatru (Robiący Handlowiec).** Odcięcie całego zespołu produkcji IT i wysłanie "Pana od Sprzedaży", by sam opisał system i architekturę do Ministerstwa byleby się "zmielić" w wymaganiach. Prowadzi to do obiecania przez Handlowca funkcji matematycznie i algorytmicznie niemożliwych do zaprogramowania, na które w ciemno podpisano Pakt Krwi.
+* **Wywrotka na Certyfikacie.** Spędzenie 1500 godzin wybitnych architektów na pisaniu 300 stron wspaniałego, potężnego modelu technologicznego i przegranie z amatorami tylko dlatego, że w biurze prawnika zapomniano dołączyć ważnej od miesiąca kserokopii Polisy Ubezpieczeniowej OC.

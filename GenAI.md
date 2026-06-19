@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się GenAI. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce GenAI (np. ChatGPT, Midjourney, GitHub Copilot) to ostateczne narzędzie "skalowania eksperckości". Zastępuje mozolne "stukanie w klawiaturę" procesem "kierowania wygenerowanym wynikiem". To asystent, który pracuje natychmiast, ale cierpi na patologiczną pewność siebie.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy GenAI staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Ustrukturyzowane Zadanie (Prompt Engineering):** Programista nie szuka gotowego kodu w Google. Opisuje problem w środowisku IDE: "Wygeneruj mi funkcję łączącą się z bazą danych MySQL, ze wszystkimi blokami obsługi wyjątków (try-catch)".
+2. **Błyskawiczna Generacja (First Draft):** GenAI analizuje setki tysięcy linijek publicznego kodu (na których zostało wcześniej wytrenowane) i wypluwa gotowy blok. To nie jest "znalezienie" idealnego kodu - to stworzenie nowego na podstawie matematycznego prawdopodobieństwa słów.
+3. **Krytyczny Odbiór (Human-in-the-Loop):** Człowiek sprawdza kod pod kątem bezpieczeństwa, logiki i standardów firmy. Zaakceptowany fragment kodu trafia na produkcję oszczędzając godziny żmudnego stukania.
 
 ## Przykład z projektu
 
@@ -43,13 +47,11 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Redukcja nakładu manualnego w projektach (Augmentation vs Replacement). PM nie wdraża GenAI po to, aby "zwolnić programistów". Wdraża je, aby "zwiększyć ich wydajność" (Productivity Boost). GenAI genialnie sprawdza się do pisania nudnych, ustandaryzowanych testów jednostkowych czy robienia podstawowego Code Review, co pozwala ludziom skupić się na architekturze i logice biznesowej.
 3. Tzw. Weryfikacja halucynacji (Quality Check). GenAI ma tendencję do generowania "bardzo wiarygodnie wyglądających kłamstw". PM wprowadza w procesie deweloperskim wymóg, by każdy kod wygenerowany przez AI (tzw. AI-assisted code) przechodził normalny proces sprawdzania i musiał być zaakceptowany przez żywego człowieka przed wysłaniem na produkcję (Human in the loop).
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* W korporacyjnych politykach bezpieczeństwa (Governance), gdzie PM ustala restrykcyjne reguły, jakiego "Poufnego Kodu" i danych klienckich nie wolno wklejać do ogólnodostępnych narzędzi AI.
+* Przy estymacji kosztów zadań: zespół programistyczny obniża "wycenę" czasu zadania, argumentując, że użyje modeli generatywnych do stworzenia szablonów testowych.
+* W wewnętrznych "Botach Pomocniczych" (tzw. RAG), które błyskawicznie "czytają" wewnętrzne Wiki i PDF-y, generując pracownikom gotowe odpowiedzi bez ręcznego przeszukiwania.
 
 ## Powiązania
 

@@ -14,13 +14,13 @@ Strategia avoid istnieje po to, aby chronić projekt przed ryzykami katastrofaln
 
 ## Jak to działa w praktyce
 
-Unikanie ryzyka wymaga twardych decyzji projektowych. Najczęściej wiąże się to z:
-* Rezygnacją z problematycznej lub niestabilnej części zakresu ([Out of Scope](In-Scope-Out-of-Scope)).
-* Zmianą dostawcy lub technologii na sprawdzoną, nawet kosztem wyższej ceny początkowej.
-* Wydłużeniem harmonogramu, aby ominąć okresy wysokiego ryzyka (np. okresy zamrożenia kodu u klienta).
-* Zmianą architektury rozwiązania.
+W praktyce Strategia "Avoid" jest cięciem chirurgicznym, które sprowadza szanse pojawienia się pożaru (Prawdopodobieństwo/Probability) do zera. PM nie ubezpiecza fabryki ani nie kupuje gaśnic – PM po prostu nakazuje wcale nie kupować i nie budować fabryki w tym miejscu.
 
-Unikanie ryzyka często wymaga renegocjacji [Project Charter](Project-Charter) lub wymagań biznesowych z klientem.
+Działanie dzieli się na trzy kroki:
+
+1. **Ocena braku ratunku:** Gdy Prawdopodobieństwo (P) jest wysokie, a Koszty katastrofy (Impact) to zwinięcie firmy, PM zwołuje pilną Radę Projektu z nakazem zmiany planu.
+2. **Chirurgiczne ucięcie problemu u korzeni:** PM zmienia rdzeń projektu. Np. zamienia system logowania wewnętrznego, w którym ryzykowano by wykradzenie haseł, na SSO od Microsoft/Google, wyrzucając całe bazy ze Scope'u projektu.
+3. **Rekomunikacja WBS (Harmonogramu):** Wyrzucenie wielkiego modułu by uniknąć problemów ma uderzenie jak trzęsienie ziemi. Zmienia architekturę, czas wdrożenia oraz oczekiwania dla działu Marketingu i klienta. Zespół musi weryfikować Scope.
 
 ## Przykład z projektu
 
@@ -46,12 +46,11 @@ Unikanie ryzyka często wymaga renegocjacji [Project Charter](Project-Charter) l
 2. Obniżanie poziomu lęku interesariuszy. Są rodzaje ryzyka w korporacjach, na które Sponsorzy na pozycjach C-level (Dyrektorzy, Prezesi Zarządu) reagują alergicznie (compliance, reputacja w mediach społecznościowych, utrata licencji bankowych). W takich przypadkach PM, który na spotkaniu Komitetu Sterującego proponuje "Złagodzenie", naraża się na gniew Sponsora. Jeżeli ryzyko zagraża istnieniu firmy na rynku, jedyną właściwą taktyką do przedstawienia na prezentacji Power Point jest strategia Avoid (Wyeliminowanie z korzeniami). Pokazuje to prezesom, że PM broni interesu spółki nadrzędnie nad zakresem technicznym projektu. 
 3. Re-Scope (Ponowna ocena po cięciach). PM po zastosowaniu strategii Unikania i odcięciu niebezpiecznego modułu płatności od reszty kodu, nie może tak po prostu schować tego faktu przed resztą interesariuszy pod dywanem. Brutalne obcięcie funkcjonalności w ramach ochrony przed ryzykiem bardzo mocno wpłynie na cele biznesowe. PM musi wymusić zmianę w dokumencie WBS (Work Breakdown Structure), zmienić plany testów, ale co ważniejsze – poinformować Marketing. Ponieważ jeśli "Uniknął" np. ryzyka błędów w zaawansowanej geolokalizacji dostawców paczek zdejmując moduł z zakresu produkcyjnego, to Marketing wciąż może mieć w planach wielką ogólnokrajową kampanię pt. "Śledź swoją paczkę na żywo co do metra!", która musi zostać wstrzymana. PM musi zabezpieczyć integralność komunikacji.
 
-
 ## Gdzie to się pojawia
 
-* [Change Control](Change-Control) – zmiana planu w celu uniknięcia ryzyka często wymaga formalnego Change Requestu (CR).
-* Architektura systemowa – przy wyborze stosu technologicznego.
-* Negocjacje zakresu ([Scope]) z klientem podczas fazy discovery lub [Refinement / Grooming](Refinement-Grooming).
+* W branży medycznej lub finansowej przy ryzyku niedotrzymania zgodności (Compliance) ze standardami PCI DSS, RODO lub HIPAA.
+* Pod rękami Architektów Oprogramowania, w chwili przechodzenia z niestabilnych rozwiązań Open Source do bezpiecznego, komercyjnego środowiska np. Red Hat/AWS.
+* Na tzw. tabelach ucinania funkcji ("Descope"), w których odfiltrowuje się moduły niszczące oś czasu z ryzykiem przekroczenia terminu wejścia na rynek.
 
 ## Powiązania
 

@@ -16,16 +16,13 @@ Bez dobrego kick-offu zespół deweloperski zaczyna pisać kod na bazie własnyc
 
 ## Jak to działa w praktyce
 
-Kick-off nie jest luźną pogawędką. To sformalizowane spotkanie, do którego PM przygotowuje agendę i prezentację. Często organizuje się dwa osobne spotkania: **wewnętrzne** (tylko dla zespołu deweloperskiego/dostawcy) oraz **zewnętrzne** (wspólnie z klientem i kluczowymi interesariuszami).
+W praktyce Kick-off to moment "resetu". Niezależnie od tego, co handlowcy naobiecywali Klientowi przed podpisaniem umowy, na Kick-offie PM wchodzi na scenę i mówi: "A teraz porozmawiajmy o tym, co NAPRAWDĘ zostało kupione i jak zamierzamy to dowieźć".
 
-Podczas kick-offu z klientem PM omawia:
-* Cel biznesowy (Dlaczego to robimy?).
-* Główny zakres (In Scope / Out of Scope) i kamienie milowe.
-* Strukturę zespołu (Kto jest kim, kto ma ostateczny głos decyzyjny).
-* Governance model (Kiedy są statusy, jak eskalujemy problemy).
-* Najbliższe kroki (Co robimy w ciągu najbliższych 2 tygodni).
+Działanie dzieli się na trzy kroki:
 
-Spotkanie kończy się sesją pytań i odpowiedzi oraz rozesłaniem podsumowania (MoM).
+1. **Alignment (Wyrównanie Linii):** Sponsor projektu przez pierwsze 5 minut tłumaczy Zespołowi i Biznesowi DLACZEGO projekt w ogóle wystartował (Cel strategiczny). To nadaje mandat PM-owi.
+2. **Deklaracja Zasad (Governance):** PM wprost pokazuje twarde zasady gry - kto akceptuje kod, ile czasu ma Klient na odpowiedź, jak działa procedura eskalacji w przypadku konfliktów.
+3. **Commitment (Zobowiązanie):** Po spotkaniu rozsyłana jest notatka. Od tego momentu zegar rusza, a jakiekolwiek tłumaczenia "ja myślałem, że pracujemy inaczej" tracą rację bytu.
 
 ## Przykład z projektu
 
@@ -54,12 +51,11 @@ Spotkanie kończy się sesją pytań i odpowiedzi oraz rozesłaniem podsumowania
 2. Oddzielenie Kick-offu wewnętrznego od zewnętrznego (Internal vs External Kick-off). Częsty błąd to zaproszenie klienta od razu na start. PM w IT zawsze organizuje najpierw mały, wewnętrzny Kick-off ze swoim zespołem technicznym, aby wspólnie ustalić stanowisko, omówić ryzyka i zablokować ewentualne konflikty ("Pranie brudów w domu"). Dopiero przygotowany, zjednoczony front spotyka się na Zewnętrznym Kick-offie z klientem.
 3. Kick-off to podpisywanie społecznego kontraktu. Ostatnim slajdem powinny być zasady współpracy (Rules of Engagement). Np.: "Maile odpowiadamy w 24h", "Brak akceptacji dokumentu przez 3 dni oznacza jego automatyczne przyjęcie", "Problemy zgłaszamy od razu, nie ukrywamy ich do piątku". Kick-off to jedyny moment, w którym wszyscy przytakują głowami, co daje PM-owi mandat do późniejszego egzekwowania tych zasad.
 
-
 ## Gdzie to się pojawia
 
-* **Faza inicjacji projektu:** Zaraz po podpisaniu umowy (SoW) lub karty projektu (Project Charter).
-* **Rozpoczęcie nowej fazy:** Np. przejście z fazy analizy i designu do fazy dewelopmentu (Implementation Kick-off).
-* **Dołączenie nowego, dużego podzespołu:** Np. gdy do trwającego projektu dołącza zewnętrzna agencja UX/UI.
+* W fazie "Initiation" jako ostateczny punkt przejściowy między Sprzedażą a Realizacją (Delivery).
+* Przed rozpoczęciem nowej, ważnej fazy projektu (np. Phase 2 Kick-off), aby ponownie zebrać zaangażowanie ludzi.
+* Podczas dołączania nowego podwykonawcy, aby wdrożyć go w obowiązujące zasady i harmonogram korporacyjny.
 
 ## Powiązania
 

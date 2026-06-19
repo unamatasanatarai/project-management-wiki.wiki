@@ -16,9 +16,13 @@ Dzięki analizie można wcześniej wykryć zagrożenia, zidentyfikować szanse o
 
 ## Jak to działa w praktyce
 
-Najpierw definiuje się organizację, projekt lub rynek, który ma zostać przeanalizowany. Następnie zespół identyfikuje czynniki polityczne, ekonomiczne, społeczne, technologiczne, środowiskowe i prawne mogące wpływać na realizację celów.
+W praktyce analiza PESTEL funkcjonuje jako radar wczesnego ostrzegania przed zmianami, na które PM nie ma żadnego wpływu (np. ustawa rządowa). 
 
-Wyniki analizy są następnie wykorzystywane podczas planowania strategii, zarządzania ryzykiem lub przygotowywania nowych inicjatyw biznesowych.
+Działanie dzieli się na trzy kroki:
+
+1. **Skanowanie Sześciu Frontów (The Scan):** Zespół weryfikuje siły Makroekonomiczne według kategoryzacji (Polityczne, Ekonomiczne, Społeczne, Technologiczne, Środowiskowe, Prawne).
+2. **Transfer do Analizy SWOT (Integration):** Wykryte w PESTELu zmiany w otoczeniu (np. "Wzrost podatków (E)") nie pozostają na tablicy – PM bezlitośnie wrzuca je w sekcję "Zagrożenia (Threats)" lub "Szanse (Opportunities)" do twardej matrycy SWOT.
+3. **Implementacja Mitigation (Prewencja Ryzyk):** Wynikiem PESTEL staje się konkretna zmiana w projekcie. Zdiagnozowane "Zagrożenie wejścia nowego prawa drogowego" zamienia się na zadanie "Skonsultuj projekt hulajnogi z działem prawnym, aby w 100% był zgodny z nadchodzącą dyrektywą".
 
 ## Przykład z projektu
 

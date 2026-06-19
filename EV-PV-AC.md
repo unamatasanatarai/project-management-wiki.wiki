@@ -16,17 +16,13 @@ Dzięki zestawieniu EV, PV i AC menedżer otrzymuje obiektywną, matematyczną i
 
 ## Jak to działa w praktyce
 
-W określonym momencie kontrolnym projektu (np. na koniec miesiąca), PM zbiera twarde dane finansowe i postęp prac, a następnie oblicza trzy wartości:
+W praktyce to matematyczny wykrywacz kłamstw (EVM), który uniemożliwia menedżerom raportowanie „wszystko idzie zgodnie z planem”, podczas gdy wydali już mnóstwo gotówki, a fizycznie zbudowali ledwie fundament.
 
-1. **PV (Planned Value):** Ile pracy powinniśmy mieć zrobione na ten dzień według oryginalnego planu? (np. planowaliśmy ukończyć 5 zadań, z których każde warte jest 1000 EUR → PV = 5000 EUR).
-2. **AC (Actual Cost):** Ile faktycznie zapłaciliśmy za pracę wykonaną do tego dnia? (np. faktury od deweloperów i koszty własne wyniosły → AC = 6000 EUR).
-3. **EV (Earned Value):** Jaka była zaplanowana wartość pracy, którą *realnie* udało nam się ukończyć? (np. ukończyliśmy tylko 4 zadania z 5 zaplanowanych → EV = 4 * 1000 EUR = 4000 EUR).
+Działanie dzieli się na trzy kroki:
 
-Mając te dane, PM oblicza kluczowe odchylenia:
-
-* **Cost Variance (CV) = EV - AC** (w naszym przykładzie: 4000 - 6000 = -2000 EUR → jesteśmy nad budżetem, projekt traci pieniądze).
-* **Schedule Variance (SV) = EV - PV** (w naszym przykładzie: 4000 - 5000 = -1000 EUR → jesteśmy opóźnieni względem harmonogramu).
-* Wskaźniki efektywności: **CPI (Cost Performance Index) = EV / AC** oraz **SPI (Schedule Performance Index) = EV / PV** (wartości poniżej 1.0 oznaczają problemy).
+1. **Wylanie fundamentów finansowych (Baseline):** Przed projektem wyceniane jest każde małe zadanie – budując w ten sposób całkowity koszt i plan wydawania (PV – Planned Value w czasie).
+2. **Agresywna konfrontacja fizycznego dostarczenia (EV vs AC):** PM pyta "ile fizycznie zrobiliśmy?" i wylicza EV (np. mamy 40% kodu). Potem bierze twarde faktury z księgowości (AC). PM oblicza stosunek: fizycznie zrobiliśmy pracy za 40k, a wydaliśmy 80k. Jesteśmy pod wodą.
+3. **Alarm Wskaźnikami (SPI/CPI):** Mając twarde liczby, PM wrzuca brutalne procenty – CPI (Cost Performance Index) oraz SPI (Schedule Performance Index) – do dashboardu. Jak wskaźnik wynosi poniżej 1.0 (np. CPI = 0.5), Zarząd natychmiast wie, że na każdą wydaną złotówkę wygenerowano ledwie 50 groszy wartości.
 
 ## Przykład z projektu
 
@@ -54,17 +50,11 @@ Mając te dane, PM oblicza kluczowe odchylenia:
 2. Wymuszanie twardych miar "EV" na zespole. "Wartość Wypracowana" nie może być odczuciem ("Zrobiliśmy z 80% zadania"). Należy stosować twarde zasady np. 0/100 (zaliczone 100% wartości tylko wtedy gdy kod jest na produkcji) lub zasada milestonów fizycznych (np. wylano 5 ton betonu z 10, więc EV to 50%).
 3. Stosowanie wskaźników pochodnych (SPI i CPI). Gdy masz PV, AC i EV, natychmiast liczysz wskaźniki CPI (Cost Performance Index = EV/AC) oraz SPI (Schedule Performance Index = EV/PV). Jeżeli któryś z nich jest poniżej 1.0 (w naszym przypadku to odpowiednio 0.5 i 0.5), to projekt krwawi pieniędzmi i czasem.
 
-
 ## Gdzie to się pojawia
 
-EV, PV i AC pojawiają się w:
-
-* zaawansowanych raportach statusowych dla PMO i zarządu w projektach typu Enterprise,
-* analizach rentowności projektów realizowanych w modelu Fixed Price,
-* narzędziach do zarządzania projektami wspierających EVM (np. MS Project, Primavera),
-* audytach finansowych i przeglądach kondycji dużych programów transformacyjnych.
-
-PM korzysta z tych metryk, aby wyliczyć wiarygodne prognozy końcowe projektu (EAC - Estimate at Completion) i zareagować, zanim budżet bezpowrotnie się wyczerpie.
+* Rządowe i wojskowe przetargi w USA, gdzie użycie standardu EVM (i wskaźników EV, PV, AC) jest nierzadko ustawowo wymuszone przez twardy kontrakt.
+* Wielomilionowe budżety typu "Fixed Price" na sztywnych liniach czasowych, gdzie przekroczenie kosztów ponosi bezpośrednio software-house (Vendor).
+* Rozprawy z podwykonawcami, w oparciu o ich prawdziwą zdolność dowozu w ramach uiszczonych zaliczek.
 
 ## Powiązania
 

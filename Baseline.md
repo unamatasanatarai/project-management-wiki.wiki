@@ -16,16 +16,13 @@ Dla PM-a baseline jest narzędziem kontroli. Pozwala powiedzieć: „planowaliś
 
 ## Jak to działa w praktyce
 
-Na początku projektu zespół ustala plan bazowy, np. scope, daty milestone'ów i budżet. Ten plan jest zatwierdzany przez właściwe osoby: sponsora, klienta, steering committee albo właściciela budżetu.
+W praktyce Baseline to moment "zamrożenia" obietnic. Służy do obiektywnego udowadniania, dlaczego projekt spóźnił się o miesiąc i kto za to odpowiada (np. klient dodając nowe wymagania).
 
-W trakcie delivery aktualny status porównuje się z baseline:
+Działanie dzieli się na trzy kroki:
 
-* czy dostarczamy uzgodniony zakres,
-* czy terminy nadal pasują do zatwierdzonego harmonogramu,
-* czy koszty mieszczą się w zatwierdzonym budżecie,
-* czy zmiany przeszły przez change control.
-
-Baseline nie oznacza, że plan nigdy się nie zmienia. Oznacza, że zmiana musi być świadoma, zatwierdzona i widoczna. Jeśli klient dodaje nowy moduł, PM nie dopisuje go po cichu do planu. Powinien pokazać wpływ na scope, czas i koszt, a po akceptacji zaktualizować baseline.
+1. **Zamrożenie Planu (Snapshot):** PM po podpisaniu umowy "zamraża" w systemie (np. MS Project) datę końcową, budżet oraz zatwierdzony zakres.
+2. **Pomiar Odchyleń (Variance):** Podczas trwania projektu, gdy klient wstrzymuje decyzje na 2 tygodnie, PM natychmiast raportuje odchylenie (Variance) względem Baseline'u (opóźnienie o 14 dni).
+3. **Rekalibracja (Re-baselining):** Jeśli sponsor zgadza się na dodanie do umowy 100 tys. zł i 3 miesięcy na nową funkcję, PM ustanawia nowy Baseline. Stary plan przestaje obowiązywać.
 
 ## Przykład z projektu
 
@@ -48,35 +45,27 @@ Baseline nie oznacza, że plan nigdy się nie zmienia. Oznacza, że zmiana musi 
 2. Komunikowanie odchyleń bez emocji i szukania winnych (blame game), traktując Baseline jako obiektywne narzędzie pomiarowe, a nie bat na pracowników.
 3. Wdrożenie ścisłego procesu Change Management (Zarządzania Zmianą) — tylko formalnie zaakceptowany Change Request ma prawo zaktualizować projektowy Baseline.
 
-
 ## Gdzie to się pojawia
 
-Baseline pojawia się w:
-
-* planowaniu projektu po zatwierdzeniu scope'u, budżetu i harmonogramu,
-* status reportach, gdy PM pokazuje odchylenia od planu,
-* change control, gdy oceniany jest wpływ zmiany,
-* steering committee, gdy trzeba podjąć decyzję o przesunięciu terminu, budżetu lub zakresu,
-* analizie odchyleń, forecastach i kontroli finansowej.
-
-W codziennej pracy PM używa baseline, gdy musi odpowiedzieć na pytania: „czy jesteśmy jeszcze zgodni z planem?”, „co dokładnie się zmieniło?” i „kto zatwierdził tę zmianę?”.
+* Rozpoczęcie fazy wykonawczej (Execution) po zatwierdzeniu planu projektu.
+* Regularne raporty statusowe (Status Reports), na których pokazuje się odchylenia na osi czasu.
+* Posiedzenia Komitetu Sterującego (Steering Committee) przy omawianiu kosztownych zmian zakresu (Change Requests).
+* Audyty zamykające projekt (Post-mortem), gdzie ocenia się celność pierwotnych założeń.
 
 ## Powiązania
 
-* [Scope](Scope) - baseline zakresu pokazuje, co było formalnie uzgodnione jako część projektu.
-* [Schedule Baseline](Schedule-Baseline) - szczególny typ baseline dotyczący harmonogramu.
-* [Cost Baseline](Cost-Baseline) - szczególny typ baseline dotyczący budżetu rozłożonego w czasie.
-* [Change Control](Change-Control) - proces zatwierdzania zmian względem baseline.
-* [Variance Analysis](Variance-Analysis) - analiza różnic między baseline a aktualnym wynikiem projektu.
-* [Triple Constraint](Triple-Constraint) - pokazuje, dlaczego zmiana zakresu wpływa na czas i koszt.
+* [Scope](Scope)
+* [Schedule Baseline](Schedule-Baseline)
+* [Cost Baseline](Cost-Baseline)
+* [Change Control](Change-Control)
+* [Variance Analysis](Variance-Analysis)
+* [Triple Constraint](Triple-Constraint)
 
 ## Typowe błędy / nieporozumienia
 
-* Mylenie baseline z aktualnym planem. Baseline to zatwierdzony punkt odniesienia, a aktualny plan może już zawierać zmiany i forecast.
-* Traktowanie baseline jak blokady zmian. Zmiany są możliwe, ale powinny przejść przez decyzję i być widoczne.
-* Brak właściciela akceptacji. Jeśli nikt formalnie nie zatwierdził baseline, trudno używać go w rozmowach o odpowiedzialności.
-* Aktualizowanie baseline bez śladu decyzji. To kasuje historię odchyleń i utrudnia wyjaśnienie, dlaczego projekt zmienił koszt albo termin.
-* Posiadanie baseline tylko dla harmonogramu. W praktyce projekt może potrzebować osobnego punktu odniesienia dla scope'u, kosztów i terminów.
+* **Życie bez Baseline'u.** Aktualizowanie dat w harmonogramie z tygodnia na tydzień "żeby ładnie wyglądały" i ukrywanie opóźnień. Na końcu projektu nikt nie pamięta, na co umawiano się na początku.
+* **Traktowanie go jako świętości.** Blokowanie każdej zmiany w projekcie tłumacząc to "ratowaniem Baseline'u". Jeśli otoczenie biznesowe wymusza zmianę kierunku (np. nowa ustawa), trzeba zmienić plan, zaktualizować Baseline i pracować dalej.
+* **Zmiana Baseline'u bez formalnej zgody.** PM "po cichu" przesuwa ostateczną datę wdrożenia o 2 miesiące w górę, żeby raport na zielono. Jest to ukrywanie problemów przed sponsorem finansującym projekt.
 
 ## Różnica między baseline a forecast
 

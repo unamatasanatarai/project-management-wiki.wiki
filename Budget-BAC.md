@@ -16,9 +16,13 @@ Dla PM-a BAC to główny parametr finansowy, za którego dowiezienie jest osobi�
 
 ## Jak to działa w praktyce
 
-BAC jest wyliczany w fazie planowania na podstawie estymat pracochłonności zespołu, kosztów licencji, podwykonawców oraz infrastruktury. Gdy ta kwota zostanie klepnięta przez sponsora, staje się wartością stałą (zostaje zamrożona).
+W praktyce BAC służy jako twardy limit kosztowy, do którego PM "dobija" w miarę postępów prac. Jeśli wydatki przekraczają tę pulę, projekt oficjalnie przepala budżet.
 
-Podczas realizacji projektu każda roboczogodzina zalogowana przez zespół oraz każda opłacona faktura uszczuplają tę pulę. PM stale porównuje aktualne wydatki z BAC, aby wyliczyć, ile procent budżetu zostało już skonsumowane.
+Działanie dzieli się na trzy kroki:
+
+1. **Ustalenie Budżetu (Zatwierdzenie):** Na etapie planowania obliczany jest całkowity przewidywany koszt (np. 1 milion zł). Zostaje on wpisany w kontrakt i staje się nienaruszalnym Baseline'em (BAC).
+2. **Śledzenie Kosztów Rzeczywistych:** Co tydzień zespół raportuje przepracowane godziny (timesheety), a PM przelicza je na pieniądze i odejmuje od puli BAC.
+3. **Analiza i Raportowanie:** Jeśli zespół wykonał 50% pracy, a wydał 80% BAC, PM natychmiast eskaluje problem "overrunu" do zarządu, zanim budżet wyzeruje się przed dostarczeniem produktu.
 
 ## Przykład z projektu
 
@@ -43,25 +47,19 @@ Podczas realizacji projektu każda roboczogodzina zalogowana przez zespół oraz
 
 ## Gdzie to się pojawia
 
-* Umowy z klientami (kontrakty Fixed Price lub limity w Time & Materials).
-* Miesięczne raporty finansowe dla CFO i PMO.
-* Spotkania kick-off oraz komitety sterujące (jako kluczowy KPI finansowy).
-* Wyliczenia wskaźników Earned Value Management (EVM).
+* Podpisywanie kontraktów Fixed Price z klauzulami budżetowymi.
+* Miesięczne raporty finansowe wysyłane do PMO lub CFO.
+* Analizy zyskowności prowadzonych projektów.
+* Spotkania zarządcze decydujące o zamknięciu nierentownych przedsięwzięć.
 
 ## Powiązania
 
-* [Cost Baseline](Cost-Baseline) - BAC to całkowita wartość skumulowanej linii bazowej kosztów (punkt końcowy wykresu baseline).
-* [EAC](EAC) - prognoza całkowitego kosztu końcowego, którą stale porównuje się z pierwotnym BAC.
-* [Scope](Scope) - BAC jest bezpośrednio powiązany z zakresem; zmiana zakresu powinna skutkować zmianą BAC.
+* [Cost Baseline](Cost-Baseline)
+* [EAC](EAC)
+* [Scope](Scope)
 
 ## Typowe błędy / nieporozumienia
 
-* **Wliczanie rezerw zarządzania do BAC.** BAC powinien odzwierciedlać koszt planowanej pracy. Rezerwy (Management Reserve) to osobna pula na nieprzewidziane pożary i nie powinny sztucznie pompować budżetu operacyjnego.
-* **Traktowanie BAC jako worka bez dna.** Pozwalanie na wrzucanie dodatkowych zadań od klienta (scope creep) bez oficjalnego podnoszenia wartości BAC za pomocą Change Requestu.
-* **Ukrywanie realnego budżetu przed zespołem.** Gdy Tech Lead nie wie, jaki jest BAC projektu, może podejmować zbyt drogie i przekombinowane decyzje architektoniczne.
-
-## Różnica między BAC a EAC
-
-BAC to **pierwotny plan i obietnica** – stała kwota, na którą umówiliśmy się na początku projektu. 
-
-EAC to **bieżąca prognoza finansowa** – kwota, która mówi, ile realnie wydamy na koniec projektu, biorąc pod uwagę dzisiejsze obsuniecia, błędy i rzeczywiste tempo pracy zespołu.
+* **Mylenie BAC z roboczymi rezerwami.** Wliczanie budżetu awaryjnego (Management Reserve) do głównej puli wykonawczej (BAC), co fałszuje realny koszt zaplanowanych prac i pozwala zespołowi marnować "wolne" środki.
+* **Brak reakcji na odchylenia.** Odnotowywanie przekraczania BAC w arkuszu bez podejmowania twardych decyzji o cięciu zakresu.
+* **Rozłączność zakresu i budżetu.** Dodawanie nowych, kosztownych funkcji (Scope Creep) na żądanie klienta, bez formalnego podniesienia limitu BAC poprzez Change Request.

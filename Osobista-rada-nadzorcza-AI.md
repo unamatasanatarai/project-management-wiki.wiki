@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się Osobista rada nadzorcza AI. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce PM używa potężnych promptów w modelach LLM (np. ChatGPT / Claude), aby wygenerować wirtualny stół obrad, przy którym usadza zmyślonych specjalistów-oponentów. Pozwala to na darmowe przetestowanie projektu z wielu pespektyw przed uderzeniem z nim do prawdziwego zarządu.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy Osobista rada nadzorcza AI staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Powołanie Person (Role-Playing System Prompt):** PM pisze instrukcję wprowadzającą model w podzieloną tożsamość ("Jesteś 3 ekspertami: Surowym Prawnikiem korporacyjnym, Skąpym Dyrektorem Finansowym z Wall Street i Szalonym Architektem IT").
+2. **Prezentacja Problemu i Inicjacja Debaty (Debate Setup):** PM wrzuca swój ułożony plan wdrożeniowy lub problem i każe trzem "ekspertom" znaleźć luki w planie (Red Teaming) atakując nawzajem swoje założenia i szukając kompromisu.
+3. **Synteza Wyników i Ocena Człowieka (Human Final Judgment):** Sztuczna Inteligencja wypluwa raport z wielowymiarowym "Za i Przeciw", a PM jako jednoosobowy decydent weryfikuje argumenty przez pryzmat polityki firmowej i podejmuje ostateczną decyzję.
 
 ## Przykład z projektu
 
@@ -46,13 +50,11 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Wielowątkowość przez specjalizację ról (Mixture of Experts). Zwykły, płaski prompt: "Oceń mój projekt", daje płytką i bezwartościową odpowiedź sztucznej inteligencji. Umysł modelu działa najostrzej, gdy nałoży się na niego bardzo wąski, skrajny punkt widzenia. Zamiast prosić o ogólną radę, PM dzieli okno czatu na profile. "Jesteś teraz księgowym", "Jesteś teraz analitykiem SEO", "Jesteś teraz pracownikiem pierwszej linii z fabryki, który dostaje minimalną krajową". Ten ostatni profil powie nam nagle (symulując behawiorystykę), że nasza nowa "innowacyjna aplikacja" jest na hali produkcyjnej za mała na ekranie w grubych rękawicach, na co menedżer z ciepłego biura nigdy by nie wpadł w samotności. 
 3. Pilnowanie Wagi Głosu i Wyroczni ostatecznej (Decision Node). Nawet najpotężniejsza, zsymulowana dyskusja 10 ekspertów od Sztucznej Inteligencji to tylko potok znaków w oknie czatu (Text Generation). Rada AI ma doradzać (Advisory Board), a nie podejmować finalne decyzje wykonawcze. PM pod koniec używania tej metody, musi wejść w twardą rolę CEO dyskusji. Nakazuje wygenerowanie na sam koniec ostrej tabeli z 3 wariantami akcji (Options 1,2,3). Odłącza się od narzędzia, używa własnej, ludzkiej intuicji biznesowej opartej o znajomość ukrytej w firmie "Polityki Korporacyjnej" (której AI nie zna) i osobiście stempluje wybór.
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Przy weryfikacji estymacji harmonogramu i wycen (tzw. zderzenie wyceny z wirtualnym przeciwnikiem, by zapobiec zjawisku Optymizmu Planistycznego).
+* Kiedy PM buduje WBS i potrzebuje wskazać "Brakujące elementy" (Blind Spots) ze sfery compliance, o których mógł zapomnieć, bo ma umysł techniczny.
+* Przed spotkaniem ze Sponsorem (Steering Committee) – symulacja trudnych pytań, które padną od zarządu.
 
 ## Powiązania
 

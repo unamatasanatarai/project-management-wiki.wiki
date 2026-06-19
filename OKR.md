@@ -16,20 +16,13 @@ OKR-y istnieją po to, aby zsynchronizować działania wszystkich zespołów w j
 
 ## Jak to działa w praktyce
 
-OKR-y są najczęściej definiowane w cyklach kwartalnych. Dobry OKR nie zawiera listy zadań (To-Do), ale skupia się na efektach biznesowych (Outcomes).
+W praktyce OKR-y to ucieczka od rozliczania inżynierów z liczby naklepanych linijek kodu (Output). Zmuszają one cały zespół do wywierania realnego, mierzalnego wpływu finansowego lub użytecznościowego na życie biznesu (Outcome) przez jeden kwartał.
 
-* **Zły OKR (Lista zadań):**
-  * Objective: Wdrożyć nowy moduł bilingowy.
-  * KR 1: Napisać kod modułu.
-  * KR 2: Przeprowadzić testy.
+Działanie dzieli się na trzy kroki:
 
-* **Poprawny OKR (Biznesowy):**
-  * **Objective:** Zdominować proces onboardingu klientów, czyniąc go najszybszym na rynku.
-  * **KR 1:** Skrócić czas aktywacji konta użytkownika z 45 minut do poniżej 5 minut.
-  * **KR 2:** Zredukować liczbę zgłoszeń do supportu w trakcie rejestracji o 40%.
-  * **KR 3:** Osiągnąć współczynnik konwersji z darmowego konta na premium na poziomie 12%.
-
-W trakcie kwartału zespół na cotygodniowych statusach (Check-ins) ocenia pewność realizacji poszczególnych KR-ów w skali 0.0 - 1.0. Cel uważa się za zrealizowany z sukcesem, jeśli średni wynik KR-ów wynosi 0.7 - 0.8 (metoda zakłada cele ambitne, tzw. *stretch goals*).
+1. **Ustanowienie Kompasu (Objective):** Liderzy ustalają jeden szeroki, pociągający i inspirujący kierunek na najbliższe 3 miesiące. To musi być misja uderzeniowa (np. "Stańmy się najpłynniejszą aplikacją do jedzenia na rynku"). Ten cel nie zawiera żadnych cyfr.
+2. **Definicja Wyników Kluczowych (Key Results):** Do "Kompasu" doczepia się liczby. "Rozpoznamy nasz cel po tym, że: czas ładowania strony spadnie do 200 milisekund (KR1), a koszyki ze zwrotami zmniejszą się o 10% (KR2)". Zespół dostaje pełną inżynieryjną swobodę decydowania JAK to dowiezie.
+3. **Cykliczne Napięcie (Check-ins):** Na regularnych, cotygodniowych spotkaniach w zespole projektowym nikt nie pyta "Jak ci minął tydzień". Główne pytanie brzmi: "Co zrobiłeś wczoraj, żeby ten zabetonowany miernik podnieść o promil do góry na naszym wykresie OKR?".
 
 ## Przykład z projektu
 

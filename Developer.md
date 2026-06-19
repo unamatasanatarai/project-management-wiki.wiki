@@ -16,20 +16,13 @@ Dla PM-a developer jest źródłem informacji o realnej złożoności, ryzykach 
 
 ## Jak to działa w praktyce
 
-Developer pracuje na backlog items, taskach, bugach i zmianach technicznych. Współpracuje z PO, BA, QA, DevOps, architektem i innymi developerami.
+W praktyce Developer to inżynier na linii produkcyjnej. Nie jest to jedynie "pisarz kodu", lecz współtwórca całego rozwiązania, który przekłada abstrakcyjne wymagania biznesowe na konkretną i stabilną architekturę systemu.
 
-Typowe zadania:
+Działanie dzieli się na trzy kroki:
 
-* implementacja funkcjonalności,
-* analiza techniczna wymagań,
-* estymacja prac,
-* code review,
-* pisanie testów automatycznych,
-* naprawa defektów,
-* refaktoryzacja i ograniczanie długu technicznego,
-* wsparcie wdrożeń i diagnoza problemów produkcyjnych.
-
-Dobry developer komunikuje ryzyka wcześnie. Jeśli wymaganie jest niejasne, integracja niestabilna albo deadline wymusza skróty techniczne, powinno to trafić do rozmowy projektowej.
+1. **Wycena i Walidacja Wymagań:** Jeszcze przed startem prac, programista analizuje wymagania i blokuje tematy niemożliwe do wykonania (odrzucając je ze względu na dług techniczny lub luki analityczne).
+2. **Produkcja Oprogramowania:** Implementuje logikę biznesową, dbając o jakość przez pisanie testów jednostkowych (Unit Tests) oraz systematyczne sprawdzanie kodu innych członków zespołu (Code Review).
+3. **Utrzymanie i Dług Techniczny:** Aktywnie identyfikuje w kodzie miejsca zapalne. Rolą dobrego developera jest wymuszanie na PM-ie czasu na poprawki techniczne (Refaktoryzację), zanim system "wybuchnie" pod obciążeniem.
 
 ## Przykład z projektu
 
@@ -52,20 +45,11 @@ Dobry developer komunikuje ryzyka wcześnie. Jeśli wymaganie jest niejasne, int
 2. Ochrona "czasu w strefie" (Flow state). PM nie powinien odrywać developera od kodowania 5 razy dziennie wiadomościami "Jaki status?". Komunikacja powinna być ustrukturyzowana (np. statusy podczas Daily, aktualizacje bezpośrednio w Jirze).
 3. Wspieranie w walce z długiem technicznym. Biznes (Sponsor/Klient) zawsze chce "nowych funkcji". Developer chce "czystego kodu". Rolą PM-a jest zbudowanie kompromisu i wytłumaczenie biznesowi, że brak czasu na techniczne poprawki (refaktoring) dzisiaj, doprowadzi do awarii systemu w czarny piątek (Black Friday).
 
-
 ## Gdzie to się pojawia
 
-Developer pojawia się w:
-
-* refinement i estymacji,
-* development sprintach lub fazie build,
-* code review,
-* testowaniu i naprawie defektów,
-* wdrożeniach,
-* analizie incydentów,
-* rozmowach o długu technicznym i architekturze.
-
-W codziennej pracy developer powinien być włączany wcześniej niż na etapie „weź wymaganie i zakoduj”, szczególnie przy złożonych integracjach i ryzykach technicznych.
+* Spotkania planistyczne (Sprint Planning) i sesje doprecyzowania wymagań (Backlog Refinement).
+* Aktywne sesje wytwarzania oprogramowania oraz wzajemne weryfikacje jakości kodu (Code Reviews).
+* Diagnozowanie i naprawa krytycznych awarii produkcyjnych (Incident Resolution / Hotfixes).
 
 ## Powiązania
 

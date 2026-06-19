@@ -16,9 +16,13 @@ Dla PM-a to podstawowe narzędzie komunikacyjne na spotkania wysokiego szczebla 
 
 ## Jak to działa w praktyce
 
-Timeline to uproszczona, liniowa oś czasu (najczęściej pozioma), na której nanosi się tylko kluczowe fazy projektu oraz najważniejsze terminy graniczne. Pomija się na niej techniczne powiązania, zasoby, czy mikro-zadania. 
+W praktyce Timeline to "Ekstrakt dla Zarządu". Zamiast zmuszać dyrektora finansowego do szukania na liście tysiąca linijek w Excelu (WBS), PM rysuje jedną linię poziomą i nanosi na nią tylko cztery najważniejsze wydarzenia.
 
-Często tworzy się go ręcznie w PowerPoint, Miro lub dedykowanych narzędziach do prezentacji, dbając o maksymalną estetykę i czytelność. Kolory najczęściej odzwierciedlają główne strumienie prac (np. marketing, design, tech).
+Działanie dzieli się na trzy kroki:
+
+1. **Destylacja (Filtering):** Wycięcie 99% technicznego "szumu" operacyjnego (jak konfiguracja serwerów) z głównego harmonogramu (Gantta) i zostawienie wyłącznie krytycznych bloków, takich jak "Etap Budowy" czy "Etap Testów".
+2. **Flagowanie (Milestones):** Narzucenie na oś najważniejszych, zabetonowanych terminów biznesowych (Kamieni Milowych), np. "Koniec roku finansowego", "Premiera systemu".
+3. **Przesunięcie Wzrokowe (Shifting):** Aktualizowanie z opóźnieniem całych "bloków" na prawo lub lewo na jednym wykresie, tak by na cyklicznym spotkaniu (Steering Committee) sponsor natychmiast zobaczył gołym okiem, jak bardzo przesunęło się ostateczne okienko wdrożenia na czerwono.
 
 ## Przykład z projektu
 
@@ -47,10 +51,9 @@ Często tworzy się go ręcznie w PowerPoint, Miro lub dedykowanych narzędziach
 
 ## Gdzie to się pojawia
 
-* Prezentacje Kick-off (rozpoczęcie projektu).
-* Oferty handlowe (Proposals) dla potencjalnych klientów.
-* Ekstrakty menedżerskie (Executive Summaries) w raportach kwartalnych.
-* Strony informacyjne (Wiki/Confluence) jako ogólny drogowskaz dla nowych członków zespołu.
+* Na twardych, cyklicznych Radach Projektu (Steering Committee), jako jedyne i ostateczne źródło prawdy dla udziałowców decydujących o dosypywaniu milionów do projektu (patrzących tylko na opóźnienia roczne).
+* W rygorystycznych ofertach wycenowych dla inwestorów (Pitch Deck), gdzie nie ma czasu na detale, a liczy się udowodnienie szybkiego wejścia na rynek (Time-to-Market).
+* Jako absolutnie pierwsza, rzucająca się w oczy tablica w pokoju zespołu projektowego (Visual Management), przypominająca codziennie "Ile dni zostało do oddania modułu X".
 
 ## Powiązania
 
@@ -60,9 +63,9 @@ Często tworzy się go ręcznie w PowerPoint, Miro lub dedykowanych narzędziach
 
 ## Typowe błędy / nieporozumienia
 
-* **Używanie timeline do zarządzania operacyjnego.** Próba kierowania pracą deweloperów na podstawie 4 punktów z PowerPointa kończy się chaosem i niedowiezieniem szczegółów technologicznych.
-* **Brak aktualizacji prezentacji.** Pokazywanie klientowi na statusie osi czasu, na której widnieje data zakończenia fazy sprzed 2 miesięcy, która w rzeczywistości wciąż trwa.
-* **Przeładowanie informacjami.** Wpychanie na siłę 50 drobnych dat na jedną linię czasu drastycznie zabija główny cel tego narzędzia – czyli natychmiastową czytelność.
+* **Sterowanie PowerPointem (Brak Maszynowni).** Patologiczna sytuacja, gdy Kierownik Projektu usiłuje zarządzać tysiącem programistów bazując tylko na 4 punktach z wizualnej prezentacji, całkowicie nie posiadając prawdziwego, połączonego matematycznymi zależnościami Harmonogramu w tle (MS Project/Jira).
+* **Śmietnik Informacyjny (Overloading).** Upchnięcie stu małych tasków, ikon i strzałek na jedną wąską linię czasu, przez co czytelny z definicji Timeline zamienia się w koszmar nieczytelności (Micro-management na poziomie zarządu).
+* **Zastygnięta Skamielina.** Pokazywanie z dumą wykresu Timeline na spotkaniu Statusowym w listopadzie, podczas gdy narysowana na nim "Obecna Data Startu" zatrzymała się w sierpniu, udowadniając klientowi bezczelny brak kontroli nad rzeczywistością operacyjną.
 
 ## Różnica między Timeline a Gantt Chart
 

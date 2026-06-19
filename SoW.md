@@ -14,16 +14,13 @@ O ile umowa ramowa (MSA) określa ogólne zasady prawne, o tyle SoW schodzi na p
 
 ## Jak to działa w praktyce
 
-SoW jest przygotowywane przez PM-a we współpracy z architektem i analitykiem biznesowym po zakończeniu fazy **Pre-sales**.
+W praktyce SoW jest "Fizycznym Włącznikiem" dla całego projektu IT. Bez tego podpisanego przez obie strony dokumentu z twardymi uwarunkowaniami liczbowymi i czasowymi, inżynierowie mają całkowity zakaz tworzenia architektury i uderzania w klawiatury.
 
-Prawidłowo skonstruowane SoW musi zawierać:
-* **Scope of Work:** Dokładna lista modułów i funkcji systemu (np. powołując się na specyfikację wymagań w załączniku).
-* **Deliverables:** Co fizycznie oddajemy klientowi (kod w repozytorium, dokumentacja architektury, aplikacja w sklepach AppStore/Google Play).
-* **Timeline & Milestones:** Kamienie milowe z przypisanymi datami (np. M1: Gotowa makieta UX – 15.06, M2: Testy UAT – 30.08).
-* **Pricing & Payment Schedule:** Ile płaci klient i kiedy (np. faktura po każdym zaakceptowanym kamieniu milowym w modelu Fixed Price lub faktury miesięczne na bazie timesheetów w modelu T&M).
-* **Acceptance Criteria:** Procedura odbioru – jak klient ma przetestować produkt i ile ma dni na podpisanie protokołu odbioru.
+Działanie dzieli się na trzy kroki:
 
-Prace programistyczne mogą ruszyć *dopiero po podpisaniu* SoW przez osoby upoważnione po obu stronach.
+1. **Definiowanie Produktu Pracy (Deliverable Drafting):** Architekt i PM jasno określają co uderzy w stół klienta na koniec projektu (np. gotowy kod źródłowy na GitHub i paczka ważąca 20MB wgranego w chmurę sklepu).
+2. **Kalkulacja Kosztów do Tarczy Obronnej (Financial Baseline):** Twarde zabetonowanie zasad w jakich inżynierowie grają: (Rozliczamy się za Fixed Price 100k PLN, a jeśli poprosicie o zmiany, umowa SoW zostanie zawieszona).
+3. **Instrukcje do Zapłaty (Acceptance Triggers):** W umowie zostaje ustalone czarne na białym jak wygląda faza testów i odbiorów, dając zespołowi konkretną drogę do odpalenia faktury w księgowości u sponsora.
 
 ## Przykład z projektu
 
@@ -55,9 +52,9 @@ Prace programistyczne mogą ruszyć *dopiero po podpisaniu* SoW przez osoby upow
 
 ## Gdzie to się pojawia
 
-* Formalny start każdego projektu IT lub kolejnej fazy (Phase Kick-off),
-* Rozliczanie etapów prac i podstawa wystawiania faktur księgowych,
-* Procesy audytowe i weryfikacja rentowności kontraktu.
+* W dziale księgowości (Finance/Billing), jako "wyzwalacz" dla faktury, po tym jak inżynierowie zaraportowali w systemie odbiór Kamienia Milowego (Milestone).
+* Na spotkaniach komitetów decyzyjnych przedstartowych (Bid/No-Bid Meetings), kiedy dyrektorzy decydują czy dany zakres opłaca się w ogóle podpisać.
+* Kiedy padają serwery i dochodzi do kłótni z klientem, dokument ucinający dyskusję kto zapłaci za nadgodziny deweloperów przywracających system w niedzielę.
 
 ## Powiązania
 
@@ -67,5 +64,6 @@ Prace programistyczne mogą ruszyć *dopiero po podpisaniu* SoW przez osoby upow
 
 ## Typowe błędy / nieporozumienia
 
-* **„Gumowy zakres” (Vague Scope):** Wpisywanie do SoW ogólnikowych zdań typu: „Dostawca stworzy nowoczesny system e-commerce z integracją z systemami magazynowymi”. Brak wskazania, o jakie konkretnie systemy magazynowe chodzi i jakie funkcje ma mieć e-sklep, to gwarancja porażki. Klient pod koniec projektu powie: „Myślałem, że w cenie jest też system lojalnościowy i aplikacja mobilna”, a PM nie ma dokumentu, by udowodnić, że było inaczej. Zakres w SoW musi być precyzyjny i zamknięty.
-* **Brak procedury milczenia jako akceptacji (Deemed Acceptance):** Brak zapisu określającego, co się dzieje, jeśli klient dostanie produkt do odbioru i nie odzywa się przez 3 tygodnie. Dobre SoW powinno zawierać zapis: „Klient ma 5 dni roboczych na zgłoszenie uwag do Milestone 1. Brak zgłoszenia uwag w tym terminie oznacza formalną akceptację etapu bez zastrzeżeń i prawo do wystawienia faktury”.
+* **Otwarty Portfel (Gumowy Zakres).** Wpisanie w umowę słowa "nowoczesny system", pod które klient może wepchnąć dosłownie wszystko, zmuszając zespół do pracy za darmo.
+* **Darmowe Czekanie.** Brak klauzuli warunkowej (Pre-condition), zabezpieczającej firmę na wypadek, gdy klient odetnie im dostępy i każe płacić za deweloperów zablokowanych przez wrogi serwer.
+* **Milczenie to Weto.** Zapomnienie o dopisaniu procedury (Deemed Acceptance) mówiącej twardo: "Jeśli nie dacie nam feedbacku po 5 dniach, automatycznie uznajemy system za odebrany i wysyłamy rachunek".

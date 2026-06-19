@@ -14,15 +14,13 @@ W projektach IT systemy nie powstają w próżni – są budowane dla ludzi i os
 
 ## Jak to działa w praktyce
 
-Identyfikacja interesariuszy musi nastąpić na samym starcie projektu, w fazie inicjacji. PM tworzy Rejestr Interesariuszy (Stakeholder Register), gdzie wpisuje imiona, nazwiska, role w firmie oraz ich nastawienie do projektu (np. Wspierający, Neutralny, Oporny/Krytyczny).
+W praktyce Interesariusz to "Gracz na Szachownicy". Często nie ma go w strukturze Twojego zespołu IT (np. dyrektor działu prawnego), ale to on może jednym mailem zablokować serwery na miesiąc.
 
-Interesariusze różnią się dramatycznie swoimi celami operacyjnymi:
-* **Dyrektor Finansowy** chce wydać jak najmniej.
-* **Product Owner** chce jak najwięcej funkcji.
-* **Dyrektor Bezpieczeństwa** chce maksymalnych restrykcji dostępu.
-* **Użytkownicy końcowi** chcą, żeby system był prosty i nie zmieniał ich starych przyzwyczajeń.
+Działanie dzieli się na trzy kroki:
 
-Zadaniem PM-a jest balansowanie między tymi sprzecznymi interesami i prowadzenie regularnej komunikacji dopasowanej do każdego profilu.
+1. **Wykrycie Niewidzialnych (Identification):** PM robi brutalny wywiad w firmie, szukając nie tylko tych co podpisują faktury, ale i tych, których system może rozzłościć (np. związkowców bojących się zwolnień).
+2. **Kategoryzacja Siły Ognia (Classification):** Podział zidentyfikowanych graczy na twarde szuflady (np. "Wielka Władza / Małe Zainteresowanie"), tworząc precyzyjną Mapę Wpływów.
+3. **Obsługa Profilowana (Targeting):** Przypisanie każdemu z nich innego zestawu narzędzi komunikacyjnych: jednemu wystarczy wysłać maila raz w roku, a do drugiego trzeba co piątek pójść na kawę, by utrzymać jego poparcie dla budżetu.
 
 ## Przykład z projektu
 
@@ -51,9 +49,9 @@ Zadaniem PM-a jest balansowanie między tymi sprzecznymi interesami i prowadzeni
 
 ## Gdzie to się pojawia
 
-* Warsztaty startowe (Kick-off) i mapowanie ról,
-* Procesy zbierania i analizy wymagań biznesowych,
-* Zarządzanie ryzykiem i planowanie komunikacji w projekcie.
+* Przy podpisywaniu wstępnej dokumentacji (Project Charter), kiedy PM uświadamia Sponsorowi kogo trzeba zaprosić na spotkanie "rozruchowe".
+* Podczas gwałtownych konfliktów przy wycenie (Estimation), kiedy dział sprzedaży naciska na szybszy dowóz, a dział techniczny wpycha projekt w testy bezpieczeństwa.
+* W procesie zamykania projektu (Go-Live), upewniając się, że najgroźniejsi interesariusze z prawem weta (np. Security) zostali "ugłaskani" formalnie na piśmie.
 
 ## Powiązania
 
@@ -63,5 +61,6 @@ Zadaniem PM-a jest balansowanie między tymi sprzecznymi interesami i prowadzeni
 
 ## Typowe błędy / nieporozumienia
 
-* **Traktowanie klienta jako jednej, spójnej osoby:** Zakładanie, że „Klient chce X”. Wewnątrz organizacji klienta trwa ciągła walka interesów. Jeśli PM słucha tylko jednej osoby (np. PO), może się okazać, że na koniec projekt zostanie zablokowany przez inny departament (np. Security lub Infrastrukturę), o którego istnieniu PM zapomniał.
-* **Spóźniona identyfikacja (The Hidden Stakeholder):** Pominięcie w analizie np. działu prawnego lub compliance. Przypomnienie sobie o nich na tydzień przed wdrożeniem kończy się zazwyczaj nagłym zatrzymaniem projektu, ponieważ prawnicy potrzebują miesiąca na weryfikację umów licencyjnych nowego systemu.
+* **Ograniczenie do Sponsora.** Naiwne założenie, że Interesariuszem jest tylko gość z portfelem, co skutkuje wysadzeniem projektu w powietrze przez zignorowanych, szeregowych pracowników oporujących wobec nowego systemu.
+* **Ukrywanie Trudnych Decydentów.** Odkładanie na sam koniec rozmowy z najcięższym działem (np. Compliance) z lęku przed ich surowymi wymogami, co kończy się zablokowaniem systemu tuż przed wydaniem.
+* **Traktowanie Firmy jako Monolitu.** Wiara w to, że "Klient" chce tego samego; podczas gdy Dyrektor Finansowy klienta chce uciąć koszty wdrożenia chmury, a Dyrektor IT klienta chce kupić najdroższe licencje.

@@ -16,17 +16,13 @@ Dla sponsora i PM-a to sposób na sprawdzenie, czy inwestycja miała sens. Jeśl
 
 ## Jak to działa w praktyce
 
-Korzyści powinny być opisane przed startem projektu, zwykle w business case albo project charter. Każda istotna korzyść potrzebuje:
+W praktyce PM lub właściciel biznesowy uruchamia proces mierzenia zwrotu z inwestycji, aby upewnić się, że miliony wydane na wdrożenie nie poszły na marne.
 
-* właściciela po stronie biznesu,
-* miernika, np. KPI,
-* wartości bazowej przed projektem,
-* oczekiwanej wartości po wdrożeniu,
-* terminu, w którym efekt ma być sprawdzony.
+Działanie dzieli się na trzy kroki:
 
-PM pilnuje, żeby projekt miał mechanizm pomiaru, ale nie zawsze jest właścicielem samej korzyści. Często właścicielem jest biznes, np. Head of Operations, Sales Director albo Product Owner. Po go-live trzeba wrócić do założeń i porównać wyniki z obietnicą.
-
-Jeśli korzyści nie są mierzone, organizacja nie wie, które projekty naprawdę działają. Wtedy łatwo finansować inicjatywy, które dobrze wyglądały w prezentacji, ale nie zmieniły niczego w operacjach.
+1. **Definicja Metryk Sukcesu (Przed startem):** Zapisanie w umowie lub Business Case konkretnych, mierzalnych celów biznesowych (np. "System przyspieszy księgowanie faktur z 10 minut do 2 minut").
+2. **Dowiezienie Funkcjonalności (Delivery):** Zespół technologiczny buduje i oddaje system. Wdrożenie się kończy, ale wartość biznesowa jeszcze nie została osiągnięta.
+3. **Pomiar Efektów (Po wdrożeniu):** Sponsor lub właściciel biznesowy (Business Owner) weryfikuje np. po 3 miesiącach używania systemu, czy czas księgowania faktycznie spadł do obiecanych 2 minut.
 
 ## Przykład z projektu
 
@@ -49,35 +45,26 @@ Jeśli korzyści nie są mierzone, organizacja nie wie, które projekty naprawd�
 2. Tworzenie mierzalnych metryk już na początku (Baseline), aby wiedzieć, jaki był stan bazowy przed wdrożeniem (np. "Obecnie dostajemy 500 zapytań o urlop miesięcznie").
 3. Świadomość, że Benefit Realization często odbywa się już po wyjściu Project Managera z projektu, dlatego kluczowe jest przekazanie dokumentacji i planu pomiarów klientowi biznesowemu.
 
-
 ## Gdzie to się pojawia
 
-Benefits Realization pojawia się w:
-
-* business case, gdy uzasadnia się inwestycję,
-* portfolio management, gdy porównuje się projekty po wartości biznesowej,
-* steering committee, gdy sponsor pyta o efekty, a nie tylko status delivery,
-* raportowaniu po wdrożeniu, np. 30, 60 lub 90 dni po go-live,
-* decyzjach o kontynuacji, skalowaniu albo zatrzymaniu inicjatywy.
-
-W praktyce PM powinien wracać do benefits przy zmianach zakresu. Jeśli CR zwiększa koszt, ale nie wspiera żadnej korzyści biznesowej, jego priorytet powinien być kwestionowany.
+* W uzasadnieniu biznesowym (Business Case) na samym początku planowania projektu.
+* W procesie weryfikacji po-wdrożeniowej (Post-Implementation Review) wiele miesięcy po zakończeniu prac deweloperskich.
+* W decyzjach na poziomie Portfela Projektów (Portfolio Management), gdzie wybiera się te projekty, które obiecują największe korzyści.
 
 ## Powiązania
 
-* [Business Case](Business-Case) - opisuje, jakie korzyści uzasadniają projekt.
-* [KPI](KPI) - pozwala mierzyć, czy korzyść została osiągnięta.
-* [ROI](ROI) - pokazuje relację wartości finansowej do kosztu inwestycji.
-* [Outcome](Outcome) - opisuje efekt biznesowy, który projekt ma wywołać.
-* [Success Criteria](Success-Criteria) - definiują warunki uznania projektu za sukces.
-* [Sponsor](Sponsor) - zwykle odpowiada za utrzymanie sensu biznesowego projektu.
+* [Business Case](Business-Case)
+* [KPI](KPI)
+* [ROI](ROI)
+* [Outcome](Outcome)
+* [Success Criteria](Success-Criteria)
+* [Sponsor](Sponsor)
 
 ## Typowe błędy / nieporozumienia
 
-* Mylenie deliverable z korzyścią. Nowy system jest deliverable; krótszy czas obsługi klienta jest korzyścią.
-* Brak wartości bazowej. Jeśli nie wiadomo, jaki był wynik przed projektem, trudno udowodnić poprawę.
-* Przypisanie benefits tylko do PM-a. PM może koordynować pomiar, ale biznes musi odpowiadać za osiągnięcie efektu operacyjnego.
-* Mierzenie korzyści w dniu go-live. Wiele efektów pojawia się dopiero po adopcji, szkoleniach i zmianie procesu.
-* Zostawienie benefits w prezentacji sprzedażowej. Jeśli korzyści nie wracają w raportowaniu, nie wpływają na decyzje.
+* **Mylenie wdrożenia z sukcesem (Delivery = Value).** Założenie, że skoro oprogramowanie działa i nie ma błędów, to odniosło sukces. Jeśli nikt nie umie w nim pracować lub loguje się tam 5 osób, projekt operacyjnie jest klęską.
+* **Brak Właściciela Korzyści (Business Owner).** Pozostawienie odpowiedzialności za pomiar zysków z wdrożenia na barkach Project Managera (często z zewnątrz), który traci dostęp do danych finansowych firmy w dniu zamknięcia kontraktu.
+* **Brak pomiaru stanu przed wdrożeniem (Baseline).** Obiecywanie "zwiększenia sprzedaży", bez dokładnego zapisania, ile ta sprzedaż wynosi w dniu startu projektu. Uniemożliwia to jakiekolwiek wyliczenie wzrostów na końcu.
 
 ## Różnica między delivery success a benefits realization
 

@@ -16,9 +16,13 @@ Identyfikacja impedimentów pozwala na ciągłe usuwanie "tarcia" z procesów pr
 
 ## Jak to działa w praktyce
 
-Impedimenty są najczęściej zgłaszane przez zespół podczas codziennych spotkań synchronizacyjnych (np. Daily Scrum) lub na retrospektywach. 
+W praktyce Impediment to piasek w trybach maszyny. Nie zatrzymuje silnika całkowicie, ale powoduje tarcie, hałas i spadek prędkości (Velocity). PM i Scrum Master to "mechanicy", którzy smarują proces.
 
-Gdy członek zespołu mówi: *"Praca nad tym zadaniem idzie wolno, bo środowisko testowe działa bardzo niestabilnie i muszę co chwilę restartować kontenery"*, zgłasza impediment. Zadaniem PM-a lub Scrum Mastera jest przejęcie tego tematu, znalezienie przyczyny (np. kontakt z zespołem DevOps) i rozwiązanie problemu, tak aby zespół odzyskał pełną moc przerobową. Impedimenty nie muszą trafiać do oficjalnego rejestru ryzyk dla klienta, ale powinny być widoczne dla zespołu na tablicy projektowej.
+Działanie dzieli się na trzy kroki:
+
+1. **Wykrycie (Daily Standup):** Zespół raportuje na statusie: "Aplikacja się ładuje 10 minut i nie mogę testować". To jeszcze nie "Blocker" (praca się posuwa naprzód, bo ktoś pije kawę w czasie ładowania), ale to potężny Impediment.
+2. **Przejęcie (Ownership):** Scrum Master przejmuje Impediment z rąk dewelopera, żeby on nie tracił czasu na biurokrację, a skupił się na logice biznesowej.
+3. **Usunięcie (Resolution):** Scrum Master "walczy" z siecią, DevOpsem, pisze tickety o dostęp - i rozwiązuje problem "w tle", chroniąc zespół (Servant Leadership).
 
 ## Przykład z projektu
 
@@ -41,12 +45,11 @@ Gdy członek zespołu mówi: *"Praca nad tym zadaniem idzie wolno, bo środowisk
 2. Odciążenie Zespołu Deweloperskiego. Kiedy programista nie dostaje na czas odpowiedzi na maila od Klienta (Impediment decyzyjny), z reguły rzuci to zadanie w kąt i zacznie robić coś innego, nie chcąc dzwonić i "ścigać" dyrektora po stronie klienta. Rolą PM-a jest wziąć ten Impediment na siebie – stać się "Taranem", który w imieniu zespołu wydzwania, pisze maile i uderza do sponsorów po odpowiedzi, by programiści nie odrywali rąk od klawiatury.
 3. Wizualizacja przeszkód (Impediment Board). Zespoły często potrafią narzekać miesiącami na te same rzeczy ("Znów klima nie działa", "Znów JIRA wolno chodzi"). Umieszczenie tych rzeczy na widocznej liście (np. jako żółte karteczki na fizycznej tablicy, do czasu aż SM ich nie rozwiąże) pokazuje zespołowi, że zgłaszanie problemów ma sens i ktoś nad nimi pracuje.
 
-
 ## Gdzie to się pojawia
 
-* **Daily Scrum / Codzienne statusy:** W odpowiedzi na pytanie: "Czy masz jakieś przeszkody?".
-* **Sprint Retrospective:** Jako główny punkt dyskusji o tym, co spowalniało zespół w trakcie sprintu i jak to usprawnić.
-* **Praca operacyjna Scrum Mastera / PM-a:** Stanowi ich codzienną listę zadań do załatwienia (tzw. impediment backlog).
+* Na codziennych "Standupach" w Scrumie, jako stały punkt ceremonii ("Czy masz jakieś blockery albo impedimenty?").
+* Podczas spotkań Retrospektywnych ("Czego nie udało się uniknąć i co spowalniało nasz Sprint?").
+* Na tablicach Kanban, często oznaczane naklejką, flagą w systemie lub odkładane na osobną sekcję "Impediment Backlog" prowadzoną przez Scrum Mastera.
 
 ## Powiązania
 

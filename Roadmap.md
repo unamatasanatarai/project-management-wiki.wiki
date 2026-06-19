@@ -16,9 +16,13 @@ Dla PM-a to kluczowe narzędzie do zarządzania oczekiwaniami biznesu i klientó
 
 ## Jak to działa w praktyce
 
-Roadmapę buduje się najczęściej w układzie kwartalnym (Q1, Q2, Q3...) lub relatywnym (Now, Next, Later), rezygnując z dokładnych dat dziennych. Umieszcza się na niej duże bloki funkcjonalne (Epiki / Inicjatywy) powiązane z celami biznesowymi (np. "Wprowadzenie płatności Apple Pay w celu podniesienia konwersji o 10%").
+W praktyce Roadmapa to "Tarcza Ochronna" i "Obraz Obietnicy". Pozwala inwestorom widzieć postęp firmy, bez zdradzania technicznego, zmiennego harmonogramu programistów z twardymi datami.
 
-W miarę upływu czasu i zbierania feedbacku z rynku, roadmapa podlega regularnej rewizji (np. raz na kwartał). Przyszłe kwartały są planowane z mniejszą szczegółowością niż obecny.
+Działanie dzieli się na trzy kroki:
+
+1. **Grupowanie Inicjatyw (Theming):** Pakiety pojedynczych zadań programistycznych spina się w olbrzymie klocki ujęte w "Języku Biznesu" (np. zamiast wpisać "Instalacja SQL Server" wpisuje się "Bezpieczna Baza Klientów").
+2. **Układanie w Wirtualnym Czasie (Relative Scheduling):** Ułożenie tych klocków nie na osi "Dniowej" czy "Tygodniowej", a na szerokich przedziałach typu Q1, Q2 (Kwartały), albo Now-Next-Later.
+3. **Sztuka Kompromisu z Biznesem (Trade-off Negotiations):** Gdy biznes wpada i chce dodać nową inicjatywę do kwartału Q1, zarządca bierze Roadmapę i wizualnie pokazuje: "Żeby to wcisnąć, ten duży klocek musi wypaść do Q2".
 
 ## Przykład z projektu
 

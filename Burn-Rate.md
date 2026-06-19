@@ -16,9 +16,13 @@ Dla PM-a zarządzającego zespołem dedykowanym to kluczowa metryka operacyjna �
 
 ## Jak to działa w praktyce
 
-Burn Rate wylicza się poprzez sumowanie wszystkich kosztów generowanych przez projekt w danym miesiącu (wynagrodzenia ludzi, biuro, serwery, licencje). Jeśli zespół kosztuje 80 000 PLN miesięcznie, a infrastruktura chmurowa 20 000 PLN, to Burn Rate wynosi 100 000 PLN / miesiąc.
+W praktyce Burn Rate to "licznik spalania" gotówki. Pokazuje on, po ilu miesiącach firma lub projekt uderzy w ścianę i straci płynność, jeśli nic się nie zmieni.
 
-Mając tę wiedzę i budżet całkowity, PM wylicza Runway: `Pozostały budżet / Burn Rate`. Jeśli w kasie zostało 300 000 PLN, projekt przeżyje dokładnie 3 miesiące.
+Działanie dzieli się na trzy kroki:
+
+1. **Sumowanie Kosztów:** Co miesiąc księgowość lub PM podlicza wszystkie wydatki: faktury podwykonawców, koszty licencji, serwerów i wynagrodzenia zespołu.
+2. **Kalkulacja Wskaźnika:** Wynik to miesięczny Burn Rate (np. "Ten projekt kosztuje nas 100 tys. zł miesięcznie").
+3. **Wyliczanie Pasa Startowego (Runway):** Dzieląc dostępną gotówkę (np. 1 milion zł) przez Burn Rate (100 tys. zł), uzyskujemy informację: "Zostało nam 10 miesięcy do wyzerowania konta".
 
 ## Przykład z projektu
 
@@ -43,25 +47,19 @@ Mając tę wiedzę i budżet całkowity, PM wylicza Runway: `Pozostały budżet 
 
 ## Gdzie to się pojawia
 
-* Spotkania statusowe w projektach typu Agile / Time & Materials.
-* Raporty dla inwestorów i funduszy VC (Venture Capital).
-* Planowanie cash flow (płynności finansowej) w software house.
-* Przeglądy kondycji finansowej startupów.
+* Spotkania ze sponsorami i funduszami Venture Capital w startupach (Runway Review).
+* Planowanie pojemności (Capacity Planning) zespołów i decyzje o zamrożeniu zatrudnienia.
+* Kwartalne przeglądy płynności finansowej (Cash flow) w firmach IT.
+* Kryzysowe spotkania zarządcze, gdy klient wstrzymuje płatności.
 
 ## Powiązania
 
-* [Runway](Runway) - czas, jaki pozostał do całkowitego wyczerpania pieniędzy przy obecnym Burn Rate.
-* [Utilization](Utilization) - im większa utylizacja ludzi w projekcie, tym wyższy staje się Burn Rate tego konkretnego projektu.
-* [Financial Tracking](Financial-Tracking) - proces, w ramach którego stale mierzy się i nanosi Burn Rate na wykresy finansowe.
+* [Runway](Runway)
+* [Utilization](Utilization)
+* [Financial Tracking](Financial-Tracking)
 
 ## Typowe błędy / nieporozumienia
 
-* **Założenie, że Burn Rate jest stały.** Wprowadzenie do zespołu dwóch seniorów w połowie projektu drastycznie podnosi Burn Rate, co skraca Runway szybciej, niż zakładał pierwotny Excel.
-* **Ignorowanie ukrytych kosztów.** Wliczanie w Burn Rate tylko czystych pensji programistów (Net), a ignorowanie kosztów licencji AWS, podatków czy kosztów stanowiska pracy (Overhead).
-* **Brak reakcji na "gross burn" vs "net burn".** Mylenie całkowitych kosztów (Gross) z kosztami pomniejszonymi o ewentualne bieżące przychody z systemu (Net).
-
-## Różnica między Burn Rate a Velocity
-
-Burn Rate to metryka **finansowa (ilość skonsumowanej gotówki)** – mówi o tym, jak szybko zespół przepala budżet (np. 50 000 PLN na sprint). 
-
-Velocity to metryka **produkcyjna (ilość dostarczonej wartości)** – mówi o tym, jak szybko zespół dostarcza funkcjonalności (np. 40 Story Points na sprint).
+* **Skupianie się wyłącznie na Burn Rate kosztem dochodów.** Wpadanie w panikę z powodu rosnącego Burn Rate'u, podczas gdy równolegle projekt zaczyna przynosić znacznie wyższe przychody (dodatni Net Burn Rate).
+* **Szacowanie po łebkach.** Zapominanie o kosztach pobocznych, takich jak podatki, licencje chmurowe czy koszty biura, co sztucznie zaniża wskaźnik i usypia czujność zarządu.
+* **Zamrożenie zatrudnienia bez redukcji celów.** Ucinanie Burn Rate'u poprzez zwolnienia lub brak nowych rekrutacji, ale pozostawienie zespołowi tego samego harmonogramu (nierealne do wykonania).

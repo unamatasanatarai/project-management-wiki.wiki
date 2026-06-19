@@ -16,19 +16,13 @@ Dla PM-a to podstawowe narzędzie ochrony baseline. Dla klienta i sponsora to sp
 
 ## Jak to działa w praktyce
 
-Zmiana zwykle zaczyna się od Change Requestu. PM lub zespół analizuje wpływ i przygotowuje rekomendację. Decyzję podejmuje uprawniona osoba lub grupa, np. sponsor, klient, Change Control Board albo steering committee.
+W praktyce proces Kontroli Zmian (Change Control) chroni kontrakt przed darmowym rozszerzaniem zakresu. Jest to system autoryzacji, który blokuje programistów przed samodzielnym wdrażaniem nowości tylko dlatego, że "klient ładnie poprosił w mailu".
 
-Typowe kroki:
+Działanie dzieli się na trzy kroki:
 
-* opis zmiany,
-* powód i wartość biznesowa,
-* analiza wpływu na scope, harmonogram i budżet,
-* analiza ryzyk i zależności,
-* rekomendacja,
-* decyzja,
-* aktualizacja planu, baseline i dokumentacji.
-
-W Agile change control może być lżejszy, ale nadal istnieje. Zmiana trafia do backlogu, jest priorytetyzowana i ma wpływ na inne elementy.
+1. **Zamrożenie i Rejestracja:** Klient zgłasza nowy pomysł. Zespół powstrzymuje się od jakichkolwiek prac koderskich. PM tworzy formalny dokument (Change Request).
+2. **Analiza Wpływu (Impact Analysis):** PM i architekt wyliczają, jak zmiana wpłynie na koszty, architekturę, testy bezpieczeństwa i o ile przesunie to datę oddania projektu.
+3. **Decyzja (CCB):** Komitet Sterujący (Change Control Board) z udziałem sponsora akceptuje dodatkowe koszty albo decyduje się wrzucić pomysł do tzw. "Fazy 2" (po startach produkcyjnych obecnej wersji).
 
 ## Przykład z projektu
 
@@ -54,34 +48,25 @@ W Agile change control może być lżejszy, ale nadal istnieje. Zmiana trafia do
 
 ## Gdzie to się pojawia
 
-Change Control pojawia się w:
-
-* projektach fixed price,
-* zmianach scope,
-* aktualizacji baseline,
-* steering committee,
-* CR,
-* projektach regulowanych i enterprise,
-* sytuacjach, gdy zmiana wpływa na budżet, termin lub ryzyko.
-
-W codziennej pracy PM używa change control, gdy prośba o zmianę przekracza drobną korektę i wpływa na plan projektu.
+* Duże, sformalizowane projekty z zamkniętym budżetem (Fixed Price).
+* Posiedzenia Komitetów Sterujących (Steering Committees) i rad nadzorczych.
+* Audyty finansowe i prawne, badające powody opóźnień i wzrostu kosztów.
+* Aktualizacja tzw. Linii Bazowej (Baseline) w harmonogramach (np. w MS Project).
 
 ## Powiązania
 
-* [CR](CR) - formalny wniosek o zmianę.
-* [Scope](Scope) - zmiany często dotyczą zakresu.
-* [Baseline](Baseline) - change control chroni zatwierdzony punkt odniesienia.
-* [Triple Constraint](Triple-Constraint) - zmiana jednego parametru wpływa na pozostałe.
-* [Approval / Sign-off](Approval-Sign-off) - decyzja o zmianie wymaga akceptacji.
-* [Scope Creep](Scope-Creep) - brak change control prowadzi do niekontrolowanego rozszerzania zakresu.
+* [CR](CR)
+* [Scope](Scope)
+* [Baseline](Baseline)
+* [Triple Constraint](Triple-Constraint)
+* [Approval / Sign-off](Approval-Sign-off)
+* [Scope Creep](Scope-Creep)
 
 ## Typowe błędy / nieporozumienia
 
-* Traktowanie Change Control jako biurokracji. Proces ma chronić decyzje i budżet, nie tworzyć papier.
-* Dopuszczanie „małych” zmian bez analizy. Wiele małych zmian tworzy duży problem.
-* Brak jasnych uprawnień decyzyjnych. Zespół musi wiedzieć, kto może zatwierdzić zmianę.
-* Aktualizacja zakresu bez aktualizacji planu. Zmiana musi być widoczna w harmonogramie, budżecie i backlogu.
-* Odrzucanie każdej zmiany. Change Control nie służy do mówienia „nie”, tylko do świadomego wyboru.
+* **Traktowanie Change Control jako niepotrzebnej biurokracji.** Uznawanie, że wymóg wypełnienia CR to złośliwe rzucanie kłód pod nogi klienta. W rzeczywistości proces ten stanowi polisę ubezpieczeniową dla rentowności projektu.
+* **Dopuszczanie „małych” zmian poza radarem.** PM zgadza się na drobne modyfikacje w ramach "utrzymania dobrych relacji". Setki takich zmian w ciągu kwartału tworzą wielki problem i paraliżują harmonogram testów.
+* **Aktualizacja zakresu bez aktualizacji budżetu.** Sponsor zgadza się na zmianę wymagań, ale odmawia wydłużenia czasu (Deadline) lub dołożenia środków, wymuszając na zespole darmowe nadgodziny w celu rekompensaty (tzw. Death March).
 
 ## Różnica między Change Control a CR
 

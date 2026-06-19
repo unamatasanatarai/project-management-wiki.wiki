@@ -16,19 +16,13 @@ Dla PM-a PO jest kluczowym partnerem w rozmowach o scope i priorytetach. PM piln
 
 ## Jak to działa w praktyce
 
-PO zarządza Product Backlogiem: dodaje, porządkuje, usuwa, priorytetyzuje i doprecyzowuje elementy z pomocą BA, zespołu i interesariuszy.
+W praktyce Product Owner (PO) jest twardym "Filtrem Wartości". Tłumaczy żądania biznesu na techniczny Backlog i odcina tzw. "Koncert Życzeń".
 
-Typowe zadania PO:
+Działanie dzieli się na trzy kroki:
 
-* definiowanie celu produktu lub obszaru,
-* priorytetyzacja backlogu,
-* decyzje o MVP i kolejnych release'ach,
-* akceptacja lub odrzucanie wyników pracy,
-* zbieranie feedbacku od użytkowników,
-* wyjaśnianie wartości biznesowej zespołowi,
-* zarządzanie oczekiwaniami interesariuszy dotyczących funkcji.
-
-Dobry PO potrafi powiedzieć „nie” albo „nie teraz”. Jeśli wszystko jest priorytetem, zespół nie ma prawdziwego kierunku.
+1. **Ustanowienie Celu (Vision):** PO określa wizję i cel na dany inkrement (np. "W tym kwartale skupiamy się w 100% na skróceniu czasu rejestracji użytkownika").
+2. **Brutalne Cięcie Backlogu (Ruthless Prioritization):** PO staje między zarządem a programistami. Kiedy biznes prosi o nową funkcję, PO wymaga uzasadnienia w zyskach (ROI). Odmawia ("Mówi NIE") wszystkiemu, co nie realizuje głównego Celu.
+3. **Akceptacja i Odbiór Pracy (Sign-off):** Pod koniec iteracji to PO jednoosobowo decyduje, czy wytworzony kod spełnia oczekiwania biznesowe i czy może trafić na produkcję dla żywych użytkowników.
 
 ## Przykład z projektu
 

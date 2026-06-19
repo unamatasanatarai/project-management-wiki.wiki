@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się ADK. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce ADK (np. LangChain, AutoGen, LlamaIndex) zdejmuje z programistów konieczność budowania od zera "hydrauliki" dla agentów AI, dostarczając zintegrowane środowisko produkcyjne.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy ADK staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Wybór modelu bazowego:** Developerzy podłączają ADK do wybranego LLM-a (np. OpenAI, Anthropic) za pomocą wbudowanych w pakiet wrapperów API.
+2. **Konfiguracja "Tools" (Narzędzi):** Zespół wyposaża Agenta w gotowe złącza dostarczane przez ADK (np. pozwolenie na przeszukiwanie sieci, wywoływanie firmowego CRM-a lub zapis do bazy danych).
+3. **Zarządzanie stanem i pamięcią:** Implementacja modułów zapamiętujących historię konwersacji (Memory), co sprawia, że Agent zachowuje płynność działań w procesach rozłożonych na długi czas.
 
 ## Przykład z projektu
 
@@ -41,25 +45,21 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 2. Organizacja pracy w taki sposób, aby programiści nie pisali od zera funkcji pobocznych (np. historii konwersacji), a wykorzystywali w tym celu gotowe elementy z wybranego pakietu.
 3. Ścisła współpraca z działem Security w celu sprawdzenia, jak dany ADK obsługuje przesyłanie wrażliwych danych firmowych i czy spełnia normy bezpieczeństwa (np. RODO).
 
-
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Budowa wewnętrznych asystentów AI (Copilotów) w firmach technologicznych i korporacjach.
+* Rozwój architektury RAG (Retrieval-Augmented Generation) dla działów obsługi klienta.
+* Integracja dużych modeli językowych z zamkniętym oprogramowaniem klasy Enterprise (np. ERP, CRM).
 
 ## Powiązania
 
-* [C2PA](C2PA) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [Kwantyzacja](Kwantyzacja) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [Context docs](Context-docs) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [AI slop](AI-slop) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [KPI](KPI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
-* [ROI](ROI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
+* [LLM](LLM)
+* [RAG](RAG)
+* [API](API)
+* [MCP](MCP)
 
 ## Typowe błędy / nieporozumienia
 
-* **Używanie skrótu bez wspólnej definicji.** Ten sam termin może znaczyć coś innego dla sprzedaży, IT, marketingu i zarządu, dlatego warto dopisać roboczą interpretację w dokumentacji projektu.
-* **Traktowanie pojęcia jako celu samego w sobie.** ADK ma pomagać w decyzjach lub pracy operacyjnej, a nie zastępować analizę problemu, danych i odpowiedzialności.
-* **Brak przełożenia na działanie.** Jeśli po użyciu pojęcia nie wiadomo, kto co robi dalej, termin nie spełnił swojej funkcji.
+* **Wyważanie otwartych drzwi.** Ręczne pisanie parserów PDF-ów i systemów wektoryzacji tekstów w Pythonie od podstaw. Rolą PM-a jest wymuszenie na zespole użycia gotowych modułów z ADK, aby zaoszczędzić miesiące dewelopmentu.
+* **Ślepe zaufanie do bezpieczeństwa ADK.** Dopuszczenie agenta zbudowanego na ADK bezpośrednio do bazy produkcyjnej SQL bez dodania tzw. warstwy "Human in the Loop" lub Read-Only. Błąd modelu lub prompt injection w tym frameworku może wyczyścić bazę danych.
+* **Silosowanie logiki biznesowej w wewnątrz frameworka.** Zbyt głębokie wiązanie kodu całej firmowej aplikacji z jednym specyficznym pakietem ADK. Jeśli framework straci wsparcie open-source, zespół zostanie z gigantycznym długiem technologicznym.

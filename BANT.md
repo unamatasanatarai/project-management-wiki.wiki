@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się BANT. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce BANT służy jako bezlitosne narzędzie weryfikacji, pozwalające zablokować kosztowny proces przedsprzedażowy (Pre-sales) dla firm, które i tak nic nie kupią.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy BANT staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Wczesne filtrowanie (Budget & Need):** Handlowiec już na pierwszym spotkaniu zadaje niewygodne pytania o portfel: "Wdrożenia tego typu startują od 200 tys. zł. Czy macie taki budżet?" oraz czy problem jest wystarczająco bolesny, by uzasadnić ten wydatek.
+2. **Weryfikacja "Sponsora" (Authority):** Sprawdzenie, czy osoba po drugiej stronie stołu ma fizyczne uprawnienia do złożenia podpisu na umowie, czy jest tylko "zbieraczem ofert" bez siły przebicia w zarządzie.
+3. **Twarde Ramy Czasowe (Timing):** Ustalenie daty granicznej (np. "Musimy to wdrożyć przed Black Friday"). Brak konkretnej daty oznacza projekt-widmo, który nigdy nie ruszy.
 
 ## Przykład z projektu
 
@@ -47,22 +51,21 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Spotkania kwalifikujące nowe zapytania ofertowe (Lead Qualification) w dziale sprzedaży (Sales/Pre-sales).
+* Warsztaty typu Discovery, gdzie zespół techniczny ocenia zasadność angażowania się w przygotowanie kosztorysu (Estimate).
+* Spotkania Handover (z Handlowca na Project Managera), gdzie PM weryfikuje, czy klient jest realnie gotowy do startu prac.
 
 ## Powiązania
 
-* [B2B](B2B) - powiązane pojęcie z tego samego obszaru: Sprzedaż, Negocjacje i Customer Success.
-* [B2C](B2C) - powiązane pojęcie z tego samego obszaru: Sprzedaż, Negocjacje i Customer Success.
-* [MEDDIC](MEDDIC) - powiązane pojęcie z tego samego obszaru: Sprzedaż, Negocjacje i Customer Success.
-* [BATNA](BATNA) - powiązane pojęcie z tego samego obszaru: Sprzedaż, Negocjacje i Customer Success.
-* [KPI](KPI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
-* [ROI](ROI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
+* [B2B](B2B)
+* [B2C](B2C)
+* [MEDDIC](MEDDIC)
+* [BATNA](BATNA)
+* [KPI](KPI)
+* [ROI](ROI)
 
 ## Typowe błędy / nieporozumienia
 
-* **Używanie skrótu bez wspólnej definicji.** Ten sam termin może znaczyć coś innego dla sprzedaży, IT, marketingu i zarządu, dlatego warto dopisać roboczą interpretację w dokumentacji projektu.
-* **Traktowanie pojęcia jako celu samego w sobie.** BANT ma pomagać w decyzjach lub pracy operacyjnej, a nie zastępować analizę problemu, danych i odpowiedzialności.
-* **Brak przełożenia na działanie.** Jeśli po użyciu pojęcia nie wiadomo, kto co robi dalej, termin nie spełnił swojej funkcji.
+* **Lęk przed pytaniem o pieniądze.** Handlowiec ukrywa koszty przed klientem w obawie, że go wystraszy, w efekcie czego cały zespół IT spędza 40 roboczogodzin na architekturze dla klienta, który miał budżet 10 razy mniejszy.
+* **Akceptowanie "Tak" od niewłaściwej osoby.** Zamknięcie procesu weryfikacji BANT z entuzjastycznym specjalistą ds. marketingu, tylko po to, by usłyszeć weto od Dyrektora Finansowego, który pierwszy raz słyszy o pomyśle (Brak A - Authority).
+* **Sztywne odpytywanie z ankiety.** Czytanie klientowi pytań z kartki jedno po drugim w formie policyjnego przesłuchania, zamiast naturalnego wplecenia weryfikacji budżetu i terminów w kontekst rozmowy biznesowej.

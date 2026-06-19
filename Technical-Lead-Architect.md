@@ -16,19 +16,13 @@ Dla PM-a Technical Lead jest źródłem informacji o ryzykach technicznych, dłu
 
 ## Jak to działa w praktyce
 
-Technical Lead pracuje z developerami, Solution Architectem, QA, DevOps i PM-em. Może projektować szczegóły techniczne, przeglądać kod, wspierać estymacje i pomagać zespołowi w trudnych decyzjach.
+W praktyce Tech Lead (albo Software Architect) to "Najwyższy Kapłan Inżynierii". Gdy PM odpowiada za to "Co mamy zbudować" (Biznes), Architekt jest absolutnym dyktatorem odpowiadającym na pytanie "Jakich narzędzi użyjemy, by się nie zawaliło pod ciężarem użytkowników".
 
-Typowe zadania:
+Działanie dzieli się na trzy kroki:
 
-* prowadzenie decyzji technicznych zespołu,
-* review architektury i kodu,
-* wsparcie estymacji technicznych,
-* identyfikacja ryzyk technicznych,
-* dbanie o standardy implementacji,
-* mentoring developerów,
-* współpraca z Solution Architectem i DevOps.
-
-Technical Lead nie powinien być jedyną osobą piszącą trudny kod. Powinien też budować zrozumienie techniczne w zespole.
+1. **Fundamentowanie (System Design):** Na etapie planowania Architekt kłóci się ze Sponsorem: "Nie będziemy pisać tego sami. Kupujemy bazę Oracle, integrujemy z chmurą AWS i używamy kafki do strumieniowania. Rysuję wam schemat z klocków".
+2. **Utrzymywanie Reżimu (Code Standard):** W trakcie pracy Tech Lead bezlitośnie odrzuca kod juniorów, którzy próbują użyć zakazanych, tanich rozwiązań (np. niezabezpieczonych wtyczek Open Source).
+3. **Gaszenie Nuklearnych Pożarów (Deep Debugging):** Kiedy aplikacja na produkcji całkowicie zastyga pod milionem wejść z Black Friday (Incydent Krytyczny P1), to Tech Lead jako ostatnia linia obrony włamuje się na zatarte serwery ratując bazę surowym SQL-em w ułamkach sekund.
 
 ## Przykład z projektu
 
@@ -58,17 +52,9 @@ Technical Lead nie powinien być jedyną osobą piszącą trudny kod. Powinien t
 
 ## Gdzie to się pojawia
 
-Technical Lead / Architect pojawia się w:
-
-* projektowaniu technicznym,
-* refinement i estymacji,
-* code review,
-* rozwiązywaniu problemów technicznych,
-* pracy nad długiem technicznym,
-* decyzjach o integracjach,
-* planowaniu jakości technicznej.
-
-W codziennej pracy PM powinien konsultować z tą rolą wpływ zmian na złożoność, ryzyko i utrzymywalność.
+* Przy pisaniu wkładu do High-Level Design (HLD) lub dokumentów Architektury Systemu (SAD), jako autor technicznych, niepodważalnych paradygmatów (np. "Wszystko musi być asynchroniczne i postawione na Dockerze").
+* Podczas twardych wojen o Dług Techniczny, gdy w imieniu zespołu stawia szlaban przed Project Managerem żądając natychmiastowego tygodnia na posprzątanie zaplątanego kodu pod rygorem odmowy dalszej pracy.
+* Na wielkich panelach przetargowych, gdzie jako ekspert obala kłamliwe obietnice techniczne zewnętrznych, bardzo drogich sprzedawców oprogramowania.
 
 ## Powiązania
 
@@ -81,11 +67,9 @@ W codziennej pracy PM powinien konsultować z tą rolą wpływ zmian na złożon
 
 ## Typowe błędy / nieporozumienia
 
-* Technical Lead jako jedyny decydent od wszystkiego. To tworzy wąskie gardło.
-* Brak czasu na pracę techniczną poza feature'ami. Standardy, review i dług techniczny wymagają capacity.
-* Ignorowanie komunikacji z biznesem. Decyzje techniczne mają wpływ na koszt i termin, więc muszą być tłumaczone.
-* Mylenie roli z managerem ludzi. Technical Lead może mentorować, ale nie zawsze jest przełożonym.
-* Zbyt późne wykrywanie długu technicznego. Dług trzeba pokazywać zanim zablokuje delivery.
+* **Wieżowy Akademik (Ivory Tower Architect).** Odcięty od frontu Architekt, rysujący przepiękne, utopijne diagramy rozwiązań wartych miliony, całkowicie ignorujący to, że zatrudniony zespół potrafi kodować tylko w tanim PHP.
+* **Architekt-Programista.** Zmuszanie najdroższego i najmądrzejszego inżyniera do klepania "zwykłych guzików na stronie w Jirze" obok juniorów (żeby był utylizowany), uniemożliwiając mu nadzorowanie ryzyk strukturalnych całego krajobrazu oprogramowania.
+* **Zderzenia Silosowe.** Nieustająca walka dumy i ego na spotkaniach Zarządu, na których Architekt kłóci się z PM-em publicznie o termin, mówiąc niezrozumiałym żargonem o konieczności przepisywania szyny ESB, zamiast wytłumaczyć dyrektorom problem na języku "Ryzyka Straconych Pieniędzy".
 
 ## Różnica między Technical Lead a Solution Architect
 

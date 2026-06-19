@@ -16,14 +16,13 @@ Dla Project Managera dokładna znajomość warunków handlowych to fundament zar
 
 ## Jak to działa w praktyce
 
-Warunki handlowe są negocjowane przez działy sprzedaży i Account Managementu przed podpisaniem umowy, a ich esencja trafia do zapisów kontraktowych (np. w SoW lub Rate Card). PM dostaje te warunki jako sztywne ramy, w których musi zamknąć koszty dostawy (Delivery Costs).
+W praktyce Commercials to finansowe "zasady gry", które PM musi bezwzględnie znać, zanim w ogóle zaplanuje pierwsze zadania. Zdefiniowanie commercials chroni projekt przed sytuacją, w której zespół deweloperski dowozi świetny soft, ale firma traci na tym pieniądze.
 
-Typowe obszary definiowane przez Commercials:
-* model rozliczeniowy: np. Fixed Price (stała cena za zakres) lub Time & Materials (płatność za roboczogodziny),
-* stawki za czas pracy poszczególnych specjalistów (Rate Card),
-* harmonogram płatności: np. płatności miesięczne, zaliczki, płatności powiązane z kamieniami milowymi (Milestone-based),
-* terminy płatności faktur (Payment Terms, np. Net 30/Net 60 dni),
-* mechanizmy waloryzacji stawek o inflację lub bonusy za przekroczenie celów (KPI Incentives).
+Działanie dzieli się na trzy kroki:
+
+1. **Analiza Zasad Rozliczeń:** PM czyta kontrakt (np. SOW), weryfikując model współpracy. Sprawdza, czy to Fixed Price (stała kwota, ogromne ryzyko marży przy zmianach) czy Time & Material (płatność za realne godziny pracy).
+2. **Kontrola Budżetu Wewnętrznego (Cost Tracking):** PM zestawia "Rate Card" (za ile sprzedaliśmy godzinę programisty klientowi) z realnymi kosztami wynagrodzeń wewnątrz firmy, aby wyliczyć marżę projektu na dany miesiąc.
+3. **Powiązanie Kamieni Milowych z Płatnością:** PM tak układa harmonogram dostaw, aby najpierw dowieźć funkcjonalności niezbędne do wystawienia faktury. Harmonogram techniczny jest podporządkowany płynności finansowej (Cash Flow).
 
 ## Przykład z projektu
 
@@ -46,27 +45,22 @@ Typowe obszary definiowane przez Commercials:
 2. Edukowanie własnego zespołu technicznego. Programista nie może w mailu napisać Klientowi "jasne, dodam tę integrację w weekend za darmo", bo niszczy to misternie ustalone warunki finansowe zawarte w umowie przez dział handlowy.
 3. Bezwzględne wiązanie planowania (Schedule) z krokami fakturowymi (Milestone Billing). PM układa harmonogram w MS Project/Jira tak, by ukończenie konkretnego, mierzalnego kamienia milowego zawsze odblokowywało możliwość wystawienia faktury.
 
-
 ## Gdzie to się pojawia
 
-Commercials pojawia się w:
-* ofertach handlowych (Proposals) i odpowiedziach na zapytania ofertowe (RFP),
-* umowach ramowych (MSA) oraz zamówieniach wykonawczych (Statement of Work - SoW),
-* procesach fakturowania i akceptacji raportów czasu pracy (Timesheet Approval),
-* comiesięcznych przeglądach finansowych projektów (Financial Tracking).
-
-PM operuje na warunkach handlowych przy każdym rozliczaniu etapu prac i planowaniu alokacji drogich zasobów w projekcie.
+* Przygotowywanie ofert handlowych i odpowiedzi na RFP.
+* Miesięczne podsumowania finansowe i wystawianie faktur (Billing & Invoicing).
+* Procesy akceptacji nadgodzin lub zmian zakresu (Change Control).
 
 ## Powiązania
 
-* [Fixed Price](Fixed-Price) – jeden z głównych modeli komercyjnych, gdzie ryzyko niedoszacowania leży po stronie wykonawcy.
-* [T&M (Time & Materials)](T-and-M) – model komercyjny, w którym klient płaci za realnie przepracowany czas i zużyte materiały.
-* [Rate Card](Rate-Card) – oficjalny załącznik do warunków handlowych definiujący ceny jednostkowe za godzinę pracy ról projektowych.
-* [Invoice / PO](Invoice-PO) – dokumenty wykonawcze, które materializują zapisy komercyjne w postaci realnych przepływów finansowych.
+* [Fixed Price](Fixed-Price)
+* [T&M (Time & Materials)](T-and-M)
+* [Rate Card](Rate-Card)
+* [Invoice / PO](Invoice-PO)
 
 ## Typowe błędy / nieporozumienia
 
-* Rozbieżność między intencją a zapisem umowy. Sytuacja, w której handlowcy ustalają z klientem model T&M, ale w umowie pojawia się zapis o gwarantowanym terminie i zakresie (co de facto zmienia projekt w ryzykowny Fixed Price).
-* Nieznajomość warunków przez PM-a. Prowadzenie projektu w oderwaniu od realiów handlowych – np. PM zgadza się na darmowe nadgodziny zespołu, nie wiedząc, że umowa pozwalała na ich dodatkowe fakturowanie.
-* Ignorowanie terminów płatności (Payment Terms). Zaskoczenie wykonawcy, że mimo dowiezienia projektu w terminie, pieniądze trafią na konto dopiero za 90 dni, co drastycznie psuje płynność finansową (Cash Flow) firmy.
-* Brak kontroli budżetu maksymalnego (Cap). Założenie, że w modelu T&M można fakturować klienta w nieskończoność, ignorując ukryte w umowie limity finansowe, powyżej których klient ma prawo odmówić zapłaty.
+* **Rozbieżność między intencją a zapisem umowy.** Sytuacja, w której handlowcy ustalają z klientem model T&M, ale w umowie pojawia się zapis o gwarantowanym terminie i zakresie (co de facto zmienia projekt w ryzykowny Fixed Price).
+* **Nieznajomość warunków przez PM-a.** Prowadzenie projektu w oderwaniu od realiów handlowych – np. PM zgadza się na darmowe nadgodziny zespołu, nie wiedząc, że umowa pozwalała na ich dodatkowe fakturowanie.
+* **Ignorowanie terminów płatności (Payment Terms).** Zaskoczenie wykonawcy, że mimo dowiezienia projektu w terminie, pieniądze trafią na konto dopiero za 90 dni, co drastycznie psuje płynność finansową (Cash Flow) firmy.
+* **Brak kontroli budżetu maksymalnego (Cap).** Założenie, że w modelu T&M można fakturować klienta w nieskończoność, ignorując ukryte w umowie limity finansowe, powyżej których klient ma prawo odmówić zapłaty.

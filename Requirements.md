@@ -16,18 +16,13 @@ Dla BA są głównym obszarem pracy. Dla PM-a są podstawą scope, harmonogramu 
 
 ## Jak to działa w praktyce
 
-Wymagania mogą mieć różne typy i poziomy szczegółowości. Na początku są często ogólne, a potem dojrzewają przez analizę, warsztaty i refinement.
+W praktyce Wymagania to "Fundament Konstrukcyjny". Ich rolą jest odcięcie życzeniowych pragnień klienta i przekucie ich na suchy, inżynieryjny tekst, który można wycenić w złotówkach i przetestować automatem.
 
-Typowe typy wymagań:
+Działanie dzieli się na trzy kroki:
 
-* business requirements,
-* functional requirements,
-* non-functional requirements,
-* technical requirements,
-* compliance requirements,
-* acceptance criteria.
-
-Wymagania powinny być jasne, testowalne, spójne i powiązane z celem. Jeśli wymaganie nie ma uzasadnienia, priorytetu ani kryteriów odbioru, trudno nim zarządzać.
+1. **Wydobycie i Redukcja Emocji (Requirements Elicitation):** Analitycy biznesowi siadają z końcowymi użytkownikami, zadając brutalne pytania "Dlaczego" (Technika 5 Whys), by zamienić "Chcemy by to fajnie działało" na "Chcemy generować wyciągi Excel w 3 sekundy".
+2. **Kategoryzacja (Functional vs Non-Functional):** Wymagania dzielone są twardo na to "Co system ma umieć" (np. użytkownik klika i kasuje dane) oraz "Jak wydajny ma być" (np. aplikacja wytrzyma ruch 10 tysięcy logowań na minutę - NFR).
+3. **Uzyskanie Weryfikowalności (Testability Verification):** Żadne wymaganie nie ma prawa znaleźć się w oficjalnym spec-sheet'cie, jeśli architekt lub QA-Tester nie potrafi wymyślić fizycznego sposobu, jak sprawdzić, czy ono zadziałało. Subiektywne slogany lądują w koszu.
 
 ## Przykład z projektu
 
@@ -62,18 +57,9 @@ Wymagania powinny być jasne, testowalne, spójne i powiązane z celem. Jeśli w
 
 ## Gdzie to się pojawia
 
-Requirements pojawiają się w:
-
-* discovery,
-* analizie biznesowej,
-* backlogu,
-* dokumentacji projektowej,
-* refinement,
-* testach,
-* UAT,
-* change control.
-
-W codziennej pracy wymagania są podstawą rozmowy o tym, co dokładnie ma zostać dostarczone i dlaczego.
+* W procesach pisania przetargów zewnętrznych (Tworzenie specyfikacji RFP / SIWZ).
+* Na biurkach prawników układających umowy o dzieło w IT, ustalając od czego zależna będzie zapłata za projekt.
+* W procesach inżynierii Wymagań UAT, gdzie pracownicy podpisują ostateczne protokoły Odbioru Końcowego (Sign-Off).
 
 ## Powiązania
 

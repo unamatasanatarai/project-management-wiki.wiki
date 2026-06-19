@@ -16,9 +16,13 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się Reverse Prompting. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce Reverse Prompting to "Inżynieria Wsteczna", odrzucająca zgadywanie i budująca ustandaryzowaną recepturę komend AI na bazie doskonałego efektu końcowego, np. idealnej grafiki z internetu.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy Reverse Prompting staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie dzieli się na trzy kroki:
+
+1. **Nakłonienie do Analizy (Feed Input Output):** Wrzuć wspaniały materiał docelowy (Genialny tekst eksperta albo świetnie doświetloną grafikę z agencji) prosto w zęby modelu Sztucznej Inteligencji (np. ChatGPT z obsługą zdjęć).
+2. **Odwrócenie Procesu (Reverse Prompt Formulation):** Poproś system w twardych, inżynierskich słowach: "Zbuduj komendę Promptu Systemowego, który spowoduje, że po wklejeniu go za tydzień w inną maszynę, uzyskam identyczny kąt kamery i ton głosu".
+3. **Modyfikacja Przepisu na Zmienne (Template Customization):** System wypluje twardy techniczny prompt z obcymi szczegółami. Ty masz tylko zamienić frazy docelowe w kodzie (np. "[Twój But]" zamiast "[Obcy But]"), zyskując identyczny efekt z własnym produktem.
 
 ## Przykład z projektu
 
@@ -47,10 +51,9 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Na deskach kreślarskich "Inżynierów Promptów", uczących AI naśladować styl wypowiedzi konkretnej korporacji (Tone of Voice).
+* W pracowniach grafików tworzących obrazy o jednakowej strukturze i świetle za pomocą Stable Diffusion i Midjourney.
+* W biurach audytorów AI w działach Red Teaming ("Biały wywiad" badający ukryte mechanizmy ochronne innych czatów na rynku).
 
 ## Powiązania
 
