@@ -32,24 +32,30 @@ Persona powinna być używana w projektowaniu i refinement, a nie tylko wisieć 
 
 ## Przykład z projektu
 
-### Sytuacja
+### Syndrom "Dla Wszystkich, czyli dla Nikogo"
 
-Klient zamawia portal self-service i mówi: „użytkownik ma widzieć swoje dokumenty”. Dopiero po analizie wychodzi, że dla finansów są to faktury, dla prawnego umowy, a dla supportu załączniki do zgłoszeń. „Persona” pomaga przełożyć tę niejasność na zakres, który da się zaprojektować, zbudować i odebrać.
+#### Krok 1: Ogólnikowe wymagania prowadzące do chaosu (Projektowanie dla Siebie)
+1. Zespół tworzy innowacyjną aplikację bankową "dla młodych". Kiedy PM pyta, kto jest użytkownikiem docelowym (Target Audience), biznes odpowiada z dumą: "Wszyscy, którzy mają smartfona w wieku 18-25 lat!".
+2. Deweloperzy zaczynają kodowanie i podejmują mikrodecyzje na podstawie własnego "widzimisię". Ponieważ programiści mają po 30 lat i lubią tryb ciemny (Dark Mode), skomplikowane skróty myślowe z Wall Street i gęste od cyfr wykresy giełdowe – wdrażają to wszystko na główny ekran aplikacji.
+3. Aplikacja wchodzi na rynek i spotyka się z "Murem ciszy". Użytkownicy zaraz po ściągnięciu odbijają się od logowania. Produkt jest zbyt ciężki psychologicznie. Biznes uświadamia sobie, że "młodzi" to nie jest jednorodna grupa 30-letnich inżynierów uwielbiających analitykę. 
 
-### Jak to wygląda w praktyce
+#### Krok 2: Konstrukcja twardego profilu psychologicznego ("Persony")
+1. PM z zespołem UX (User Experience) przerywają sprint i zapraszają 10 różnych użytkowników w wieku 18 lat na darmową pizzę w zamian za krótkie warsztaty i pytania o to, jak kupują (User Research). 
+2. Na bazie zebranych insightów tworzą **Personę**, twardy profil reprezentatywny z własnym nazwiskiem. Nadają jej cechy:
+   - **Imię:** Kamil ("Swipe-Maniak"), 19 lat, student pracujący w kawiarni.
+   - **Urządzenie:** Pęknięty ekran iPhone 11, słaba bateria, powiadomienia wyciszone.
+   - **Ból i Problem:** Nienawidzi logować się za pomocą "Twardego PINU z SMS-a", bo zazwyczaj ma brudne ręce z pracy w kawiarni. Bankowość to dla niego zło konieczne ("Zapłać BLIK i wyjdź w 5 sekund"). 
+   - **Słownictwo:** Nie wie co to "Prolongata kapitału". Chce widzieć, "Ile zostało mu kasy do wydania w ten weekend w klubie".
 
-1. BA zapisuje konkretny element backlogu zamiast ogólnej potrzeby klienta.
-2. PO dopisuje kryteria akceptacji i przypadki brzegowe.
-3. QA na tej podstawie tworzy scenariusze testowe.
-4. PM widzi, czy temat zmienia zakres release’u albo wymaga CR-u.
+#### Krok 3: Przefiltrowanie zaległego kodu przez profil Kamila
+1. Zespół UX wywiesza wydrukowaną i piękną graficznie "Personę Kamila" na drzwiach wejściowych do pokoju deweloperów. 
+2. Od tego dnia, każdy pomysł, jaki rodzi się w głowie Biznesu (np. "Dodajmy tu wielki zielony wykres stóp procentowych z logowaniem na Hasło Maskowane") przechodzi brutalny "Test Kamila". 
+3. PM patrzy na ścianę i mówi: "Czy Kamil z brudnymi rękami w kawiarni ucieszy się z wykresu z Wall Street i wpisywania PINU? Nie. On chce autoryzacji odciskiem palca (FaceID)". Aplikacja ewoluuje z "Ciężkiego Czołgu" w lekką aplikację z wielkimi, czerwonymi przyciskami (Large Tap Targets) i zaczyna generować powroty do użytkowania na poziomie 80% dziennie.
 
-### Co to zmienia w pracy
-
-Po takim przykładzie wiadomo, gdzie kończy się luźna potrzeba klienta, a zaczyna zakres możliwy do zaprojektowania, przetestowania i odebrania. Hasło działa jak filtr na niejasności: wymusza dopisanie wyjątków, kryteriów i odpowiedzialności zanim praca trafi do developmentu.
-
-### Gdy tego zabraknie
-
-Bez tego zespół buduje różne interpretacje tej samej potrzeby, a UAT zamienia się w listę odkrytych dopiero teraz założeń.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Odróżnienie "Prawdziwej Persony" od marnowania czasu w paincie (Proto-Persony). Ogromnym błędem wielu zespołów (z czym walczą dorośli PM-owie) jest zamykanie się w sali konferencyjnej i zmyślanie profili "z głowy" w oparciu o Google Grafika. Tworzą personę: "Ania, lat 25, lubi pić kawę i ma psa", po czym cieszą się z wykonanej pracy. Taka persona (Proto-Persona) jest tylko odzwierciedleniem założeń zespołu (Złudzeniem). Pełnoprawna Persona wymaga bezwzględnie fizycznego, bolesnego starcia z prawdziwym rynkiem (Qualitative Research, Wywiady, Ankiety) i obalenia firmowych założeń i wyobrażeń o tym "Jaki jest nasz wspaniały klient".
+2. Kontekst użycia ważniejszy niż profil demograficzny. Dobry Project Manager wie, że to, czy użytkownik ma 19 czy 50 lat, jest zazwyczaj drugorzędne (Demografia). Krytyczne jest zbadanie tzw. "Kontekstu Użytkowania" (Environment Context). Gdzie ten człowiek będzie używał naszego systemu B2B? Czy jest kurierem DPD na mrozie -15 stopni w grubej zimowej rękawicy? Jeśli tak, to "Niebieska, smukła aplikacja z małym fontem w trybie ciemnym" nie zostanie przez niego odczytana w słońcu na zewnątrz magazynu. To te twarde detale operacyjne robią z "Persony" użyteczne i strategiczne narzędzie w rękach wytwórców IT.
+3. Decyzja kogo musimy "Porzucić" (Anti-Persona). Persona to nie tylko mapa tego "Dla kogo" robimy produkt. To również ostre i bolesne odcięcie się od reszty rynku. Najlepsze organizacje posiadają też twardą definicję "Anty-Persony". PM mówi: "Anty-Personą naszej nowej aplikacji sportowej jest Profesjonalny Kulturysta Startujący w Zawodach. Ten projekt nie jest dla niego, jeśli on będzie na nas narzekał w Google Play (App Store), z radością to ignorujemy, to nie jest i nie będzie nasz target inwestycyjny". To pomaga zespołowi opanować lęk przed krytyką w internecie.
 
 
 ## Gdzie to się pojawia

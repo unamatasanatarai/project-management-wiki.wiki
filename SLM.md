@@ -22,24 +22,27 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Budowanie taniego i prywatnego asystenta AI zamiast palenia milionów w chmurze
 
-Firma wdraża asystenta AI dla supportu. Model ma podpowiadać odpowiedzi, ale nie może sam obiecywać zwrotu pieniędzy, zmieniać statusu reklamacji ani cytować nieaktualnej procedury. „SLM” pokazuje, gdzie w rozwiązaniu jest kontrola, kontekst, test lub granica automatyzacji.
+#### Krok 1: Pułapka Wielkich Modeli (Użycie ChatGPT / LLM do wszystkiego)
+1. Bank chce zautomatyzować segregowanie e-maili przychodzących od klientów (np. rozpoznawanie "Skarga", "Prośba o kredyt", "Spam").
+2. Zespół architektoniczny wysyła wszystkie maile do wielkiego modelu GPT-4o przez API (w chmurze). 
+3. Skutki są fatalne: po pierwsze, bank łamie RODO, wysyłając dane wrażliwe klientów na amerykańskie serwery obcej firmy. Po drugie, za każdego maila płacą 10 groszy w API, co przy milionie maili dziennie daje 100 000 złotych dziennego kosztu operacyjnego (OpEx).
 
-### Jak to wygląda w praktyce
+#### Krok 2: Odcięcie kabla i postawienie własnego serwera (Model SLM)
+1. Główny inżynier AI mówi PM-owi: "Do prostego kategoryzowania tekstu nie potrzebujemy wszechwiedzącego bota, który umie recytować fizykę kwantową. Potrzebujemy małego pracownika".
+2. Pobierają z internetu darmowy, zoptymalizowany **SLM (Small Language Model)**. 
+3. Inżynierowie wrzucają ten model na lokalny komputer (tzw. rozwiązanie On-Premise) w podziemiach banku. SLM jest tak mały, że bez problemu działa na jednej, zwykłej karcie graficznej.
 
-1. Owner procesu określa, które decyzje zostają u człowieka.
-2. Zespół przygotowuje prompt, źródła kontekstu i zestaw testów jakości.
-3. Odpowiedzi modelu są logowane razem ze źródłami i poprawkami konsultanta.
-4. Ryzykowne przypadki trafiają do eksperta zamiast do automatycznej odpowiedzi.
+#### Krok 3: Bezpieczeństwo i ucięcie kosztów
+1. Gdy przychodzą maile, mały model błyskawicznie czyta tekst i przypina etykiety.
+2. Robi to na lokalnej maszynie banku bez wychodzenia do Internetu. Zgodność z RODO (Privacy Compliance) skacze do 100%.
+3. Koszt to zaledwie opłata za prąd do serwera (Zamiast 100 tysięcy dziennie abonamentu w API, bank płaci 50 zł za kilowatogodziny). 
 
-### Co to zmienia w pracy
-
-W praktyce hasło pokazuje, gdzie w rozwiązaniu AI jest kontekst, kontrola człowieka, test jakości i granica automatyzacji. To chroni przed pewnie brzmiącą odpowiedzią modelu, która nie ma oparcia w danych lub procedurze.
-
-### Gdy tego zabraknie
-
-Bez tego AI brzmi sprawnie, ale może działać poza procedurą, powielać błędy albo podejmować decyzje bez mandatu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Decyzja Build vs Buy dla sztucznej inteligencji. Gdy PM otwiera projekt AI, pierwszym architektonicznym pytaniem powinno być: "Wysyłamy do Chmury (LLM) czy Ściągamy na dysk (SLM)". Modele chmurowe (np. od OpenAI) są inteligentniejsze i piszą lepsze wiersze, ale musisz im ufać z danymi i uzależniasz się od ich cennika (Vendor Lock-in). SLM (jak modele LLaMA-8B czy Mistral) są jak twoi prywatni praktykanci: mniej inteligentni ogólnie, ale po douczeniu i zamknięciu w firmowym pokoju – tani, niezawodni i nikomu nie zdradzą tajemnicy firmy. 
+2. RAG w warunkach odciętych od sieci (Air-gapped deployments). Jeśli wdrażasz AI w sektorach wojskowych, szpitalach czy bankowości, nie możesz sobie pozwolić na to, by bot uczył się z internetu. PM musi pilnować wdrożenia SLM-a we wzorcu RAG (Retrieval-Augmented Generation), ale na dysku lokalnym. Baza wiedzy (np. 10 000 PDF-ów prawnych) leży na wewnętrznym dysku. SLM czyta tylko tę bazę. PM gwarantuje zarządowi absolutne odcięcie od publicznej sieci.
+3. Testy obciążeniowe na słabym sprzęcie (Edge Computing). Siłą modeli SLM jest to, że potrafią działać nie na superkomputerach, ale np. w kasie fiskalnej w Biedronce albo na zwykłym tablecie przedstawiciela handlowego. PM musi przetestować tzw. Latencję (Opóźnienie). Mały model na dobrym komputerze podsumowuje notatkę ze spotkania w 2 sekundy, co daje fantastyczny efekt "wow". Na starym służbowym telefonie może to zająć minutę, pożerając połowę baterii. Pilnuj wymagań niefunkcjonalnych (NFR) sprzętu docelowego (Edge device).
 
 
 ## Gdzie to się pojawia

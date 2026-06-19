@@ -22,24 +22,24 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Wdrożenie dedykowanego systemu obiegu dokumentów (ERP) dla firmy produkcyjnej
 
-Dostawca sprzedaje platformę workflow do firmy produkcyjnej. Użytkownicy chcą mniej ręcznej pracy, dyrektor operacyjny oczekuje skrócenia czasu obsługi zamówień, CFO pilnuje budżetu, a IT sprawdza bezpieczeństwo integracji. To jest praktyka B2B: decyzja nie należy do jednej osoby i rzadko opiera się na impulsie.
+#### B — Business (Klient jako Organizacja)
+1. Po drugiej stronie stołu nie znajduje się pojedynczy konsument podejmujący decyzję pod wpływem impulsu, lecz Komitet Sterujący składający się z Dyrektora IT, Dyrektora Finansowego (CFO) oraz Głównego Księgowego.
+2. Każda z tych osób ma inne priorytety (np. IT dba o bezpieczeństwo, a CFO o koszt wdrożenia i zwrot z inwestycji).
 
-### Jak to wygląda w praktyce
+#### 2 — To (Relacja i Długi Cykl)
+1. Proces sprzedaży i budowy zaufania trwa 9 miesięcy, obejmując analizy bezpieczeństwa (Security Audits), testy koncepcyjne (Proof of Concept) i negocjacje prawnicze.
+2. Podpisana umowa wiąże firmy na kilka lat, co oznacza, że relacja po sprzedaży (Account Management, SLA) jest równie ważna co samo wdrożenie.
 
-1. Powstaje mapa decydentów.
-2. Powstaje notatka discovery.
-3. Powstaje plan następnego kroku.
-4. Powstaje argumentacja wartości biznesowej.
+#### B — Business (Dostawca jako Organizacja)
+1. Zespół realizujący projekt po stronie dostawcy to cała struktura: Project Manager, Architekt, Analitycy Biznesowi i Deweloperzy.
+2. Głównym argumentem sprzedażowym nie jest "ładny wygląd aplikacji", lecz twardy zwrot z inwestycji (ROI) — udowodnienie, że system zaoszczędzi klientowi 50 roboczogodzin w miesiącu.
 
-### Co to zmienia w pracy
-
-W praktyce hasło przesuwa rozmowę z prezentacji funkcji na decyzję zakupową klienta: problem, wartość, decydenci, timing i ryzyko braku działania. Dzięki temu sprzedaż wie, czy prowadzi realną szansę, czy tylko miłą rozmowę.
-
-### Gdy tego zabraknie
-
-Rozmowa schodzi na funkcje produktu, a nie na problem, budżet, ryzyko decyzji i realną ścieżkę zakupu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Identyfikacja wszystkich kluczowych "aktorów" po stronie klienta biznesowego, aby upewnić się, że nie pominięto nikogo (np. działu Security), kto na samym końcu mógłby zablokować wdrożenie.
+2. Skupienie się na budowaniu profesjonalnej i partnerskiej komunikacji, opartej na danych, raportach i mierzalnych korzyściach (KPI).
+3. Zrozumienie, że w relacjach B2B umowy są skomplikowane i wymagają bardzo precyzyjnego zarządzania zmianą (Change Management), ponieważ kary umowne mogą być drastyczne.
 
 ## Gdzie to się pojawia
 

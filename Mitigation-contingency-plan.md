@@ -22,24 +22,26 @@ Dla kluczowych ryzyk w projekcie PM tworzy sekcję „Contingency Plan” w reje
 
 ## Przykład z projektu
 
-### Sytuacja
+### "Plan B" ratujący wdrożenie podczas awarii kluczowego serwera
 
-Migracja danych ma ruszyć w piątek, ale próbny eksport pokazuje duplikaty klientów, puste numery NIP i brak zgód marketingowych w 12% rekordów. „Mitigation: contingency plan” pomaga nazwać, czy to jeszcze ryzyko, już problem, blocker, czy temat do eskalacji.
+#### Krok 1: Identyfikacja ryzyka i stworzenie Planu Awaryjnego
+1. Duży e-commerce szykuje się do Black Friday. Głównym ryzykiem zidentyfikowanym przez PM-a jest: "Bramka płatnicza dostawcy X przestanie działać z powodu przeciążenia na ich własnych serwerach".
+2. Ponieważ to ryzyko leży po stronie dostawcy zewnętrznego, zespół techniczny nie może w żaden sposób "zmniejszyć" (Reduce) ryzyka jego wystąpienia. PM decyduje się na przygotowanie **Contingency Plan (Planu Awaryjnego)**.
+3. PM wspólnie z programistami definiuje precyzyjny Plan B: "W przypadku awarii bramki X, jednym skryptem przekierowujemy cały ruch płatniczy na bramkę rezerwową dostawcy Y. Klient zapłaci prowizję o 1% wyższą, ale nie stracimy sprzedaży".
 
-### Jak to wygląda w praktyce
+#### Krok 2: Zdefiniowanie "Triggera" (Wyzwalacza)
+1. Plan awaryjny musi mieć absolutnie twardy punkt, w którym przestajemy liczyć na cud, a zaczynamy wdrażać Plan B. 
+2. PM ustawia bezlitosny Trigger: "Jeśli monitoring zanotuje 50 odrzuconych płatności w ciągu 60 sekund u dostawcy X, DevOps automatycznie odpala skrypt przenoszący ruch do dostawcy Y, bez pytania zarządu o zgodę".
 
-1. PM wpisuje temat do RAID logu albo risk register z konkretnym ownerem.
-2. Zespół określa wpływ na termin, koszt i jakość danych.
-3. Ustalany jest trigger eskalacji, np. próg błędnych rekordów.
-4. Plan reakcji trafia do statusu, a nie zostaje w rozmowie na Slacku.
+#### Krok 3: Materializacja ryzyka i wykonanie (Execution)
+1. Podczas Black Friday bramka X ulega awarii. Klienci nie mogą płacić, system loguje pierwsze odrzucone koszyki koszty.
+2. Trigger zostaje aktywowany przy 50 koszyku. DevOps naciska przycisk. Ruch idzie przez dostawcę Y. Przerwa w sprzedaży trwała zaledwie półtorej minuty.
+3. W poniedziałek Zarząd dziękuje PM-owi, bo główny konkurent polegający tylko na bramce X zaliczył trzy godziny przestoju. Koszt prowizji dostawcy Y zwrócił się tysiąckrotnie w utrzymanej sprzedaży.
 
-### Co to zmienia w pracy
-
-W praktyce hasło pomaga odróżnić potencjalne zagrożenie od problemu, który już boli projekt. Dobre użycie oznacza ownera, trigger eskalacji, plan reakcji i jasny wpływ na termin, koszt albo zakres.
-
-### Gdy tego zabraknie
-
-Bez tego zespół długo „monitoruje sytuację”, aż temat blokuje testy, start produkcyjny albo relację z klientem.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Twardy Trigger zamiast narady. Najgorszy plan awaryjny to taki, w którym na wypadek awarii PM pisze "Wtedy dzwonimy do Dyrektora po wytyczne". Contingency plan musi działać jak spadochron w samolocie zapasowym. Kiedy jest źle, nie ma czasu na spotkania. Trigger musi być zdefiniowany na twardych metrykach (np. "Brak odpowiedzi serwera przez 15 minut", "Wydanie z budżetu więcej niż 20 tys. PLN bez efektu"). Gdy ten warunek zostaje spełniony, po prostu wdrażamy plan B.
+2. Budżet na Plan Awaryjny (Contingency Reserve). PM musi pamiętać, że każdy "Plan B" kosztuje. W powyższym przykładzie podpisanie umowy z zapasową bramką płatniczą kosztuje miesięczny abonament. Plan awaryjny w budowlance (np. "W razie ulewy ściągniemy osuszacze z Niemiec") wymaga zarezerwowanych na to pieniędzy w budżecie na Ryzyka. Jeśli PM nie ma w kasie pieniędzy na uruchomienie osuszaczy, to de facto nie posiada Contingency Planu.
+3. Odseparowanie od Mitigation (Łagodzenia). Zespoły ciągle mylą łagodzenie ryzyka z planem awaryjnym. Łagodzenie działań zmniejsza np. prawdopodobieństwo pożaru (kupujemy i kładziemy kable, które nie iskrzą). Plan awaryjny zakłada, że _ogień już płonie_ (wszystkie łagodzenia zawiodły i mamy problem), a on wskazuje, którym wyjściem należy sprawnie ewakuować budynek. Plan B nie zapobiega pożarowi, on organizuje gaszenie.
 
 
 ## Gdzie to się pojawia

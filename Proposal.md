@@ -26,24 +26,31 @@ Standardowy układ profesjonalnego Proposal zawiera:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Obrona przed przepaleniem setek godzin przez zapytania ofertowe (RFP) "na wariata"
 
-Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „Proposal (Oferta handlowa)” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+#### Krok 1: Wpadanie w pułapkę RFP (Rozpaczliwe próby złowienia klienta)
+1. Software House otrzymuje gigantyczne i prestiżowe "Zapytanie Ofertowe" (RFP - Request for Proposal) od potężnego międzynarodowego banku, na zbudowanie platformy dla 5 milionów klientów detalicznych.
+2. Handlowcy w agencji "rzucają się na temat" z błyskiem w oku. Otwierają luźny dokument i bez czytania wymogów technicznych zaczynają przygotowywać prezentację pełną wspaniałych obietnic w PowerPoincie (Błędne rozumienie Oferty).
+3. Dochodzą do slajdu "Wycena" (Pricing) i pytają szefa IT: "Słuchaj, wpisałem tu 5 milionów złotych za system. Czy to nam starczy?". Szef IT po dwóch godzinach lektury załączników łapie się za głowę: "Ale wyczytaliście na stronie 70, że platforma wymaga certyfikacji prawnej TISAX i potrójnego szyfrowania za 2 miliony złotych z opłaceniem zewnętrznych prawników szwajcarskich na miejscu? Stracimy na tym miliard i wylądujemy w sądzie!".
 
-### Jak to wygląda w praktyce
+#### Krok 2: Chłodne powstrzymanie pożaru i procesowanie formalnego "Proposal"
+1. Dyrektor Operacyjny (COO) odrzuca korytarzowe szaleństwo. Aby zapobiec katastrofie finansowej, uruchamia w firmie twardy cykl ofertowania, zwołując specjalny "Bid Team" (Zespół Przetargowy). Prawdziwy dokument **Proposal (Oferta Techniczno-Handlowa)** jest tak samo ryzykowny, jak podpisanie weksla in blanco.
+2. Zbiera architekta, programistę Security, prawnika i wyznaczonego Project Managera (PM). Tworzą solidną Konstytucję (Proposala):
+   - **Executive Summary:** My Agencja obiecujemy wam Bank wdrożenie systemu z zachowaniem reżimu ISO-27001 i zysku z oszczędności biurowych w rok.
+   - **Technical Solution (Architektura):** Twardy diagram serwerów w chmurze dedykowanej ze Szwajcarii (rozwiązując problem prawny).
+   - **Implementation Approach (Podejście i Harmonogram):** Pracujemy w SAFe Agile, Bank musi wydelegować do nas swoich 2 dyrektorów (Zależności). Startujemy w Styczniu, kończymy Core System w Czerwcu.
+   - **Costing & Licensing:** Moduł A kosztuje 5 milionów (Time & Material), Prawnicy 2 miliony (Fixed Price). Dodatkowo licencja chmury to 100 tysięcy MIESIĘCZNIE na plecach Banku.
+3. Tak skonstruowany, 30-stronicowy formalny PDF, staje się wiążącą, żelazną ofertą dla klienta.
 
-1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
-2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
-3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
-4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+#### Krok 3: Obrona ceny i kontraktowanie "Jeden do Jednego"
+1. Proposal trafia na stół Zarządu Banku obok ofert innych Software Housów.
+2. Klient czyta wyceny. Inny dostawca dał cenę 4 Miliony "na pałę", nie wspominając o prawie Szwajcarskim (Zabójcze ominięcie Scope'u). Bank patrzy na twardy Proposal naszego zespołu. Widzą 7 Milionów z ujętym wymogiem prawnym, architekturą i listą ryzyk, o których inni nawet nie wspomnieli. 
+3. Bank wybiera jakość, podpisując kontrakt na bazie dokładnie tego, co wyprodukował PM i Architekci w Proposal. To staje się Załącznikiem Nr 1 do twardej Umowy (Statement of Work - SOW).
 
-### Co to zmienia w pracy
-
-W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
-
-### Gdy tego zabraknie
-
-Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Czego nie napiszemy w Ofercie, to zjemy własnymi kosztami w projekcie (Scope Exclusion). Najważniejsza, decydująca sekcja w każdym dokumencie techniczno-sprzedażowym (Proposal) w historii branży IT to Tzw. "Zakres Wyłączeń" (Out of Scope / Assumptions). Każdy ambitny handlowiec chce napisać to, "co zrobimy". Brutalny, starszy PM bierze pióro i musi dopisać na dokumencie czerwoną czcionką warunki brzegowe (Assumptions) na jakich osadzona jest ta wycena (Estymacja): "Wycena obowiązuje tylko, jeżeli wasz Bank wyśle nam działające paczki API do 1 marca. Jeśli się opóźnicie, projekt wchodzi w płatny postój". Bez zawarcia tych "haczyków prawnych" w Ofercie, klient zawsze obarczy agencję kosztami swojego własnego nieprzygotowania.
+2. Obrona przed pychą (Zespół nie pracował przed Proposalami). Błędem nowicjuszy jest to, że szef handlowy każe napisać "Kierownikowi Sprzedaży" całą techniczną Ofertę (Proposal). Kierownik wpisuje terminy, funkcje i wręcza gotowy papier Project Managerowi po to by ten to "Po prostu wykonał w 3 miesiące zgodnie z excellem". Taki PM od razu staje przed Murem Nie-do-Wykonania (Impossible Deadlines). Złotą regułą najlepszych agencji wdrożeniowych jest to, że człowiek (Najczęściej Techniczny PM lub Lead Architect), który w pocie czoła fizycznie pisał techniczne części Proposala (Harmonogram, Kamienie, Wyłączenia), jest później odpowiedzialny za prowadzenie tego projektu na produkcji. Tylko wtedy w wycenach Ofertowych pojawia się twardy realizm biznesowy, ucinający fantazjowanie.
+3. Decyzja Go / No-Go na zrobienie Oferty. Profesjonalne przygotowanie potężnej dokumentacji Proposal (Z inżynierami, rysowaniem diagramów UML, spotkaniami z analitykami ze strony korporacji) potrafi w Software Housie zająć 4 tygodnie darmowej pracy tzw. zespołu Bid Team (Zespół Startujący w Przetargu). Kosztuje to firmę potężne kwoty. Inteligentny zarząd wprowadza z PM-em krótką bramkę wejściową zwaną "Bid / No-Bid Decision" na start. Odpowiadają sobie na twarde pytania, zanim siądą do pisania PDF-a: "Czy ten Bank ufa komu innemu i jesteśmy dla nich po prostu pionkiem do zbicia ceny zaprzyjaźnionej już na twardo firmy X? / Czy wygranie tego zablokuje nam cały zespół na 3 lata kosztem lepszych klientów?". Bardzo często najlepszą decyzją sprzedażową w roku, jest powiedzenie "Odmawiamy" już na starcie i niespalenie pieniędzy na miesiąc tworzenia bezwartościowej oferty na siłę.
 
 
 ## Gdzie to się pojawia

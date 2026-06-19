@@ -22,24 +22,28 @@ W delivery projektowym KPI mierzy się w cyklach (tygodniowych, sprintowych, mie
 
 ## Przykład z projektu
 
-### Sytuacja
+### Wdrażanie Chatbota dla Call Center i pogoń za złymi metrykami
 
-Support chce poprawić jakość obsługi. KPI nie jest dowolną liczbą w dashboardzie, tylko wskaźnikiem, który mówi, czy proces idzie w dobrą stronę.
+#### Krok 1: Wdrożenie narzędzia bez zdefiniowanego celu biznesowego
+1. Duży telekom decyduje się na wdrożenie "Inteligentnego Bota" za milion złotych na swojej infolinii, by zmniejszyć kolejki oczekujących klientów.
+2. Po miesiącu od startu PM raportuje Sponsorem (Zarządowi): "Z sukcesem zamknęliśmy 5000 spraw. Średni czas rozmowy (AHT) to 45 sekund!". 
+3. PM chwali się szybkością narzędzia, ale Prezes patrzy na inny raport: "Skoro jest tak dobrze, to dlaczego wskaźnik niezadowolenia klientów uciekających do konkurencji (Churn Rate) wzrósł o 15%?".
 
-### Jak to wygląda w praktyce
+#### Krok 2: Analiza toksycznych wskaźników (Vanity Metrics)
+1. PM z głównym Analitykiem schodzą do korzeni danych. Odkrywają brutalną prawdę.
+2. Bot zamykał sprawy w 45 sekund, ponieważ na każde bardziej skomplikowane zdanie (np. "Mam zły rachunek") bot odpowiadał: "Nie rozumiem. Zakończono sesję." i po prostu się rozłączał. 
+3. PM mierzył zły wskaźnik (Prędkość Zakończenia), a nie kluczowy wskaźnik sukcesu biznesowego (Poprawność Rozwiązania). 
 
-1. First Response Time poniżej 2 godzin.
-2. Powstaje cSAT powyżej 4,5/5.
-3. Udział zgłoszeń rozwiązanych przy pierwszym kontakcie powyżej 70%.
-4. Liczba eskalacji technicznych spada miesiąc do miesiąca.
+#### Krok 3: Wprowadzenie odpowiednich KPI (Key Performance Indicators)
+1. PM z zespołem całkowicie zmieniają model ewaluacji projektu (Performance Measurement). Odrzucają śledzenie samego czasu rozmowy.
+2. Wdrażają Prawdziwy KPI numer 1: "First Contact Resolution (FCR) - Odsetek spraw rozwiązanych w 100% podczas pierwszego połączenia klienta". (Cel: > 70%).
+3. Wdrażają KPI numer 2: "Customer Satisfaction Score (CSAT) - Ocena gwiazdkowa podana przez klienta po czacie z botem". (Cel: > 4.5/5).
+4. Zespół modyfikuje bota, by wolniej, ale dokładniej odpowiadał na pytania. Przebudowa zostaje uznana za udaną dopiero po trzech miesiącach, gdy obydwa mierzalne KPI stają się "Zielone".
 
-### Co to zmienia w pracy
-
-W praktyce hasło buduje wspólny obraz stanu projektu: decyzje, działania, ryzyka, problemy i odchylenia są widoczne w jednym rytmie raportowania. Sponsorzy dostają sygnał do decyzji, a nie kronikę aktywności.
-
-### Gdy tego zabraknie
-
-Bez KPI manager widzi dużo aktywności, ale nie wie, czy klient faktycznie dostaje lepszą obsługę.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. KPI to nie jest po prostu "Metryka" (Metric). To, że na stronie było milion wyświetleń, to metryka (Ciekawostka). KPI to metryka z podpiętym celem biznesowym, np. "Konwersja z odsłon na zakup ma wynieść 5% do końca kwartału". PM budując dashboard dla klienta zawsze powinien zapytać: "I co z tej liczby wynika dla Pana biznesu?".
+2. Unikanie "Vanity Metrics" (Wskaźników Próżności). Zespoły uwielbiają raportować np. "Liczbę linijek wyprodukowanego kodu" albo "Liczbę fanów na Facebooku". PM musi być cynikiem i pytać: "Czy to przynosi pieniądze albo oszczędności?". Skupienie wysiłków na wskaźnikach, które nie rozwiązują problemów (np. optymalizacja szybkości serwera, na który nikt nie wchodzi) to strata budżetu i oznaka złego zarządzania.
+3. Powiązanie nagród i celów z jednym KPI. Każdy projekt transformacyjny w korporacji powinien zaczynać się od zdefiniowania góra 3 "Twardych KPI" w Karcie Projektu. Zespół musi wiedzieć, po czym "Pozna, że wygrał". Jeśli firma płaci zespołowi premie za "Najwyższą liczbę zamkniętych zadań", z automatu niszczy tym samym jakość testów. PM musi projektować KPI w taki sposób, aby "wymuszały" one na ludziach dowożenie najwyższej wartości dla klienta (Customer Value).
 
 ## Gdzie to się pojawia
 

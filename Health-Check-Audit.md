@@ -23,24 +23,26 @@ Health Check i Audit różnią się intencją oraz sposobem prowadzenia:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Ratowanie upadającego projektu wdrożenia CRM przed audytem ze strony centrali
 
-Program ma pięć strumieni: integracje, migrację, UX, szkolenia i compliance. Każdy raportuje inaczej, więc sponsor widzi aktywność, ale nie widzi realnego wpływu opóźnień. „Health Check / Audit” pomaga zbudować wspólny obraz stanu projektu.
+#### Krok 1: Projekt wymyka się spod kontroli
+1. Wdrożenie systemu CRM trwa już rok i pochłonęło cały budżet. Klient z centrali w Londynie zaczyna zadawać niewygodne pytania: "Gdzie jest projekt? Dlaczego wciąż nie ma testów UAT?".
+2. PM dostaje oficjalną informację: "Za 3 tygodnie przyjeżdża z Londynu oficjalny Audytor (Audit). Będzie żądał wszystkich umów, logów, rejestrów ryzyka i podpisanych zgód". Zespół wpada w panikę, bo dokumentacja "jest w głowach", a nie w systemie.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Zlecenie wewnątrzfirmowego "Health Checku"
+1. Dyrektor lokalnego oddziału, widząc powagę sytuacji, ściąga na tydzień najbardziej doświadczonego PM-a z innego działu i zleca mu przeprowadzenie pilnego "Health Checku".
+2. Health Check to "badanie lekarskie dla projektu". Wewnętrzny PM spędza 3 dni na rozmowach 1:1 z deweloperami, czytaniu backlogu i weryfikacji raportów. Nie robi tego, żeby kogoś ukarać (Audit), ale po to, żeby zdiagnozować chorobę i pomóc wyleczyć pacjenta przed przyjazdem Audytora z zewnątrz.
+3. Raport z Health Checku pokazuje twardo: "Brak dokumentacji wymagań na 40% zakresu, brak środowiska testowego, zespół wypalony i zdemotywowany nakazami z góry".
 
-1. PMO ustala jeden rytm raportowania i wspólne progi statusu.
-2. Decyzje, akcje, ryzyka i problemy mają ownerów oraz terminy.
-3. Status pokazuje trend i wpływ, a nie tylko listę wykonanych zadań.
-4. Komitet sterujący dostaje tematy wymagające decyzji, nie kronikę pracy zespołu.
+#### Krok 3: Plan naprawczy (Recovery Plan)
+1. Wyniki Health Checku zostają wewnętrznie przeanalizowane. Dyrektor zamraża prace nad nowymi funkcjami.
+2. Zespół przez 2 tygodnie "sprząta pokój": uzupełnia brakującą dokumentację (compliance), przygotowuje serwery testowe i zamyka otwarte z zeszłego roku decyzje. 
+3. Gdy po 3 tygodniach przyjeżdża formalny "Audit" z Londynu, widzi spóźniony, ale dobrze zorganizowany i udokumentowany projekt. Audyt zostaje zaliczony.
 
-### Co to zmienia w pracy
-
-W praktyce hasło buduje wspólny obraz stanu projektu: decyzje, działania, ryzyka, problemy i odchylenia są widoczne w jednym rytmie raportowania. Sponsorzy dostają sygnał do decyzji, a nie kronikę aktywności.
-
-### Gdy tego zabraknie
-
-Bez tego projekt może świecić na zielono w raporcie, mimo że decyzje, zależności i ryzyka przesuwają termin.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Odróżnienie Audytu (Compliance) od Health Checku (Pomocy). Audyt to formalna kontrola "czy łamiecie procedury". Często kończy się karami lub zwolnieniami. Health Check to "Zajrzenie pod maskę", mające na celu doradztwo. PM nie powinien się bać wewnętrznego Health Checku.
+2. Unikanie pułapki "Watermelon Status". Raporty statusowe często cierpią na syndrom arbuza - na zewnątrz są piękne i zielone (w Excelu dla Zarządu), ale w środku czerwone (prawdziwy stan prac programistów). Rolą cyklicznych "Health Checków" przeprowadzanych przez PMO jest rozbijanie tych arbuzów, zanim zmienią się w spektakularną porażkę na produkcji.
+3. Standaryzacja poprzez ankiety. Profesjonalny Health Check ma strukturę. PM przeprowadzający takie badanie używa gotowego formularza (np. 50 pytań), badając: 1) Zarządzanie Zakresem, 2) Ryzyka, 3) Relacje ze Sponsorem, 4) Moralę zespołu. Na koniec wylicza ustandaryzowany wskaźnik "Zdrowia", który można porównywać między projektami w firmie.
 
 
 ## Gdzie to się pojawia

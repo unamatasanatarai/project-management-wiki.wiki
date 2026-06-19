@@ -22,24 +22,26 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Aplikacja mobilna gubi zamówienia w drodze na serwer
 
-Portal klienta ma wysłać zamówienie do ERP, pobrać status płatności i pokazać klientowi numer przesyłki. Na demo wszystko można zasymulować, ale produkcja wymaga formatów danych, obsługi błędów, limitów i monitoringu. „HTTP” pokazuje, który element techniczny trzeba doprecyzować.
+#### Krok 1: Aplikacja "wisiała" i klient nie wiedział dlaczego
+1. Sklep wypuścił aplikację na iOS. Klient klikał "Kup", widział kręcące się kółko ładowania przez 3 minuty i ostatecznie wyłączał aplikację.
+2. Zamówienie czasem wchodziło do systemu, a czasem nie. Programiści aplikacji mobilnej obwiniali zespół Backendowy: "My wysyłamy poprawnie, to ich serwer nie działa".
 
-### Jak to wygląda w praktyce
+#### Krok 2: Użycie standardów protokołu HTTP do debugowania
+1. PM prosi architekta o prześledzenie drogi żądania (Request) HTTP pomiędzy telefonem a serwerem.
+2. Okazuje się, że telefon wysyła poprawne żądanie `POST /api/orders` (Metoda HTTP), ale serwer z powodu przeciążenia zwraca po minucie odpowiedź o statusie `504 Gateway Timeout` (Kod błędu HTTP).
+3. Aplikacja mobilna ignorowała kody odpowiedzi HTTP i nie potrafiła wyświetlić klientowi komunikatu "Serwer przeciążony, spróbuj ponownie". Czekała w nieskończoność na wynik `200 OK`.
 
-1. Architekt zapisuje kontrakt techniczny albo diagram przepływu danych.
-2. Developerzy uzgadniają formaty, kody błędów i retry.
-3. QA testuje przypadki brzegowe, a nie tylko ścieżkę szczęśliwą.
-4. DevOps dodaje monitoring, logi i alerty dla produkcji.
+#### Krok 3: Kontrakt oparty na kodach HTTP
+1. PM organizuje spotkanie obu zespołów i spisuje kontrakt: "Każde żądanie z telefonu do serwera musi uwzględniać obsługę kodów HTTP".
+2. Ustalają logikę: Jeśli serwer zwróci `200 OK` albo `201 Created` - pokaż zielony ptaszek. Jeśli zwróci `400 Bad Request` - podświetl na czerwono błędne pola w formularzu. Jeśli zwróci `500 Internal Server Error` lub `504` - pokaż ekran "Przepraszamy, błąd po naszej stronie" i pozwól ponowić zamówienie.
+3. Problem "kręcącego się kółka" znika, aplikacja staje się przewidywalna i poprawnie komunikuje błędy użytkownikom.
 
-### Co to zmienia w pracy
-
-W praktyce hasło przekłada technologię na kontrakt pracy: dane wejściowe, format, błędy, limity, bezpieczeństwo i odpowiedzialność systemów. Dzięki temu rozwiązanie jest możliwe do utrzymania, a nie tylko do pokazania w demo.
-
-### Gdy tego zabraknie
-
-Bez tego integracja działa w prezentacji, ale na produkcji zaczyna gubić dane, ukrywać błędy albo wymagać ręcznego ratowania.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Wymuszanie obsługi "Negatywnych ścieżek" (Unhappy paths). Wymagania biznesowe zazwyczaj opisują tylko ścieżkę sukcesu (HTTP 200 OK). PM musi zawsze zapytać zespół na etapie projektowania: "Co pokażemy użytkownikowi, jeśli dostaniemy HTTP 500 (Błąd serwera) albo HTTP 404 (Nie znaleziono)?".
+2. Znajomość podstawowych kodów statusu. PM nietechniczny zyskuje ogromny szacunek u deweloperów, kiedy na Demo, widząc błąd, potrafi zapytać: "Zwróciło wam 401 Unauthorized czy 403 Forbidden?". Kody HTTP z grupy 2xx to Sukces, 4xx to błąd po stronie Klienta/Aplikacji, a 5xx to błąd po stronie Serwera.
+3. Weryfikacja bezpieczeństwa (HTTPS). HTTP to protokół tekstowy (wszystko widać w sieci). Złotą zasadą PM-a na każdym projekcie jest to, że nie ma prawa wypuścić na produkcję żadnego systemu, który przyjmuje hasła lub dane osobowe bez zapiętej kłódki "HTTPS" (Szyfrowanie za pomocą certyfikatu SSL/TLS).
 
 
 ## Gdzie to się pojawia

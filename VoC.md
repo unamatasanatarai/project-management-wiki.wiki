@@ -22,24 +22,27 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Od założeń "Wydaje mi się" do twardych dowodów rynkowych
 
-Firma sprzedaje platformę SaaS do sieci usługowej. Użytkownicy chcą krótszej obsługi zgłoszeń, CFO pyta o zwrot z inwestycji, IT wymaga SSO, a COO będzie podpisywał umowę. „VoC” pomaga prowadzić sprzedaż przez realny proces decyzyjny, nie przez samo demo produktu.
+#### Krok 1: Programowanie "W próżni"
+1. Zespół inżynierów buduje aplikację dla fanów biegania. Na spotkaniu planistycznym Architekt mówi: "Wydaje mi się, że biegacze potrzebują funkcji udostępniania tras na Facebooku. Zbudujmy to!".
+2. Zespół spędza 2 miesiące, pisząc integrację ze wszystkimi social mediami.
+3. Aplikacja trafia do sklepów. Nikt nie używa funkcji dzielenia się. Użytkownicy wystawiają aplikacji w Google Play ocenę 2.0. Inżynierowie są załamani i zdezorientowani.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Podłączenie mikrofonu do rynku (VoC)
+1. PM zamyka fabrykę kodu. Wdraża inicjatywę **Voice of Customer (VoC - Głos Klienta)**. Nie polega ona na zgadywaniu, ale na systematycznym "Podsłuchiwaniu" rynku.
+2. PM ustawia wewnątrz aplikacji mikro-ankietę (NPS/CSAT), która wyskakuje po biegu z jednym pytaniem: "Czego brakuje ci w tej aplikacji?". Dodatkowo analitycy skanują komentarze w sklepach i na forach dla biegaczy, wrzucając je do jednego systemu (np. Zendesk / Jira Service Desk).
+3. System VoC agreguje 5000 opinii. Wynik miażdży założenia inżynierów. 80% głosów to: "Aplikacja zawiesza się, gdy biegam w lesie bez zasięgu GSM! Dajcie tryb Offline!". Zaledwie 1% biegaczy pytał o Facebooka.
 
-1. Handlowiec mapuje decydentów, kryteria wyboru i ryzyka zakupu.
-2. Pre-sales wiąże funkcje produktu z problemem klienta.
-3. Customer success sprawdza, czy obietnice da się utrzymać po wdrożeniu.
-4. Następny krok ma właściciela, datę i oczekiwany rezultat.
+#### Krok 3: Oparcie Backlogu o dane z VoC
+1. PM ignoruje pomysły Architekta. Nowym priorytetem w sprincie staje się "Tryb Offline (GPS-Only)".
+2. Zespół w miesiąc naprawia główny ból użytkowników wykryty przez Głos Klienta. 
+3. Ocena w sklepie skacze do 4.8. Firma zaczyna zarabiać z abonamentów, a wewnątrz zespołu kończą się kłótnie "Kto ma rację", bo teraz rację ma matematyka z VoC.
 
-### Co to zmienia w pracy
-
-W praktyce hasło przesuwa rozmowę z prezentacji funkcji na decyzję zakupową klienta: problem, wartość, decydenci, timing i ryzyko braku działania. Dzięki temu sprzedaż wie, czy prowadzi realną szansę, czy tylko miłą rozmowę.
-
-### Gdy tego zabraknie
-
-Bez tego rozmowa schodzi na funkcje produktu, a nie na problem, budżet, ryzyko decyzji i realną ścieżkę zakupu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Zabijanie zwrotu "Wydaje mi się". To najważniejsza bitwa kulturowa dla PM-a lub Product Ownera. Na każdym spotkaniu planistycznym z dyrektorami usłyszysz: "Moim zdaniem klienci chcą tego". Wybitny PM przerywa takie zdanie w pół słowa i pyta: "Masz na to dane z VoC, czy to twoja halucynacja?". Pamiętaj: W IT opinia pracownika zarabiającego najwięcej (HiPPO - Highest Paid Person's Opinion) często niszczy projekt. Głos Klienta (Realne statystyki z rynku) to jedyny bat, którym możesz "Pobić" szkodliwe pomysły dyrektora w korporacji bez bycia zwolnionym.
+2. Zamiana skarg na User Stories. Narzekania klientów na infolinii to darmowa analiza biznesowa. Twoim zadaniem nie jest ich ignorować, lecz zbudować potok (Pipeline) przekuwający gniew w zadania. Jeśli VoC agreguje zgłoszenia "Nie mogę wpisać hasła, bo znikają litery", to nie wysyłasz maila "Ludzie narzekają". Bezpośrednio zamieniasz ten incydent na Ticket w systemie Jira (Bug) z twardym priorytetem krytycznym. Głos Klienta musi być spięty kablem z systemami programistów.
+3. Śledzenie wskaźnika Net Promoter Score (NPS). Nie musisz czytać tysięcy esejów od klientów. Wprowadź NPS. To jedno pytanie od 1 do 10: "Jak bardzo prawdopodobne, że polecisz to narzędzie znajomemu?". Patrzysz tylko na Detraktorów (Ocena 0-6). Jeśli wskaźnik NPS twojego produktu wpada poniżej zera (Więcej hejterów niż fanów), zatrzymujesz dodawanie jakichkolwiek nowych funkcjonalności (Feature Freeze). Ogłaszasz stan wyjątkowy – cały zespół porzuca rozwój bajerów i zajmuje się wyłącznie gaszeniem pożarów wyznaczonych przez Detraktorów.
 
 
 ## Gdzie to się pojawia

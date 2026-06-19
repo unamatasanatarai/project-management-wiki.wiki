@@ -30,24 +30,31 @@ Kryteria stage gate powinny być znane wcześniej. Jeśli pojawiają się dopier
 
 ## Przykład z projektu
 
-### Sytuacja
+### "Bramka Kontrolna" kontra Radosne Zjeżdżanie w Przepaść
 
-Firma wymienia system obsługi zamówień, bo chce skrócić czas obsługi z 3 dni do 4 godzin. „Stage Gate” pomaga połączyć codzienną pracę zespołu z celem projektu, zakresem, ograniczeniami i kryteriami sukcesu.
+#### Krok 1: Projekt-Kula-Śnieżna (Brak bramek kontrolnych)
+1. Firma inwestuje 10 milionów w budowę nowego centrum logistycznego. Zespół projektowy przez pierwsze 2 miesiące tworzy piękne wizualizacje magazynu, robi analizę rynku i wybiera sprzęt. 
+2. Wchodzi w fazę budowy – zamawiają materiały, koparki równają teren, a prawnicy podpisują umowy z dostawcami.
+3. W 6. miesiącu projektu Główny Geolog przychodzi z wynikami badań, które zrobiono miesiąc wcześniej. Mówi: "Teren jest tak grząski, że musimy wylać 3 razy więcej betonu w fundamenty. Koszt rośnie o 15 milionów".
+4. Projekt jest zrujnowany. Firma jest już tak zaangażowana finansowo (Sunk Costs) i prawnie, że nie może się wycofać, choć projekt stracił jakikolwiek sens opłacalności. Projekt stoczył się w przepaść siłą rozpędu.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wprowadzenie struktury Stage-Gate (Fazy i Bramki)
+1. Nowy PM nie pozwala na "Płynne przechodzenie z projektowania do budowy". Tnie cykl życia projektu na sztywne fazy (Stages), np. Faza 1: Studium Wykonalności, Faza 2: Projektowanie Wstępne, Faza 3: Wykonawstwo.
+2. Między każdą fazą stawia żelazny szlaban (Bramkę / Gate). Zespół nie może przekroczyć szlabanu, dopóki zarząd (Steering Committee) nie podejmie decyzji.
 
-1. Sponsor potwierdza cel biznesowy i miernik sukcesu.
-2. PM opisuje zakres, ograniczenia i założenia startowe.
-3. Zespół wie, jakie deliverables są potrzebne do osiągnięcia rezultatu.
-4. Zmiany są oceniane przez wpływ na cel, nie tylko przez łatwość wykonania.
+#### Krok 3: Zabijanie projektu we właściwym momencie
+1. Zespół kończy Fazę 2 (Projektowanie i badania gruntu). Dochodzi do Szlabanu 2 (Gate 2). 
+2. Na Komitecie Sterującym (Spotkaniu Decyzyjnym) Zarząd analizuje koszty. Geolog kładzie raport o grząskim terenie. PM mówi: "Dalsza faza (Wykonawstwo) zwiększy budżet o 15 milionów złotych. ROI (Zwrot) spadnie poniżej naszego progu rentowności".
+3. Zarząd mówi "Zatrzymujemy". Projekt zostaje profesjonalnie "zabity" na bramce. Stracono 1 milion na badania (Fazę 2), ale uchroniono firmę przed 15-milionową katastrofą (Fazą 3).
 
-### Co to zmienia w pracy
-
-W praktyce hasło łączy codzienną pracę z celem projektu: zakresem, rezultatem, granicami i kryteriami sukcesu. Dzięki temu zespół nie myli dostarczenia artefaktu z osiągnięciem wartości biznesowej.
-
-### Gdy tego zabraknie
-
-Bez tego zespół dowozi aktywności, ale nikt nie potrafi powiedzieć, czy projekt poprawił wynik biznesowy.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Zasada czterech guzików (Go, Kill, Hold, Recycle). Młodzi kierownicy traktują bramki (Stage Gates) jako nudne spotkania statusowe (Spotkania pokazujące, co zrobiono). To krytyczny błąd! Komitet na bramce nie spotyka się, by słuchać czy PM był zajęty, lecz by "Pociągnąć za dźwignię". Zarząd po prezentacji PM-a w punkcie kontrolnym ma tylko 4 wyjścia:
+   - **GO**: Dają zielone światło i pieniądze na start następnej Fazy.
+   - **KILL**: Zabijają projekt. Bierzemy straty na klatę i się rozchodzimy (Najważniejsza, a najrzadziej używana decyzja).
+   - **HOLD**: Wstrzymują projekt (Np. czekamy na decyzję Sejmu ws. nowej ustawy podatkowej).
+   - **RECYCLE (Rework)**: Zarząd cofa PM-a do poprzedniej fazy ("Wasz biznesplan jest za słaby, wracajcie do Fazy Analizy i policzcie to jeszcze raz").
+2. Twarde określenie "Deliverables" na wlocie do Bramki. PM nie może wejść na Komitet Sterujący (Gate) i rzucić z uśmiechem: "Słuchajcie, chłopaki z IT piszą kod i jest super, dajcie kasę na wdrożenie". Brama to strażnik graniczny, który żąda dokumentów. PM musi wcześniej zdefiniować w metodyce firmy, że np. Wejście w "Gate 3" wymaga: 1. Podpisanego przez prawników kontraktu, 2. Tabeli z oszacowanym ryzykiem, 3. Pozytywnego audytu bezpieczeństwa, 4. Wyliczonego wskaźnika ROI. Jeśli brakuje chociaż jednego "kwitu", projekt nie ma prawa przekroczyć szlabanu.
+3. Oddzielenie zespołu pracującego (Team) od zespołu decyzyjnego (Gatekeepers). W procesie Stage-Gate (wynalezionym przez Roberta Coopera do produkcji nowych produktów), zespół deweloperski to "Wioślarze". Ale ci, którzy stoją na Bramkach i decydują o Go/Kill, to Zarząd, Dyrektorzy Finansowi lub niezależny organ (PMO). Nie możesz pozwolić, by zespół programistów decydował, czy projekt opłaca się wypuścić na rynek – oni zawsze zagłosują na "GO", bo są zakochani w swoim kodzie i technologii. Bramka wymaga bezwzględnego, chłodnego oka Inwestora.
 
 
 ## Gdzie to się pojawia

@@ -39,24 +39,26 @@ Po starcie projektu business case nie powinien znikać. PM i sponsor wracają do
 
 ## Przykład z projektu
 
-### Sytuacja
+### Wniosek o sfinansowanie autorskiego systemu CRM dla agencji reklamowej
 
-Firma wymienia system obsługi zamówień, bo chce skrócić czas obsługi z 3 dni do 4 godzin. „Business Case” pomaga połączyć codzienną pracę zespołu z celem projektu, zakresem, ograniczeniami i kryteriami sukcesu.
+#### Krok 1: Definicja problemu (Dlaczego?)
+1. Sytuacja obecna (As-Is): Handlowcy trzymają bazy kontaktów w 15 różnych arkuszach Excel. Tracą 3 godziny tygodniowo na szukanie e-maili i duplikują telefony do tych samych klientów.
+2. Skutek biznesowy: Agencja przez brak koordynacji traci szacunkowo 5% potencjalnych kontraktów rocznie, co przekłada się na realną kwotę 500 000 PLN.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Alternatywy i Koszty (Ile?)
+1. Business Case prezentuje 3 opcje:
+   - Zrobienie niczego (Strata rzędu 500k PLN rocznie).
+   - Wdrożenie gotowego rozwiązania Salesforce (Wysokie koszty licencyjne, mało dopasowane do branży).
+   - Budowa własnego, prostego systemu (Jednorazowy koszt inwestycji: 150 000 PLN na deweloperów z czasem wdrożenia rzędu 4 miesięcy).
 
-1. Sponsor potwierdza cel biznesowy i miernik sukcesu.
-2. PM opisuje zakres, ograniczenia i założenia startowe.
-3. Zespół wie, jakie deliverables są potrzebne do osiągnięcia rezultatu.
-4. Zmiany są oceniane przez wpływ na cel, nie tylko przez łatwość wykonania.
+#### Krok 3: Oczekiwany Zwrot z Inwestycji (Kiedy?)
+1. Zbudowanie własnego systemu wygeneruje jednorazowy koszt, ale ujednolici bazę. Skróci to pracę o 3h na osobę.
+2. Uzasadnienie decydujące: Czysty zwrot z inwestycji (ROI) nastąpi po około 5 miesiącach od startu, ponieważ zapobiegnie utracie kontraktów i odciąży handlowców.
 
-### Co to zmienia w pracy
-
-W praktyce hasło łączy codzienną pracę z celem projektu: zakresem, rezultatem, granicami i kryteriami sukcesu. Dzięki temu zespół nie myli dostarczenia artefaktu z osiągnięciem wartości biznesowej.
-
-### Gdy tego zabraknie
-
-Bez tego zespół dowozi aktywności, ale nikt nie potrafi powiedzieć, czy projekt poprawił wynik biznesowy.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Upewnienie się, że Business Case to żywy dokument. Jeśli po 2 miesiącach analizy okazuje się, że budowa własnego CRM będzie kosztować 600 000 PLN, a nie założone 150 000 PLN, cały Business Case należy zrewidować.
+2. Zadbanie, aby w dokumencie znalazły się wyraźne miary sukcesu (np. mierzalne oszczędności finansowe lub redukcja godzin etatowych), z których można będzie rozliczyć projekt na koniec (Benefits Realization).
+3. Przedstawianie opcji "Nie róbmy nic" jako jednej z pełnoprawnych ścieżek decyzyjnych, ze spisanymi jasnymi konsekwencjami finansowymi. Zmusza to zarząd do podejmowania przemyślanych akcji.
 
 
 ## Gdzie to się pojawia

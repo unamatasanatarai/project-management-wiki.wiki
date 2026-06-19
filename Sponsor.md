@@ -22,24 +22,27 @@ Relacja z nim opiera się na twardych konkretach – Sponsor oczekuje od PM-a ja
 
 ## Przykład z projektu
 
-### Sytuacja
+### Od Sieroty do Władzy Wykonawczej (Kim jest i po co jest Sponsor)
 
-W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Sponsor (Project Sponsor / Executive Sponsor)” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+#### Krok 1: Projekt-Sierota (Brak decyzyjności)
+1. Project Manager zaczyna wdrożenie oprogramowania HR w dużej korporacji. 
+2. Spotyka się z dyrektorem IT (który daje serwery), dyrektor HR (która daje wymagania) oraz szefem Finansów (który to finansuje).
+3. Po 3 miesiącach projekt staje w miejscu. IT odmawia instalacji bazy, mówiąc: "Nie mamy teraz czasu". HR krzyczy: "Chcemy to na wczoraj!". Finanse mówią: "Zablokowaliśmy przelewy na ten miesiąc". PM jest bezradny – biega między dyrektorami i błaga ich o współpracę. Projekt upada, bo nikt nie ma w nim ostatecznego słowa. To projekt-sierota.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Powołanie Sponsora Projektu (Jeden Król)
+1. Doświadczony PM przed startem kolejnego projektu żąda wskazania **Sponsora Projektu**.
+2. Zarząd wyznacza Wiceprezesa ds. Operacyjnych. PM wpisuje to w Kartę Projektu (Project Charter).
+3. PM podpisuje ze Sponsorem kontrakt psychologiczny: "Ja (PM) będę kierował pracą ludzi i dowoził kod. Ale Ty (Sponsor) jesteś 'właścicielem' tego projektu na najwyższym szczeblu. To Ty decydujesz, to Ty płacisz, i to do Ciebie przyjdę, gdy dyrektorzy na dole zaczną się kłócić".
 
-1. PM wskazuje jednego właściciela decyzji po stronie klienta.
-2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
-3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
-4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+#### Krok 3: Eskalacja w obliczu blokady (Sponsor w akcji)
+1. Pół roku później powtarza się sytuacja – dział IT blokuje wdrożenie, bo "Mają inne priorytety".
+2. PM nie błaga dyrektora IT. PM dzwoni bezpośrednio do Sponsora (Wiceprezesa) i mówi: "Sponsorze, projekt, który masz obiecać Zarządowi na styczeń, stoi. IT nas blokuje".
+3. Sponsor podnosi słuchawkę, dzwoni do dyrektora IT (podległego mu służbowo) i nakazuje priorytetyzację wdrożenia. IT wydaje serwery w godzinę. Projekt rusza dalej.
 
-### Co to zmienia w pracy
-
-W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
-
-### Gdy tego zabraknie
-
-Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Różnica między Klientem a Sponsorem (Kto płaci). Młodzi PM-owie to mylą. Jeśli budujesz aplikację dla studentów, to student jest "Użytkownikiem". "Klientem" (Odbiorcą biznesowym) jest Dział Sprzedaży, który wymyślił aplikację. Ale **Sponsorem** jest ten, kto położył na stół 5 milionów ze swojego budżetu, żeby ta aplikacja w ogóle mogła powstać. PM może pokłócić się z programistą, może nawet nie zgodzić się z Działem Sprzedaży, ale Sponsora musi słuchać, bo Sponsor ma moc "wyjęcia wtyczki z kontaktu" i zamknięcia całego projektu w jeden dzień.
+2. Eskalacja jako narzędzie robocze (Nie donoszenie). Zespół IT często nienawidzi słowa "Eskalacja", bo kojarzy im się to z pójściem do szefa na skargę. PM musi odczarować to pojęcie. Jeśli od 2 tygodni nikt w firmie zewnętrznej nie akceptuje nam umowy na dostawy plastiku – to nie jest wina PM-a. PM bierze telefon, dzwoni do Sponsora i "eskaluje ryzyko". Użycie Sponsora to użycie najcięższej broni politycznej w korporacji. Sponsor ma siłę (Władzę/Autorytet), której PM z definicji nie posiada na swoim stanowisku operacyjnym.
+3. Zarządzanie niewidzialnym Sponsorem. Największy koszmar PM-a to tzw. "Sponsor widmo". Pojawia się na gali rozpoczęcia projektu, przecina wstęgę, a potem znika na rok. Gdy projekt wybucha, nagle Sponsor wraca i zwalnia PM-a. Dobry PM zmusza Sponsora do pracy przez Komitet Sterujący (Steering Committee). Wymusza wpisanie mu do kalendarza na siłę spotkań raz w miesiącu, gdzie przez 15 minut pokazuje mu status projektu (Czerwony/Żółty/Zielony). Sponsor musi być zmuszany do podejmowania decyzji na piśmie, by PM miał dowód, że kierownictwo akceptowało ryzyka na bieżąco.
 
 
 ## Gdzie to się pojawia

@@ -22,24 +22,26 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Uruchomienie publicznego generatora grafik AI na stronie start-upu
 
-Portal klienta ma wysłać zamówienie do ERP, pobrać status płatności i pokazać klientowi numer przesyłki. Na demo wszystko można zasymulować, ale produkcja wymaga formatów danych, obsługi błędów, limitów i monitoringu. „DoW” pokazuje, który element techniczny trzeba doprecyzować.
+#### Krok 1: Problem nagłego skoku kosztów infrastruktury
+1. Firma uruchamia innowacyjną funkcję: użytkownik wpisuje w aplikacji "Narysuj mi wymarzony dom", a silnik AI generuje obraz z chmury (korzystając z API np. OpenAI DALL-E, płacąc 0.04 USD za każdy wygenerowany obraz).
+2. Rano pierwszego dnia PM widzi, że konto w chmurze zostało obciążone kwotą 4000 USD.
+3. Okazuje się, że atakujący użył bota (prostego skryptu) i wysłał w ciągu nocy 100 000 żądań do darmowego formularza na stronie. Celem nie było zniszczenie serwera (tradycyjny atak DDoS), ale uderzenie w finanse firmy (Denial of Wallet).
 
-### Jak to wygląda w praktyce
+#### Krok 2: Ograniczenie zużycia na poziomie interfejsu i warstwy sieciowej
+1. PM zwołuje pilne spotkanie z zespołem DevOps/Security.
+2. Zespół nakłada regułę "Rate Limiting" w bramie API (API Gateway). Od teraz z jednego adresu IP (lub konta) można wysłać zapytanie o obraz AI maksymalnie 5 razy na godzinę. Zabezpiecza to przed najprostszą automatyzacją.
+3. Na samym interfejsie użytkownika zaimplementowany zostaje system autoryzacji z mechanizmem CAPTCHA, odsiewający najtańsze masowe boty.
 
-1. Architekt zapisuje kontrakt techniczny albo diagram przepływu danych.
-2. Developerzy uzgadniają formaty, kody błędów i retry.
-3. QA testuje przypadki brzegowe, a nie tylko ścieżkę szczęśliwą.
-4. DevOps dodaje monitoring, logi i alerty dla produkcji.
+#### Krok 3: Nakładanie twardych limitów budżetowych (Hard Caps) w samej chmurze
+1. Zespół wdraża drugą, jeszcze ważniejszą blokadę. W panelu chmury (np. w AWS lub na portalu dostawcy AI) ustawia twardy, nieprzekraczalny miesięczny limit wydatków (Hard Cap Billing) na kwotę 2000 USD.
+2. Jeśli atakującemu uda się obejść filtry sieciowe, po przekroczeniu kwoty 2000 USD, API chmury całkowicie odłączy usługę. Użytkownicy zobaczą komunikat "Usługa tymczasowo niedostępna", ale firma uniknie bankructwa.
 
-### Co to zmienia w pracy
-
-W praktyce hasło przekłada technologię na kontrakt pracy: dane wejściowe, format, błędy, limity, bezpieczeństwo i odpowiedzialność systemów. Dzięki temu rozwiązanie jest możliwe do utrzymania, a nie tylko do pokazania w demo.
-
-### Gdy tego zabraknie
-
-Bez tego integracja działa w prezentacji, ale na produkcji zaczyna gubić dane, ukrywać błędy albo wymagać ręcznego ratowania.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Planowanie "Denial of Wallet" w macierzy ryzyk biznesowych we wszystkich projektach GenAI. Ponieważ wywołania modeli LLM są wciąż nieproporcjonalnie droższe od klasycznego ruchu serwerowego, tradycyjne zabezpieczenia infrastruktury są niewystarczające. PM musi weryfikować, czy "Rate Limiting" istnieje przed pierwszym Go-Live'm.
+2. Instalowanie wielostopniowych alarmów budżetowych (Budget Alerts) zamiast polegania tylko na księgowości. PM nie może dowiedzieć się o ataku pod koniec miesiąca z faktury. System musi wysłać SMS/e-mail (Alert w chmurze), gdy budżet dzienny przekroczy 50%, 80% i 100% zakładanego zużycia, pozwalając na szybką ręczną interwencję.
+3. Zrozumienie różnicy w motywacjach ataku. W klasycznym ataku "DDoS" atakujący chce obalić witrynę z powodów ideologicznych/konkurencyjnych (żąda wielkiej mocy botnetu). W DoW często ataki wykonują tzw. "Scrapery" (np. firma konkurencyjna budująca własny model używa zasobów ofiary do generowania swoich danych treningowych na jej koszt).
 
 
 ## Gdzie to się pojawia

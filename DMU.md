@@ -22,24 +22,29 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Próba sprzedaży i wdrożenia platformy chmurowej (SaaS) w korporacji logistycznej
 
-Firma sprzedaje platformę SaaS do sieci usługowej. Użytkownicy chcą krótszej obsługi zgłoszeń, CFO pyta o zwrot z inwestycji, IT wymaga SSO, a COO będzie podpisywał umowę. „DMU” pomaga prowadzić sprzedaż przez realny proces decyzyjny, nie przez samo demo produktu.
+#### Krok 1: Błędne skupienie się tylko na Inicjatorze
+1. Account Manager świetnie dogaduje się z Dyrektorem IT klienta. IT jest zachwycone interfejsem i szybkością aplikacji. Account uważa, że projekt jest sprzedany.
+2. Mijają dwa miesiące, ale nikt nie podpisuje kontraktu, a dyrektor IT przestaje odpisywać.
+3. PM diagnozuje problem: sprzedaż skupiła się na jednym człowieku, zapominając, że w enterprise decyzje kupuje całe DMU (Decision Making Unit), z którego każdy ma sprzeczne cele.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Mapowanie ról w komitecie decyzyjnym (DMU Mapping)
+PM razem z zespołem rozpisuje układ sił u klienta na stole rozwijając uczestników komitetu:
+1. **User (Użytkownicy końcowi)**: Kierowcy ciężarówek. Chcą tylko dużych przycisków w aplikacji.
+2. **Influencer (Ekspert techniczny)**: Główny architekt bezpieczeństwa. Nie kupi niczego, co nie ma szyfrowania AES-256. To on może zablokować proces na etapie analizy ryzyka.
+3. **Buyer (Kupujący/Zakupy)**: Szef działu Procurement. Zupełnie nie obchodzą go funkcje aplikacji, zależy mu na renegocjacji stawek za licencje, by zrealizować roczny KPI cięcia kosztów operacyjnych.
+4. **Decider (Decydent główny/Sponsor)**: Członek Zarządu (CFO). Podpisze czek tylko, jeśli zobaczy konkretny czas zwrotu z inwestycji (ROI) w 12 miesięcy.
 
-1. Handlowiec mapuje decydentów, kryteria wyboru i ryzyka zakupu.
-2. Pre-sales wiąże funkcje produktu z problemem klienta.
-3. Customer success sprawdza, czy obietnice da się utrzymać po wdrożeniu.
-4. Następny krok ma właściciela, datę i oczekiwany rezultat.
+#### Krok 3: Prowadzenie negocjacji i dopasowanie przekazu (Targeted Communication)
+1. Zamiast męczyć Dyrektora IT kolejnymi prezentacjami ładnych wykresów, PM organizuje osobne działania.
+2. Do działu "Zakupów" wysyła Excela z kalkulatorem TCO (Total Cost of Ownership). Do "Architekta bezpieczeństwa" przekazuje 40-stronicowy dokument audytu (Whitepaper), uspokajając jego obawy. "Użytkownikom końcowym" daje środowisko testowe.
+3. Zaadresowanie potrzeb poszczególnych "Głów" tego smoka, jakim jest DMU, odblokowuje formalną decyzję zakupową (Sign-off) i projekt może wreszcie wystartować.
 
-### Co to zmienia w pracy
-
-W praktyce hasło przesuwa rozmowę z prezentacji funkcji na decyzję zakupową klienta: problem, wartość, decydenci, timing i ryzyko braku działania. Dzięki temu sprzedaż wie, czy prowadzi realną szansę, czy tylko miłą rozmowę.
-
-### Gdy tego zabraknie
-
-Bez tego rozmowa schodzi na funkcje produktu, a nie na problem, budżet, ryzyko decyzji i realną ścieżkę zakupu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Identyfikacja "Sabotażystów" (Detractors) wewnątrz DMU. Ktoś w firmie klienta (np. stary administrator) z pewnością straci część władzy po wdrożeniu nowego systemu. PM musi szybko namierzyć tę osobę i zarządzić jej oporem, zanim "ukręci" ona cały proces decyzyjny od wewnątrz.
+2. Zapytanie wprost o strukturę decyzyjną. PM lub Handlowiec nie powinien zgadywać, tylko zapytać wprost: "Kto oprócz Pana musi podpisać się pod tą decyzją na etapie prawnym i finansowym?". Brak świadomości o ukrytym prawniku, który nagle pojawia się w 9 miesiącu rozmów, zatapia wiele projektów B2B.
+3. Dopasowanie języka do persony. PM nie opowiada na spotkaniu komitetu sterującego (C-level) o "świetnej architekturze mikroserwisów", lecz o "skalowalności biznesowej i oszczędnościach", ponieważ do Decydentów mówi się twardym językiem finansów i ryzyk.
 
 
 ## Gdzie to się pojawia

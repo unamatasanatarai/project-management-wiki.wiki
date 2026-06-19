@@ -24,24 +24,24 @@ PM w swoich timesheetach lub systemach finansowych (np. SAP) musi konfigurować 
 
 ## Przykład z projektu
 
-### Sytuacja
+### Budowa własnej infrastruktury vs przeniesienie aplikacji do Chmury (AWS)
 
-Firma kupuje system ERP i musi zdecydować, co jest inwestycją, a co kosztem operacyjnym. Licencja wdrożeniowa, konfiguracja i migracja mogą trafić do CAPEX, a utrzymanie, hosting i support do OPEX. Ten podział wpływa na budżet, księgowość i zgodę CFO.
+#### CAPEX — Capital Expenditure (Wydatki Inwestycyjne)
+1. Zamiast płacić abonamenty, firma decyduje się na tradycyjny zakup własnych serwerów za 500 000 zł i oprogramowania bazodanowego za 200 000 zł.
+2. Sprzęt trafia na "księgi", powiększając majątek firmy (Asset), po czym podlega powolnej amortyzacji rozłożonej np. na 5 lat. Wymaga zgody zarządu na wielki jednorazowy zastrzyk gotówki przed startem projektu.
 
-### Jak to wygląda w praktyce
+#### OPEX — Operational Expenditure (Wydatki Operacyjne)
+1. Firma zmienia zdanie i zamiast kupować blaszane serwery (CAPEX), kupuje moc obliczeniową "na godziny" w Amazon Web Services (AWS).
+2. Koszt nie wymaga jednorazowego przelewu na 700 000 zł. Faktura przychodzi co miesiąc na 15 000 zł w ramach kosztów utrzymania biznesu, podobnie jak rachunek za prąd czy sprzątanie biura.
 
-1. Powstaje arkusz kontroli kosztów.
-2. Powstaje forecast EAC/ETC.
-3. Powstaje rejestr CR-ów.
-4. Powstaje porównanie plan vs actual.
+#### Wybór między modelami
+1. Model CAPEX chroni firmę przed nagłymi podwyżkami stawek od dostawcy (bo serwer "stoi w szafie"), ale sprzęt zestarzeje się za 5 lat.
+2. OPEX daje niesamowitą elastyczność (tzw. skalowalność). Jeśli projekt upadnie po 2 miesiącach, firma po prostu przestaje płacić abonament za serwery (AWS), bez zostawania z magazynem drogiego sprzętu, którego nikt nie chce odkupić.
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia rozmowę o pieniądzach w konkret: koszt bazowy, odchylenie, forecast, fakturę albo wpływ zmiany na marżę. Dzięki temu PM może ostrzec sponsora wcześniej, zamiast tłumaczyć przekroczenie po fakcie.
-
-### Gdy tego zabraknie
-
-Projekt wygląda statusowo dobrze, ale marża znika w drobnych zmianach, niedoszacowanych testach i niepilnowanych fakturach.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Dbanie o klasyfikowanie pracy zespołu. Godziny dewelopera poświęcone na budowę nowej funkcji (New Feature) są często księgowane jako CAPEX (inwestycja w rozwój produktu), a czas poświęcony na łatanie bugów jako OPEX (utrzymanie). Błędne raportowanie może ściągnąć na firmę audyt.
+2. Zrozumienie, że łatwiej zdobyć u Sponsora mały budżet miesięczny (OPEX) niż jedną ogromną fakturę (CAPEX). Projekt przejścia do chmury (Cloud Migration) jest z reguły przesunięciem środków CAPEX w kierunku OPEX.
+3. Planowanie architektury tak, aby unikać przypadkowych kosztów w modelu OPEX (np. niefiltrowane bazy danych w chmurze generujące gigantyczne faktury przez nadmiarowe zapytania).
 
 ## Gdzie to się pojawia
 

@@ -32,24 +32,28 @@ Technical Lead nie powinien być jedyną osobą piszącą trudny kod. Powinien t
 
 ## Przykład z projektu
 
-### Sytuacja
+### "Strażnik Kodu" kontra Wymagania Biznesowe
 
-W projekcie platformy self-service jest kilkanaście osób: biznes, UX, backend, frontend, QA, architektura, security i klient. „Technical Lead / Architect” nie oznacza tytułu na slajdzie, tylko zestaw decyzji, odpowiedzialności i momentów, w których ta rola musi być dostępna.
+#### Krok 1: Anarchia Technologiczna (Zespół bez wizji)
+1. Start-up zaczyna budować innowacyjną aplikację. Jest 5 bardzo zdolnych programistów i Project Manager z tłem biznesowym.
+2. PM mówi: "Potrzebuję systemu rekomendacji na piątek". 
+3. Ponieważ nie ma wyznaczonego **Technical Leada**, jeden programista pisze to w Pythonie ("Bo szybciej"), drugi wyciąga dane z bazy MySQL ("Bo tak umie"), a trzeci stawia do tego infrastrukturę na Amazonie (AWS). 
+4. Po pół roku projekt to informatyczne "Frankenstein" ("Spaghetti Code"). Kiedy odchodzi jeden programista, nikt inny nie potrafi zmodyfikować jego kodu. Projekt utyka, dług techniczny niszczy budżet.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Powołanie Technical Leada (Architekta Projektu)
+1. Firma zatrudnia wreszcie twardego, bardzo doświadczonego **Tech Leada**.
+2. Wchodzi na spotkanie i mówi: "Stop. Od dzisiaj ucinamy anarchię. Cały backend będzie pisany w Node.js, używamy bazy Postgres, a wszystko wdrażamy w oparciu o Docker. Kto użyje innej technologii bez mojej zgody, jego kod nie wejdzie na produkcję (Zablokuje go w procesie Pull Request)".
+3. Zespół na początku narzeka na narzucony "reżim", ale po miesiącu okazuje się, że ujednolicenie przyspieszyło pracę trzykrotnie. Kiedy jeden programista idzie na urlop, drugi bez problemu przejmuje jego ustandaryzowany kod.
 
-1. Rola ma przypisany obszar odpowiedzialności w RACI.
-2. Zespół wie, które decyzje ta osoba może podjąć samodzielnie.
-3. Plan uwzględnia dostępność, zastępstwo i momenty akceptacji.
-4. Eskalacje trafiają do właściciela decyzji, a nie do „całego zespołu”.
+#### Krok 3: Zabezpieczanie Długu Technicznego (Tech Lead jako Weto dla PM-a)
+1. PM, będący pod presją inwestora mówi: "Chłopaki, ominijmy testy bezpieczeństwa modułu płatności, klient chce to rzucić na rynek do końca tygodnia!".
+2. Zwykły programista by się ugiął, ale **Tech Lead** staje na drodze PM-a: "Nakładam weto technologiczne. Jeśli wypuścimy płatności bez szyfrowania, wyciek danych zamknie nam firmę za miesiąc. Mówię to z autorytetu Głównego Architekta tego rozwiązania. Wymagam 3 dni na refaktoryzację kodu".
+3. PM (mądry menedżer) poddaje się tej decyzji, eskaluje do Sponsora i mówi: "Decyzją Tech Leada musimy przesunąć wdrożenie ze względów bezpieczeństwa". Projekt wchodzi 3 dni później, ale bezpiecznie.
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia stanowisko w odpowiedzialność: wiadomo, jakie decyzje należą do tej roli, kiedy jest potrzebna i gdzie kończy się jej mandat. Bez tego projekt ma ludzi, ale nie ma właścicieli decyzji.
-
-### Gdy tego zabraknie
-
-Bez tego praca wygląda na obsadzoną, ale decyzje krążą między ludźmi i blokują delivery.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Symbioza Sił (Wzajemne Blokowanie i Zaufanie). W najlepszych projektach relacja PM i Tech Lead przypomina podział władzy na Wykonawczą i Sądowniczą. PM ciągnie do przodu z "Bathem" i krzyczy: "Szybciej, czas, budżet, dowozić funkcje biznesowe!". Tech Lead działa jak Hamulec Bezpieczeństwa: "Zwolnij, ten kod jest fatalny, baza danych za tydzień wybuchnie, musimy poprawić architekturę". To naturalne, że te dwie role się ścierają. Młodzi PM-owie obrażają się, gdy Tech Lead im blokuje wdrożenia. Stary, doświadczony PM wie, że Tech Lead ubezpiecza go przed odpowiedzialnością karną/cywilną za wycieki i błędy krytyczne aplikacji. PM decyduje "Co i Kiedy", a Tech Lead całkowicie i dyktatorsko rządzi "Jakim kodem/narzędziami" (Perspektywa Jak).
+2. Eskalacje "Człowiek vs Maszyna" na Steering Committee. Czasami w projekcie dochodzi do ściany, gdzie interes biznesowy zderza się twardo z wymogami bezpieczeństwa architektonicznego. Nie staraj się go przekrzyczeć hierarchią. Jeśli wejdziesz z Tech Leadem na otwartą wojnę na spotkaniu całego zarządu, to przegrasz, bo on rzuci żargonem ("Infrastruktura nie ma georedundancji"), a zarząd uwierzy jemu jako Ekspertowi. Zawsze wcześniej omawiaj z Tech Leadem ryzyka biznesowo i idźcie na Zarząd z kompromisem: "Zarządzie, wdrażamy w niedzielę połowę funkcji z obniżonym poziomem dostępności (Decyzja Tech Leada), ale za to gwarantujemy kampanię z logowaniami (Wymóg PM-a)".
+3. Odciążanie Tech Leada z biurokracji organizacyjnej. Genialny, wybitny architekt nie chce prowadzić spotkań z dostawcami wody, wypełniać raportów urlopowych dla Juniorów ani rysować wykresów Gantta. Twój Tech Lead kosztuje firmę bardzo drogo na godzinę. Kiedy PM chroni go przed całą administracyjną "papierologią" i kłótniami w Dziale Finansów na temat fakturowania sprzętu, Tech Lead zyskuje czas na myślenie i optymalizację algorytmów na wagę złota. Dla swojego Tech Leada powinieneś być "Barierą Ochronną" przed tzw. Business Bullshitem z reszty korporacji.
 
 
 ## Gdzie to się pojawia

@@ -22,24 +22,27 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### AI, które nie widzi danych z dysku
 
-Firma wdraża asystenta AI dla supportu. Model ma podpowiadać odpowiedzi, ale nie może sam obiecywać zwrotu pieniędzy, zmieniać statusu reklamacji ani cytować nieaktualnej procedury. „MCP” pokazuje, gdzie w rozwiązaniu jest kontrola, kontekst, test lub granica automatyzacji.
+#### Krok 1: Wdrożenie AI "ślepego" na firmowe pliki
+1. Firma wdraża lokalny model językowy dla programistów, żeby pomagał pisać kod. 
+2. Programista prosi model: "Zaktualizuj kod z pliku `user_service.py`". Model odpisuje: "Nie mam dostępu do Twojego pliku, proszę, wklej mi cały kod tutaj".
+3. Kopiowanie i wklejanie plików ręcznie okazuje się tak uciążliwe, że zespół po dwóch dniach wraca do starego sposobu pracy, porzucając narzędzie AI.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Konfiguracja połączenia za pomocą MCP
+1. Architekt wdraża "Model Context Protocol" (MCP). Zamiast zmuszać programistę do wklejania danych, MCP działa jak bezpieczny most między narzędziem AI a komputerem użytkownika.
+2. Architekt konfiguruje lokalny Serwer MCP, który dostaje ścisłe uprawnienia: "Możesz tylko czytać pliki z folderu `/projects/backend`". 
+3. Programista w swoim IDE używa Klienta AI, który komunikuje się z tym serwerem używając standardu MCP.
 
-1. Owner procesu określa, które decyzje zostają u człowieka.
-2. Zespół przygotowuje prompt, źródła kontekstu i zestaw testów jakości.
-3. Odpowiedzi modelu są logowane razem ze źródłami i poprawkami konsultanta.
-4. Ryzykowne przypadki trafiają do eksperta zamiast do automatycznej odpowiedzi.
+#### Krok 3: Praca w pełnym kontekście
+1. Teraz programista prosi: "Znajdź błąd w logowaniu". 
+2. Klient AI wysyła zapytanie przez MCP. Serwer MCP bezpiecznie skanuje lokalne pliki i przesyła je do modelu w ustandaryzowanym formacie (Prompt + Kontekst z pliku). 
+3. Model błyskawicznie podaje poprawkę bez wymuszania kopiowania czegokolwiek. Narzędzie staje się realnym ułatwieniem.
 
-### Co to zmienia w pracy
-
-W praktyce hasło pokazuje, gdzie w rozwiązaniu AI jest kontekst, kontrola człowieka, test jakości i granica automatyzacji. To chroni przed pewnie brzmiącą odpowiedzią modelu, która nie ma oparcia w danych lub procedurze.
-
-### Gdy tego zabraknie
-
-Bez tego AI brzmi sprawnie, ale może działać poza procedurą, powielać błędy albo podejmować decyzje bez mandatu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Koniec "Kopiuj-Wklej" w GenAI. Kiedy PM słyszy na spotkaniu, że "Ludzie nie używają naszego drogiego narzędzia AI, bo muszą ręcznie przeklejać dane", powinien natychmiast zapytać o możliwość integracji. MCP to standard branżowy stworzony po to, żeby modele mogły bezpiecznie i automatycznie zasysać dane z dysków (Google Drive, bazy SQL, lokalny komputer) bezpośrednio do okna czatu.
+2. Bezpieczeństwo i uprawnienia (Permissions). GenAI samo w sobie jest niebezpieczne, jeśli da się mu dostęp "do wszystkiego". Siłą MCP jest rozdzielenie Modelu (który "myśli") od Serwera MCP (który "ma dostęp do danych"). PM wdrażający takie rozwiązanie w korporacji może łatwo uzyskać zgodę działu Security, udowadniając: "Model jest w chmurze, ale pliki wyciąga tylko nasz lokalny, zablokowany serwer MCP, który może wejść tylko do jednego folderu i to w trybie Read-Only".
+3. Jedno połączenie, wiele narzędzi. Przed MCP każda aplikacja AI (np. ChatGPT, Claude) wymagała osobnego, dedykowanego podłączenia (API/Pluginu) do każdej bazy danych (np. do GitHuba i Jiry osobno). PM zarządzający architekturą IT uczy się teraz, że tworząc JEDEN serwer MCP dla Jiry, może do niego łatwo podpiąć dowolne, nowoczesne oprogramowanie AI używane w firmie bez konieczności kupowania lub pisania nowych integracji.
 
 
 ## Gdzie to się pojawia

@@ -33,24 +33,24 @@ DevOps nie powinien być ostatnią osobą wołaną przed wdrożeniem. Jego praca
 
 ## Przykład z projektu
 
-### Sytuacja
+### Eliminacja "ręcznych" wdrożeń i ustabilizowanie działania sklepu internetowego
 
-W projekcie platformy self-service jest kilkanaście osób: biznes, UX, backend, frontend, QA, architektura, security i klient. „DevOps Engineer” nie oznacza tytułu na slajdzie, tylko zestaw decyzji, odpowiedzialności i momentów, w których ta rola musi być dostępna.
+#### Krok 1: Wypuszczenie kodu obarczone błędem ludzkim
+1. Sklep internetowy wydaje nowe funkcje (Release) w każdy piątek o 2:00 w nocy. Główny programista loguje się po kolei na 5 serwerów, kopiuje pliki ręcznie, restartuje usługi i modyfikuje bazę danych.
+2. Przy jednym wdrożeniu programista myli się przy kopiowaniu pliku konfiguracyjnego. Sklep przestaje działać (Downtime) na 4 godziny w sobotę rano, firma traci setki tysięcy złotych, a klient krzyczy na PM-a.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Zatrudnienie i działania inżyniera DevOps
+1. W zespole pojawia się Inżynier DevOps. Jego celem nie jest "pisanie ładnych widoków w aplikacji", lecz naprawa sposobu, w jaki ta aplikacja trafia na produkcję.
+2. Buduje on system Ciągłej Integracji i Ciągłego Wdrażania (CI/CD Pipeline). Od teraz nikt nie ma fizycznego dostępu do produkcyjnych maszyn.
 
-1. Rola ma przypisany obszar odpowiedzialności w RACI.
-2. Zespół wie, które decyzje ta osoba może podjąć samodzielnie.
-3. Plan uwzględnia dostępność, zastępstwo i momenty akceptacji.
-4. Eskalacje trafiają do właściciela decyzji, a nie do „całego zespołu”.
+#### Krok 3: Automatyzacja, powtarzalność i wygoda (Zero Downtime)
+1. Kiedy programista kończy zadanie i wciśnie przycisk "Merge" (Scal), skrypt napisany przez DevOpsa automatycznie testuje kod, buduje z niego wirtualną "paczkę" (np. obraz Docker) i bezszelestnie, krok po kroku podmienia aplikację na nową wersję.
+2. Od teraz nowe funkcje są wypuszczane w środę w samo południe, użytkownicy nawet tego nie zauważają, a sklep nie traci klientów.
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia stanowisko w odpowiedzialność: wiadomo, jakie decyzje należą do tej roli, kiedy jest potrzebna i gdzie kończy się jej mandat. Bez tego projekt ma ludzi, ale nie ma właścicieli decyzji.
-
-### Gdy tego zabraknie
-
-Bez tego praca wygląda na obsadzoną, ale decyzje krążą między ludźmi i blokują delivery.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Traktowanie DevOpsa jako "mnożnika siły zespołu" (Force Multiplier). Czas inżyniera DevOps często "nie dowozi widocznych dla biznesu przycisków na ekranie". PM musi bronić jego czasu w sprincie przed Sponsorem, tłumacząc, że dzięki tej infrastrukturze pozostałych 5 programistów pracuje o 30% szybciej.
+2. Skierowanie DevOpsa na tworzenie systemów monitoringu. To DevOps powinien skonfigurować logi (np. w Datadog, Kibana) i powiadomienia (Alerts) na Slacku, tak aby Zespół budził się do naprawy awarii na 5 minut po jej wystąpieniu, a nie na drugi dzień rano z telefonu od prezesa klienta.
+3. Wymaganie infrastruktury jako kodu (IaC - Infrastructure as Code). Kiedy serwer w chmurze ulega uszkodzeniu, zespół nie powinien go konfigurować ręcznie przez dwa dni. DevOps musi umieć powołać nowe środowisko całkowicie z zapisanego w repozytorium kodu w 15 minut (np. Terraform/Ansible).
 
 
 ## Gdzie to się pojawia

@@ -26,24 +26,26 @@ Typowe dobre praktyki przy tworzeniu dashboardów:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Raportowanie dla zarządu w programie transformacji cyfrowej
 
-Program ma pięć strumieni: integracje, migrację, UX, szkolenia i compliance. Każdy raportuje inaczej, więc sponsor widzi aktywność, ale nie widzi realnego wpływu opóźnień. „Dashboard” pomaga zbudować wspólny obraz stanu projektu.
+#### Krok 1: Problem z rozproszonymi danymi (Data Silos)
+1. Program składa się z 5 projektów (np. ERP, CRM, E-commerce, BI, HR).
+2. Każdy z pięciu PM-ów wysyła swój własny, 10-stronicowy raport w Wordzie lub Excelu w piątek po południu.
+3. Komitet Sterujący (Zarząd) nie czyta tych 50 stron, więc na spotkaniach zadaje w kółko te same pytania o status całego programu.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Zbudowanie jednego źródła prawdy (Single Source of Truth)
+1. PMO decyduje się wdrożyć interaktywny "Dashboard" w narzędziu typu PowerBI, Tableau lub Jira Dashboard.
+2. Zamiast pisać tekst, PM-owie aktualizują tylko surowe dane w systemie źródłowym (np. status na czerwony, procent budżetu).
+3. Dashboard automatycznie agreguje te liczby. Zawiera 4 główne sekcje: Kondycja finansowa (Burn-rate), Status kluczowych kamieni milowych (RAG status), Top 5 ryzyk programu oraz Dostępność zasobów krytycznych.
 
-1. PMO ustala jeden rytm raportowania i wspólne progi statusu.
-2. Decyzje, akcje, ryzyka i problemy mają ownerów oraz terminy.
-3. Status pokazuje trend i wpływ, a nie tylko listę wykonanych zadań.
-4. Komitet sterujący dostaje tematy wymagające decyzji, nie kronikę pracy zespołu.
+#### Krok 3: Wykorzystanie do podejmowania decyzji (Data-Driven Decisions)
+1. Na spotkaniu Komitetu Sterującego nikt nie prezentuje slajdów. Sponsorzy patrzą na ekran, gdzie "Projekt E-commerce" świeci się na czerwono w sekcji "Budżet".
+2. Dyskusja natychmiast skupia się na rozwiązaniu tego jednego problemu, ignorując 4 zielone projekty. Zapadają szybkie decyzje o przesunięciu środków z innych puli.
 
-### Co to zmienia w pracy
-
-W praktyce hasło buduje wspólny obraz stanu projektu: decyzje, działania, ryzyka, problemy i odchylenia są widoczne w jednym rytmie raportowania. Sponsorzy dostają sygnał do decyzji, a nie kronikę aktywności.
-
-### Gdy tego zabraknie
-
-Bez tego projekt może świecić na zielono w raporcie, mimo że decyzje, zależności i ryzyka przesuwają termin.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Zasada "Mniej znaczy więcej". Największym błędem jest robienie "choinki" z Dashboardu – wrzucanie tam setek nieczytelnych wykresów, bo "narzędzie na to pozwala". PM musi dbać o to, by raport odpowiadał na maksymalnie 3-4 najważniejsze pytania biznesu na pierwszy rzut oka.
+2. Definiowanie "kolorów" (RAG). Dashboard jest bezużyteczny, jeśli PM nie zdefiniuje twardo, co oznacza czerwony status. (np. "Czerwony = opóźnienie > 10% budżetu"). W przeciwnym razie jeden PM da żółty, bo ma katar, a drugi da zielony, pomimo że spłonęła mu serwerownia.
+3. Automatyzacja zasilania. Jeśli PM musi spędzać 4 godziny w tygodniu na ręcznym kopiowaniu danych do Dashboardu (robienie tzw. "Dashboardu z Excela wklejonego do PowerPointa"), to nie jest to Dashboard, lecz tylko bardzo drogi obrazek.
 
 
 ## Gdzie to się pojawia

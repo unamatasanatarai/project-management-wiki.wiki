@@ -22,24 +22,27 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Wdrażanie asystenta diagnozy uszkodzeń na linii montażowej
 
-Firma wdraża asystenta AI dla supportu. Model ma podpowiadać odpowiedzi, ale nie może sam obiecywać zwrotu pieniędzy, zmieniać statusu reklamacji ani cytować nieaktualnej procedury. „Multimodalność” pokazuje, gdzie w rozwiązaniu jest kontrola, kontekst, test lub granica automatyzacji.
+#### Krok 1: Wąskie gardło opisu tekstowego i frustracja pracowników (Text-only limit)
+1. Firma produkcyjna wdraża nowoczesny system "Zgłaszania awarii" na linii produkcyjnej telewizorów. Zespół inżynierów wybudował tradycyjnego Chatbota opartego na starych modelach LLM (Large Language Models), który operuje wyłącznie na tekście (Unimodalność).
+2. Kiedy panel wyjeżdża z fabryki pęknięty, pracownik musi wpisać na klawiaturze: "Płyta boczna posiada pęknięcie na prawym rogu o głębokości ok 4 mm z ułamanym tranzystorem P4". Zajmuje to pracownikowi na stojąco 5 minut.
+3. Chatbot (AI) ma z tym problem, nie potrafi przyporządkować "Prawego rogu" do poprawnego podzespołu w instrukcji producenta, co kończy się ciągłym wzywaniem ludzkich inżynierów przez krótkofalówkę. Oszczędność czasu z AI wynosi zero, PM otrzymuje zadanie usprawnienia procesu.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wykorzystanie modelu Multimodalnego (Multimodal AI)
+1. PM z Architektem Systemowym podmieniają silnik sztucznej inteligencji na platformę najnowszej generacji obsługującą formaty wielowymiarowe (Multimodal), czyli taką, która jednocześnie rozumie tekst, wizję (zdjęcia), audio (dźwięk) w jednym czasie rzeczywistym.
+2. Zamiast stawiać terminal z klawiaturą, PM projektuje aplikację mobilną z wielkim przyciskiem nagrywania u każdego inspektora BHP.
+3. Pracownik zdejmuje pęknięty panel telewizora z taśmy, naciska "Nagraj", robi zdjęcie komórką, na które rzuca jedno krótkie zdanie, mówiąc do telefonu w głośnej hali: "Hej systemie, spójrz tu na krawędź obok kabla, to cholerstwo znowu się upaliło, zgłoś to na gwarancję jako uszkodzenie elektroniki". Pracownik spędza na tej operacji 5 sekund.
 
-1. Owner procesu określa, które decyzje zostają u człowieka.
-2. Zespół przygotowuje prompt, źródła kontekstu i zestaw testów jakości.
-3. Odpowiedzi modelu są logowane razem ze źródłami i poprawkami konsultanta.
-4. Ryzykowne przypadki trafiają do eksperta zamiast do automatycznej odpowiedzi.
+#### Krok 3: Analiza i automatyzacja na podstawie danych wielowymiarowych (Cross-modal inference)
+1. Serwer Multimodalnego AI przyjmuje te dane w czasie mikrosekund i spina to ze sobą. "Patrzy" na przesłane przez robotnika zdjęcie. Lokalizuje optycznie na obwodzie scalonym zwęglony kabel. Jednocześnie czyta transkrypcję głosu (Audio-to-Text). Model odfiltrowuje wyraz "cholerstwo", wyciąga słowo "upaliło" oraz "uszkodzenie elektroniki".
+2. System AI łączy w locie kropki między zdjęciem a tekstem: rozumie na podstawie zdjęcia, że kabel jest od modułu Zasilacza, rozumie z głosu, że "upaliło" to incydent podpięty pod kartę Serwisową "Przepięcia elektryczne".
+3. AI bezbłędnie wypełnia za pracownika trzystronicowy formularz zwrotowy Jira i wysyła go automatycznie mailem do oddziału dostawcy części w Chinach z dopiętym jako załącznik i okraszonym kołem zdjęciem wady. Fabryka przyspiesza w obsłudze zwrotów o 300%.
 
-### Co to zmienia w pracy
-
-W praktyce hasło pokazuje, gdzie w rozwiązaniu AI jest kontekst, kontrola człowieka, test jakości i granica automatyzacji. To chroni przed pewnie brzmiącą odpowiedzią modelu, która nie ma oparcia w danych lub procedurze.
-
-### Gdy tego zabraknie
-
-Bez tego AI brzmi sprawnie, ale może działać poza procedurą, powielać błędy albo podejmować decyzje bez mandatu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Łączenie warstw do weryfikacji tożsamości. W dużych projektach finansowych (np. aplikacje ubezpieczeniowe FinTech) PM nie musi ufać tylko jednej ścieżce analizy. Wykorzystuje potęgę Multimodalności w tzw. weryfikacji 360-stopni: Gdy klient dzwoni z oświadczeniem stłuczki, AI słucha jego głosu weryfikując biometrię głosu i stres w tonacji (Audio), jednocześnie skanując i czytając przysłany PDF ze zdjęciem dowodu osobistego (Tekst OCR + Vision). Łącząc w ułamku sekundy analizę emocji, mowy, twarzy i tekstu - PM stawia barierę przeciwko wyłudzeniom, (tzw. Fraud Detection), o którą w epoce tylko tekstowych baz danych musiał walczyć latami.
+2. Zarządzanie zbiorem kosztów danych (Cloud Cost / Token limits). Multimodalność jest niesamowicie zasobożerna i potężnie obciąża serwery. Wysyłanie tekstowego polecenia do OpenAI to koszt miligroszy. Wymaganie od modelu przetwarzania minuty nagrania wideo do przeanalizowania na klatki (Video-To-Text/Vision) za każdym uderzeniem użytkownika uderzy portfelem projektu z siłą czołgu o mur. Profesjonalny PM w projektach opartych o LLM zarządza limitami. Tworzy bramki twardych kosztów (Cost-caps), ograniczając pracownikom możliwość wrzucania np. 10 minutowego filmu 4K tam, gdzie wystarczyłoby zwykłe, tanie zdjęcie o rozdzielczości 400x400 pikseli.
+3. Budowa interfejsów bez tarć (Frictionless UX/UI). Ograniczenie interfejsu aplikacji tylko do pól tekstowych (TextBoxes), gdy pod spodem działa sztuczna inteligencja czwartej generacji - to marnowanie technologicznego budżetu korporacji. PM-owie tworząc projekty dla konsumentów wejściowych (Front-End) muszą zmusić deweloperów oraz UI Designerów do porzucenia mentalności klawiatury. Jeśli silnik AI potrafi czytać, słuchać, i patrzeć na świat, to projekt menedżer na każdym makiecie Wireframe musi zadbać, aby przyciski "Dodaj mikrofon", "Udostępnij aparat" stanowiły najszybszą i centralną drogę użycia, a stare wpisywanie haseł stało się dopiero tłem awaryjnym (Fallback method).
 
 
 ## Gdzie to się pojawia

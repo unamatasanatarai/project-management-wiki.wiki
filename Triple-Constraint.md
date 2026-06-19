@@ -29,24 +29,27 @@ W nowoczesnym delivery często dodaje się też jakość jako czwarty wymiar. Na
 
 ## Przykład z projektu
 
-### Sytuacja
+### Magiczny trójkąt: Zakres, Czas, Pieniądze
 
-Firma wymienia system obsługi zamówień, bo chce skrócić czas obsługi z 3 dni do 4 godzin. „Triple Constraint” pomaga połączyć codzienną pracę zespołu z celem projektu, zakresem, ograniczeniami i kryteriami sukcesu.
+#### Krok 1: Życzenia bez ograniczeń (Myślenie Magiczne)
+1. Sponsor przychodzi do PM-a i mówi: "Mamy wspaniały nowy pomysł. Chcemy do naszej aplikacji wdrożyć moduł Sztucznej Inteligencji (Rozszerzenie Zakresu / Scope)". 
+2. PM mówi: "Dobrze, to będzie kosztować dodatkowe 100 000 zł i opóźni projekt o miesiąc". 
+3. Sponsor odpowiada: "O nie. Budżet jest zamknięty, a aplikacja musi wyjść 1 września tak jak planowaliśmy. Dajcie z siebie wszystko". Sponsor próbuje oszukać zasady fizyki projektowej, chcąc czegoś za nic.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Użycie "Triple Constraint" jako argumentacji
+1. W tej sytuacji niedoświadczony PM się ugnie (Zarżnie zespół pracą po nocach, kod będzie fatalnej jakości). Doświadczony PM rysuje na kartce trójkąt. Na wierzchołkach pisze: **Czas (Time)**, **Koszt (Cost)**, **Zakres (Scope)** (W środku trójkąta jest Jakość/Quality).
+2. PM podchodzi do Sponsora i mówi uderzając palcem w kartkę: "Trójkąt Ograniczeń nie pozwala na dodanie zakresu bez ruszenia innych rogów. Wybieraj. Jeśli dokładasz AI (Scope), to musimy wydłużyć Czas. Jeśli Czas musi zostać na 1 września (Sztywny/Fixed), to musimy wrzucić w to więcej programistów (Zwiększyć Koszt). Jeśli Koszt ma być zerowy, to tniemy funkcjonalność koszyka (Zmniejszamy pierwotny Zakres), żeby zmieścić nowe AI".
+3. "Możesz wybrać maksymalnie DWA rogi. Trzeci róg dostosuje się sam".
 
-1. Sponsor potwierdza cel biznesowy i miernik sukcesu.
-2. PM opisuje zakres, ograniczenia i założenia startowe.
-3. Zespół wie, jakie deliverables są potrzebne do osiągnięcia rezultatu.
-4. Zmiany są oceniane przez wpływ na cel, nie tylko przez łatwość wykonania.
+#### Krok 3: Decyzja biznesowa oparta na fizyce projektu
+1. Sponsor, postawiony przed matematyką Trójkąta, rezygnuje z życzeniowego myślenia.
+2. Zgadza się na usunięcie (Ucięcie Zakresu - Scope) mniej ważnego modułu opinii o produktach z pierwszej fazy wdrożenia (MVP).
+3. Dzięki temu zespół dostarcza trudny moduł AI na czas, nie przekraczając budżetu i nie poświęcając Jakości tworzonego oprogramowania.
 
-### Co to zmienia w pracy
-
-W praktyce hasło łączy codzienną pracę z celem projektu: zakresem, rezultatem, granicami i kryteriami sukcesu. Dzięki temu zespół nie myli dostarczenia artefaktu z osiągnięciem wartości biznesowej.
-
-### Gdy tego zabraknie
-
-Bez tego zespół dowozi aktywności, ale nikt nie potrafi powiedzieć, czy projekt poprawił wynik biznesowy.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Metoda "Wybierz Dwa" (Fast, Cheap, Good). Tłumaczenie dyrektorom "Trójkąta Ograniczeń" z księgi PMBOK bywa sztywne. Najlepszym ruchem PM-a jest użycie brutalnego i kultowego w branży IT powiedzenia: "Szybko, Tanio, Dobrze (Wysoka jakość i duży zakres). Wybierz dwa". Jeśli chcesz Szybko i Dobrze, to użyję najlepszych ekspertów w Polsce, ale będzie Bardzo Drogo (Nie będzie Tanio). Jeśli chcesz Tanio i Szybko, to użyję studentów i napiszę to w Excelu na kolanie, ale to nie będzie Dobrze (Brak jakości i zakresu). To natychmiast ucina debaty o tym, że "Da się zrobić wszystko".
+2. Zamrażanie jednego wierzchołka przed startem (Fixed point). Zarządzanie na Trójkącie działa tylko wtedy, jeśli na samym początku projektu podpiszecie pakt o tym, "Który wierzchołek jest święty". Jeśli robisz aplikację na Olimpiadę (która jest w konkretnej dacie), zamrażasz CZAS. Jak cokolwiek pójdzie nie tak w procesie kodowania, PM wie z automatu, że wolno mu palić pieniądze (Dodatkowe zasoby) albo ciąć zakres aplikacji w pół, ale nie wolno mu przekroczyć daty. Brak zdefiniowanego "Świętego Wierzchołka" w momencie kryzysu prowadzi do paraliżu decyzyjnego całego zarządu.
+3. Zarządzanie zjawiskiem "Rozcieńczania Jakości" (Quality Dilution). Zawsze tłumacz klientom, że wnętrzem trójkąta (Ograniczonym przez boki czasu, kosztów i zakresu) jest Jakość/Bezpieczeństwo. Kiedy sponsor mówi ci w tajemnicy: "My nie mamy więcej kasy, ja nie mogę zmienić terminu, musicie to zrobić, dopnijmy ten projekt i koniec", to sponsor właśnie złamał boki trójkąta. Matematyka się mści. PM musi wiedzieć, że cena za to uderzy w środek trójkąta – czyli zniszczycie Architekturę. Zespół nie napisze testów bezpieczeństwa omijając procedury jakości (QA). Wdrożenie technicznie zrujnuje aplikację. Trójkąta nie da się oszukać wdrożeniem na siłę.
 
 
 ## Gdzie to się pojawia

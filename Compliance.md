@@ -27,24 +27,24 @@ Typowe zadania w obszarze Compliance:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Wdrażanie systemu obiegu dokumentacji medycznej (EHR) w sieci przychodni
 
-Program ma pięć strumieni: integracje, migrację, UX, szkolenia i compliance. Każdy raportuje inaczej, więc sponsor widzi aktywność, ale nie widzi realnego wpływu opóźnień. „Compliance” pomaga zbudować wspólny obraz stanu projektu.
+#### Krok 1: Identyfikacja twardych regulacji (Regulatory Constraints)
+1. Przed napisaniem pierwszej linijki kodu, PM zaprasza na spotkanie oficera ds. bezpieczeństwa (CISO) oraz prawnika.
+2. Określamy krajobraz "Compliance". System dotyka danych pacjentów (HIPAA/RODO), co oznacza, że dane medyczne muszą być szyfrowane zarówno "w spoczynku" (w bazie danych), jak i w locie (podczas przesyłania).
 
-### Jak to wygląda w praktyce
+#### Krok 2: Przetłumaczenie prawa na architekturę
+1. Zwykły mechanizm "skasuj użytkownika", który w prostej aplikacji jest jednym zapytaniem `DELETE`, tutaj zostaje obarczony dziesiątkami reguł.
+2. Architekt buduje moduł tzw. "miękkiego usuwania" i pełnego śledzenia audytu (Audit Trail) w myśl zasady, że inspektor ochrony danych osobowych (DPO) ma prawo w dowolnym momencie zapytać "Który lekarz przeglądał kartę X w piątek po południu?".
 
-1. PMO ustala jeden rytm raportowania i wspólne progi statusu.
-2. Decyzje, akcje, ryzyka i problemy mają ownerów oraz terminy.
-3. Status pokazuje trend i wpływ, a nie tylko listę wykonanych zadań.
-4. Komitet sterujący dostaje tematy wymagające decyzji, nie kronikę pracy zespołu.
+#### Krok 3: Certyfikacja (Auditing) przed oddaniem na produkcję
+1. Na tydzień przed startem (Go-Live), projekt zostaje zatrzymany przez "Bramkę Jakości" (Quality Gate). Zewnętrzna firma robi testy penetracyjne, aby udowodnić, że spełniono wytyczne standardu (np. ISO 27001).
+2. Bez uzyskania certyfikatu, biznes, mimo presji sponsorów, nie ma prawa wpuścić do systemu ani jednego żywego pacjenta.
 
-### Co to zmienia w pracy
-
-W praktyce hasło buduje wspólny obraz stanu projektu: decyzje, działania, ryzyka, problemy i odchylenia są widoczne w jednym rytmie raportowania. Sponsorzy dostają sygnał do decyzji, a nie kronikę aktywności.
-
-### Gdy tego zabraknie
-
-Bez tego projekt może świecić na zielono w raporcie, mimo że decyzje, zależności i ryzyka przesuwają termin.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Dodawanie wymogów "Compliance" od początku jako punktów "Definition of Done" (DoD) w User Stories. Tych wymagań (NFRs - Non-Functional Requirements) nie da się dokleić do aplikacji w ostatnim tygodniu wdrożenia (tzw. "Security as an afterthought").
+2. Traktowanie wymogów prawnych jak obiektywnych "Blokerów", z którymi się nie negocjuje. Jeśli klient nalega na obejście prawa "żeby było szybciej", rolą PM-a jest natychmiastowa pisemna eskalacja tego ryzyka do zarządu własnej firmy (Risk Management).
+3. Ścisła kontrola zewnętrznych wtyczek i bibliotek (Open Source). Programiści nie mogą po prostu pobrać z Internetu gotowego modułu czatu, ponieważ może on potajemnie wysyłać logi z serwera na zewnątrz, naruszając politykę RODO.
 
 
 ## Gdzie to się pojawia

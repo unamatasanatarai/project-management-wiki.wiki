@@ -25,24 +25,27 @@ Dla zespołu delivery podpisane NDA oznacza twardy obowiązek przestrzegania zas
 
 ## Przykład z projektu
 
-### Sytuacja
+### Zabezpieczenie innowacyjnego algorytmu przed skopiowaniem przez software house
 
-Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „NDA (Non-Disclosure Agreement)” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+#### Krok 1: Entuzjazm i ryzyko wczesnego etapu (Pitching)
+1. Start-up (Klient) wymyślił rewolucyjny algorytm dobierania diet na podstawie wyników krwi, który na razie istnieje tylko na papierze w notatniku założycieli.
+2. Szukając wykonawcy (Dostawcy), chcą poprosić trzy różne Software House'y o wycenę napisania takiej aplikacji (RFP).
+3. Aby Software House mógł rzetelnie wycenić pracę, musi poznać logikę tego algorytmu. Istnieje jednak potężne ryzyko – Software House może po cichu ukraść ten pomysł, odrzucić współpracę i samodzielnie zbudować taką aplikację.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Podpisanie dokumentu NDA przed pierwszą rozmową
+1. PM / Founder ze strony Start-upu wstrzymuje wysyłkę briefu do agencji.
+2. Przed ujawnieniem jakichkolwiek szczegółów, wysyła prawny dokument **Non-Disclosure Agreement (NDA)** do reprezentantów Software House'u. 
+3. Dokument definiuje twarde zasady: "Wszystko, co zostanie powiedziane na dzisiejszym spotkaniu oraz zapisane w dokumentacji medycznej, jest objęte tajemnicą handlową przez okres 5 lat pod groźbą kary w wysokości 1 miliona złotych". 
 
-1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
-2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
-3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
-4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+#### Krok 3: Bezpieczne spotkanie i ewaluacja ofert (Safe Discovery)
+1. Prezes Software House'u podpisuje NDA w imieniu swojej firmy. 
+2. Dopiero w tym momencie Founder wysyła im dokładny plik PDF z opisem logiki dietetycznej. Zespoły techniczne odbywają swobodne spotkanie techniczne.
+3. Nawet jeśli Software House nie wygra tego przetargu i zlecenia nie dostanie, to na mocy zawartego NDA, jest prawnie zablokowany przed użyciem zdobytej na tym spotkaniu wiedzy dla własnych korzyści lub dla klientów konkurencyjnych.
 
-### Co to zmienia w pracy
-
-W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
-
-### Gdy tego zabraknie
-
-Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Zasada Mutuality (NDA Dwustronne). Nowi PM-owie często podpisują NDA jednorazowe, chroniące tylko jedną stronę (One-way NDA). To błąd. Podczas dyskusji o oprogramowaniu korporacja (Klient) odkrywa swoje procesy biznesowe, ale to Software House (Dostawca) często odkrywa przed klientem swoje unikalne narzędzia architektoniczne lub kody źródłowe pokazywane w ramach dema. Profesjonalne NDA powinno być "Mutual" (Wzajemne) – obie strony mają zakaz kradzieży informacji, które wyciekną na spotkaniu w obu kierunkach.
+2. Egzekwowalność Prawna (NDA to nie świstek). Złe NDA zawiera ogólnikowy zakaz: "Strona zobowiązuje się nie wyjawiać tajemnic". Jeśli sprawa trafi do sądu, prawnicy rozjadą taki dokument, bo nie precyzuje, CZYM JEST tajemnica. Dobry PM wie, że w NDA trzeba sztywno zapisać definicję poufności (np. "Za poufne uznaje się tylko pliki z czerwonym dopiskiem CONFIDENTIAL"). Co więcej, w polskim prawie najlepiej działa dodanie konkretnej "Kary Umownej" (Liquidated Damages) – udowodnienie strat z wycieku w sądzie to lata pracy, ale zapis "100 000 zł za każdy udowodniony wyciek" rozwiązuje to niemal natychmiastowo.
+3. Kaskadowanie na podwykonawców (Back-to-Back). PM ze strony Software House'u może dumnie podpisać NDA z Klientem, po czym wziąć do projektu Freelancera na umowie B2B z Ukrainy i dać mu dostęp do repozytorium kodu. Jeśli Freelancer skopiuje kod klienta i wrzuci go na GitHuba, to Software House zapłaci karę milion złotych. PM musi dbać o tzw. klauzule Back-to-Back. NDA na linii Klient-Firma, musi automatycznie wymuszać na firmie podpisanie identycznego NDA ze wszystkimi swoimi pracownikami/podwykonawcami, którzy uzyskają dostęp do plików.
 
 
 ## Gdzie to się pojawia

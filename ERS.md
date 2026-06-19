@@ -22,24 +22,26 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Zarządzanie kampanią reklamową sklepu obuwniczego na Black Friday
 
-Zarząd patrzy na dashboard sprzedaży, ale sprzedaż liczy „aktywnego klienta” po ostatnim kontakcie, finanse po fakturze, a customer success po logowaniu do produktu. „ERS” pomaga ustalić jedną definicję liczby i decyzję, którą ta liczba ma wspierać.
+#### Krok 1: Sukces przychodów, który przynosi stratę
+1. W okresie "Black Friday" sklep wydaje 100 tys. PLN na reklamy w Google i Facebooku.
+2. Sprzedaż idzie świetnie – sklep generuje 500 tys. PLN przychodu. Dyrektor Marketingu odtrąbia sukces i chce zwiększyć budżet.
+3. Dyrektor Finansowy (CFO) zatrzymuje entuzjazm: "Nasza marża na tych butach po obniżkach wynosi tylko 15%. Zarobiliśmy na czysto 75 tys. PLN, a na reklamy wydaliśmy 100 tys. Jesteśmy 25 tys. PLN pod kreską!".
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wdrożenie wskaźnika Effective Revenue Share (ERS)
+1. Aby uniknąć "kupowania przychodu ze stratą", PM i analitycy biznesowi wdrażają pomiar ERS.
+2. Ustalają, że ERS = Koszt reklamy / Przychód. W powyższym przykładzie ERS wyniósł 20% (100k / 500k).
+3. Zespół ustala tzw. próg opłacalności: ERS nigdy nie może przekroczyć 12%. Jeśli przekroczy, to znaczy, że marketing zjada zyski.
 
-1. Analityk zapisuje definicję metryki i źródło danych.
-2. Właściciel danych akceptuje regułę liczenia.
-3. Dashboard pokazuje trend, próg alarmowy i możliwość drill-down.
-4. Decydenci wiedzą, jaką akcję podjąć po zmianie wskaźnika.
+#### Krok 3: Dynamiczne sterowanie budżetem reklamowym
+1. Podczas kolejnej kampanii, w drugim dniu Świąt, system raportowania krzyczy na czerwono: ERS wynosi 18%.
+2. PM od razu wstrzymuje najdroższe frazy reklamowe (które generowały ruch, ale słabo konwertowały). Do końca miesiąca udaje się obniżyć ERS do bezpiecznych 11%.
 
-### Co to zmienia w pracy
-
-W praktyce hasło wymusza definicję liczby: źródło, sposób liczenia, częstotliwość odświeżania i decyzję, którą dana metryka ma wspierać. To oddziela dashboard użyteczny od ładnego zestawu wykresów.
-
-### Gdy tego zabraknie
-
-Bez tego każda liczba wymaga ręcznego tłumaczenia, a raport przestaje być podstawą decyzji.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. ERS zamiast ROAS (Return on Ad Spend). ROAS mówi "z każdej złotówki mamy pięć", ale brzmi jak abstrakcja dla księgowości. ERS bezpośrednio zderza się z marżą firmy (np. "wydajemy 15% przychodu na reklamę, a marży mamy 20% – czyli jesteśmy bezpieczni").
+2. Automatyzacja wyłączania strat. W dynamicznych projektach e-commerce raport ERS nie może być robiony w Excelu raz w miesiącu. Musi być częścią Dashboardu odświeżanego codziennie, z podpiętymi alertami na kanałach Slack/Teams.
+3. Obliczanie ERS dla różnych kanałów. Zespół musi wiedzieć, że ERS dla kanału "Influencerzy" wynosi 25% (strata), a dla "Newslettera" tylko 2% (czysty zysk). PM przesuwa pieniądze tam, gdzie ERS jest najniższy.
 
 
 ## Gdzie to się pojawia

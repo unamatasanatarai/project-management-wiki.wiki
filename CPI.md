@@ -27,24 +27,23 @@ Interpretacja wyniku:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Budowa portalu intranetowego ze ściśle określonym budżetem stałym (Fixed Price)
 
-Projekt zarobił wartość pracy na 400 tys. zł, ale wydał 500 tys. zł. CPI pokazuje efektywność kosztową: za każdą złotówkę zespół dostarcza mniej wartości niż planował.
+#### C — Cost (Koszt rzeczywisty)
+1. Po 3 miesiącach trwania projektu, księgowość podsumowuje wydatki. Suma opłaconych faktur zewnętrznych agencji oraz przepalone godziny wewnętrznego zespołu deweloperskiego wynoszą 150 000 złotych (Actual Cost).
 
-### Jak to wygląda w praktyce
+#### P — Performance (Wydajność/Wartość wypracowana)
+1. PM sprawdza, ile rzeczywiście zrobiono. Okazuje się, że dowieziono funkcje wycenione pierwotnie w kosztorysie bazowym na 100 000 złotych (Earned Value).
+2. W zespole nie ma mowy o "wydajności" na podstawie subiektywnych opinii, tylko twardych wycen ukończonych modułów.
 
-1. Powstaje arkusz kontroli kosztów.
-2. Powstaje forecast EAC/ETC.
-3. Powstaje rejestr CR-ów.
-4. Powstaje porównanie plan vs actual.
+#### I — Index (Wskaźnik obiektywny)
+1. PM dzieli to, co zrobiono (100k PLN), przez to, ile to kosztowało (150k PLN). Wskaźnik (Index) wynosi: 0,66.
+2. Złota zasada CPI mówi: "Poniżej 1.0 oznacza krwawienie finansowe". Za każdą wydaną złotówkę zespół "kupuje" zaledwie 66 groszy pracy z harmonogramu bazowego. Projekt traci pieniądze.
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia rozmowę o pieniądzach w konkret: koszt bazowy, odchylenie, forecast, fakturę albo wpływ zmiany na marżę. Dzięki temu PM może ostrzec sponsora wcześniej, zamiast tłumaczyć przekroczenie po fakcie.
-
-### Gdy tego zabraknie
-
-Projekt wygląda statusowo dobrze, ale marża znika w drobnych zmianach, niedoszacowanych testach i niepilnowanych fakturach.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Natychmiastowe zwołanie sztabu kryzysowego ze sponsorem, gdy CPI spada poniżej 0,9. Ostrzeganie o ryzyku niedowiezienia całości w budżecie.
+2. Użycie wskaźnika CPI jako obiektywnego narzędzia do prognozowania na koniec projektu (Estimate At Completion). Wiedząc, że efektywność wynosi 0,66, PM może wyliczyć, że ostateczny koszt projektu przekroczy budżet o co najmniej 30%.
+3. Zaprzestanie usprawiedliwiania czerwonego wskaźnika słowami "zaraz nadgonimy". CPI poniżej 1.0 wymaga twardego wdrożenia działań naprawczych (np. wymiana części zespołu, zmniejszenie zakresu), a nie myślenia życzeniowego.
 
 ## Gdzie to się pojawia
 

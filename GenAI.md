@@ -22,24 +22,26 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Automatyzacja przygotowania dokumentacji dla deweloperów (Onboarding)
 
-Portal klienta ma wysłać zamówienie do ERP, pobrać status płatności i pokazać klientowi numer przesyłki. Na demo wszystko można zasymulować, ale produkcja wymaga formatów danych, obsługi błędów, limitów i monitoringu. „GenAI” pokazuje, który element techniczny trzeba doprecyzować.
+#### Krok 1: Dokumentacja jako dług zniechęcający do pracy
+1. W zespole IT panuje ogromna rotacja. Co miesiąc dołącza nowy programista. Niestety, w firmie istnieje 50 różnych systemów, które są nieudokumentowane (tzw. "Wiedza Plemienna" w głowach seniorów).
+2. Senior Developerzy zamiast pisać kod, spędzają po 2 godziny dziennie na tłumaczeniu nowym pracownikom, jak działa "Moduł Płatności" i gdzie znaleźć logi błędów na serwerze.
+3. Nikt nie chce pisać wiki. To żmudna praca.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wdrożenie rozwiązań opartych o Generatywne AI (GenAI)
+1. Project Manager decyduje o eksperyment i wdraża narzędzie oparte na "GenAI" (Generative Artificial Intelligence), np. GitHub Copilot Workspace lub lokalny model wewnątrz firmy (tzw. LLM / RAG).
+2. PM wgrywa do bezpiecznego "Czarnego Pudełka" z GenAI wszystkie kody źródłowe, stare tickety z Jiry, transkrypcje ze spotkań i archiwum Slacka z ostatnich 5 lat.
 
-1. Architekt zapisuje kontrakt techniczny albo diagram przepływu danych.
-2. Developerzy uzgadniają formaty, kody błędów i retry.
-3. QA testuje przypadki brzegowe, a nie tylko ścieżkę szczęśliwą.
-4. DevOps dodaje monitoring, logi i alerty dla produkcji.
+#### Krok 3: Natychmiastowe rozwiązanie problemu Onboardingu
+1. Dołącza nowy programista (Piotr). Piotr nie musi szukać Seniora. W oknie czatu zadaje pytanie w języku naturalnym: "Gdzie w systemie generujemy PDF dla klienta i co się stanie, gdy nie podamy mu NIP-u?".
+2. Narzędzie GenAI w 15 sekund "Generuje" (tworzy od zera w oparciu o dostarczone materiały) kompleksową odpowiedź: wyciąga fragment kodu w Pythonie, cytuje ustalenia ze Slacka sprzed roku i formatuje to w ładny akapit tekstu z bullet-pointami.
+3. Piotr natychmiast wraca do pracy. GenAI wyeliminowało wąskie gardło komunikacyjne, uwalniając najdroższe zasoby w projekcie.
 
-### Co to zmienia w pracy
-
-W praktyce hasło przekłada technologię na kontrakt pracy: dane wejściowe, format, błędy, limity, bezpieczeństwo i odpowiedzialność systemów. Dzięki temu rozwiązanie jest możliwe do utrzymania, a nie tylko do pokazania w demo.
-
-### Gdy tego zabraknie
-
-Bez tego integracja działa w prezentacji, ale na produkcji zaczyna gubić dane, ukrywać błędy albo wymagać ręcznego ratowania.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Bezpieczeństwo i poufność jako priorytet. Największy strach Sponsora i prawników przy GenAI to "Wyciek danych do OpenAI/Google". Rolą PM-a jest zbudowanie architektury, w której narzędzie GenAI uruchamiane jest wyłącznie na zamkniętych chmurach firmowych (Enterprise Data Privacy) i do umowy z klientem dodanie klauzuli wyłączającej "trenowanie otwartych modeli na naszych bazach kodu".
+2. Redukcja nakładu manualnego w projektach (Augmentation vs Replacement). PM nie wdraża GenAI po to, aby "zwolnić programistów". Wdraża je, aby "zwiększyć ich wydajność" (Productivity Boost). GenAI genialnie sprawdza się do pisania nudnych, ustandaryzowanych testów jednostkowych czy robienia podstawowego Code Review, co pozwala ludziom skupić się na architekturze i logice biznesowej.
+3. Tzw. Weryfikacja halucynacji (Quality Check). GenAI ma tendencję do generowania "bardzo wiarygodnie wyglądających kłamstw". PM wprowadza w procesie deweloperskim wymóg, by każdy kod wygenerowany przez AI (tzw. AI-assisted code) przechodził normalny proces sprawdzania i musiał być zaakceptowany przez żywego człowieka przed wysłaniem na produkcję (Human in the loop).
 
 
 ## Gdzie to się pojawia

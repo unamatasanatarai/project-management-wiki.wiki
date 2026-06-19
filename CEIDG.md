@@ -22,24 +22,20 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Kontraktowanie nowego Senior Developera z rynku do zespołu
 
-Zarząd firmy usługowej rozważa zakup platformy, outsourcing procesu albo budowę własnego narzędzia. Każda opcja ma inny koszt, wpływ na ludzi, ryzyko prawne i czas wdrożenia. „CEIDG” pomaga podjąć decyzję, która nie kończy się na wyborze technologii.
+#### C — Centralna Ewidencja (Baza zaufania)
+1. Firma poszukuje programisty. Najlepszy kandydat to tzw. "B2B Contractor", czyli osoba nie szukająca etatu, lecz własna, zarejestrowana działalność gospodarcza (Jednoosobowa Działalność Gospodarcza - JDG).
+2. Dział kadr i zakupów, zanim podejmie z nim negocjacje, sprawdza jego dane w publicznym systemie online, udostępnionym przez ministerstwo.
 
-### Jak to wygląda w praktyce
+#### I — Informacja o Działalności Gospodarczej (Szybki Check)
+1. Wyszukując po numerze NIP, PM widzi, że firma programisty jest aktywna, nie jest zawieszona oraz widzi, jakie "kody PKD" posiada w profilu (np. 62.01.Z Działalność związana z oprogramowaniem).
+2. Sprawdza również, od kiedy działalność funkcjonuje. Jeśli firma została założona "wczoraj", HR upewnia się, że procesy onboardingowe wspierają całkowicie nowych "przedsiębiorców", którzy mogą nie umieć jeszcze wystawiać faktur.
 
-1. Zespół opisuje opcje i kryteria decyzji.
-2. Prawny lub compliance wskazuje ograniczenia i wymagane zgody.
-3. Liderzy operacyjni oceniają wpływ na proces oraz ludzi.
-4. Decyzja dostaje plan wdrożenia, mierniki i właściciela.
-
-### Co to zmienia w pracy
-
-W praktyce hasło pomaga podjąć decyzję organizacyjną z pełnym kontekstem: cel, ograniczenia prawne, wpływ na ludzi, koszt i sposób wdrożenia. Dzięki temu strategia nie kończy się na wyborze narzędzia.
-
-### Gdy tego zabraknie
-
-Bez tego organizacja może kupić narzędzie, ale nie zmienić procesu, odpowiedzialności ani sposobu mierzenia efektu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Edukowanie młodszych członków zespołu przechodzących na kontrakt "B2B", że samodzielne założenie wpisu w CEIDG to obowiązkowy krok przed podpisaniem z firmą umowy o współpracę.
+2. Zrozumienie relacji prawnej z "Contractorami". Jeśli współpracownik z CEIDG idzie na tzw. "urlop", formalnie nie jest to urlop kodeksowy (z Prawa Pracy), lecz "przerwa w świadczeniu usług". PM musi umieć odróżniać "pracownika" (Etat) od "Dostawcy" (B2B z CEIDG) z perspektywy procedur firmowych.
+3. Korzystanie z publicznej bazy do pobierania adresów do umów NDA (Non-Disclosure Agreement), bez konieczności długiej wymiany mailowej, ponieważ wpis do CEIDG ma zawsze aktualne dane kontaktowe przedsiębiorcy.
 
 
 ## Gdzie to się pojawia

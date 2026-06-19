@@ -22,24 +22,24 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Zgłoszenie awarii i analiza danych z serwerowni przez dyrektora IT
 
-Firma wdraża asystenta AI dla supportu. Model ma podpowiadać odpowiedzi, ale nie może sam obiecywać zwrotu pieniędzy, zmieniać statusu reklamacji ani cytować nieaktualnej procedury. „A2UI” pokazuje, gdzie w rozwiązaniu jest kontrola, kontekst, test lub granica automatyzacji.
+#### A — Agent (Rozumienie intencji i danych)
+1. Dyrektor IT wpisuje w czacie polecenie: "Pokaż mi zużycie pamięci na klastrze produkcyjnym z ostatnich 24 godzin i zestaw to z ruchem sieciowym".
+2. Agent AI analizuje zapytanie, odpytuje systemy monitoringu (np. Datadog, Prometheus) i wyciąga odpowiednie surowe metryki.
 
-### Jak to wygląda w praktyce
+#### 2 — To (Dynamiczna transformacja)
+1. Zamiast zwracać długi, nieczytelny tekst lub surowy plik JSON, system w ułamku sekundy decyduje o optymalnym sposobie wizualizacji.
+2. Generuje nałożony na siebie wykres liniowy dla obu metryk oraz dodaje pole filtra, by użytkownik mógł sam zawęzić zakres czasu.
 
-1. Owner procesu określa, które decyzje zostają u człowieka.
-2. Zespół przygotowuje prompt, źródła kontekstu i zestaw testów jakości.
-3. Odpowiedzi modelu są logowane razem ze źródłami i poprawkami konsultanta.
-4. Ryzykowne przypadki trafiają do eksperta zamiast do automatycznej odpowiedzi.
+#### UI — User Interface (Wygenerowany interfejs)
+1. Użytkownik widzi na ekranie interaktywny dashboard stworzony wyłącznie na potrzeby tego jednego zapytania, z możliwością przybliżania (zoom) na konkretne godziny.
+2. Pod wykresem pojawia się dynamicznie wygenerowany przycisk "Zrestartuj przeciążone węzły", reagujący bezpośrednio na zidentyfikowany przez agenta problem.
 
-### Co to zmienia w pracy
-
-W praktyce hasło pokazuje, gdzie w rozwiązaniu AI jest kontekst, kontrola człowieka, test jakości i granica automatyzacji. To chroni przed pewnie brzmiącą odpowiedzią modelu, która nie ma oparcia w danych lub procedurze.
-
-### Gdy tego zabraknie
-
-Bez tego AI brzmi sprawnie, ale może działać poza procedurą, powielać błędy albo podejmować decyzje bez mandatu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Skonstruowanie wymagań dla biblioteki komponentów UI (np. React, Vue), z których agent będzie w locie składał interfejsy.
+2. Zaprojektowanie mechanizmów bezpieczeństwa (tzw. "Human-in-the-loop"), by agent nie mógł wygenerować UI wykonującego akcje niszczące (np. usunięcie bazy) bez wyraźnej autoryzacji.
+3. Regularne testowanie i zbieranie opinii od użytkowników, aby ocenić, czy generowane interfejsy faktycznie ułatwiają pracę, czy tylko spowalniają ładowanie odpowiedzi.
 
 
 ## Gdzie to się pojawia

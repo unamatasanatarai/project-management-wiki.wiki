@@ -23,24 +23,25 @@ Dla dostawcy to szansa na wysokie zyski (jeśli zespół zadziała efektywnie i 
 
 ## Przykład z projektu
 
-### Sytuacja
+### Dostarczenie nowej aplikacji dla banku z karami umownymi
 
-Projekt e-commerce ma budżet bazowy 900 tys. zł, po sześciu tygodniach wydano 310 tys. zł, a klient prosi o dodatkową integrację z marketplace. „Fixed Price” pomaga policzyć, czy zmiana mieści się w planie, wymaga CR-u, obniża marżę albo przesuwa forecast końcowy.
+#### Krok 1: Wycena z ogromnym buforem (Wymuszony Fixed-Price)
+1. Bank wysyła przetarg: "Chcemy platformę wymiany walut wg naszej, liczącej 300 stron specyfikacji. Cena nie może drgnąć w trakcie projektu". 
+2. Software House czyta specyfikację i widzi, że projekt kosztowałby realnie milion złotych. Jednak ze względu na model "Fixed-Price" (Cena Stała) i ryzyko kar umownych, wycenia go na dwa miliony.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wykonywanie projektu (Tarcie na linii Dostawca - Klient)
+1. W trakcie prac klient dzwoni i mówi: "Hej, zmieńcie w panelu zielony przycisk na czerwony, a z panelu usuńcie wykres historii i dajcie tam tabelę, tak będzie wygodniej".
+2. W modelu "Time & Material" (płacenie za godziny) PM odpowiedziałby "Jasne, będziemy to robić cały dzień, wystawimy fakturę na 1000 zł".
+3. W modelu "Fixed-Price" PM musi otworzyć aneks do umowy. Mówi: "To jest zmiana wymagań. Proszę wypełnić wniosek Change Request. To będzie kosztować dodatkowe 2000 zł".
 
-1. PM aktualizuje arkusz kosztów o actual cost i forecast.
-2. Delivery manager sprawdza, ile capacity zostaje do końca etapu.
-3. Account manager oddziela koszt bazowy od płatnej zmiany zakresu.
-4. Sponsor dostaje informację o wpływie na budżet zanim praca zostanie obiecana klientowi.
+#### Krok 3: Konflikt o zakres (Scope Creep Battle)
+1. Klient mówi: "Przecież wywalenie wykresu jest łatwe!". PM odpowiada: "Tak, ale my wyceniliśmy i obiecaliśmy w umowie tylko wykres. Tabela to nowa funkcja". 
+2. Cały projekt zmienia się w prawniczą walkę między klauzulami w specyfikacji, a życzeniami biznesu. Dostawca broni swojej marży, a klient broni się przed dopłacaniem.
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia rozmowę o pieniądzach w konkret: koszt bazowy, odchylenie, forecast, fakturę albo wpływ zmiany na marżę. Dzięki temu PM może ostrzec sponsora wcześniej, zamiast tłumaczyć przekroczenie po fakcie.
-
-### Gdy tego zabraknie
-
-Bez tego projekt może być statusowo zielony, a finansowo tracić marżę przez drobne zmiany, niedoszacowane testy i niepilnowane faktury.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Bezgraniczna kontrola Zmian (Change Management). W modelu Fixed-Price PM to strażnik zakresu. Każde wypowiedziane przez dewelopera z litości do klienta słowo "OK, dopiszę ten mały guziczek" okrada pracodawcę PM-a z marży. 
+2. Bardzo wolny i zbiurokratyzowany start. Skoro cena jest ustalona przed startem, to faza "Design/Discovery" jest absolutnie kluczowa. PM żąda precyzyjnych, prawniczych podpisów od klienta pod każdym pikselem makiet. Klient podpisuje = mrozimy zakres.
+3. Unikanie "Fixed-Price" z "Agile". Łączenie kontraktu o Sztywnej Cenie ze Zmiennym zakresem ("Scrum") to proszenie się o koszmar. Klient uważa, że ma prawo zmieniać priorytety co sprint, a dostawca nie ma prawa wystawić na to faktury. Agile w czystej postaci niemal zawsze wymaga modeli "Time & Material".
 
 
 ## Gdzie to się pojawia

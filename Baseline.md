@@ -29,24 +29,24 @@ Baseline nie oznacza, że plan nigdy się nie zmienia. Oznacza, że zmiana musi 
 
 ## Przykład z projektu
 
-### Sytuacja
+### Budowa nowego centrum dystrybucyjnego (Logistyka)
 
-Firma wymienia system obsługi zamówień, bo chce skrócić czas obsługi z 3 dni do 4 godzin. „Baseline” pomaga połączyć codzienną pracę zespołu z celem projektu, zakresem, ograniczeniami i kryteriami sukcesu.
+#### Krok 1: Zamrożenie pierwotnych ustaleń (Tworzenie Baseline)
+1. Po miesiącu planowania, Project Manager zbiera harmonogram (harmonogram bazowy: np. start 1 maja, koniec 30 listopada) oraz budżet (budżet bazowy: np. 15 mln złotych).
+2. Dokumenty te są podpisywane przez Zarząd i Inwestora. Od tego momentu ten zrzut danych staje się oficjalnym punktem odniesienia (Baseline).
 
-### Jak to wygląda w praktyce
+#### Krok 2: Monitorowanie odchyleń (Variance Analysis)
+1. W sierpniu okazuje się, że strajk w porcie opóźnił dostawę stalowych konstrukcji o 3 tygodnie. Aktualny, "żywy" harmonogram przesuwa datę oddania na 21 grudnia.
+2. PM na statusie projektowym nie mówi "idziemy zgodnie z planem", lecz raportuje: "Zgodnie z naszym ustalonym w maju Baseline, mamy odchylenie (Variance) w postaci 21 dni opóźnienia."
 
-1. Sponsor potwierdza cel biznesowy i miernik sukcesu.
-2. PM opisuje zakres, ograniczenia i założenia startowe.
-3. Zespół wie, jakie deliverables są potrzebne do osiągnięcia rezultatu.
-4. Zmiany są oceniane przez wpływ na cel, nie tylko przez łatwość wykonania.
+#### Krok 3: Rekalibracja (Re-baselining)
+1. Klient akceptuje opóźnienie i formalnie zatwierdza nowy budżet (powiększony o karę za postój). PM tworzy nowy Baseline (tzw. Baseline v2).
+2. Od teraz postępy i ewentualne dalsze odchylenia będą mierzone względem nowej wersji planu (z końcem na 21 grudnia), a nie nierealistycznego już pierwotnego planu.
 
-### Co to zmienia w pracy
-
-W praktyce hasło łączy codzienną pracę z celem projektu: zakresem, rezultatem, granicami i kryteriami sukcesu. Dzięki temu zespół nie myli dostarczenia artefaktu z osiągnięciem wartości biznesowej.
-
-### Gdy tego zabraknie
-
-Bez tego zespół dowozi aktywności, ale nikt nie potrafi powiedzieć, czy projekt poprawił wynik biznesowy.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Ścisła obrona wyznaczonego Baseline. Niedopuszczanie do sytuacji, w której członkowie zespołu samowolnie podmieniają w systemie daty bazowe, ukrywając swoje własne opóźnienia.
+2. Komunikowanie odchyleń bez emocji i szukania winnych (blame game), traktując Baseline jako obiektywne narzędzie pomiarowe, a nie bat na pracowników.
+3. Wdrożenie ścisłego procesu Change Management (Zarządzania Zmianą) — tylko formalnie zaakceptowany Change Request ma prawo zaktualizować projektowy Baseline.
 
 
 ## Gdzie to się pojawia

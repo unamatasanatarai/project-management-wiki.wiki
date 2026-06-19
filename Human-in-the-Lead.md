@@ -22,24 +22,26 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Automatyzacja wyceny ubezpieczeń w korporacji i kontrola nad ryzykiem
 
-Firma wdraża asystenta AI dla supportu. Model ma podpowiadać odpowiedzi, ale nie może sam obiecywać zwrotu pieniędzy, zmieniać statusu reklamacji ani cytować nieaktualnej procedury. „Human in the Lead” pokazuje, gdzie w rozwiązaniu jest kontrola, kontekst, test lub granica automatyzacji.
+#### Krok 1: Entuzjazm zastąpienia ludzi sztuczną inteligencją
+1. Firma ubezpieczeniowa wdraża system AI, który ma na podstawie zdjęcia zderzaka samochodowego automatycznie decydować o wypłacie odszkodowania i jego wysokości, pomijając całkowicie udział rzeczoznawców.
+2. Po miesiącu działania systemu w trybie automatycznym (Full Autonomy) wychodzi na jaw, że model pomylił kilkadziesiąt rys ze szkodami całkowitymi, wypłacając nienależne setki tysięcy złotych, oraz odrzucił tysiące prawdziwych szkód.
+3. Klienci pozywają firmę, prawnicy szukają "winnego". Algorytmu nie da się zwolnić z pracy ani wsadzić do więzienia.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Transformacja do modelu "Human-in-the-Lead"
+1. PM z głównym Architektem zmieniają paradygmat. Zdejmują systemowi AI prawo do podejmowania końcowych decyzji i wykonywania jakichkolwiek akcji w systemach księgowych (Odbierają mu "Actuatora").
+2. Projektują architekturę "Human-in-the-Lead" (Człowiek za Kierownicą). Oznacza to, że Rzeczoznawca (Człowiek) jest właścicielem sprawy ubezpieczeniowej (Owner).
+3. Gdy Rzeczoznawca otwiera sprawę w systemie, widzi przygotowany wcześniej przez AI szkic z propzycją: "Moja analiza zdjęcia sugeruje zderzak do wymiany, koszt 3000 PLN. Prawdopodobieństwo trafienia 85%".
 
-1. Owner procesu określa, które decyzje zostają u człowieka.
-2. Zespół przygotowuje prompt, źródła kontekstu i zestaw testów jakości.
-3. Odpowiedzi modelu są logowane razem ze źródłami i poprawkami konsultanta.
-4. Ryzykowne przypadki trafiają do eksperta zamiast do automatycznej odpowiedzi.
+#### Krok 3: Ludzka odpowiedzialność i podpisywanie decyzji
+1. To Człowiek klika przycisk "Akceptuj i zatwierdź wypłatę" podpowiadany przez AI, albo "Odrzuć i wyceń ręcznie na 1500 PLN".
+2. System AI przyspiesza pracę Rzeczoznawcy o 70%, zwalniając go z szukania cenników i wpisywania numerów części. Jednak ostateczny podpis prawny na decyzji ubezpieczeniowej zawsze należy do eksperta domenowego.
 
-### Co to zmienia w pracy
-
-W praktyce hasło pokazuje, gdzie w rozwiązaniu AI jest kontekst, kontrola człowieka, test jakości i granica automatyzacji. To chroni przed pewnie brzmiącą odpowiedzią modelu, która nie ma oparcia w danych lub procedurze.
-
-### Gdy tego zabraknie
-
-Bez tego AI brzmi sprawnie, ale może działać poza procedurą, powielać błędy albo podejmować decyzje bez mandatu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Różnica między HITL (Loop) a HITL (Lead). W modelu "Human-in-the-Loop" człowiek jest tylko weryfikatorem/klikaczem, który zatwierdza taśmowo wygenerowane zadania. W "Human-in-the-Lead", człowiek proaktywnie steruje modelem AI jak potężnym kalkulatorem, to on nadaje tempo i kierunek pracom. PM musi jasno komunikować, jaki stopień "władzy" nadajemy sztucznej inteligencji w danym module.
+2. Zarządzanie zjawiskiem "Automation Bias" (Zbytnie ufanie maszynom). Gdy asystent AI działa dobrze przez pół roku, Rzeczoznawcy przestają czytać jego rekomendacje i zaczynają ślepo klikać "Zatwierdź". Rolą PM-a i projektantów UX jest czasami celowe spowalnianie użytkownika (np. pop-up "Czy na pewno sprawdziłeś numer VIN?"), aby wymusić świadomość (Friction) przy braniu odpowiedzialności za wynik wygenerowany przez maszynę.
+3. Mapowanie Procesów. Przed napisaniem choćby jednej linijki kodu integrującej modele LLM, PM wraz z Business Analyst rysuje na tablicy schemat blokowy całego przepływu pracy. Wyraźnie zaznacza na nim grubą, czerwoną linią "Granicę Autonomii AI". Za tę czerwoną linię algorytm nie ma prawa wejść bez wyraźnego żądania autoryzowanego (zalogowanego) pracownika firmy.
 
 
 ## Gdzie to się pojawia

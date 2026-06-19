@@ -22,24 +22,28 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Kwalifikacja zapytania (Lead) o stworzenie dedykowanej aplikacji lojalnościowej
 
-Handlowiec rozmawia z managerem operacji, który bardzo chce wdrożyć chatbot. BANT pomaga sprawdzić, czy to realna szansa sprzedażowa: czy jest budżet, kto ma authority, jaka jest potrzeba i kiedy decyzja może zapaść.
+#### B — Budget (Budżet)
+1. Handlowiec zadaje kluczowe pytanie w pierwszych 15 minutach rozmowy: "Podobne wdrożenia w naszej firmie zaczynają się od 200 tysięcy złotych. Czy mają Państwo zabezpieczone takie środki na ten rok?"
+2. Weryfikacja, czy klient w ogóle może sobie pozwolić na usługę, zanim zespół IT spędzi 40 godzin na przygotowaniu szczegółowej wyceny.
 
-### Jak to wygląda w praktyce
+#### A — Authority (Decyzyjność)
+1. Sprawdzenie, czy osoba po drugiej stronie (np. Młodszy Specjalista ds. Marketingu) ma prawo podpisać umowę.
+2. Zastosowanie techniki: "Kto oprócz Pana/Pani uczestniczy w firmie w procesie podejmowania ostatecznej decyzji o zakupie oprogramowania?"
 
-1. Budget: środki są w budżecie Q3, nie „może kiedyś”.
-2. Authority: finalnie podpisuje COO, więc trzeba go włączyć.
-3. Need: zespół supportu ma 18% wzrost zgłoszeń miesiąc do miesiąca.
-4. Timing: wdrożenie musi ruszyć przed sezonem sprzedażowym.
+#### N — Need (Potrzeba)
+1. Zbadanie faktycznego bólu biznesowego. Czy aplikacja to kaprys prezesa, czy rozwiązanie realnego problemu (np. tracą 15% klientów na rzecz konkurencji, która ma już taką aplikację).
+2. Jeśli klient nie potrafi wskazać mierzalnego ROI, projekt prawdopodobnie umrze na etapie akceptacji wydatków.
 
-### Co to zmienia w pracy
+#### T — Timing (Harmonogram)
+1. Określenie rygorystycznego "Deadlinu": "Dlaczego chcą Państwo to wdrożyć akurat teraz? Co się stanie, jeśli aplikacja nie powstanie przed IV kwartałem?"
+2. Zabezpieczenie zasobów — dowiedzenie się, czy klient potrzebuje rozwiązania "na wczoraj", czy tylko bada rynek z perspektywą za 2 lata.
 
-W praktyce hasło przesuwa rozmowę z prezentacji funkcji na decyzję zakupową klienta: problem, wartość, decydenci, timing i ryzyko braku działania. Dzięki temu sprzedaż wie, czy prowadzi realną szansę, czy tylko miłą rozmowę.
-
-### Gdy tego zabraknie
-
-Bez BANT sprzedaż robi demo dla entuzjasty bez budżetu i traci miesiąc pipeline’u.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Odrzucanie (dyskwalifikacja) leadów, które nie spełniają minimum 3 z 4 kryteriów, aby chronić analityków i architektów przed darmową pracą presalesową dla "oglądaczy".
+2. Wymuszanie na zespole handlowym przekazania uzupełnionej checklisty BANT na spotkaniu przekazującym projekt (Handover z Sales do Delivery).
+3. Wykorzystanie "Timing" do uświadomienia klientowi, że jeśli decyzja (Authority) i wpłata zaliczki (Budget) się opóźnią, to dostawca nie gwarantuje wyrobienia się w terminie.
 
 ## Gdzie to się pojawia
 

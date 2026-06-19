@@ -31,24 +31,30 @@ Dodatkowo, obliczając odchylenie standardowe dla zadań na [Ścieżce Krytyczne
 
 ## Przykład z projektu
 
-### Sytuacja
+### Szacowanie czasu migracji w projekcie z ogromną niepewnością
 
-Release aplikacji mobilnej musi wejść przed kampanią marketingową 1 października. Backend zależy od dostawcy płatności, QA potrzebuje regresji, a publikacja w sklepie może zająć kilka dni. „PERT (Program Evaluation and Review Technique)” pokazuje, czy data jest realnym planem, czy tylko życzeniem w roadmapie.
+#### Krok 1: Wróżenie z fusów przez Zespół (Błąd pojedynczego punktu)
+1. Menedżer Projektu (PM) dostaje za zadanie przeniesienie gigantycznej i przestarzałej bazy danych z lokalnej serwerowni do nowej chmury AWS. Prezes naciska i pyta o twardy termin zakończenia. 
+2. PM idzie do jedynego specjalisty z tego zakresu – Starszego Administratora Baz Danych. Pyta: "Ile zajmie ci migracja?". Administrator drapie się po głowie i rzuca: "No... pewnie 15 dni".
+3. PM zapisuje 15 dni do harmonogramu. Jednak wie, że to szacowanie to tzw. "zgadywanka ekspercka", która nie bierze pod uwagę ryzyka, opóźnień ani optymistycznego scenariusza. Jeśli cokolwiek pójdzie nie tak, cały plan projektu (Harmonogram) ulegnie natychmiastowemu zawaleniu.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Użycie techniki PERT w celu wprowadzenia matematyki do zgadywania
+1. PM postanawia skorzystać z metody statystycznej **PERT (Program Evaluation and Review Technique)**, aby zminimalizować ryzyko nietrafionego szacunku. Zamiast prosić o "jeden czas", PM zmusza Administratora do podania trzech różnych scenariuszy (Trzypunktowe Szacowanie).
+2. Odpytuje eksperta:
+   - "Jaki jest czas **Optymistyczny** ($o$), jeśli wiatr będzie nam wiał w plecy i skrypty nie napotkają żadnego błędu?" Odpowiedź: **10 dni.**
+   - "Jaki jest czas **Pesymistyczny** ($p$), jeśli padnie nam stary serwer podczas kopiowania, wybuchnie pożar i będziemy musieli dzwonić do supportu z Indii?" Odpowiedź: aż **40 dni.**
+   - "Jaki jest czas **Najbardziej Prawdopodobny** ($m$), na podstawie Twojego doświadczenia z tego typu starymi systemami?" Odpowiedź: **15 dni.**
+3. PM zamiast brać 15 dni w ciemno, podstawia wartości do wzoru PERT ($TE = (o + 4m + p) / 6$).
 
-1. PM układa kolejność prac i zależności między zespołami.
-2. Tech lead wskazuje zadania, których nie da się prowadzić równolegle.
-3. QA rezerwuje czas na regresję i poprawki po testach.
-4. Sponsor widzi, który termin jest buforem, a który punktem bez odwrotu.
+#### Krok 3: Obliczenie Oczekiwanego Czasu i obrona przed Zarządem
+1. Matematyka PERT wchodzi do gry: $TE = (10 + 4 \times 15 + 40) / 6$. 
+2. $TE = (10 + 60 + 40) / 6 = 110 / 6 = \sim \textbf{18,3 dni}$. 
+3. Wynik pokazuje brutlaną prawdę: ogromne ryzyko pesymistyczne (40 dni z powodu braku części zamiennych do serwera) przesuwa środek ciężkości całego szacunku. PM zgłasza Prezesowi twardo: "Planujemy to na 19 dni". Kiedy 14. dnia występuje awaria dysku, opóźnienie "zjada" bufor z obliczeń PERT-a, a ostatecznie migracja kończy się 18. dnia w terminie, ratując skórę całego zespołu.
 
-### Co to zmienia w pracy
-
-W praktyce hasło porządkuje czas: pokazuje zależności, zapas, kolejność prac i momenty, w których opóźnienie staje się widoczne. Dzięki temu plan nie jest tylko datą w prezentacji, ale narzędziem sterowania delivery.
-
-### Gdy tego zabraknie
-
-Bez tego projekt wygląda dobrze na osi czasu, ale opóźnia się przez zależności, których nikt nie nazwał na etapie planowania.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Wykrywanie pesymizmu w zespole programistycznym (Padding the estimate). Developerzy z natury boją się deklarować szybkie terminy wykonania, ponieważ wiedzą, że zostaną z nich później brutalnie rozliczeni przez Menedżera. Dlatego stosują tzw. "Buforowanie z ukrycia" (np. zawyżają czas dwukrotnie). PM używając PERT omija tę barierę psychologiczną. Zmuszając programistę do głośnego wypowiedzenia czasu optymistycznego oraz czasu najbardziej prawdopodobnego i dzieląc je przez wzór, PM "odcedza" sztuczny strach z szacunków i uzyskuje termin bardzo bliski statystycznej realności.
+2. Zarządzanie punktami krytycznymi (Ścieżka Krytyczna a PERT). PM nie ma obowiązku (a w zasadzie nie ma czasu) używać metody PERT dla każdego zadania w projekcie, zwłaszcza dla drobnych poprawek typu "Zmiana koloru przycisku w aplikacji". Technika PERT to "ciężka artyleria" menedżerska. Stosuje się ją wyłącznie do zadań ogromnego ryzyka i z dużą dozą niepewności, które znajdują się bezpośrednio na głównej osi projektu (Critical Path). Jeśli takie zadanie się obsypie – przesuwa się termin oddania całego kontraktu na miliony złotych.
+3. Wyliczanie odchylenia standardowego (Głęboka pewność dla sponsora). Profesjonalny PM nie tylko potrafi wyliczyć średnią PERT, ale również oblicza miarę niepewności zwaną Odchyleniem Standardowym ($SD = (p - o) / 6$). W naszym przykładzie Odchylenie wynosi: $(40 - 10) / 6 = \textbf{5 dni}$. PM przychodzi na posiedzenie zarządu i komunikuje jak na giełdzie z Wall Street: "Możecie być w 68% pewni, że zamkniemy tę migrację w terminie między 13,3 a 23,3 dnia (Średnia +/- 1 Odchylenie)". Taki język twardej matematyki buduje niesamowity profesjonalizm i zaufanie do Project Managera w dużych korporacjach.
 
 
 ## Gdzie to się pojawia

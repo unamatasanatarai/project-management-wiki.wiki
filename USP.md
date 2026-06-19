@@ -22,24 +22,27 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Od wojny cenowej do błękitnego oceanu
 
-Zespół promuje aplikację finansową dla małych firm. Pierwsze reklamy mają wysoki CTR, ale leady są słabe, bo komunikat trafia do osób ciekawych tematu, a nie do właścicieli firm z realnym problemem kosztowym. „USP” pomaga poprawić segment, obietnicę, kreację albo CTA.
+#### Krok 1: Wszyscy robią to samo (Brak USP)
+1. Agencja tworzy nową aplikację do zamawiania jedzenia (kolejny klon UberEats/Pyszne). 
+2. Product Manager prezentuje strategię rynkową: "Będziemy mieli te same restauracje, tę samą prędkość dowozu, tylko damy kurierom zielone kurtki zamiast czerwonych, a jedzenie będzie o 5% tańsze".
+3. Po 3 miesiąście wielcy gracze obniżają ceny o 10%. Nowa aplikacja bankrutuje, ponieważ nie miała żadnego powodu (oprócz ceny), dla którego klient miałby używać właśnie jej.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Odkrycie Unikalnej Wartości (USP)
+1. PM w innym startupie buduje aplikację dietetyczną. Zamiast mówić "Mamy przepisy na obiady", zespół spędza miesiąc na analizie rynku (Konkurencji).
+2. PM zauważa lukę: "Nikt nie robi aplikacji dla cukrzyków typu 2, która automatycznie łączy się z ich gleukometrami na Bluetooth".
+3. Zespół deklaruje potężne **USP (Unique Selling Proposition)**: "Jesteśmy jedyną na świecie aplikacją obiadową, która blokuje podpowiadanie ci posiłku, jeśli twój poziom cukru w krwi przekracza normę".
 
-1. Marketer zapisuje hipotezę komunikatu i grupę odbiorców.
-2. Powstają dwa warianty kreacji z różnym argumentem wartości.
-3. Landing page ma jedno główne CTA i mierzoną konwersję.
-4. Po tygodniu zespół porównuje koszt leada, jakość leadów i wpływ na sprzedaż.
+#### Krok 3: Monopolizacja niszy i wysoka marża
+1. Aplikacja wchodzi na rynek. Nie musi obniżać ceny. Jest dwa razy droższa od zwykłych aplikacji dietetycznych.
+2. Zwykli klienci jej nie kupują. Ale każdy chory na cukrzycę płaci bez wahania, ponieważ system realizuje dla niego wartość, której nie ma "UberEats", ani nikt inny na rynku. 
+3. Produkt dzięki swojemu USP wymyka się wojnie cenowej i osiąga rentowność (Break-Even) w pierwszym kwartale.
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia pomysł kreatywny w sprawdzalny element kampanii: segment, komunikat, kreację, CTA lub miernik. Dzięki temu zespół nie ocenia reklamy gustem, tylko wpływem na zachowanie odbiorcy.
-
-### Gdy tego zabraknie
-
-Bez tego kampania może generować kliknięcia, ale nie wyjaśniać wartości produktu ani nie dostarczać leadów dla sprzedaży.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Test korytarzowy (Elevator Pitch). Najlepszy test na dobre USP to tzw. "Pitch w windzie". Jeśli PM jedzie windą z inwestorem przez 30 sekund i mówi: "Robimy system CRM, który jest bardzo szybki, napisany w najnowszej Javie i bardzo bezpieczny", to inwestor usypia (To nie jest USP, to są cechy/Features). USP brzmi: "Robimy pierwszego CRM-a na rynku, którego interfejs można całkowicie obsługiwać wyłącznie głosem, bez dotykania klawiatury podczas jazdy autem". Jeśli twoje USP da się uciąć słowem "I co z tego?", to znaczy, że nie masz USP.
+2. Metoda "Wrogiej Analizy" (Competitor Teardown). Młodzi PM-owie i Product Ownerzy zakochują się we własnym produkcie. Ignorują konkurencję i mówią "Nasz pomysł i tak jest najlepszy". Jako lider musisz wymusić brutalną analizę konkurencji. Każ zepołowi pobrać aplikacje 5 największych rywali. Zróbcie warsztaty, gdzie przez godzinę szukacie ich najsłabszych punktów. "Czego oni nienawidzą robić? Czego ich klienci w komentarzach w AppStore nienawidzą?". Wasze USP powinno być brutalnym atakiem na najsłabsze miejsce lidera na rynku.
+3. Obrona USP przed rozmyciem (Feature Creep). Kiedy projekt odnosi sukces dzięki USP (np. "Jesteśmy jedyną prostą aplikacją bez reklam"), pojawia się presja z działu sprzedaży: "Dodajmy jeszcze forum dyskusyjne, dodajmy gry, dodajmy system randkowy!". PM jest osobą, która uderza pięścią w stół: "Nie! Naszym USP jest Minimalizm. Każda nowa funkcja niszczy nasz wyróżnik". Najtrudniejszym zadaniem zarządzającego produktem nie jest wymyślanie nowych funkcji, lecz odmawianie dodawania tych funkcji, które zabiją Unikalną Propozycję Sprzedaży.
 
 
 ## Gdzie to się pojawia

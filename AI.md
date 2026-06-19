@@ -22,24 +22,24 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Automatyzacja obsługi zapytań ofertowych (RFP) za pomocą AI
 
-Firma wdraża asystenta AI dla supportu. Model ma podpowiadać odpowiedzi, ale nie może sam obiecywać zwrotu pieniędzy, zmieniać statusu reklamacji ani cytować nieaktualnej procedury. „AI” pokazuje, gdzie w rozwiązaniu jest kontrola, kontekst, test lub granica automatyzacji.
+#### Krok 1: Wybór problemu i weryfikacja gotowości danych
+1. Zespół identyfikuje, że odpowiedź na standardowe zapytanie RFP zajmuje ekspertom 10 godzin pracy. 
+2. Przed wdrożeniem modelu, zespół audytuje firmową bazę wiedzy, upewniając się, że historyczne oferty i dokumentacja techniczna są ustrukturyzowane i zaktualizowane.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Implementacja mechanizmów sztucznej inteligencji
+1. Wdrożenie rozwiązania klasy RAG (Retrieval-Augmented Generation), gdzie model AI szuka odpowiedzi wyłącznie w wewnętrznych procedurach firmy.
+2. Zdefiniowanie instrukcji dla modelu, aby w przypadku braku pewności odsyłał zapytanie do człowieka, a nie "halucynował" warunków finansowych.
 
-1. Owner procesu określa, które decyzje zostają u człowieka.
-2. Zespół przygotowuje prompt, źródła kontekstu i zestaw testów jakości.
-3. Odpowiedzi modelu są logowane razem ze źródłami i poprawkami konsultanta.
-4. Ryzykowne przypadki trafiają do eksperta zamiast do automatycznej odpowiedzi.
+#### Krok 3: Testowanie i budowa zaufania
+1. System przez pierwszy miesiąc działa w trybie "Shadowing" — generuje propozycje odpowiedzi, które są w 100% weryfikowane przez inżynierów wsparcia sprzedaży (Pre-sales).
+2. Zebranie metryk czasowych pokazujących, że po wdrożeniu AI czas przygotowania oferty spadł z 10 do 3 godzin.
 
-### Co to zmienia w pracy
-
-W praktyce hasło pokazuje, gdzie w rozwiązaniu AI jest kontekst, kontrola człowieka, test jakości i granica automatyzacji. To chroni przed pewnie brzmiącą odpowiedzią modelu, która nie ma oparcia w danych lub procedurze.
-
-### Gdy tego zabraknie
-
-Bez tego AI brzmi sprawnie, ale może działać poza procedurą, powielać błędy albo podejmować decyzje bez mandatu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Świadome unikanie wdrażania AI "dla samego AI" — upewnienie się, że projekt rozwiązuje realny, mierzalny ból biznesowy.
+2. Zapewnienie, że dane wejściowe dla modelu są bezpieczne i nie łamią postanowień umów o poufności (NDA) ani zasad RODO.
+3. Zarządzanie oczekiwaniami interesariuszy poprzez jasne komunikowanie, że AI nie jest "magiczną różdżką", lecz systemem wymagającym douczania i ludzkiego nadzoru.
 
 
 ## Gdzie to się pojawia

@@ -27,24 +27,24 @@ Typowe zasady współpracy z Klientem:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Budowa portalu self-service dla ubezpieczyciela samochodowego
 
-W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Client / Customer” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+#### Krok 1: Odróżnienie Klienta od Użytkownika Końcowego (Customer vs User)
+1. PM realizuje projekt na zamówienie dyrektora innowacji w dużej firmie ubezpieczeniowej. Ten dyrektor, to **Klient (Customer)**. To on płaci z budżetu departamentu za projekt, zatwierdza Change Requesty i podpisuje odbiory końcowe.
+2. **Użytkownik (User)** to z kolei przysłowiowy "Pan Kowalski", który rozbije samochód i będzie próbował zgłosić szkodę za pomocą projektowanej aplikacji z telefonu.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Zarządzanie konfliktem interesów
+1. Klient (Sponsor) prosi o dodanie na stronie głównej aplikacji wyskakującego okienka (Pop-up) z wielką reklamą nowych polis na życie, "bo tego wymagają nasze cele sprzedażowe (KPI)".
+2. Zespół projektowy (np. UX Designer) zgłasza weto, twierdząc, że Użytkownik Końcowy, który właśnie zniszczył samochód, jest zestresowany i szuka szybkiego formularza szkody, a agresywna reklama go sfrustruje.
 
-1. PM wskazuje jednego właściciela decyzji po stronie klienta.
-2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
-3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
-4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+#### Krok 3: Negocjacje oparte na wartości
+1. PM organizuje spotkanie i używa mierzalnych dowodów (np. wyników z testów z użytkownikami). Tłumaczy Klientowi: "Jeśli dodamy ten pop-up, czas zgłoszenia szkody wzrośnie o 20%, a zirytowani Użytkownicy porzucą aplikację i zaczną masowo dzwonić na Wasze infolinie, co podniesie koszty operacyjne."
+2. Klient wycofuje się z pomysłu, rozumiejąc, że ostateczny sukces jego platformy zależy od doświadczenia Użytkownika.
 
-### Co to zmienia w pracy
-
-W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
-
-### Gdy tego zabraknie
-
-Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Bezwzględne doprecyzowanie, "kto w tym projekcie może mówić głosem Klienta". Niestety, w korporacjach zdarza się, że 5 różnych osób z działu marketingu podsyła własne wytyczne. PM musi wymusić wskazanie jednego SPOC (Single Point of Contact).
+2. Ochrona Zespołu Deweloperskiego przed tzw. "HiPPO" (Highest Paid Person's Opinion). Kiedy Klient upiera się przy złym technicznie rozwiązaniu "bo on tak chce", rolą PM-a i Architekta jest ostrzec na piśmie o konsekwencjach, zamiast ślepo wykonywać rozkaz.
+3. W projektach Agile, dbanie o to, by Product Owner (często reprezentujący Klienta) miał twarde i codzienne wsparcie od zespołu, ponieważ to on nosi ciężar łączenia wizji biznesowej z technologią.
 
 
 ## Gdzie to się pojawia

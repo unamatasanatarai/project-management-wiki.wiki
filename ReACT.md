@@ -22,24 +22,30 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Od "Głupiej wyszukiwarki" do Agenta wykonującego zadania
 
-Firma wdraża asystenta AI dla supportu. Model ma podpowiadać odpowiedzi, ale nie może sam obiecywać zwrotu pieniędzy, zmieniać statusu reklamacji ani cytować nieaktualnej procedury. „ReACT” pokazuje, gdzie w rozwiązaniu jest kontrola, kontekst, test lub granica automatyzacji.
+#### Krok 1: Bot tylko "Gadający" (Brak Acting)
+1. Firma wdraża wirtualnego asystenta (LLM) dla działu wsparcia IT. 
+2. Pracownik zgłasza: "Moje hasło do serwera XYZ wygasło, zresetuj mi je".
+3. Bot (oparty tylko na generowaniu tekstu) odpowiada: "Aby zresetować hasło, musisz zalogować się do panelu administratora, wejść w zakładkę bezpieczeństwo i kliknąć Reset. Czy mogę pomóc w czymś jeszcze?". Pracownik jest sfrustrowany, bo musi i tak wykonać całą pracę ręcznie, a bot zacytował mu jedynie instrukcję z PDF-a.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wdrożenie wzorca ReACT (Reasoning + Acting)
+1. Inżynierowie AI oraz PM zmieniają architekturę bota, wyposażając go w logikę **ReACT** oraz tzw. Narzędzia (Tools/Functions).
+2. Kiedy teraz pada to samo pytanie ("Zresetuj mi hasło"), bot uruchamia pętlę rozumowania wewnętrznego (Reasoning):
+   - *Myśl (Thought):* Użytkownik prosi o reset hasła. Aby to zrobić, muszę użyć narzędzia 'Reset_Password_API'. Najpierw jednak muszę znać jego ID pracownika.
+   - *Akcja (Act):* Bot pyta użytkownika: "Podaj swój numer pracownika". (Użytkownik podaje numer 1234).
+   - *Myśl (Thought):* Mam numer. Teraz użyję narzędzia 'Reset_Password_API(1234)'.
+   - *Akcja (Act):* W tle (niewidocznie) bot wysyła sygnał do bazy danych, która fizycznie zmienia hasło.
+   - *Obserwacja (Observe):* API zwraca odpowiedź "Sukces. Nowe hasło to: X8#mP".
+3. Bot kończy pętlę i odpowiada człowiekowi: "Zresetowałem Twoje hasło na serwerze. Nowe hasło to X8#mP".
 
-1. Owner procesu określa, które decyzje zostają u człowieka.
-2. Zespół przygotowuje prompt, źródła kontekstu i zestaw testów jakości.
-3. Odpowiedzi modelu są logowane razem ze źródłami i poprawkami konsultanta.
-4. Ryzykowne przypadki trafiają do eksperta zamiast do automatycznej odpowiedzi.
+#### Krok 3: Agent przejmujący realną pracę
+1. Pracownicy przestają narzekać na "czytacza instrukcji", a zaczynają traktować system jak wirtualnego kolegę z biurka obok, który posiada "Ręce" (skrypty i API), którymi fizycznie klika w firmowych systemach. Czas rozwiązywania biletów (Time-to-Resolution) spada o 60%.
 
-### Co to zmienia w pracy
-
-W praktyce hasło pokazuje, gdzie w rozwiązaniu AI jest kontekst, kontrola człowieka, test jakości i granica automatyzacji. To chroni przed pewnie brzmiącą odpowiedzią modelu, która nie ma oparcia w danych lub procedurze.
-
-### Gdy tego zabraknie
-
-Bez tego AI brzmi sprawnie, ale może działać poza procedurą, powielać błędy albo podejmować decyzje bez mandatu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Projektowanie katalogu "Narzędzi" (Tool Calling). Sam model językowy (Reasoning) jest jak błyskotliwy sparaliżowany człowiek – wie co zrobić, ale nie potrafi niczego dotknąć. Rolą PM-a w projekcie AI jest zaplanowanie "Ramion Robota". Organizujesz warsztat i pytasz: "Jakie 5 systemów nasz bot musi fizycznie modyfikować?". Wychodzi: Jira, system urlopowy HR i system fakturowy. Zlecasz programistom napisanie 5 małych wtyczek (API), które model ReACT będzie wywoływał, gdy wpadnie na pomysł ich użycia. To absolutny fundament architektury Agentowej.
+2. Bezpieczeństwo i "Human in the Loop" (Człowiek w pętli). Największym ryzykiem architektury ReACT jest moment, w którym maszyna "Pomyśli", że najlepszym rozwiązaniem problemu klienta (Reasoning) jest usunięcie całego konta bankowego w bazie produkcyjnej (Acting). PM we współpracy z zespołem bezpieczeństwa (SecOps) musi narzucić granice: Bot ma prawo zresetować hasło (Akcja typu READ/UPDATE), ale jeśli próbuje usunąć dane (DELETE) lub autoryzować zwrot pieniędzy (REFUND), system ReACT zatrzymuje pętlę i wzywa na komunikatorze żywego menedżera, wyświetlając przycisk "Zatwierdź Akcję". Bez tego AI to tykająca bomba.
+3. Monitorowanie pętli Halucynacji. Wzorzec ReACT ma tendencję do zacinania się w martwym punkcie. Bot wymyśla akcję (np. "Pobierz plik"), ale API zwraca Błąd 404. Model "myśli" ponownie, wymyśla to samo, znowu dostaje 404 i zapętla się w nieskończoność, paląc budżet na serwery (Token usage). PM i QA muszą testować takie zapętlenia, nakładając twardy limit kroków iteracyjnych: "Max Iterations: 3. Jeśli po 3 próbach narzędzie nie działa, porzuć zadanie i odpowiedz użytkownikowi, że system techniczny nie odpowiada".
 
 
 ## Gdzie to się pojawia

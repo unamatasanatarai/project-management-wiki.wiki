@@ -27,24 +27,25 @@ Typowe obszary weryfikacji Due Diligence:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Wybór strategicznego dostawcy "chmury" (Cloud Provider) dla dużego banku
 
-Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „Due Diligence” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+#### Krok 1: Wymóg biznesowy i euforia ze sprzedaży
+1. Dyrektor Innowacji w banku zachwycił się prezentacją sprzedażową niszowego, amerykańskiego startupu chmurowego. Narzędzie oferuje niezwykłe możliwości analityki AI, a cenowo bije na głowę tradycyjnych graczy rynkowych (Microsoft, Amazon).
+2. Dyrektor chce podpisać kontrakt za miliony, by szybko uruchomić usługi. W tym momencie PM lub Dyrektor PMO naciska hamulec bezpieczeństwa i wymusza proces "Due Diligence" (Należytej Staranności).
 
-### Jak to wygląda w praktyce
+#### Krok 2: Weryfikacja operacyjno-finansowa
+1. Departament Finansów sprawdza bilans (P&L) startupu. Okazuje się, że firma od 3 lat "przepala" gotówkę (Venture Capital) i nie jest rentowna.
+2. Dział Prawny czyta regulamin i politykę prywatności. Zauważa brak zapisów dotyczących ochrony danych medycznych pacjentów, a serwery zlokalizowane są w kraju spoza bezpiecznej jurysdykcji RODO.
+3. Dział IT Security wykonuje testy i wysyła kwestionariusz na temat procedur przywracania danych (Disaster Recovery).
 
-1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
-2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
-3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
-4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+#### Krok 3: Odrzucenie i zrezygnowanie (Zarządzanie Ryzykiem)
+1. Zamiast szybkiego podpisania umowy, Zarząd otrzymuje 40-stronicowy raport z pieczęciami 3 departamentów. Konkluzja brzmi: "Narzędzie technologicznie świetne, ale z audytu wynika wysokie ryzyko upadku dostawcy w ciągu 18 miesięcy oraz nieakceptowalne ryzyko wycieku danych (Brak Compliance z RODO)".
+2. Zespół biznesowy anuluje rozmowy o współpracy. Firma unika potężnej wpadki PR-owej i finansowej, z którą musiałaby się zmierzyć, wpuszczając niezweryfikowanego partnera do najgłębszych danych firmy.
 
-### Co to zmienia w pracy
-
-W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
-
-### Gdy tego zabraknie
-
-Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Traktowanie Due Diligence nie jako "biurokratycznej blokady", lecz jako kluczowego procesu zarządzania ryzykiem zewnętrznym (Vendor Risk Management). PM musi narzucać tzw. "Bramki jakości" w ścieżce zakupowej, wymuszając zaangażowanie Prawników i Bezpieczników.
+2. Zrozumienie, że "Due Diligence" działa w obie strony. Zanim korporacja rozpocznie projekt budowy wielkiego zakładu u podwykonawcy, musi pozwolić podwykonawcy na wykonanie Due Diligence jej własnych, technicznych środowisk, aby ten mógł udowodnić (i wycenić) potencjalne braki przed startem inwestycji.
+3. Dopasowanie wagi badania do ryzyka. Spędzenie miesiąca na audytowaniu finansowym nowej drukarni dostarczającej wizytówki dla biura jest stratą czasu (niski wpłw na firmę). Jednakże przy integracji rdzenia finansowego nowej bramki płatniczej (Core System), pominiecie Due Diligence jest proszeniem się o katastrofę.
 
 
 ## Gdzie to się pojawia

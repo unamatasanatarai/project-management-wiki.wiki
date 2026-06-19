@@ -31,24 +31,28 @@ Epic nie powinien żyć wiecznie. Jeśli miesiącami nie jest dzielony ani reali
 
 ## Przykład z projektu
 
-### Sytuacja
+### Wdrażanie obsługi RODO (GDPR) w dużej aplikacji e-commerce
 
-Klient zamawia portal self-service i mówi: „użytkownik ma widzieć swoje dokumenty”. Dopiero po analizie wychodzi, że dla finansów są to faktury, dla prawnego umowy, a dla supportu załączniki do zgłoszeń. „Epic” pomaga przełożyć tę niejasność na zakres, który da się zaprojektować, zbudować i odebrać.
+#### Krok 1: Wymaganie zbyt duże na jedno zadanie
+1. Klient mówi: "Musimy być zgodni z RODO, zróbcie to w tym miesiącu".
+2. Product Owner wpisuje do backlogu jedno "Zadanie" (Task / User Story): "Zgodność z RODO".
+3. Zespół na planowaniu odrzuca takie zadanie z krzykiem: "To jest gigantyczny temat, dotyka logowania, bazy danych, marketingu i mailingu. Nie zrobimy tego w jednym sprincie!".
 
-### Jak to wygląda w praktyce
+#### Krok 2: Utworzenie "Epica" w celu agregacji pracy
+1. PM/PO zmienia podejście. Kasuje małe zadanie i tworzy w systemie (np. Jira) nowy byt nadrzędny: "Epic: Wdrożenie mechanizmów zgodności z RODO".
+2. Ten Epic nie ma jednej wyceny godzinowej i nikt nie "przypisuje go" do siebie na czas sprintu. Epic stanowi rodzaj teczki (folderu), grupującej mniejsze, wykonalne kawałki.
 
-1. BA zapisuje konkretny element backlogu zamiast ogólnej potrzeby klienta.
-2. PO dopisuje kryteria akceptacji i przypadki brzegowe.
-3. QA na tej podstawie tworzy scenariusze testowe.
-4. PM widzi, czy temat zmienia zakres release’u albo wymaga CR-u.
+#### Krok 3: Rozbicie (Decomposition) Epica na User Stories
+1. Zespół techniczny rozbija wielkiego "Epica" na serię wykonalnych "User Stories":
+   - "Jako użytkownik chcę kliknąć 'Usuń moje konto', aby zanonimizować moje dane".
+   - "Jako marketingowiec muszę zebrać checkboxy zgody przy rejestracji".
+   - "Jako administrator potrzebuję narzędzia do eksportu danych klienta do pliku ZIP".
+2. Te mniejsze zadania trafiają do różnych sprintów na przestrzeni kolejnych 3 miesięcy. Sponsor śledzi na wykresie ogólny postęp Epica (np. "Epic RODO jest ukończony w 45%").
 
-### Co to zmienia w pracy
-
-Po takim przykładzie wiadomo, gdzie kończy się luźna potrzeba klienta, a zaczyna zakres możliwy do zaprojektowania, przetestowania i odebrania. Hasło działa jak filtr na niejasności: wymusza dopisanie wyjątków, kryteriów i odpowiedzialności zanim praca trafi do developmentu.
-
-### Gdy tego zabraknie
-
-Bez tego zespół buduje różne interpretacje tej samej potrzeby, a UAT zamienia się w listę odkrytych dopiero teraz założeń.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Używanie Epiców do śledzenia inicjatyw strategicznych. Epic jest pomostem komunikacyjnym. Sponsor nie chce wiedzieć, czy "Zaktualizowano API bazy w tabeli USERS" (Task). Sponsor chce wiedzieć, czy "Wdrożenie RODO" (Epic) będzie gotowe na czerwiec.
+2. Złota zasada wielkości Epica. Jeśli zrobisz coś w jednym sprincie (np. w 2 tygodnie) – to jest User Story. Jeśli potrzebujesz 1-3 miesięcy i zaangażowania wielu osób – to jest Epic. Jeśli potrzebujesz na coś roku – to najprawdopodobniej jest Inicjatywa lub po prostu osobny Projekt.
+3. Unikanie "Epiców - worków na śmieci". PM nie powinien tworzyć Epiców w stylu "Poprawki UX" albo "Inne", wrzucając tam przez dwa lata wszystkie drobne zadania z projektu. Epic musi mieć jasny początek, koniec i cel biznesowy, który da się ostatecznie "zamknąć" i odtrąbić sukces.
 
 
 ## Gdzie to się pojawia

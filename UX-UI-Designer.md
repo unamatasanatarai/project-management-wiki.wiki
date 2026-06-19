@@ -33,24 +33,27 @@ Dobry UX/UI Designer nie projektuje tylko „ładnych ekranów”. Projektuje de
 
 ## Przykład z projektu
 
-### Sytuacja
+### Od "Ładnych Obrazków" do Inżynierii Zachowań
 
-W projekcie platformy self-service jest kilkanaście osób: biznes, UX, backend, frontend, QA, architektura, security i klient. „UX/UI Designer” nie oznacza tytułu na slajdzie, tylko zestaw decyzji, odpowiedzialności i momentów, w których ta rola musi być dostępna.
+#### Krok 1: Syndrom Dekoratora Wnętrz (Tylko UI)
+1. Zespół programistów buduje system bankowy. Mają gotowy szkielet funkcjonalności (Można wysłać przelew). 
+2. PM mówi na koniec miesiąca: "Dobra, dajcie to teraz jakiemuś grafikowi, żeby pomalował te przyciski na ładny niebieski kolor i dodał nasze logo".
+3. Grafik (Zdegradowany tylko do roli wizualnej - UI) maluje przyciski. System jest śliczny. Wchodzi na produkcję. Klienci dzwonią do banku z płaczem, bo formularz ma tak małą czcionkę i przycisk "Anuluj" zaraz obok przycisku "Zatwierdź", że starsze osoby przypadkowo kasują swoje przelewy z rentą.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wejście UX Designera (Projektowanie Przepływu)
+1. PM zatrzymuje projekt. Zatrudnia prawdziwego **UX Designera (User Experience)**, a nie "Dekoratora".
+2. UX Designer nie otwiera Photoshopa. Otwiera zeszyt. Bierze 5 starszych osób z ulicy (Użytkowników) i daje im stary system do rąk (Testy Użyteczności / Usability Testing). Obserwuje, gdzie zawieszają wzrok i gdzie klikają palcem.
+3. Po badaniach UX mówi do PM-a: "Problem nie polega na kolorach. Problem polega na Flow (Przepływie). Musimy przenieść przycisk 'Anuluj' na samą górę ekranu, a czcionkę zmienić na powiększoną bezszeryfową". 
 
-1. Rola ma przypisany obszar odpowiedzialności w RACI.
-2. Zespół wie, które decyzje ta osoba może podjąć samodzielnie.
-3. Plan uwzględnia dostępność, zastępstwo i momenty akceptacji.
-4. Eskalacje trafiają do właściciela decyzji, a nie do „całego zespołu”.
+#### Krok 3: Synergia UX i UI
+1. Po zaprojektowaniu idealnego, "pancernie głupoodpornego" szkieletu logiki (Wireframes / UX), Designer zakłada "Czapkę UI".
+2. Ubiera te logiczne ramy w kolory marki, dodaje mikrozachowania (np. zielony ptaszek, który z satysfakcjonującym dźwiękiem potwierdza przelew – tzw. Microinteractions).
+3. Aplikacja jest wdrażana na rynek. Ilość telefonów na Helpdesk banku spada o 80%.
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia stanowisko w odpowiedzialność: wiadomo, jakie decyzje należą do tej roli, kiedy jest potrzebna i gdzie kończy się jej mandat. Bez tego projekt ma ludzi, ale nie ma właścicieli decyzji.
-
-### Gdy tego zabraknie
-
-Bez tego praca wygląda na obsadzoną, ale decyzje krążą między ludźmi i blokują delivery.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Zasada "Włączania UX-a na poziomie Zero". Fatalnym błędem PM-a jest zbudowanie logiki biznesowej z programistami, zakodowanie bazy danych, a potem wpuszczenie UX designera na gotowy "beton", z poleceniem zrobienia "Makiety na wierzch". Projektant UX musi siedzieć z tobą już na pierwszym, najwcześniejszym warsztacie wymagań (Requirements Gathering) z klientem biznesowym. Tylko wtedy może zaprojektować "Jak system ma działać", zanim ty zaprojektujesz z architektami "Z czego będzie zbudowany".
+2. Ochrona Designera przed subiektywnymi opiniami. Zarządzanie opiniami w projektach graficznych to piekło PM-a. Na komitecie sterującym Prezes mówi: "Ten niebieski jest za smutny. Dajcie to na czerwono". UX Designer wie z badań, że kolor czerwony u użytkowników budzi panikę (Ostrzeżenie / Błąd). Twój PM-owski obowiązek to ochrona eksperta UX. Używasz argumentu danych badawczych: "Panie Prezesie, to nie kwestia gustu. Przeprowadziliśmy testy A/B na 100 osobach. Zielony przycisk ma o 30% wyższą konwersję klikalności niż czerwony. Robimy zielony z pobudek finansowych". Wyciągaj dyskusję o designie z obszaru "Podoba/Nie podoba mi się" do obszaru twardych danych i analityki.
+3. Zarządzanie zjawiskiem "Pixel Perfect" vs "Done is better than perfect". Często spotkasz bardzo ambitnych UI Designerów (Grafików), którzy spędzają 4 tygodnie na wyrównywaniu cienia pod przyciskiem logowania do perfekcji (Co do piksela), podczas gdy cały zespół deweloperski czeka bezczynnie na projekty, spalając budżet. Mądry PM wymusza iteracyjność (Agile Design). Mówi: "Dajcie programistom surowe, brzydkie czarno-białe kwadraty z logiką ułożenia do środy, żeby mogli pisać kod (Wireframes). Na cyzelowanie cieni, animacji i gradientów macie kolejne dwa tygodnie". Posiadanie ułożonej ramy (Wireframe) wystarczy by programista ruszył do pracy.
 
 
 ## Gdzie to się pojawia

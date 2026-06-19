@@ -22,23 +22,29 @@ Aby RAG spełniał swoją rolę, kolory nie mogą być przyznawane „na wyczuci
 
 ## Przykład z projektu
 
-### Sytuacja
+### Kolorowe kłamstwa vs. Brutalna prawda w raportowaniu (Status Arbuzowy)
 
-Status projektu nie jest nastrojem PM-a. RAG pokazuje zdrowie projektu według ustalonych progów: termin, budżet, zakres, ryzyka i decyzje klienta.
+#### Krok 1: Wszyscy kłamią, że jest "Zielono" (Syndrom Arbuza)
+1. Project Manager prowadzi trudne wdrożenie systemu CRM. Projekt ma dwumiesięczne opóźnienie w konfiguracji serwerów, a główny analityk poszedł na miesięczne zwolnienie lekarskie. 
+2. Zbliża się Komitet Sterujący (Steering Committee) z Zarządem. PM boi się reakcji Sponsora. W tabelce w Excelu, w kolumnie "Ogólny Status", wybiera kolor Zielony (Green). W notatce pod spodem drobnym drukiem dopisuje: "Mamy małe trudności sprzętowe, ale jesteśmy optymistami".
+3. Zarząd rzuca okiem na raport, widzi Zielono, klepie PM-a po plecach i idzie na kawę. Następuje tzw. "Status Arbuzowy" (Watermelon Status) – Projekt z zewnątrz jest piękny i Zielony, a w środku jest morderczo Czerwony i krwawi.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Standaryzacja mechaniki RAG (Red-Amber-Green) bez emocji
+1. PMO (Project Management Office) interweniuje. Dyrektor PMO wyrzuca raporty opisowe do kosza i wprowadza twarde algorytmy na wskaźnik **RAG Status**. PM nie może już sobie wybierać koloru "na czuja".
+2. Wprowadzono twarde zasady:
+   - **Zielony (Green):** Zmiana kosztów/czasu w granicach 0-5%. Brak krytycznych blokad.
+   - **Bursztynowy/Żółty (Amber/Yellow):** Zmiana kosztów/czasu o 5-10%. Wystąpił problem, ale zespół projektowy posiada samodzielny plan naprawczy (Mitigation Plan) i nie potrzebuje jeszcze interwencji z góry.
+   - **Czerwony (Red):** Przekroczenie o ponad 10%. Zespół jest całkowicie zablokowany, budżet się skończył. Wymagana natychmiastowa eskalacja i decyzja prezesa (Sponsora).
 
-1. Green: brak odchyleń większych niż 5%.
-2. Amber: opóźnienie 1-2 tygodnie lub otwarta decyzja blokująca następny etap.
-3. Red: brak właściciela krytycznej decyzji albo forecast przekracza budżet o 15%.
+#### Krok 3: Prawidłowe użycie koloru Czerwonego jako "Pistoletu Sygnałowego"
+1. PM w systemie CRM rzetelnie oblicza opóźnienie i wpisuje twardy raport Czerwony (Red). Serce mu bije, bo spodziewa się zwolnienia.
+2. Na Komitecie Sterującym prezes nie krzyczy. Reaguje jak Strażak: "Dlaczego jest czerwono i czego Pan potrzebuje?". PM tłumaczy brak ludzi od serwerów. Prezes natychmiast dzwoni do Szefa IT i zmusza go do odblokowania serwera w 24 godziny. 
+3. Dzięki użyciu statusu RED (Czerwony), projekt został uratowany. Za miesiąc odzyskał bufor i wrócił na wskaźnik Zielony (Green).
 
-### Co to zmienia w pracy
-
-W praktyce hasło buduje wspólny obraz stanu projektu: decyzje, działania, ryzyka, problemy i odchylenia są widoczne w jednym rytmie raportowania. Sponsorzy dostają sygnał do decyzji, a nie kronikę aktywności.
-
-### Gdy tego zabraknie
-
-Bez progów RAG projekt bywa zielony aż do dnia, w którym nagle nie da się go dowieźć.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Czerwony to nie jest "Koniec Świata", to jest "Wezwanie Pomocy". Najtrudniejszą lekcją dla młodych Kierowników Projektu jest oduczenie ich panicznego lęku przed raportowaniem projektów na czerwono. W profesjonalnej korporacji, ukrywanie Czerwonego statusu przez 3 miesiące to powód do zwolnienia dyscyplinarnego. Zgłoszenie statusu RED to dowód na to, że PM kontroluje projekt, wie o pożarze i wymusza działania naprawcze na zarządzie, na które z poziomu swojego małego stanowiska nie miał uprawnień (Eskalacja problemu sprzętowego/budżetowego). Zmieniaj kulturę na "Nie bij posłańca za przyniesienie czerwonego światła".
+2. Ustanów Twarde Progi Ostrzegawcze (Tolerances). RAG musi być algorytmem, a nie emocją Kierownika. Jeśli pytasz dwóch deweloperów o status i jeden mówi, że jest na luzie ("Zielony"), a drugi panikuje przy 1 dniu poślizgu ("Czerwony"), Twój raport dla zarządu jest bezwartościowy. Jako PM, na pierwszym spotkaniu uruchamiającym projekt, w dokumencie tzw. Project Charter, musisz zdefiniować precyzyjnie progi w liczbach (np. Zielony = do 10 tys zł odchylenia; Żółty = od 10-20 tys zł; Czerwony = powyżej 20 tys). To ucina głupie dyskusje na spotkaniach zarządowych.
+3. Żółty (Amber) wymaga planu naprawczego. Reguła korporacyjna brzmi: "Zawsze gdy prezentujesz żółty wskaźnik RAG, sponsor zapyta: Jaki jest Twój plan powrotu na zielony?". Nie wolno Ci położyć przed dyrektorem raportu z bursztynowym światłem i po prostu milczeć. Musisz dołączyć narrację: "Jesteśmy spóźnieni 2 dni z testami (Żółty), ALE rozmawiałem z szefem działu UX i na weekend przydzielą nam dwóch dodatkowych analityków bez dopłaty, więc do wtorku powrócimy do linii bazowej (Powrót na Zielony)". To pokazuje kontrolę nad sytuacją.
 
 ## Gdzie to się pojawia
 

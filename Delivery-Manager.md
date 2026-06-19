@@ -28,24 +28,26 @@ Typowe zadania Delivery Managera:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Skalowanie Software House'u i problem z brakiem nadzoru nad kilkoma projektami
 
-W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Delivery Manager” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+#### Krok 1: Diagnoza problemu (Brak warstwy zarządzania portfelem)
+1. Firma zatrudnia 50 programistów i prowadzi 8 dużych projektów e-commerce.
+2. Każdy projekt ma swojego Project Managera (PM), ale PM-owie skupiają się mocno na mikro-zarządzaniu zadaniami w Jirze (są bliżej roli Scrum Mastera).
+3. Gdy dwa duże projekty opóźniają się jednocześnie, zarząd firmy dowiaduje się o tym po fakcie od wściekłych klientów. Brakuje osoby patrzącej na operacje z szerszej perspektywy.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wprowadzenie roli Delivery Managera
+1. Firma zatrudnia (lub awansuje) "Delivery Managera".
+2. Delivery Manager staje się zwierzchnikiem (liniowym lub matrycowym) kilku PM-ów w danym pionie biznesowym (np. w dziale E-commerce).
+3. Nie planuje on pojedynczych sprintów i nie pisze notatek ze spotkań. Jego zadaniem jest zarządzanie rentownością tych 8 projektów, zwalnianie blokerów, które wykraczają poza pojedynczy projekt (np. przerzucenie architekta z projektu A do projektu B, bo w projekcie B zaraz wybuchnie pożar).
 
-1. PM wskazuje jednego właściciela decyzji po stronie klienta.
-2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
-3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
-4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+#### Krok 3: Optymalizacja całego procesu dostarczania
+1. Delivery Manager zauważa, że w każdym z 8 projektów PM-owie na nowo wymyślają sposób raportowania błędów do klientów.
+2. Narzuca wspólny standard, unifikuje proces wytwarzania oprogramowania (SDLC - Software Development Life Cycle) i monitoruje wskaźniki na poziomie całego departamentu.
 
-### Co to zmienia w pracy
-
-W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
-
-### Gdy tego zabraknie
-
-Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+##### Najbardziej praktyczne działania w takiej roli
+1. Rozwiązywanie problemów eskalowanych przez PM-ów (Escalation Point). Kiedy Klient krzyczy na Project Managera i żąda darmowych zmian, Delivery Manager wchodzi na calla jako "Senior Management", aby ostudzić emocje i negocjować z pozycji większego autorytetu biznesowego.
+2. Skupienie na efektywności (Efficiency) a nie tylko na samych funkcjach. O ile PM martwi się, by dowieźć "Funkcję X do piątku", o tyle Delivery Manager martwi się, czy dowozimy ją z 20% marżą operacyjną dla firmy.
+3. Mentoring dla PM-ów. Rolą Delivery Managera jest wychwytywanie wypalenia u swoich kierowników projektów, pomoc w radzeniu sobie ze stresem ze strony klientów i uczenie ich zaawansowanych technik zarządzania.
 
 
 ## Gdzie to się pojawia

@@ -27,24 +27,30 @@ Najtrudniejsze jest uczciwe użycie Must-have. Jeśli większość wymagań traf
 
 ## Przykład z projektu
 
-### Sytuacja
+### Walka o redukcję zakresu przed "twardym" startem kampanii
 
-Przy MVP sklepu B2B klient chce wszystko: rabaty, płatności, rekomendacje, panel zwrotów i raporty. MoSCoW pozwala oddzielić funkcje konieczne do startu od tych, które są tylko wygodne.
+#### Krok 1: Wymagania klienta odklejone od rzeczywistości (Scope Creep)
+1. Klient ze świata e-commerce buduje nową aplikację lojalnościową, którą musi wydać przed grudniowym szczytem sprzedaży (Black Friday). Termin jest twardy i nieprzesuwalny.
+2. Na warsztatach biznesowych (Requirements Gathering) dział Marketingu dostarcza listę 50 pomysłów: moduł powiadomień SMS, zintegrowane płatności BLIK, interaktywne gry dla kupujących, skaner twarzy do logowania, a na końcu – koszyk sklepowy.
+3. PM widzi, że zbudowanie tych 50 funkcji zajmie 2 lata. Marketing jednak twierdzi, że "to wszystko jest kluczowe i bez żadnej z tych funkcji aplikacja nie ma sensu rynkowego".
 
-### Jak to wygląda w praktyce
+#### Krok 2: Brutalna priorytetyzacja techniką MoSCoW
+1. PM zwołuje spotkanie zarządcze, wyświetla tablicę Miro z 50 wymysłami i zmusza uczestników do posortowania ich do czterech brutalnych przegródek metody MoSCoW (Must, Should, Could, Won't).
+2. Tłumaczy zasady:
+   - **Must-have (Musimy to mieć):** Funkcje bez których aplikacja jest bezużyteczna z definicji. Do tego koszyka trafia zaledwie 8 elementów (np. Koszyk Sklepowy, Płatność Kartą, Baza Adresowa, Integracja z ERP magazyniera). Jeśli tego zabraknie, odwołujemy premierę projektu.
+   - **Should-have (Powinniśmy):** Ważne, przyniosą olbrzymią wartość biznesową (np. BLIK, Powiadomienia e-mail o dostawie), ale w razie pożaru z terminami... aplikacja i tak zadziała bez nich. Jeśli zabraknie budżetu na "Should", PM dowozi rozwiązanie tzw. "obejściem" (Workaround) - np. zamiast ładnego BLIK-a na kliknięcie, programuje zwykły przelew bankowy na konto.
+   - **Could-have (Moglibyśmy):** Słodkie dodatki, których zrobienie jest trywialne lub miłe (np. Dark Mode, Animacje podczas wpisywania kodu zniżkowego). PM weźmie te zadania do sprintu tylko w sytuacji, w której programiści zgłoszą, że skończyli wszystko z M i S, i mają wolne moce przerobowe. Szansa wynosi 5%.
+   - **Won't-have (Nie będzie tego):** Skaner twarzy, rozbudowane gry zrabatowane. Elementy wyrzucone z tzw. Scope'u (Zakresu) na dany rok wdrożeniowy (Out of Scope). Być może projekt powróci do tego "w Fazie 2 w styczniu".
 
-1. Must: logowanie, katalog, koszyk, zamówienie i status płatności.
-2. Should: historia zamówień i podstawowe rabaty.
-3. Could: rekomendacje produktów.
-4. Won’t now: automatyczne zwroty w pierwszym release’ie.
+#### Krok 3: Zarządzanie "wąskim gardłem" (Choke Point) i dowiezienie projektu
+1. Rozpoczyna się programowanie. W październiku dwóch z czterech inżynierów łapie covida. Zdolność przewozowa projektu (Velocity) spada o 50%.
+2. Zamiast w panice biegać i pytać "Czego nie robimy?", PM automatycznie zrzuca z planu wszystkie "Could" i opóźnia "Should". Cała moc zespołu spada na dowożenie koszyka i bazy adresów ("Must").
+3. Ostatecznie produkt jest bardzo okrojony z funkcji marketingowych na starcie Black Friday. Jednak proces sprzedaży idzie płynnie. Klient wydał produkt na twardy deadline, zarobił miliony na zakupach, a nie wydał zablokowanej na pół roku aplikacji, w której dopieszczano system mini-gierek dla klientów w zamian za brak funkcjonującego modułu magazynu.
 
-### Co to zmienia w pracy
-
-Po takim przykładzie wiadomo, gdzie kończy się luźna potrzeba klienta, a zaczyna zakres możliwy do zaprojektowania, przetestowania i odebrania. Hasło działa jak filtr na niejasności: wymusza dopisanie wyjątków, kryteriów i odpowiedzialności zanim praca trafi do developmentu.
-
-### Gdy tego zabraknie
-
-Bez MoSCoW MVP puchnie do pełnego produktu, a termin startu traci sens.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Czasowe ograniczenie "W" (Won't have this time). Największym lękiem sponsorów przed wrzuceniem funkcji do koszyka W, jest uczucie, że PM "zabija ich genialny pomysł na zawsze". Dlatego zawodowi PM-owie w MoSCoW traktują 'W' jako "Won't have FOR NOW" (Nie zrobimy tego W TEJ FAZIE wdrożenia). Daje to dyrektorom poczucie "zamrożenia" pomysłu w Backlogu na Phase 2. Pomysł nie ginie, leży na półce na lepsze czasy. Przełamuje to obiekcje biznesu przed drastycznym ucięciem marzeń.
+2. Twarda definicja pojemności. Sponsor potrafi wrzucić 90% pomysłów jako Must-have, całkowicie omijając zasady priorytetyzacji. Dobry PM narzuca twardy limit np. stosując zasadę 60/20/20. Informuje zebranych: "Możecie wrzucić do szuflady 'Must' maksymalnie 60% czasu trwania z budżetu waszego projektu, bo 20% czasu to bufory na dług technologiczny, a ostatnie 20% na wdrożenie". PM traktuje koszyki w MoSCoW jako "Pudełka po butach". Nie da się wepchnąć w Must-have wszystkich klocków, bo pudełko rozerwie się od nadmiaru marzeń (braku roboczogodzin w zespole).
+3. "Should" rozwiązuj za pomocą Workaroundu. Wymagania typu Should stanowią koło ratunkowe projektu. Programista mówi "Zbudowanie automatycznego zaciągania faktur do systemu księgowego (Should) wymaga 3 tygodni pracy ze względu na skomplikowane API, mamy poślizg, musimy uciąć ten ficzer z Black Friday!". PM proponuje brutalny Workaround: "Księgowa nie ma na to API? Ok, zamiast tego napiszemy skrypt na pół godziny za 50 zł, który co noc wypluje wszystko jako wielki i brzydki plik Excel na serwer CSV i ona sobie to rano otworzy ręcznie". Problem znika. Should obronione w kosztach promila Must-a.
 
 ## Gdzie to się pojawia
 

@@ -22,23 +22,24 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Integracja sklepu e-commerce z zewnętrznym systemem logistycznym
 
-Portal klienta ma pokazywać status faktury pobrany z systemu finansowego. API nie oznacza tu „jakoś się połączymy”, tylko konkretny kontrakt: endpoint, format danych, autoryzację, limity, obsługę błędów i właściciela po obu stronach.
+#### A — Application (Aplikacje wymieniające dane)
+1. System sklepu internetowego (np. Shopify) potrzebuje informacji, w jakim czasie kurier dostarczy paczkę do klienta.
+2. Zamiast ręcznie kopiować adresy z panelu do panelu, systemy są połączone dedykowanym "mostem" programistycznym.
 
-### Jak to wygląda w praktyce
+#### P — Programming (Logika i struktura komunikacji)
+1. Programiści po obu stronach (sklep i kurier) umawiają się na ustandaryzowany kontrakt przesyłania danych (np. format JSON dla REST API).
+2. Aplikacja sklepu wysyła żądanie (Request) z adresem, a API firmy kurierskiej automatycznie przetwarza te dane w swojej logice biznesowej.
 
-1. Endpoint `GET /invoices/{id}/status` zwraca `paid`, `overdue` albo `pending`.
-2. 401 oznacza problem autoryzacji, 404 brak faktury, 429 przekroczony limit zapytań.
-3. OpenAPI trafia do repozytorium, a QA buduje testy kontraktowe.
+#### I — Interface (Bezpieczny punkt styku)
+1. Interfejs kuriera ma wydzielony "punkt końcowy" (Endpoint), który potrafi obsłużyć autoryzowane zapytania bez ujawniania całego swojego wewnętrznego kodu źródłowego.
+2. API zwraca do sklepu odpowiedź (Response) — konkretną datę dostawy, status zamówienia i numer listu przewozowego, z zachowaniem narzuconych limitów zapytań (Rate Limiting).
 
-### Co to zmienia w pracy
-
-W praktyce hasło przekłada technologię na kontrakt pracy: dane wejściowe, format, błędy, limity, bezpieczeństwo i odpowiedzialność systemów. Dzięki temu rozwiązanie jest możliwe do utrzymania, a nie tylko do pokazania w demo.
-
-### Gdy tego zabraknie
-
-Bez dobrze opisanego API frontend pokazuje puste statusy, support dostaje zgłoszenia, a zespoły przerzucają się winą.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Skupienie się na uzgodnieniu stabilnego kontraktu API między zespołami zanim programiści napiszą choćby jedną linijkę kodu.
+2. Ustalenie ścieżki reagowania na błędy: co powinien wyświetlić sklep klientowi, jeśli API kuriera zwróci błąd 500 (awaria serwera) albo 429 (zbyt wiele zapytań).
+3. Zlecenie przygotowania lub wygenerowania solidnej dokumentacji (np. za pomocą Swagger/OpenAPI), by przyszłe integracje były łatwiejsze do wdrożenia.
 
 ## Gdzie to się pojawia
 

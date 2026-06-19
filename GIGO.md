@@ -22,24 +22,27 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Zautomatyzowane raportowanie w banku uderzające w premię dyrektora
 
-Firma wdraża asystenta AI dla supportu. Model ma podpowiadać odpowiedzi, ale nie może sam obiecywać zwrotu pieniędzy, zmieniać statusu reklamacji ani cytować nieaktualnej procedury. „GIGO” pokazuje, gdzie w rozwiązaniu jest kontrola, kontekst, test lub granica automatyzacji.
+#### Krok 1: Entuzjazm wdrożenia w pełni automatycznych algorytmów
+1. Zespół Data Science wdraża piękny panel (Dashboard) pokazujący rentowność (ROI) poszczególnych oddziałów banku, wykorzystując zaawansowany model analityczny oparty na zeszłorocznych transakcjach. Model ten został wyceniony na 1 mln złotych.
+2. Na podstawie wskaźników z ekranu zarząd banku przyznaje premie kwartalne.
+3. Dyrektor oddziału z Wrocławia dostaje premię 0 PLN, pomimo świetnej sprzedaży z jego perspektywy. Panel raportowy mówi brutalnie: "Strata na kliencie wynosi 30%". Algorytm uznał to za fakt.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Poszukiwanie przyczyny (GIGO w praktyce)
+1. Dyrektor eskaluje temat do Project Managera, oskarżając algorytm o faworyzowanie innych miast.
+2. Zespół ds. Danych (Data Engineers) i PM schodzą do warstwy źródeł danych. Sprawdzają pliki Excel wprowadzane do modelu na samym początku przez junior-analityka.
+3. Odkrywają błąd (Garbage In). Analityk z Wrocławia wpisywał kwoty brutto w miejsce netto i używał kropki zamiast przecinka w pliku wymiany (CSV), przez co system pobierał dane stukrotnie zaniżone ("10.00" interpretowane jako 10, zamiast 1000). System analityczny nie miał żadnych reguł weryfikacyjnych i z całą mocą obliczeniową przetwarzał dane zawierające błąd. Wypluwał przepięknie wyglądające, ale bezwartościowe wizualizacje (Garbage Out).
 
-1. Owner procesu określa, które decyzje zostają u człowieka.
-2. Zespół przygotowuje prompt, źródła kontekstu i zestaw testów jakości.
-3. Odpowiedzi modelu są logowane razem ze źródłami i poprawkami konsultanta.
-4. Ryzykowne przypadki trafiają do eksperta zamiast do automatycznej odpowiedzi.
+#### Krok 3: Wdrażanie systemów obronnych (Data Validation / Quality)
+1. PM nie każe naprawiać algorytmu – on działał poprawnie na tych danych, jakie dostał.
+2. Zespół włącza procesy "czyszczenia" (Data Cleansing) i walidacji, tzw. Bramki Jakości Danych, które odrzucą plik CSV (tzw. "Śmieci - Garbage") od razu, zanim ten wpadnie do kosztownego modelu.
+3. Dodatkowo odbywają szkolenie dla ludzi wysyłających te pliki na początku łańcucha.
 
-### Co to zmienia w pracy
-
-W praktyce hasło pokazuje, gdzie w rozwiązaniu AI jest kontekst, kontrola człowieka, test jakości i granica automatyzacji. To chroni przed pewnie brzmiącą odpowiedzią modelu, która nie ma oparcia w danych lub procedurze.
-
-### Gdy tego zabraknie
-
-Bez tego AI brzmi sprawnie, ale może działać poza procedurą, powielać błędy albo podejmować decyzje bez mandatu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Zasada "Ufać, ale sprawdzać" (Data Profiling). Zawsze przed wpuszczeniem jakichkolwiek danych źródłowych klienta (np. z jego starego systemu CRM) do budowanego, nowego oprogramowania, PM żąda tzw. Analizy Jakości Danych (Data Quality Assessment). Okazuje się zawsze, że połowa maili to `test@test.com`, a nr telefonu to `123123123`.
+2. Budowanie procesów "Wymuszonej Poprawności" w UI. Aby nie wpuścić "Śmieci" ("Garbage In") z winy użytkownika (Literówki, błędy formatu), projektuje się interfejs front-end w taki sposób, aby ograniczyć używanie otwartych pól tekstowych (Free-text fields). PM wymusza na analitykach (UX) zmianę z wpisywania dat ręcznie, na wybór daty ze sztywnego kalendarza ("Date picker"), by zapewnić identyczny format trafiający do bazy.
+3. Testy UAT w projektach AI na "Brudnych Danych". Testerzy kochają pisać proste scenariusze. PM nakazuje w testach nakarmienie systemu z AI prawdziwymi, nieposortowanymi i zepsutymi danymi z produkcji ("Brudnymi"). Skoro zjawisko "GIGO" zawsze wystąpi, rolą systemu nie jest po prostu go nie przyjąć, lecz w cywilizowany sposób obsłużyć błąd (np. rzucając odpowiedni, zrozumiały komunikat Exception do operatora z prośbą o poprawę pola X).
 
 
 ## Gdzie to się pojawia

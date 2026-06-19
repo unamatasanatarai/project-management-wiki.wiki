@@ -32,24 +32,27 @@ Program powinien mieć sens tylko wtedy, gdy wspólne zarządzanie daje realną 
 
 ## Przykład z projektu
 
-### Sytuacja
+### Gdy 10 małych sukcesów składa się na jedną wielką porażkę biznesową
 
-Firma wymienia system obsługi zamówień, bo chce skrócić czas obsługi z 3 dni do 4 godzin. „Program” pomaga połączyć codzienną pracę zespołu z celem projektu, zakresem, ograniczeniami i kryteriami sukcesu.
+#### Krok 1: Dostarczanie "Projektów" bez osiągania "Korzyści"
+1. Sieć telekomunikacyjna traci klientów (Wysoki Churn). Zarząd decyduje się wydać 50 milionów na "Poprawę Obsługi Klienta". 
+2. Inicjują równolegle 15 niezależnych projektów. Projekt A to nowa Baza Danych. Projekt B to szkolenia dla Call Center. Projekt C to nowa aplikacja mobilna. Każdy Project Manager zamyka się w swoim okopie i dowozi oprogramowanie (Zakres). 
+3. Na koniec roku każdy Projekt został wykonany na 100%, zielone światło u każdego kierownika. Jednak po zderzeniu z rynkiem, odpływ klientów wręcz wzrósł. Okazało się, że nowa baza danych nie łączyła się z nową aplikacją, a szkolenia w Call Center przeprowadzono z jeszcze innego, starego oprogramowania. Zespół dowiózł "Artefakty", ale firma nie zdobyła "Korzyści Biznesowej" (Business Benefit).
 
-### Jak to wygląda w praktyce
+#### Krok 2: Zamknięcie inicjatyw w formalny Program (Alignment)
+1. Zarząd wyrzuca stary zarząd do kosza i zatrudnia doświadczonego Dyrektora. Ten natychmiast zatrzymuje wytwarzanie "Małych Klocków". 
+2. Powołuje jeden centralny wektor – **Program Operacyjny pod nazwą "Retencja Klienta"**. 
+3. Program zbiera te kilkanaście oderwanych projektów pod jedną wielką "Parasolową" strukturę. Dyrektor Programu łączy Project Managerów i oświadcza twardo: "Waszym celem na ten rok nie jest dostarczenie bazy danych. Waszym wspólnym ostatecznym celem (Celem Programu) jest zatrzymanie odpływu klientów o 15%. Jeśli baza danych działa znakomicie, ale nie zmniejszyła odpływu – cały Program ocenię jako porażkę". 
 
-1. Sponsor potwierdza cel biznesowy i miernik sukcesu.
-2. PM opisuje zakres, ograniczenia i założenia startowe.
-3. Zespół wie, jakie deliverables są potrzebne do osiągnięcia rezultatu.
-4. Zmiany są oceniane przez wpływ na cel, nie tylko przez łatwość wykonania.
+#### Krok 3: Koordynacja wyższego rzędu i wspólny harmonogram powiązań (Roadmap)
+1. Program ustala rytm. Od teraz żaden projekt nie idzie na Produkcję ("Go-Live") samotnie.
+2. Powstaje tzw. Mapa Drogowa Programu (Program Roadmap). Projekt Baza Danych musi zakończyć swój cykl testów zaledwie 3 dni przed Projektem Szkoleniowym, aby Call Center trenowało na realnych danych z nowej bazy. 
+3. Uruchomienie całości odbywa się w jednym, masywnym uderzeniu (Big Bang Release) lub w skoordynowanych paczkach wartości (Tranches). Osiągnięto Synergię: 1+1=3.
 
-### Co to zmienia w pracy
-
-W praktyce hasło łączy codzienną pracę z celem projektu: zakresem, rezultatem, granicami i kryteriami sukcesu. Dzięki temu zespół nie myli dostarczenia artefaktu z osiągnięciem wartości biznesowej.
-
-### Gdy tego zabraknie
-
-Bez tego zespół dowozi aktywności, ale nikt nie potrafi powiedzieć, czy projekt poprawił wynik biznesowy.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Rozumienie cyklu życia Programu vs cyklu Projektu. W Projekcie najważniejsze zdanie to: "Dostarczyliśmy Scope (zakres)". Po dostarczeniu oprogramowania zespół projektowy idzie na piwo i jest zwalniany z obowiązków (Zakończenie Projektu). Jednak Program się na tym nie kończy. Najważniejszą rzeczą, jakiej wymaga się od Zarządzającego Programem po Go-Live oprogramowania, to tzw. "Benefits Realization" (Urzeczywistnienie Korzyści). Dyrektor Programu zostaje przez rok po wdrożeniu, weryfikuje twardo wskaźniki przychodowe (Kalkulacje Biznesowe), bada czy Call Center rzeczywiście pracuje krócej, optymalizuje proces, i dopiero gdy cel finansowy na koncie jest zaksięgowany w 100%, zamyka Program. Projekt dostarcza Zmianę. Program dostarcza Korzyść.
+2. Zarządzanie punktami przecięcia (Interdependencies). Każdy doświadczony Project Manager wie, że to, co najszybciej zabija wielkie korporacje to zależności ("Zrobimy to w piątek, o ile zespół B wystawi nam API we czwartek"). Jako menedżer na stanowisku programu, twoim jedynym zadaniem na pełen etat nie jest pilnowanie jakości kodu. Twoim zadaniem jest rysowanie tzw. Dependency Matrix (Tablicy Powiązań Pająka) i pilnowanie, żeby "Zespół B wystawił API w czwartek". Program jest potężną fabryką zębatkową – usterka zębatki A zatrzymuje zębatkę C.
+3. Budowa Wspólnego Ładu (Program Governance). Luźne projekty potrafią ze sobą drastycznie konkurować. Dyrektorzy dywizji kłócą się o budżety ("Projekt UX potrzebuje 10 tys. z Projektu API"). Jeśli nie ma formalnej struktury nad nimi, organizacja spali się w konfliktach personalnych. Ustanowienie "Program Governance" to powołanie formalnego Sądu Najwyższego: "Komitetu Sterującego Programem" (Steering Committee). Gdy dwaj PM-owie toczą spór o człowieka do testów (Testera), nie kłócą się na korytarzu, tylko formalnie podnoszą to przed oblicze Dyrektora Programu, który w poniedziałek o 10:00 wydaje twardy wyrok, gdzie dany człowiek usiądzie, zdejmując emocje z barków zespołów.
 
 
 ## Gdzie to się pojawia

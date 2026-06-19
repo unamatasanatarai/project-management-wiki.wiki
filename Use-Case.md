@@ -33,24 +33,30 @@ Use Case jest szczególnie przydatny, gdy proces ma wiele kroków, warunków i w
 
 ## Przykład z projektu
 
-### Sytuacja
+### Od luźnej dyskusji do pancernego scenariusza testowego
 
-Klient zamawia portal self-service i mówi: „użytkownik ma widzieć swoje dokumenty”. Dopiero po analizie wychodzi, że dla finansów są to faktury, dla prawnego umowy, a dla supportu załączniki do zgłoszeń. „Use Case” pomaga przełożyć tę niejasność na zakres, który da się zaprojektować, zbudować i odebrać.
+#### Krok 1: Wymaganie "Luźno rzucone w przestrzeń"
+1. Firma tworzy aplikację dla kierowców Ubera. Wymaganie biznesowe to zdanie z prezentacji Prezesa: "Kierowca musi móc odwołać kurs z ważnego powodu".
+2. Programiści czytają to zdanie i programują po prostu wielki, czerwony przycisk "ODWOŁAJ".
+3. Projekt idzie na produkcję. Kierowcy zaczynają masowo klikać ten przycisk, by unikać mało płatnych kursów. Zostawiają klientów na deszczu bez konsekwencji. Aplikacja nie wie jak na to zareagować, klienci kasują konta, wybucha potężny kryzys wizerunkowy i biznesowy firmy.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Tworzenie dokumentacji (Use Case'u)
+1. Nowy analityk wstrzymuje chaotyczne wdrożenia. Siada i pisze dla tej funkcji metodyczny **Use Case (Przypadek Użycia)** oznaczony numerem UC-04: "Odwołanie kursu w trakcie trwania".
+2. Rozbija tę sytuację na twarde sekcje (Standard UML):
+   - *Aktor:* Kierowca.
+   - *Warunek Początkowy (Precondition):* Kurs został zaakceptowany i kierowca jest w drodze.
+   - *Główny Przepływ (Happy Path):* Kierowca klika 'Odwołaj'. System wyświetla 3 powody (Awaria, Korek, Klient pijany). Kierowca wybiera powód. System anuluje kurs i przekazuje to klientowi.
+3. Analityk dodaje jednak kluczową sekcję: *Przepływy Alternatywne/Wyjątki (Exceptions)*: "Jeśli kierowca odwołuje 3 kursy z rzędu bez powodu, system automatycznie blokuje jego konto na 24h i nakłada flagę w systemie u operatorów".
 
-1. BA zapisuje konkretny element backlogu zamiast ogólnej potrzeby klienta.
-2. PO dopisuje kryteria akceptacji i przypadki brzegowe.
-3. QA na tej podstawie tworzy scenariusze testowe.
-4. PM widzi, czy temat zmienia zakres release’u albo wymaga CR-u.
+#### Krok 3: Realizacja z perspektywy całościowej
+1. Dopiero teraz programista siada do kodowania. Widzi Use Case i mówi: "Okej, czyli to nie jest tylko czerwony przycisk. Muszę napisać logikę zliczającą odwołania w czasie i powiązać to z systemem kar w bazie danych".
+2. Tester bierze dokumentację i pisze automatyczny skrypt: "Symuluj kierowcę, który klika odwołaj 4 razy i sprawdź, czy konto dostało bana". 
+3. "Use case" ochronił firmę przed chaosem organizacyjnym, łącząc świat biznesowy z twardymi zębami programistycznymi.
 
-### Co to zmienia w pracy
-
-Po takim przykładzie wiadomo, gdzie kończy się luźna potrzeba klienta, a zaczyna zakres możliwy do zaprojektowania, przetestowania i odebrania. Hasło działa jak filtr na niejasności: wymusza dopisanie wyjątków, kryteriów i odpowiedzialności zanim praca trafi do developmentu.
-
-### Gdy tego zabraknie
-
-Bez tego zespół buduje różne interpretacje tej samej potrzeby, a UAT zamienia się w listę odkrytych dopiero teraz założeń.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Wykorzystywanie Wyjątków (Exceptions) przeciwko huraoptymizmowi. Programiści i dyrektorzy biznesowi uwielbiają projektować tzw. "Happy Path" (Ścieżkę idealną, gdzie klient ma pieniądze, zawsze klika dobrze i internet nigdy nie zrywa). Młody PM też to robi. Potężny PM jako jedyny w sali szuka tragedii. "A co, jeśli klient włoży w formularz imienia znaki chińskie? Co jeśli w chwili zapłaty wyłączą mu prąd? Co jeśli to atak bota z Rosji?". W Use Case'ach najważniejsza jest sekcja "Alternative Flows/Exceptions". Zawsze naciskaj zespół analityków na wymyślenie 3 scenariuszy awaryjnych na każdy 1 scenariusz pozytywny, inaczej wyprodukujecie dziurawy system podatny na pierwszy mocniejszy podmuch błędu.
+2. Kiedy używać User Story, a kiedy Use Case'ów? Częsty problem: po co nam rozbudowany, dwustronicowy "Use Case", skoro pracujemy w "Zwinnym (Agile/Scrum)" środowisku i używamy szybkich karteczek z User Stories ("Jako kierowca chcę..."). Odpowiedź: User Story służy do rozmowy o małej, punktowej zmianie (Kolor ikony, dodanie sortowania tabeli). Ale w momencie, gdy budujesz krytyczny system, gdzie w grę wchodzą procesy prawne, integracje 3 systemów ERP lub rozliczenia podatkowe (NP. "Wypłata ubezpieczenia za śmierć pracownika na autostradzie"), karteczka "Jako ubezpieczyciel chcę wypłacić kasę..." to żart. Potrzebujesz twardego, udokumentowanego krok po kroku "Use Case'u", który jest chroniony prawnie i opisuje co każda ze stron musi podać do systemu przed wykonaniem akcji. Zależnie od ryzyka - dobieraj broń (Karteczka lub Akt Notarialny).
+3. Use Case jako granica zakresu prac (Scope Boundary). W Fixed-Price projektach (Gdzie kwota jest stała) klienci są ekspertami w "Dogadywaniu kolejnych drobnostek". Klient mówi: "A po tym potwierdzeniu przelewu dorzućmy tu jeszcze takie małe okienko z historią zakupów z 5 lat". PM patrzy w opłacony dokument i mówi: "Szanowny Kliencie. Jesteśmy w Use Case nr 12 - Zrobienie Przelewu. Wyświetlenie historii lat z 5 lat to zupełnie inna bajka biznesowa. To jest materiał na Use Case nr 45. Proszę tu nie wymyślać darmowych wtrętów". Dobre Use Case'y fizycznie grodzą zakres funkcjonalności tak wyraźnie, że łatwo ucinać chciwość drugiej strony.
 
 
 ## Gdzie to się pojawia

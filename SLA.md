@@ -27,24 +27,29 @@ Jeśli w danym miesiącu zespół wsparcia przekroczy czas naprawy błędu P1 lu
 
 ## Przykład z projektu
 
-### Sytuacja
+### Od obrażania się na błędy do matematyki jakości (Wdrożenie kar SLA)
 
-Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „SLA (Service Level Agreement)” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+#### Krok 1: Umowa "Będzie Dobrze" (Zarządzanie na słowo)
+1. Firma logistyczna kupuje w Software House nowy system do śledzenia ciężarówek. Został oddany i działa.
+2. We wtorek o 10:00 system pada. Ciężarówki nie mogą wyjechać z magazynu. PM dzwoni do dostawcy. Dostawca mówi: "Dział IT już na to patrzy, damy znać". 
+3. Mija 8 godzin, ciężarówki nadal stoją. Firma traci miliony. Gdy dostawca w końcu naprawia błąd, rozkłada ręce i mówi: "Awaria to awaria, zdarza się każdemu". PM nie może pociągnąć nikogo do odpowiedzialności, bo w umowie było wpisane tylko "Świadczenie usługi serwisu".
 
-### Jak to wygląda w praktyce
+#### Krok 2: Zdefiniowanie Service Level Agreement (SLA)
+1. PM z prawnikami renegocjuje umowę wsparcia, wprowadzając sztywny załącznik **SLA**.
+2. Wprowadza matematyczne definicje i ramy czasowe, np. dla Błędu Krytycznego (Critical / Priority 1):
+   - **Czas Reakcji (Time to Respond):** Dostawca musi odebrać telefon i potwierdzić przyjęcie zgłoszenia w ciągu 15 minut (24/7/365).
+   - **Czas Naprawy (Time to Resolve):** System musi wstać w maksymalnie 4 godziny.
+   - **Dostępność Systemu (Uptime):** System musi działać przez 99,9% czasu w skali miesiąca (Może leżeć tylko ok. 43 minuty miesięcznie).
 
-1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
-2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
-3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
-4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+#### Krok 3: Egzekucja przez Kary Finansowe (SLA Credits)
+1. Rok później sytuacja się powtarza. Błąd zatrzymuje ciężarówki o 10:00. 
+2. Tym razem jednak dostawca stawia na nogi cały zespół inżynierów z domów, bo tyka zegar SLA. Błąd zostaje naprawiony po 6 godzinach (Złamanie Czasu Naprawy o 2 godziny).
+3. Na koniec miesiąca, automatyczny skrypt monitorujący wysyła raport do działu finansowego dostawcy: "Złamaliście SLA. Zgodnie z punktem 4.2 umowy, kara wynosi 5000 złotych za każdą godzinę powyżej limitu". PM legalnie pomniejsza miesięczną fakturę serwisową o 10 000 złotych. Relacja z dostawcą staje się w pełni profesjonalna i "cyfrowa".
 
-### Co to zmienia w pracy
-
-W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
-
-### Gdy tego zabraknie
-
-Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Usunięcie "Złudzenia dziewiątek" z negocjacji. Biznes uwielbia mówić do IT: "Nasz nowy sklep musi być dostępny w 100% czasu, to jest absolutne SLA!". Mądry PM natychmiast kontruje: "Uptime 100% nie istnieje na Ziemi. Nawet serwery banku centralnego padają". PM uczy biznes pojęcia "9". Dostępność na poziomie "Dwóch dziewiątek" (99,0%) oznacza, że system może nie działać legalnie przez 3 dni w roku. Dostępność "Czterech dziewiątek" (99,99%) to przerwa nie dłuższa niż 52 MINUTY W SKALI ROKU. Różnica w cenie zbudowania serwerowni dla 99% a 99,99% wynosi kilka milionów dolarów. PM wymusza na biznesie zapłacenie za obietnice, których żądają.
+2. Zbudowanie matrycy priorytetyzacji błędów. Największe kłótnie o kary finansowe w SLA wybuchają o to, czy zgłoszony błąd to P1 (Krytyczny - naprawa w 4h) czy P3 (Normalny - naprawa w tydzień). Jeśli PM zostawi to "do oceny programistom", każda awaria będzie oznaczona jako "Drobna". SLA musi z góry określać twarde definicje. Przykład: "Błąd jest P1 (Krytyczny) TYLKO WTEDY, gdy całkowicie powstrzymuje więcej niż 30% firmy przed obsługą klientów. Literówka na głównej stronie, nawet jeśli bardzo denerwuje prezesa, z punktu widzenia SLA jest P3".
+3. Okna serwisowe poza SLA (Maintenance Window). Agencje i Software House'y nałożą ogromną "Premię za ryzyko" do umowy serwisowej, jeśli PM zmusi ich do wpisania SLA 99,9%. Wybitny PM obniża cenę kontraktu za pomocą sztuczki - wprowadza do umowy tzw. "Planowane Okna Serwisowe" (Planned Maintenance). Np.: "W każdą sobotę od 2:00 do 4:00 rano IT ma prawo wyłączyć system na aktualizacje. Ten czas nie wlicza się do wyliczania kar SLA". Programiści mogą spokojnie naprawiać kod, biznes nie płaci wygórowanej składki ubezpieczeniowej na "dostępność o 3 rano w niedzielę", a kontrakt jest zbalansowany.
 
 
 ## Gdzie to się pojawia

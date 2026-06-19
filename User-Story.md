@@ -26,24 +26,26 @@ Do story trzeba dopisać acceptance criteria, zależności, makiety lub reguły 
 
 ## Przykład z projektu
 
-### Sytuacja
+### Od technicznego bełkotu do zrozumienia celu
 
-User story nie opisuje ekranu dla developera, tylko potrzebę użytkownika. „Jako opiekun klienta chcę widzieć przeterminowane faktury na profilu firmy, żeby nie obiecywać rabatu klientowi z zaległościami” prowadzi do zupełnie innych decyzji niż „dodać tabelkę faktur”.
+#### Krok 1: Inżynieryjne zadanie ("Tylko zakodować")
+1. Programista (Backendowiec) dostaje na tablicy Jira nowe zadanie zatytułowane językiem inżynieryjnym: "Dodać kolumnę VARCHAR(255) w tabeli SQL `customers` o nazwie `company_vat` i wystawić to na REST API GET endpoint".
+2. Programista to robi. Dodaje pole w bazie danych w ciągu godziny. Testy świecą na zielono. Wraca zadowolony do domu.
+3. Kiedy system wychodzi na rynek, okazuje się, że opiekunowie klienta po stronie biznesowej nienawidzą tej nowej funkcji, bo "To pole wyskakuje w ogóle na końcu strony bilingu i ma fatalny nagłówek 'company_vat', którego nikt w dziale nie rozumie". System działa poprawnie, ale mija się z użytecznością. 
 
-### Jak to wygląda w praktyce
+#### Krok 2: Transformacja do User Story
+1. Nowy Product Owner kasuje z tablicy Jiry zlecenia w języku "SQL-owym".
+2. W ich miejsce wprowadza twardy format **User Story (Historyjki Użytkownika)**, napisany z perspektywy człowieka, który będzie z tego korzystał. 
+3. Zadanie na tablicy brzmi teraz: **"Jako Opiekun Klienta Biznesowego (Kto?), chcę widzieć bardzo szybko podświetlony na czerwono numer NIP (VAT) firmy w nagłówku faktury (Co?), po to, abym nie obiecał zniżki B2B osobie fizycznej na infolinii (Dlaczego?)."**
 
-1. Powstaje persona: opiekun klienta.
-2. Powstaje potrzeba: szybka ocena ryzyka rozmowy.
-3. Powstaje wartość: mniej błędnych obietnic handlowych.
-4. Kryteria: status, kwota, termin i źródło danych.
+#### Krok 3: Prawdziwe rozwiązanie problemu (Empatia kodera)
+1. Programista dostaje to User Story. Już wie po co to robi. Wie, że "Opiekun na infolinii się spieszy", więc nie chowa tego pola na dół, ale sam z siebie, proaktywnie ustawia je wielką, czerwoną czcionką na samej górze interfejsu.
+2. Zespół nie potrzebuje 20 stron dokumentacji o tym "gdzie mają być piksele". Empatia wywołana formatem User Story nakierowuje zespół inżynierów na dostarczenie odpowiedniej logiki, a nie na bezmyślne przeklejenie tabeli z bazy danych.
 
-### Co to zmienia w pracy
-
-Po takim przykładzie wiadomo, gdzie kończy się luźna potrzeba klienta, a zaczyna zakres możliwy do zaprojektowania, przetestowania i odebrania. Hasło działa jak filtr na niejasności: wymusza dopisanie wyjątków, kryteriów i odpowiedzialności zanim praca trafi do developmentu.
-
-### Gdy tego zabraknie
-
-Bez user story zespół implementuje pole w interfejsie, ale nie rozumie, po co ono jest i kiedy naprawdę pomaga.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Rygor obcinania zadań bez litery "W" (Why / Po Co?). Zespół programistów uwielbia robić zadania pod tytułem: "Zmienimy silnik graficzny na szybszy". PM/Product Owner, który szanuje zwinność (Agile) musi być mordercą takich zadań. Jeśli ktoś przynosi zadanie bez udowodnienia "JAKĄ TO DAJE WARTOŚĆ KLIENTOWI (Why)", odrzucasz to ze sprintu natychmiast. Forma "Jako KTOŚ, chcę COŚ, po to aby DLACZEGO" ma wymusić logiczne uzasadnienie biznesowe. Jeśli zespół nie potrafi w 3 zdaniach napisać "Dlaczego" ta nowa ramka w aplikacji ma powstać, to znaczy, że robicie "Sztukę dla sztuki", a nie oprogramowanie, za które ktoś wam zapłaci.
+2. Zmuszanie do myślenia z zewnątrz do wewnątrz (Outside-in thinking). User Stories to najpotężniejsza broń przeciwko egocentryzmowi IT. Programiści zazwyczaj zaczynają myślenie od wewnątrz (Inside-out): "Postawmy najpierw serwery, potem zbudujmy bazę C++, potem połączmy to kablami i na koniec doróbmy przycisk, żeby ktoś w to kliknął". Pisanie User Stories zmusza ich do odwrócenia perspektywy o 180 stopni. Najpierw zaczynamy od zewnątrz (Outside-in): "Kim ty w ogóle jesteś? Jestem kurierem na ulicy z brudnymi rękami w rękawiczkach. Czego potrzebujesz? Wygodnego przycisku w aplikacji. Po co? Żebym zamknął zlecenie nie wyciągając rękawiczek w czasie mrozu". Utrzymanie narracji na kliencie niszczy projekty, w których technologia powstaje bez związku z biznesem.
+3. User Story to nie dowód w sądzie, to bilet do dyskusji. Wielkim błędem młodych Product Ownerów jest myślenie, że mogą napisać samo zdanie "Jako uczeń, chcę widzieć oceny, aby poprawić oceny" i rzucić to programistom, po czym wyjść do domu. Kiedy "Krótka Historyjka" dochodzi do momentu wykonania (Podczas Planowania Sprintu), zespół bierze ten "Bilet" (To jest dosłownie tytuł konwersacji) i PO musi usiąść z zespołem przy biurku obok i wspólnie podyktować "Kryteria Akceptacji (Acceptance Criteria)". Zespół mówi: "Ok, rozumiemy ucznia. Ale czy ma to widzieć na czerwono, jak dostanie jedynkę?". PO mówi: "Tak". Tester mówi: "To dopiszcie do Kryteriów Akceptacji - Test numer 5 - Jedynka barwi się na czerwono". User Story samo w sobie niczego nie precyzuje – to wezwanie zespołu do zorganizowania natychmiastowej narady projektowej w celu ustalenia konkretów.
 
 ## Gdzie to się pojawia
 

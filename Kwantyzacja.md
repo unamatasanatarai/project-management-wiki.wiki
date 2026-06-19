@@ -22,24 +22,26 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Instalacja modelu językowego LLM wewnątrz firmy medycznej
 
-Firma wdraża asystenta AI dla supportu. Model ma podpowiadać odpowiedzi, ale nie może sam obiecywać zwrotu pieniędzy, zmieniać statusu reklamacji ani cytować nieaktualnej procedury. „Kwantyzacja” pokazuje, gdzie w rozwiązaniu jest kontrola, kontekst, test lub granica automatyzacji.
+#### Krok 1: Wdrożenie 100-miliardowego modelu i brak sprzętu
+1. Szpital chce uruchomić własnego asystenta AI (LLM) do analizy prywatnych danych pacjentów. Z powodu RODO model musi działać całkowicie "On-Premise" (na serwerach w piwnicy szpitala, bez dostępu do internetu).
+2. Architekt pobiera model o wielkości 70 miliardów parametrów (np. LLaMA 70B), który do uruchomienia wymaga potężnych kart graficznych (np. 8x Nvidia A100) o wartości setek tysięcy dolarów.
+3. Szpital dysponuje jedynie standardowym serwerem z jedną średnią kartą graficzną o pamięci 24 GB VRAM. Próba włączenia modelu kończy się natychmiastowym błędem "Out of Memory" (Brak pamięci). 
 
-### Jak to wygląda w praktyce
+#### Krok 2: Kompresja modelu przez "Kwantyzację"
+1. PM i Data Scientist decydują się zastosować technikę Kwantyzacji. Tłumaczą zarządowi: "To jak kompresja zdjęcia z formatu RAW do JPEG. Trochę tracimy na rozdzielczości, ale plik zajmuje 4 razy mniej miejsca i wszędzie się otwiera".
+2. Standardowo model używa precyzji zmiennoprzecinkowej "16-bitowej" (FP16). Inżynier kwantyzuje model do wersji "4-bitowej" (np. format GGUF/AWQ). Oznacza to, że każda "komórka mózgowa" modelu zajmuje w pamięci dużo mniej cyfr, tracąc nieznacznie precyzję ułamkową.
 
-1. Owner procesu określa, które decyzje zostają u człowieka.
-2. Zespół przygotowuje prompt, źródła kontekstu i zestaw testów jakości.
-3. Odpowiedzi modelu są logowane razem ze źródłami i poprawkami konsultanta.
-4. Ryzykowne przypadki trafiają do eksperta zamiast do automatycznej odpowiedzi.
+#### Krok 3: Uruchomienie modelu na dostępnym sprzęcie
+1. Model ważący początkowo 140 GB kurczy się po kwantyzacji do zaledwie 18 GB. 
+2. Serwer szpitala bez problemu ładuje model do pamięci swojej jedynej karty graficznej. 
+3. Szpital zyskuje działającego, prywatnego asystenta AI. Testy QA wykazują, że model radzi sobie z diagnozowaniem tekstowym pacjentów z dokładnością 94% (w porównaniu do 96% nieskompresowanego oryginału). Koszt sprzętu spadł o 90% przy utracie zaledwie 2% jakości.
 
-### Co to zmienia w pracy
-
-W praktyce hasło pokazuje, gdzie w rozwiązaniu AI jest kontekst, kontrola człowieka, test jakości i granica automatyzacji. To chroni przed pewnie brzmiącą odpowiedzią modelu, która nie ma oparcia w danych lub procedurze.
-
-### Gdy tego zabraknie
-
-Bez tego AI brzmi sprawnie, ale może działać poza procedurą, powielać błędy albo podejmować decyzje bez mandatu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Liczenie budżetu sprzętowego. Najdroższym elementem wdrażania GenAI we własnej infrastrukturze nie jest koszt pracy programistów, ale koszt wynajmu/zakupu chmury GPU (Graphics Processing Unit). PM nie powinien pozwalać zespołowi pisać kodu, dopóki Architekt nie złoży deklaracji: "Ten model będzie wymagał 40 GB pamięci VRAM". Bez tego projekt może zbankrutować zanim wyjdzie z fazy deweloperskiej.
+2. Balansowanie Precyzją a Szybkością. PM kierujący produktem (Product Manager) musi podjąć decyzję biznesową: "Czy dla naszych użytkowników ważniejsze jest to, żeby czat odpowiadał w 1 sekundę ze średnią precyzją, czy żeby myślał 10 sekund i odpowiadał z genialną precyzją?". Kwantyzacja nie tylko zmniejsza potrzebę RAM-u, ale drastycznie przyspiesza generowanie słów (Tokens Per Second). W systemach czasu rzeczywistego szybkość często wygrywa z precyzją.
+3. Zarządzanie degradacją jakości. PM musi wymagać od zespołu ML zbudowania twardego zestawu testów benchmarkowych (np. 100 konkretnych pytań, na które model musi umieć odpowiedzieć). Kwantyzacja modelu z 16 do 8 bitów najczęściej jest "darmowym obiadem" (nie czuć spadku jakości). Jednak kompresja do 4, a tym bardziej 2 bitów sprawia, że model zaczyna "głupieć" i halucynować. PM musi monitorować testy jakości, wyznaczając twardą granicę degradacji, na którą zgodzi się Biznes.
 
 
 ## Gdzie to się pojawia

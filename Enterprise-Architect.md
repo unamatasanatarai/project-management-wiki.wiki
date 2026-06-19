@@ -32,24 +32,26 @@ Enterprise Architect nie projektuje każdego ekranu ani każdej klasy w kodzie. 
 
 ## Przykład z projektu
 
-### Sytuacja
+### Fuzja dwóch banków i chaos systemów informatycznych
 
-W projekcie platformy self-service jest kilkanaście osób: biznes, UX, backend, frontend, QA, architektura, security i klient. „Enterprise Architect” nie oznacza tytułu na slajdzie, tylko zestaw decyzji, odpowiedzialności i momentów, w których ta rola musi być dostępna.
+#### Krok 1: Problem "Spaghetti Architektury"
+1. Po fuzji Bank A i Bank B łączą swoje działy IT. Zespoły z Banku A wdrażają nowy system CRM w chmurze Azure. Zespoły z Banku B w tym samym czasie kupują system CRM on-premise.
+2. Zarząd pyta "Ilu mamy łącznie klientów z kredytami?". Nikt nie potrafi odpowiedzieć, bo dane są rozsiane w 14 różnych systemach i 5 bazach danych, które ze sobą nie rozmawiają.
+3. Powstaje tzw. "architektura spaghetti", której utrzymanie kosztuje setki milionów.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Powołanie i interwencja Architekta Korporacyjnego (EA)
+1. Zarząd zatrudnia Architekta Korporacyjnego (Enterprise Architect). Nie projektuje on pojedynczej aplikacji, ale rysuje mapę całego "miasta" (krajobraz IT banku).
+2. EA ogłasza nowe standardy: "Od teraz wszystkie systemy muszą rozmawiać przez wspólną szynę danych (API Gateway), a każdy nowo kupiony system musi być w modelu SaaS".
 
-1. Rola ma przypisany obszar odpowiedzialności w RACI.
-2. Zespół wie, które decyzje ta osoba może podjąć samodzielnie.
-3. Plan uwzględnia dostępność, zastępstwo i momenty akceptacji.
-4. Eskalacje trafiają do właściciela decyzji, a nie do „całego zespołu”.
+#### Krok 3: Wymuszanie zgodności (Architecture Governance)
+1. Project Manager z Banku A przychodzi po budżet na nowy, fajny system do wysyłki SMS.
+2. Enterprise Architect odrzuca ten projekt. Tłumaczy: "Mamy już 3 takie systemy w organizacji. Jako PM oszczędziłbyś czas w swoim małym projekcie, ale stworzyłbyś gigantyczny dług techniczny dla całego banku. Musisz zintegrować się z rozwiązaniem Banku B".
+3. Architektura organizacji powoli ulega unifikacji (tzw. "Target Architecture").
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia stanowisko w odpowiedzialność: wiadomo, jakie decyzje należą do tej roli, kiedy jest potrzebna i gdzie kończy się jej mandat. Bez tego projekt ma ludzi, ale nie ma właścicieli decyzji.
-
-### Gdy tego zabraknie
-
-Bez tego praca wygląda na obsadzoną, ale decyzje krążą między ludźmi i blokują delivery.
+##### Najbardziej praktyczne działania w takiej roli
+1. Rada Architektoniczna (Architecture Review Board). Enterprise Architect przewodniczy komitetowi, który weryfikuje każdy nowy duży projekt w firmie, zanim zapadnie decyzja o jego sfinansowaniu. Pilnuje, aby technologia służyła globalnej strategii biznesowej firmy.
+2. Patrzenie "szerzej niż projekt". O ile PM chce "zamknąć projekt w budżecie", EA dba o "koszt całkowity" (TCO) utrzymania tego projektu przez 10 lat. EA często celowo utrudnia życie PM-owi w krótkim terminie, aby ratować organizację w długim.
+3. Katalogowanie zasobów (Portfolio Management). Główne narzędzie EA to nie edytor kodu, ale zaawansowane narzędzia do zarządzania portfelem IT (np. LeanIX), gdzie ewidencjonuje, kiedy konkretny system bazodanowy straci wsparcie producenta (End of Life) i będzie wymagał wymiany we wszystkich projektach firmy.
 
 
 ## Gdzie to się pojawia

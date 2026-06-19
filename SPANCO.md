@@ -22,24 +22,30 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Od "Chaosu na telefonie" do poukładanej fabryki klientów (Proces SPANCO)
 
-Firma sprzedaje platformę SaaS do sieci usługowej. Użytkownicy chcą krótszej obsługi zgłoszeń, CFO pyta o zwrot z inwestycji, IT wymaga SSO, a COO będzie podpisywał umowę. „SPANCO” pomaga prowadzić sprzedaż przez realny proces decyzyjny, nie przez samo demo produktu.
+#### Krok 1: Wróżenie z fusów handlowca (Brak procesu SPANCO)
+1. CEO pyta szefa sprzedaży: "Jakie projekty przyniesiecie w tym kwartale?".
+2. Szef sprzedaży odpowiada: "Rozmawiałem z pięcioma dyrektorami banków. Byli zachwyceni na spotkaniu. Myślę, że do końca miesiąca podpiszemy na 100% kontrakty na dwa miliony złotych".
+3. CEO opierając się na tej obietnicy zatrudnia nowych programistów. Miesiąc mija, a kontraktów nie ma. Klienci "przestali odpisywać na maile". Wynika to z faktu, że "Miła rozmowa" to nie jest "Umowa".
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wprowadzenie matematycznej ramy decyzyjnej (SPANCO)
+1. Dyrektor sprzedaży zarządza twardą zmianę procedury. Używa systemu CRM (np. Salesforce), gdzie każdy nowy klient (szansa sprzedażowa) musi zostać ręcznie wpisany w twardy lejek **SPANCO**:
+   - **S (Suspect / Podejrzany):** Handlowiec spisał numer telefonu z internetu. Szansa na sukces: 0%.
+   - **P (Prospect / Zainteresowany):** Był krótki telefon, klient wysłał maila: "Fajne to wasze oprogramowanie, proszę o folder". Szansa na sukces: 10%.
+   - **A (Approach / Złożenie oferty):** Połączyliśmy funkcje z ich potrzebą, oficjalnie wysłaliśmy dokument PDF z ofertą. Szansa na sukces: 25%.
+   - **N (Negotiation / Negocjacje):** Klient powiedział "Tak, bierzemy", dyskutujemy tylko, czy zejdą z ceny 5%. Szansa na sukces: 50%.
+   - **C (Close / Zamknięcie):** Warunki dogadane, uścisk dłoni, czekamy na prawników. Szansa na sukces: 75%.
+   - **O (Order / Zamówienie):** Podpis na papierze, faktura wisi, projekt startuje. Szansa na sukces: 100%.
 
-1. Handlowiec mapuje decydentów, kryteria wyboru i ryzyka zakupu.
-2. Pre-sales wiąże funkcje produktu z problemem klienta.
-3. Customer success sprawdza, czy obietnice da się utrzymać po wdrożeniu.
-4. Następny krok ma właściciela, datę i oczekiwany rezultat.
+#### Krok 3: Zarządzanie "Prawdopodobieństwem", a nie "Przeczuciami"
+1. Kiedy kolejny raz CEO pyta o zyski na koniec miesiąca, dyrektor sprzedaży nie opowiada anegdotek ze spotkań. Wypuszcza raport CRM: "Mamy w lejku "N" szansę na milion, co daje matematyczne prognozowanie wygranej (Forecast) na poziomie 500 tys. Oraz 5 klientów w kroku "P", co daje prognozowanie marne 10% z drugiego miliona. Matematycznie możemy liczyć tylko na 600 tys. przychodu". 
+2. Firma przestaje zatrudniać inżynierów na "przyszłe, wyobrażone miliony", do momentu aż szanse wskoczą w etap "Close".
 
-### Co to zmienia w pracy
-
-W praktyce hasło przesuwa rozmowę z prezentacji funkcji na decyzję zakupową klienta: problem, wartość, decydenci, timing i ryzyko braku działania. Dzięki temu sprzedaż wie, czy prowadzi realną szansę, czy tylko miłą rozmowę.
-
-### Gdy tego zabraknie
-
-Bez tego rozmowa schodzi na funkcje produktu, a nie na problem, budżet, ryzyko decyzji i realną ścieżkę zakupu.
+##### Najbardziej praktyczne działania PM-a (lub Menedżera Pre-Sales) w takiej sytuacji
+1. Weryfikacja "Fikcyjnych Negocjacji" (Audyt lejka). Słabi handlowcy potrafią ukrywać swój brak postępów poprzez sztuczne podbijanie w CRM-ie klientów do statusu 'N' (Negocjacje). PM angażujący się w Pre-Sales weryfikuje to jednym brutalnym pytaniem do handlowca: "Czy pokazaliście już kontrakt prawnikom klienta?". Jeśli odpowiedź brzmi "Nie, ale klient mówił, że mu się podoba", to to nie jest żadne Negotiation, to co najwyżej Approach. PM twardo żąda obniżenia statusu szansy, by urealnić wycenę (Pipeline Cleansing).
+2. Wykrywanie "Zatorów" (Bottlenecks) w procesie SPANCO. Rama 6 kroków służy do diagnozowania chorób firmy. Menedżer analizując lejki zauważa: "Ściągamy genialnie Suspectów na Prospectów poprzez dobre reklamy, idziemy na Approach (wysyłanie oferty), a potem... 80% naszych lejów sprzedażowych wymiera i nie przechodzi do N (Negocjacji)". To sygnał alarmowy dla PM-a, by w trybie pilnym zmienić cennik lub szablon ofert w firmie, bo to ten jedyny krok (A->N) zabija dochodowość całej spółki.
+3. Kwalifikacja BANT jako tarcza przed utratą czasu. Proces SPANCO dobrze opisuje statusy, ale bez tzw. Metody Kwalifikacji, handlowcy potrafią tkwić miesiącami na etapie "Prospect" z gigantyczną korporacją, nie posuwając się ani centymetr. Używa się do tego techniki BANT (Budget, Authority, Need, Timing). Zanim Handlowiec zaciągnie do pomocy Architekta za 400zł/h by rysował wielką ofertę (Approach), musi wejść na CRM i potwierdzić na spotkaniu: Czy ten człowiek ma pieniądze (Budget)? Czy jest dyrektorem (Authority)? Czy go to bardzo boli (Need)? I czy kupi to przed końcem roku (Timing)? Brak zgody na jedno z 4 pytań, usuwa klienta do śmieci, chroniąc zasoby techniczne przed zmarnowaniem tygodnia pracy inżynierów.
 
 
 ## Gdzie to się pojawia

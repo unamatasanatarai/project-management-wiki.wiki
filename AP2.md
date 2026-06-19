@@ -22,24 +22,24 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Autonomiczne opłacanie infrastruktury chmurowej przez agentów AI
 
-Portal klienta ma wysłać zamówienie do ERP, pobrać status płatności i pokazać klientowi numer przesyłki. Na demo wszystko można zasymulować, ale produkcja wymaga formatów danych, obsługi błędów, limitów i monitoringu. „AP2” pokazuje, który element techniczny trzeba doprecyzować.
+#### A — Agent (Autonomiczna jednostka decyzyjna)
+1. Agent DevOps analizuje obciążenie serwerów i w okresie szczytowego ruchu sam decyduje o konieczności zakupu dodatkowych zasobów obliczeniowych.
+2. System posiada przypisany kryptograficzny portfel lub bezpieczny token, służący do autoryzacji wydatków.
 
-### Jak to wygląda w praktyce
+#### P — Payment (Realizacja płatności)
+1. Agent automatycznie uruchamia wywołanie API do dostawcy chmury (np. AWS, GCP), wykorzystując protokół AP2 w celu błyskawicznego opłacenia instancji na godziny.
+2. Płatność przechodzi w czasie rzeczywistym bez konieczności generowania tradycyjnej faktury i czekania na akceptację dyrektora finansowego.
 
-1. Architekt zapisuje kontrakt techniczny albo diagram przepływu danych.
-2. Developerzy uzgadniają formaty, kody błędów i retry.
-3. QA testuje przypadki brzegowe, a nie tylko ścieżkę szczęśliwą.
-4. DevOps dodaje monitoring, logi i alerty dla produkcji.
+#### 2 — Protocol (Standard komunikacji finansowej)
+1. System wykorzystuje mikropłatności, dokładnie rozliczając zużycie co do minuty, zgodnie ze specyfikacją protokołu.
+2. Każda transakcja zostaje bezpiecznie zalogowana z kryptograficznym potwierdzeniem (np. przy użyciu technologii blockchain), zapewniając pełną przejrzystość dla audytorów.
 
-### Co to zmienia w pracy
-
-W praktyce hasło przekłada technologię na kontrakt pracy: dane wejściowe, format, błędy, limity, bezpieczeństwo i odpowiedzialność systemów. Dzięki temu rozwiązanie jest możliwe do utrzymania, a nie tylko do pokazania w demo.
-
-### Gdy tego zabraknie
-
-Bez tego integracja działa w prezentacji, ale na produkcji zaczyna gubić dane, ukrywać błędy albo wymagać ręcznego ratowania.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Skonfigurowanie sztywnych progów wydatków (budżetowania), aby zablokować agentowi możliwość wydania kwot przekraczających ustalony miesięczny limit na infrastrukturę.
+2. Ustalenie alertów dla zespołu finansowego w przypadku wykrycia nietypowych wzorców wydatków realizowanych przez bota.
+3. Współpraca z dostawcami usług pod kątem weryfikacji, czy w pełni wspierają integrację z wybranym standardem płatności maszynowych.
 
 
 ## Gdzie to się pojawia

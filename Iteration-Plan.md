@@ -22,24 +22,27 @@ Wybrane elementy są rozbijane na konkretne podzadania techniczne (tasks/subtask
 
 ## Przykład z projektu
 
-### Sytuacja
+### Planowanie pierwszego tygodnia w miesięcznym projekcie wdrożeniowym
 
-Release aplikacji mobilnej musi wejść przed kampanią marketingową 1 października. Backend zależy od dostawcy płatności, QA potrzebuje regresji, a publikacja w sklepie może zająć kilka dni. „Iteration Plan” pokazuje, czy data jest realnym planem, czy tylko życzeniem w roadmapie.
+#### Krok 1: Wymagania klienta vs Zdolności przerobowe zespołu
+1. Zespół otrzymuje od Product Ownera listę 20 nowych funkcji (User Stories) do modułu raportowego w aplikacji. Klient mówi: "Chcemy to wszystko jak najszybciej".
+2. PM/Scrum Master organizuje spotkanie z zespołem deweloperskim, aby zaplanować najbliższą Iterację (np. 2-tygodniowy Sprint). 
+3. Programiści oceniają swoją "pojemność" (Capacity). Uwzględniają urlopy i święta. Wychodzi, że mogą dowieźć około 8 funkcji o średniej trudności. Zgadzanie się na zrobienie 20 zadań zniszczyłoby morale i harmonogram.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Tworzenie Planu Iteracji (Iteration Plan)
+1. Product Owner, wiedząc że ma miejsce tylko na 8 funkcji, wybiera te najbardziej krytyczne (np. Wykres kołowy i Eksport do PDF). 
+2. Zespół bierze te zadania na warsztat i rozbija je na mniejsze, techniczne podzadania: "Napisanie zapytań SQL", "Zaprojektowanie widoku React", "Napisanie testów jednostkowych".
+3. Powstaje jasny i zamknięty Plan Iteracji (Iteration Plan). Cały zespół zgadza się na jego realizację i "zamraża" zakres prac na najbliższe dwa tygodnie.
 
-1. PM układa kolejność prac i zależności między zespołami.
-2. Tech lead wskazuje zadania, których nie da się prowadzić równolegle.
-3. QA rezerwuje czas na regresję i poprawki po testach.
-4. Sponsor widzi, który termin jest buforem, a który punktem bez odwrotu.
+#### Krok 3: Egzekucja i ochrona planu
+1. Prace startują. Po trzech dniach klient dzwoni z nowym, "pilnym" pomysłem: "Zróbcie mi jeszcze eksport do Excela!".
+2. PM odrzuca żądanie ze względu na "Ochronę Iteracji": "Mamy zablokowany Plan Iteracji. Pana pomysł wrzucamy na górę Product Backlogu i zaplanujemy go w kolejnej Iteracji za półtora tygodnia". 
+3. Na koniec iteracji zespół dostarcza działający fragment kodu do testów.
 
-### Co to zmienia w pracy
-
-W praktyce hasło porządkuje czas: pokazuje zależności, zapas, kolejność prac i momenty, w których opóźnienie staje się widoczne. Dzięki temu plan nie jest tylko datą w prezentacji, ale narzędziem sterowania delivery.
-
-### Gdy tego zabraknie
-
-Bez tego projekt wygląda dobrze na osi czasu, ale opóźnia się przez zależności, których nikt nie nazwał na etapie planowania.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Tarcza ochronna Iteracji. Cały sens Iteration Plan polega na tym, że daje programistom "Święty spokój" na krótki, z góry określony czas (np. tydzień lub dwa). PM musi brutalnie bronić zespołu przed wrzutkami biznesowymi. Wyjątkiem są tylko krytyczne awarie produkcji (P1 Bugs).
+2. Cel Iteracji (Iteration Goal / Sprint Goal). Zamiast traktować plan jako listę "15 wyrwanych z kontekstu zadań", PM powinien wymusić na zespole nazwanie tego, co robią, jednym zdaniem. Np. "Celem Iteracji 4 jest umożliwienie klientowi zalogowania się i opłacenia faktury". To nadaje sens technicznej pracy i ułatwia podejmowanie decyzji w trakcie tygodnia, gdy trzeba z czegoś zrezygnować.
+3. Estymowanie bez presji. PM nigdy nie powinien wymuszać na inżynierach zaniżania wycen (np. "Weźcie to na 3 godziny zamiast 5, bo klient zapłacił za mało"). Plan iteracji to kontrakt z samym sobą. Jeśli zespół zostanie zmuszony do wciśnięcia zbyt wielu zadań w krótki czas, zemści się to długiem technologicznym i ogromną ilością błędów (Bugs).
 
 
 ## Gdzie to się pojawia

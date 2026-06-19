@@ -33,24 +33,26 @@ Engineering Manager powinien rozumieć delivery, ale nie musi być osobą, któr
 
 ## Przykład z projektu
 
-### Sytuacja
+### Skalowanie działu IT i spadek jakości dostarczanego oprogramowania
 
-W projekcie platformy self-service jest kilkanaście osób: biznes, UX, backend, frontend, QA, architektura, security i klient. „Engineering Manager” nie oznacza tytułu na slajdzie, tylko zestaw decyzji, odpowiedzialności i momentów, w których ta rola musi być dostępna.
+#### Krok 1: Problem z "samozarządzającym się" zespołem
+1. Start-up rośnie z 10 do 40 programistów. Zespoły (Squady) pracują w Scrumie z Product Ownerami, dowożąc nowe funkcje.
+2. Z czasem w systemie pojawia się coraz więcej błędów krytycznych (Bugów). Product Ownerzy ignorują dług techniczny, zmuszając zespoły do dowożenia wyłącznie nowych funkcji.
+3. Najlepsi programiści zaczynają odchodzić z firmy, skarżąc się na wypalenie, brak ścieżek rozwoju i fatalną jakość kodu.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wprowadzenie roli Engineering Managera
+1. Zarząd zatrudnia Engineering Managera (EM). Nie jest on "Scrum Masterem" (który uczy procesu) ani "Project Managerem" (który pilnuje harmonogramu).
+2. EM staje się formalnym przełożonym (Line Manager) dla inżynierów z różnych zespołów. Odbiera Product Ownerom władzę nad ocenami rocznymi i budżetem szkoleniowym.
 
-1. Rola ma przypisany obszar odpowiedzialności w RACI.
-2. Zespół wie, które decyzje ta osoba może podjąć samodzielnie.
-3. Plan uwzględnia dostępność, zastępstwo i momenty akceptacji.
-4. Eskalacje trafiają do właściciela decyzji, a nie do „całego zespołu”.
+#### Krok 3: Równoważenie sił (Balancing the Matrix)
+1. Podczas planowania kwartału Product Owner (Biznes) żąda dowiezienia 5 dużych funkcji.
+2. Engineering Manager wchodzi w konflikt konstruktywny i mówi "NIE". Jako obrońca zespołu wymusza, by 20% czasu w każdym sprincie było przeznaczone na refaktoryzację kodu i aktualizację bibliotek.
+3. Wynik: spadek rotacji pracowników i ustabilizowanie jakości systemu produkcyjnego.
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia stanowisko w odpowiedzialność: wiadomo, jakie decyzje należą do tej roli, kiedy jest potrzebna i gdzie kończy się jej mandat. Bez tego projekt ma ludzi, ale nie ma właścicieli decyzji.
-
-### Gdy tego zabraknie
-
-Bez tego praca wygląda na obsadzoną, ale decyzje krążą między ludźmi i blokują delivery.
+##### Najbardziej praktyczne działania w takiej roli
+1. Zarządzanie "matrycowe" i rozwiązywanie konfliktów. Programista ma dwóch szefów: PM-a/PO, który mówi mu "CO" i "KIEDY" ma zrobić, oraz Engineering Managera, który mówi mu "JAK" technologicznie to zrobić i dba o to, by programista nie odszedł z pracy.
+2. Skupienie na rekrutacji i onboardingu (People Management). Głównym zadaniem EM-a nie jest kodowanie. Jest to rola organizacyjna: projektowanie ścieżek karier (Career Paths), prowadzanie rozmów 1:1 z pracownikami oraz zatrudnianie właściwych talentów.
+3. Wymuszanie standardów inżynieryjnych (Engineering Excellence). EM dba o to, by wszystkie zespoły w firmie korzystały z tych samych standardów CI/CD, pisania testów czy robienia Code Review, unikając powstawania "dzikiego zachodu" w kodzie każdego z zespołów.
 
 
 ## Gdzie to się pojawia

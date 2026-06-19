@@ -32,24 +32,27 @@ Dobry Solution Architect nie projektuje w izolacji. Musi rozumieć cel biznesowy
 
 ## Przykład z projektu
 
-### Sytuacja
+### Od "Stosu aplikacji" do "Działającego Miasta" (Architektura Rozwiązania)
 
-W projekcie platformy self-service jest kilkanaście osób: biznes, UX, backend, frontend, QA, architektura, security i klient. „Solution Architect” nie oznacza tytułu na slajdzie, tylko zestaw decyzji, odpowiedzialności i momentów, w których ta rola musi być dostępna.
+#### Krok 1: Programowanie w silosach (Brak Architekta Rozwiązania)
+1. Gigantyczna firma kurierska postanawia kupić trzy nowe systemy: Aplikację mobilną dla kurierów (od Agencji A), Wielki system księgowy (od dostawcy ERP) i Nową stronę internetową dla klientów (Budowaną przez wewnętrzny zespół IT).
+2. Dyrektor operacyjny mówi: "Każdy zespół wie co ma robić, kodujcie!".
+3. Trzy miesiące później, przed startem firmy, włączają wszystkie systemy na raz. Aplikacja mobilna wysyła adresy GPS (np. X,Y) w systemie dziesiętnym, ale serwer księgowy przyjmuje tylko kody pocztowe z kreską. Strona WWW potrafi tylko wyświetlić nazwy ulic, jeśli serwer wyśle je jako XML, ale aplikacja kuriera wysyła je w JSON. Nic nie pasuje. Zespoły kłócą się między sobą, tracąc miliony złotych. Oprogramowanie działa perfekcyjnie, ale "Rozwiązanie" nie istnieje.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wejście Architekta Rozwiązania (Solution Architect)
+1. Pół roku przed napisaniem jednej linijki kodu, do gry wchodzi "Nad-Inżynier", nazywany **Solution Architect (SA)**.
+2. Zamyka on drzwi przed programistami. Siada z dyrektorami finansów i logistyki (Biznesem) i pyta: "Jaki problem biznesowy rozwiązujemy?". Dowiaduje się, że celem jest zarabianie na paczkach dowożonych w 24 godziny.
+3. SA tworzy jeden wielki, ujednolicony diagram z klocków (High Level Design). Rysuje strzałki między systemami. Wprowadza żelazny dyktat technologiczny: "Wszystkie systemy w całej firmie mają używać wyłącznie formatu JSON do wysyłania tekstów. Płatności przetwarzamy tylko przez Amazon AWS".
 
-1. Rola ma przypisany obszar odpowiedzialności w RACI.
-2. Zespół wie, które decyzje ta osoba może podjąć samodzielnie.
-3. Plan uwzględnia dostępność, zastępstwo i momenty akceptacji.
-4. Eskalacje trafiają do właściciela decyzji, a nie do „całego zespołu”.
+#### Krok 3: Harmonijne Delivery pod nadzorem
+1. SA rozbija wielki diagram na 3 kawałki i rozdaje go niezależnym zespołom programistycznym (Zespołom Delivery).
+2. Zespoły kodują równolegle, zmuszone do przestrzegania twardych "Kontraktów Architektonicznych", stworzonych przez Solution Architekta.
+3. W dniu startu, aplikacja wysyła dane o zarobkach, księgowość je bezbłędnie chłonie w JSON-ie, a klient widzi na stronie gdzie jest paczka. Architekt nie napisał ani linijki kodu produkcyjnego – zaprojektował urbanistykę tego miasta.
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia stanowisko w odpowiedzialność: wiadomo, jakie decyzje należą do tej roli, kiedy jest potrzebna i gdzie kończy się jej mandat. Bez tego projekt ma ludzi, ale nie ma właścicieli decyzji.
-
-### Gdy tego zabraknie
-
-Bez tego praca wygląda na obsadzoną, ale decyzje krążą między ludźmi i blokują delivery.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Różnica między Software Architect a Solution Architect. PM musi błyskawicznie wiedzieć, z jakim problemem iść do jakiego człowieka. **Software Architect (Architekt Oprogramowania)** to wybitny programista, zajmuje się jednym konkretnym domem: jak podzielić bazy danych, jak ułożyć pętle w kodzie, żeby system działał szybko. Interesuje go technologia. **Solution Architect (Architekt Rozwiązania)** stoi wyżej. Interesuje go, jak 10 różnych systemów IT, baza starych klientów, działy prawne i biznes, zepną się w jeden potężny proces. Solution Architect często 50% czasu spędza na tłumaczeniu technologii dyrektorom finansowym. W przypadku konfliktu integracji wielu systemów, PM eskaluje temat do SA, nie do programistów.
+2. Blokowanie żądań biznesowych niemożliwych technologicznie (Feasibility Study). Zanim PM ogłosi start wielkiego wdrożenia wartego milion dolarów i zaangażuje zasoby, wysyła SA na zwiady. Biznes żąda: "Nasz nowy sklep musi w 10 sekund sprawdzać w 5 bankach historię kredytową każdego klienta". Solution Architekt po dwóch dniach wraca i brutalnie ucina marzenia: "Zewnętrzne API banków rządowych ma limit na 30 sekund i nic z tym nie zrobimy technologicznie. Nie zaczynajcie nawet tego kodować, zmieńcie wymaganie biznesowe". Wybitny PM nigdy nie składa obietnic biznesowi bez pieczątki wykonalności od Architekta Rozwiązania.
+3. Dokumentacja NFR (Wymagań Niefunkcjonalnych). Biznes myśli tylko o tym co chce widzieć ("Przycisk KUP"), a programiści kodują ten przycisk. To, o czym wszyscy zapominają na początku projektu, to wydajność, bezpieczeństwo i skalowalność. Solution Architect musi narzucić twarde ramy (Non-Functional Requirements). To on wpisuje w kontrakt: "Baza danych musi wytrzymać jednoczesne wejście 100 000 osób w Czarny Piątek, odzyskanie danych (Disaster Recovery) musi być możliwe w 2 godziny, a infrastruktura musi działać na chmurze polskiej, a nie amerykańskiej (wymogi KNF)". PM traktuje te zapisy architekta jako takie same obowiązkowe zadania w Jirze, jak malowanie okienek.
 
 
 ## Gdzie to się pojawia

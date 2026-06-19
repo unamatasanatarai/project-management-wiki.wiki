@@ -22,24 +22,27 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Od ślepego targu do strefy porozumienia
 
-Firma sprzedaje platformę SaaS do sieci usługowej. Użytkownicy chcą krótszej obsługi zgłoszeń, CFO pyta o zwrot z inwestycji, IT wymaga SSO, a COO będzie podpisywał umowę. „ZOPA” pomaga prowadzić sprzedaż przez realny proces decyzyjny, nie przez samo demo produktu.
+#### Krok 1: Licytacja w ciemno (Brak ZOPA)
+1. Project Manager chce wynająć zespół programistów do napisania aplikacji dla banku. Jego budżet (Maksymalna cena, tzw. *Walk-away point*) to 500 000 zł. Nie powie tego na głos.
+2. Dostawca (Software House) wycenia projekt na 800 000 zł i mówi: "To nasza najniższa cena, żeby projekt w ogóle się opłacał" (Ich minimalny próg, czyli też *Walk-away point*).
+3. Strony siadają do stołu. PM twardo żąda obniżki do 450 tys., Dostawca twardo mówi, że poniżej 800 tys. nie zejdzie. Po godzinie kłótni zrywają rozmowy, tracąc czas. W tym układzie **ZOPA (Strefa Porozumienia)** nie istniała. 
 
-### Jak to wygląda w praktyce
+#### Krok 2: Odkrycie i kalibracja strefy (ZOPA)
+1. PM szuka innego dostawcy. Tym razem dowiaduje się od zaprzyjaźnionego analityka na rynku, że firma B ma tzw. "ławkę" (wolnych programistów bez projektu, którzy generują koszty). 
+2. PM wie z wewnętrznych analiz, że granica bólu firmy B wynosi około 400 000 zł (Tyle potrzebują, żeby tylko opłacić pensje i nie stracić). Budżet PM-a to nadal 500 000 zł.
+3. Powstaje ukryta przestrzeń pomiędzy 400 000 zł (Minimalna akceptowalna kwota Dostawcy) a 500 000 zł (Maksymalna kwota PM-a). Ten przedział 100 tysięcy złotych to właśnie **ZOPA**. Każda kwota wynegocjowana w tym przedziale oznacza wygraną dla obu stron.
 
-1. Handlowiec mapuje decydentów, kryteria wyboru i ryzyka zakupu.
-2. Pre-sales wiąże funkcje produktu z problemem klienta.
-3. Customer success sprawdza, czy obietnice da się utrzymać po wdrożeniu.
-4. Następny krok ma właściciela, datę i oczekiwany rezultat.
+#### Krok 3: Dobicie targu wewnątrz strefy
+1. PM nie zaczyna negocjacji od swojego "Sufitu" (500k). Rzuca tzw. *Kotwicę*: "Zapłacę wam 420 000 zł".
+2. Dostawca uśmiecha się w duchu (Bo to więcej niż ich próg 400k), ale dla zasady mówi: "To mało, spotkajmy się na 470 000 zł".
+3. PM zamyka kontrakt na kwotę 450 000 zł. Obie strony odchodzą od stołu w poczuciu wygranej (Win-Win), ponieważ poruszały się w obrębie zidentyfikowanej strefy porozumienia.
 
-### Co to zmienia w pracy
-
-W praktyce hasło przesuwa rozmowę z prezentacji funkcji na decyzję zakupową klienta: problem, wartość, decydenci, timing i ryzyko braku działania. Dzięki temu sprzedaż wie, czy prowadzi realną szansę, czy tylko miłą rozmowę.
-
-### Gdy tego zabraknie
-
-Bez tego rozmowa schodzi na funkcje produktu, a nie na problem, budżet, ryzyko decyzji i realną ścieżkę zakupu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Wywiad przed bitwą (Szukanie ZOPA przed spotkaniem). Wybitny PM nigdy nie siada do stołu negocjacyjnego, nie znając przynajmniej w przybliżeniu progu "Walk-away" (Odejścia) drugiej strony. Jeśli idziesz negocjować pensję ze starszym programistą, musisz sprawdzić rynkowe "Widełki". Jeśli on zarabia 20 tys., a twój budżet to 10 tys., ZOPA nie istnieje. Oszczędzasz czas i nawet nie robisz spotkania. Odkrycie ZOPA to w 90% praca szpiegowska (Pytanie rekruterów, analityków, byłych pracowników) wykonana na tydzień przed głównym spotkaniem.
+2. Używanie BATNA do poszerzania ZOPA. Jeśli dostawca twierdzi, że nie zejdzie poniżej 600k (A ty masz 500k), ZOPA nie istnieje. Profesjonalny PM kładzie wtedy na stół BATNA (Najlepszą alternatywę). Mówi: "Ok, rozumiem. W takim razie podpiszę umowę z firmą C z Indii, która zrobi to za 300k. Może jakość będzie gorsza, ale zmieszczę się w budżecie". W tym momencie na dostawcę pada strach utraty klienta. Magicznie jego próg opłacalności "Spada", a on mówi: "Zróbmy to za 480k". BATNA fizycznie powiększa, a czasem znikąd tworzy strefę ZOPA, łamiąc pierwotne założenia przeciwnika.
+3. Wymiana Walut Negocjacyjnych. Kiedy w negocjacjach o budżet (Pieniądze) uderzasz w mur i ZOPA wynosi zero, nie kontynuuj kłótni o złotówki. Mądry PM "Zmienia walutę". Pyta: "Nie możecie zejść z ceny 800k. A jeśli pozwolę wam wydłużyć czas projektu o 3 miesiące, żebyście robili to tańszymi juniorami?". Nagle dostawca mówi "O, w ten sposób zrobimy to za 500k!". ZOPA, która nie istniała w wymiarze gotówki, nagle w wielkim stylu objawia się w wymiarze czasu i uelastycznienia harmonogramu. W projekcie walutą jest wszystko: Pieniądze, Czas, Zakres, Jakość, Gwarancja czy Referencje.
 
 
 ## Gdzie to się pojawia

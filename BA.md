@@ -32,24 +32,24 @@ Dobry BA nie przepisuje wypowiedzi biznesu jeden do jednego. Sprawdza spójnoś�
 
 ## Przykład z projektu
 
-### Sytuacja
+### Zastąpienie starego systemu magazynowego nową platformą chmurową
 
-W projekcie platformy self-service jest kilkanaście osób: biznes, UX, backend, frontend, QA, architektura, security i klient. „BA” nie oznacza tytułu na slajdzie, tylko zestaw decyzji, odpowiedzialności i momentów, w których ta rola musi być dostępna.
+#### B — Business (Zrozumienie potrzeb)
+1. Kierownik magazynu twierdzi, że "potrzebuje nowego przycisku do eksportu". BA nie przyjmuje tego bezkrytycznie, lecz jedzie na magazyn, zadając serię pytań (technika 5 Whys), aby dotrzeć do sedna problemu.
+2. Okazuje się, że problemem nie jest brak przycisku, ale fakt, że pracownicy muszą codziennie rano ręcznie przepisywać stany magazynowe do arkusza Excel dla księgowości.
 
-### Jak to wygląda w praktyce
+#### A — Analyst (Przekład na język IT)
+1. BA analizuje przepływ informacji, odkrywa proces "od zamówienia do księgowania" i rozrysowuje go za pomocą diagramu BPMN (Business Process Model and Notation).
+2. Zamiast prosić programistów o "przycisk", BA pisze precyzyjne User Stories i Acceptance Criteria (Kryteria Akceptacji) dla nowej integracji, która automatycznie i w tle wyśle dane z magazynu do systemu finansowego.
 
-1. Rola ma przypisany obszar odpowiedzialności w RACI.
-2. Zespół wie, które decyzje ta osoba może podjąć samodzielnie.
-3. Plan uwzględnia dostępność, zastępstwo i momenty akceptacji.
-4. Eskalacje trafiają do właściciela decyzji, a nie do „całego zespołu”.
+#### Wykonanie i Odbiór
+1. BA staje się "mostem" — dba o to, by deweloperzy nie musieli pytać magazynierów o detale biznesowe, a biznes nie słuchał o strukturze bazy danych.
+2. Przy odbiorze, to BA w pierwszej kolejności sprawdza, czy stworzone przez zespół rozwiązanie rzeczywiście usuwa ból biznesowy zdefiniowany na początku.
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia stanowisko w odpowiedzialność: wiadomo, jakie decyzje należą do tej roli, kiedy jest potrzebna i gdzie kończy się jej mandat. Bez tego projekt ma ludzi, ale nie ma właścicieli decyzji.
-
-### Gdy tego zabraknie
-
-Bez tego praca wygląda na obsadzoną, ale decyzje krążą między ludźmi i blokują delivery.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Zaangażowanie BA na samym początku projektu (faza Discovery/Inception), a nie dopiero wtedy, gdy deweloperzy siedzą bezczynnie czekając na wytyczne.
+2. Wymaganie od Analityka Biznesowego dbania o rejestr wymagań (Backlog) tak, by zawsze spełniały one standard jakościowy "Definition of Ready".
+3. Chronienie BA przed nadmiernym obciążeniem pracą administracyjną (np. organizowaniem kalendarzy) — analityk ma być "strażnikiem wartości biznesowej", a nie asystentem kierownika projektu.
 
 
 ## Gdzie to się pojawia

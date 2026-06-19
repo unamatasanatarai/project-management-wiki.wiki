@@ -31,24 +31,25 @@ Gdy constraint wpływa na delivery, PM powinien pokazać konsekwencję. Przykła
 
 ## Przykład z projektu
 
-### Sytuacja
+### Wdrażanie systemu księgowego dla spółki giełdowej przed końcem roku finansowego
 
-Firma wymienia system obsługi zamówień, bo chce skrócić czas obsługi z 3 dni do 4 godzin. „Constraint” pomaga połączyć codzienną pracę zespołu z celem projektu, zakresem, ograniczeniami i kryteriami sukcesu.
+#### Krok 1: Identyfikacja twardych ograniczeń (Hard Constraints)
+1. Zarząd (Sponsor) oświadcza: "System musi zostać uruchomiony najpóźniej 31 grudnia, aby sprawozdania za styczeń poszły już nowym torem".
+2. PM rozpoznaje to jako "Time Constraint" (Ograniczenie Czasowe), z którym nie da się negocjować (data jest zdeterminowana prawem podatkowym).
 
-### Jak to wygląda w praktyce
+#### Krok 2: Dostosowanie planu do ograniczenia
+1. Zespół techniczny wycenia, że dowiezienie 100% funkcji zajmie czas do końca lutego. Data 31 grudnia jest fizycznie niemożliwa do osiągnięcia przy tym zakresie.
+2. PM wykorzystuje regułę "Żelaznego Trójkąta" (Iron Triangle). Ponieważ Czas jest zablokowany (Constraint), PM musi uelastycznić Zakres (Scope) lub Budżet.
+3. Proponuje komitetowi sterującemu: "Uruchamiamy 31 grudnia tylko moduł faktur i księgi głównej (MVP), a moduł raportowania analitycznego przesuwamy na luty".
 
-1. Sponsor potwierdza cel biznesowy i miernik sukcesu.
-2. PM opisuje zakres, ograniczenia i założenia startowe.
-3. Zespół wie, jakie deliverables są potrzebne do osiągnięcia rezultatu.
-4. Zmiany są oceniane przez wpływ na cel, nie tylko przez łatwość wykonania.
+#### Krok 3: Zarządzanie wariantami
+1. Pojawia się alternatywa: "Zatrudnijmy 5 dodatkowych programistów". PM identyfikuje jednak drugie ograniczenie: "Cost Constraint". Budżet projektu jest stały (Fixed Price) i nie ma środków na nowych ludzi.
+2. Ostateczną decyzją jest cięcie zakresu, aby zmieścić się w dwóch sztywnych ograniczeniach: budżecie i czasie.
 
-### Co to zmienia w pracy
-
-W praktyce hasło łączy codzienną pracę z celem projektu: zakresem, rezultatem, granicami i kryteriami sukcesu. Dzięki temu zespół nie myli dostarczenia artefaktu z osiągnięciem wartości biznesowej.
-
-### Gdy tego zabraknie
-
-Bez tego zespół dowozi aktywności, ale nikt nie potrafi powiedzieć, czy projekt poprawił wynik biznesowy.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Spisywanie ograniczeń w dokumencie inicjującym projekt (Project Charter). "Constraint" to pierwsza rzecz, którą PM musi poznać, wchodząc do projektu. Niestety, często myli się je z ryzykami. Złota zasada: Ryzyko może się wydarzyć (np. opóźnienie dostawy), Constraint jest pewny od dnia pierwszego (np. masz tylko 100 tys. PLN).
+2. Wykrywanie "ukrytych ograniczeń" (Implicit Constraints), o których nikt nie mówi na głos. Np. system musi działać na starych komputerach z Windows 7 w magazynie klienta (Technological Constraint).
+3. Zarządzanie oczekiwaniami. PM nie jest od łamania ograniczeń (tworzenia magii), lecz od transparentnego pokazywania Klientowi, co można zrobić "wewnątrz pudełka", w którym się wspólnie zamknęli.
 
 
 ## Gdzie to się pojawia

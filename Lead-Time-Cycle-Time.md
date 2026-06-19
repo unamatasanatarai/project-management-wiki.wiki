@@ -24,24 +24,27 @@ Poprzez skrócenie Cycle Time zwiększamy zwinność zespołu. Poprzez skróceni
 
 ## Przykład z projektu
 
-### Sytuacja
+### Odkłamywanie wskaźników produktywności na nowym dziale wsparcia
 
-Release aplikacji mobilnej musi wejść przed kampanią marketingową 1 października. Backend zależy od dostawcy płatności, QA potrzebuje regresji, a publikacja w sklepie może zająć kilka dni. „Lead Time / Cycle Time” pokazuje, czy data jest realnym planem, czy tylko życzeniem w roadmapie.
+#### Krok 1: Raportowanie fałszywych czasów realizacji
+1. Dyrektor obsługi klienta chwali się Zarządowi: "Nasz zespół wsparcia jest genialny! Średni czas rozwiązywania problemu wynosi zaledwie 3 godziny". 
+2. Niestety, w corocznej ankiecie NPS klienci piszą: "Czekam na drobną zmianę na stronie od trzech tygodni!". 
+3. PM (z pełnioną rolą Agile Coacha) zostaje wezwany do zbadania, skąd bierze się ta potężna rozbieżność. Kto kłamie?
 
-### Jak to wygląda w praktyce
+#### Krok 2: Odróżnienie Cycle Time od Lead Time
+1. PM patrzy na tablicę zespołu i odkrywa błąd metodologiczny. Dyrektor mierzył **Cycle Time** (Czas Cyklu) - czyli od momentu, w którym programista kliknął "In Progress", do momentu zrobienia commita i przejścia na "Done". Samo zrobienie zmiany faktycznie zajmowało 3 godziny pracy inżynierskiej.
+2. PM uruchamia na tablicy raport Control Chart dla metryki **Lead Time** (Czas Całkowity). Mierzy moment od chwili wejścia zgłoszenia do firmy i nadania mu statusu "To Do", aż do kliknięcia "Done" i dostarczenia kodu na serwer produkcyjny. 
+3. Okazuje się, że Lead Time wynosi 21 dni. Zadanie przez 20 dni i 21 godzin "gnije" w kolejce, czekając aż ktokolwiek w ogóle je tknie.
 
-1. PM układa kolejność prac i zależności między zespołami.
-2. Tech lead wskazuje zadania, których nie da się prowadzić równolegle.
-3. QA rezerwuje czas na regresję i poprawki po testach.
-4. Sponsor widzi, który termin jest buforem, a który punktem bez odwrotu.
+#### Krok 3: Skupienie na przepływie zamiast na zasobach
+1. Zamiast prosić programistów, by "Pisali kod szybciej" (optymalizacja Cycle Time), PM zaczyna optymalizować przepływ (Flow) dla całego procesu. 
+2. Odkrywa, że zablokowanie wynika z tego, że architekt musi ręcznie zatwierdzić każdego ticketa, a robi to tylko w poniedziałki rano. PM usuwa to wąskie gardło i wprowadza limit zadań w toku (WIP Limits).
+3. Po miesiącu Lead Time spada z 21 dni do 4 dni, a zadowolenie klientów rośnie proporcjonalnie do faktycznej szybkości dowozu.
 
-### Co to zmienia w pracy
-
-W praktyce hasło porządkuje czas: pokazuje zależności, zapas, kolejność prac i momenty, w których opóźnienie staje się widoczne. Dzięki temu plan nie jest tylko datą w prezentacji, ale narzędziem sterowania delivery.
-
-### Gdy tego zabraknie
-
-Bez tego projekt wygląda dobrze na osi czasu, ale opóźnia się przez zależności, których nikt nie nazwał na etapie planowania.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Perspektywa Klienta (Lead Time) vs Perspektywa Systemu (Cycle Time). Klienta absolutnie nie obchodzi, czy programista zrobił zadanie w 3 minuty, czy w 3 godziny. Klient płaci i czeka "Od zamówienia - do podania dania na stół" - i to jest właśnie Lead Time, najważniejsza biznesowo metryka czasu. PM używa Lead Time do obiecywania biznesowi dat, np.: "85% naszych ticketów przechodzi na produkcję w 5 dni, więc zrobimy to w tydzień". 
+2. Identyfikacja czasu oczekiwania. Największe straty czasu w procesach IT to nie czas pisania kodu, testowania czy projektowania. To momenty pomiędzy tymi krokami. Task zmienia kolumnę na "Gotowe do testów" i leży w niej przez tydzień, ponieważ brakuje testerów. PM śledzący Cycle Time widzi "wydajną fabrykę", PM obserwujący Lead Time widzi "zakorkowaną taśmę produkcyjną".
+3. Little's Law. Wiele zespołów uważa, że poprawią swój Lead Time, jeśli nabiorą więcej zadań do sprintu. Prawo Little'a i zasady Kanban brutalnie pokazują coś odwrotnego - im więcej rzeczy zespół ma rozpoczętych na raz (WIP), tym dłuższy jest czas realizacji każdej pojedynczej z nich (Lead Time rośnie w kosmos). Jeśli zespół IT chce dowodzić rzeczy szybciej, musi drastycznie ograniczyć liczbę zadań, które ma na tablicy ze statusem "W Trakcie".
 
 
 ## Gdzie to się pojawia

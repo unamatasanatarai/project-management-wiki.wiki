@@ -22,24 +22,27 @@ Dane pobiera się bezpośrednio z zalogowanych przez pracowników timesheetów (
 
 ## Przykład z projektu
 
-### Sytuacja
+### Od wyciskania cytryny do zrównoważonego planowania
 
-Release aplikacji mobilnej musi wejść przed kampanią marketingową 1 października. Backend zależy od dostawcy płatności, QA potrzebuje regresji, a publikacja w sklepie może zająć kilka dni. „Utilization” pokazuje, czy data jest realnym planem, czy tylko życzeniem w roadmapie.
+#### Krok 1: Fabryka Nadgodzin (100% Utilization)
+1. Software House wygrywa duży przetarg. PM, chcąc maksymalizować zyski, planuje pracę zespołu tak, by każdy programista spędzał równe 8 godzin dziennie wyłącznie na pisaniu kodu (Billable Work). "Utilization" na papierze wynosi 100%.
+2. Przez pierwsze 2 tygodnie projekt idzie wyśmienicie. W 3 tygodniu psuje się środowisko testowe. Ponieważ programiści mają "100% obłożenia", nie mają czasu tego naprawić. Piszą nowy kod na ślepo.
+3. W 4 tygodniu dług technologiczny paraliżuje projekt. Zespół musi pracować po 12 godzin na dobę, w weekendy. Zaczyna się wypalenie, a koderzy rzucają wypowiedzeniami, uciekając do konkurencji.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wprowadzenie Zrównoważonej Utylizacji (80/20)
+1. Nowy Delivery Manager wprowadza żelazną zasadę planowania: Maksymalna "Utilization" (Czas pracy dla klienta / Billable) nie może przekroczyć 80% etatu.
+2. Pozostałe 20% (Non-billable) to tzw. "Slack Time" (Luz). Czas przeznaczony na: poprawki błędów (Bugfixing), spotkania wewnętrzne, uzupełnianie dokumentacji, rozwój własny i reagowanie na awarie.
+3. PM układa harmonogramy, zakładając, że programista ma tylko 6.5 godziny dziennie na produkcję oprogramowania dla Sponsora.
 
-1. PM układa kolejność prac i zależności między zespołami.
-2. Tech lead wskazuje zadania, których nie da się prowadzić równolegle.
-3. QA rezerwuje czas na regresję i poprawki po testach.
-4. Sponsor widzi, który termin jest buforem, a który punktem bez odwrotu.
+#### Krok 3: Stabilizacja operacyjna
+1. Pojawia się awaria serwera we wtorek. Zespół ma na to zarezerwowany bufor ("Luz z 20%"). Naprawiają serwer bez stresu i bez nadgodzin. 
+2. Kod jest pisany odrobinę wolniej, ale jego jakość dramatycznie wzrasta. Rotacja pracowników spada do zera.
+3. Software house zarabia więcej pieniędzy dzięki wysokiej jakości dostarczanego produktu i brakowi kar umownych, pomimo utylizacji na poziomie zaledwie 80%.
 
-### Co to zmienia w pracy
-
-W praktyce hasło porządkuje czas: pokazuje zależności, zapas, kolejność prac i momenty, w których opóźnienie staje się widoczne. Dzięki temu plan nie jest tylko datą w prezentacji, ale narzędziem sterowania delivery.
-
-### Gdy tego zabraknie
-
-Bez tego projekt wygląda dobrze na osi czasu, ale opóźnia się przez zależności, których nikt nie nazwał na etapie planowania.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Zasada "Mitu 100%". Pamiętaj o złotym prawie inżynierii operacyjnej: "System obciążony w 100% nie działa". Jeśli utylizacja autostrady wynosi 100% (Zderzak w zderzak), pojawia się korek i prędkość spada do zera. Jeśli utylizacja zespołu wynosi 100%, każde najmniejsze nieplanowane spotkanie lub błąd w kodzie powoduje przesunięcie całego harmonogramu. Jako PM musisz agresywnie bronić "Slack Time'u" (Pustych przestrzeni w kalendarzu). Kiedy Sponsor pyta: "Dlaczego programista Janek ma tu lukę?", odpowiadasz: "Ta luka to nasza polisa ubezpieczeniowa na nieuniknione awarie".
+2. Rozdzielanie "Billable" vs "Non-Billable". Profesjonalny PM skrupulatnie pilnuje Time-Trackingu (Rejestracji czasu) nie po to, by "Śledzić pracowników", ale by rozliczać faktury. Zespół musi jasno zaznaczać w Jirze/Togglu: To zadanie było "Dla klienta" (Billable = 100 USD/h), a to zadanie było "Dla nas wewnętrznie" (Non-Billable = 0 USD/h). Brak tej dyscypliny powoduje sytuację, gdzie PM na koniec miesiąca nie wie, za które przepracowane godziny zespół ma prawo wystawić fakturę, a które były kosztami prowadzenia biznesu.
+3. Monitorowanie syndromu "Cichego Wypalenia". Wskaźnik Utilization jest mieczem obosiecznym. Często młodzi i ambitni programiści sami narzucają sobie 110% utylizacji, biorąc nadgodziny z chęci zarobku i wykazania się. Jeśli jako PM na wykresach (np. w systemie Tempo/Harvest) widzisz przez 3 miesiące pracownika, którego utylizacja świeci na fioletowo (np. 120%), masz obowiązek interweniować i "Zabrać mu pracę". Zignorowanie tego to gwarancja, że ta osoba wpadnie w ciężkie wypalenie zawodowe (Burnout) w najgorętszym momencie projektu, paraliżując jego działanie.
 
 
 ## Gdzie to się pojawia

@@ -22,24 +22,30 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Prawniczy Chatbot, któremu założono łańcuchy bezpieczeństwa (RIGC w praktyce)
 
-Portal klienta ma wysłać zamówienie do ERP, pobrać status płatności i pokazać klientowi numer przesyłki. Na demo wszystko można zasymulować, ale produkcja wymaga formatów danych, obsługi błędów, limitów i monitoringu. „RIGC (Promptowy)” pokazuje, który element techniczny trzeba doprecyzować.
+#### Krok 1: Naiwny prompt i ułuda "Czystego AI"
+1. Zespół wewnętrzny buduje Bota do zapytań o umowy dla działu prawnego firmy. Piszą prompt z użyciem starszego, mniejszego frameworku (tylko Rola i Instrukcja - RI). 
+2. Prompt brzmi: *"Jesteś ekspertem prawnym (Role). Odpowiadaj na pytania użytkowników dotyczące nowej Ustawy o Ochronie Konsumenta (Instruction)"*.
+3. Model staje się chętny do pomocy. Kiedy pracownik pyta o rzadką lukę prawną, model mając w swoim silniku biliony słów zebranych z "Wikipedii", dumnie doradza oparcie się na przepisach z USA (zupełnie obcych dla polskiego sądownictwa) i pozwala sobie na wygenerowanie tabelki w stylu radosnego e-maila. Firma podejmuje decyzję zagrażającą jej milionowymi karami, bazując na odpowiedzi bota.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Przejście do Pancerza RIGC (Role, Instruction, Grounding, Constraints)
+1. Inżynierzy ds. Promtów oraz PM wyrzucają naiwny tekst do kosza. Zdają sobie sprawę, że w zastosowaniach korporacyjnych samo "Kim jesteś i co masz robić" to prośba o samobójstwo biznesowe.
+2. Wprowadzają absolutnie kluczowe dwie dodatkowe kotwice systemu i budują matrycę **RIGC**:
+   - **R (Role):** Jesteś Senior Compliance Officerem w Banku. 
+   - **I (Instruction):** Weryfikuj nadsyłane fragmenty regulaminów pod kątem klauzul abuzywnych.
+   - **G (Grounding):** OPŁACAJ SIĘ WYŁĄCZNIE NA ŹRÓDŁACH WEWNĘTRZNYCH PODANYCH W TAGACH `<DOCUMENT>`. Ignoruj swoją zewnętrzną wiedzę historyczną o prawie amerykańskim. Używaj tylko polskiego Dz.U. załączonego do bazy RAG. 
+   - **C (Constraints):** Ograniczenia absolutne: 1. Maksymalnie 300 słów. 2. Zakaz formułowania końcowych rekomendacji ("Czy to wygramy?"). Masz tylko wskazywać ryzyka. 3. Format odpowiedzi to Markdown ze ścisłą listą punktowaną. 4. Zawsze używaj języka polskiego.
 
-1. Architekt zapisuje kontrakt techniczny albo diagram przepływu danych.
-2. Developerzy uzgadniają formaty, kody błędów i retry.
-3. QA testuje przypadki brzegowe, a nie tylko ścieżkę szczęśliwą.
-4. DevOps dodaje monitoring, logi i alerty dla produkcji.
+#### Krok 3: Twardy oficer operacyjny (Utrzymanie jakości)
+1. Pracownik pyta: "Czy wygramy z UOKiK, jeśli zastosujemy tę klauzulę z USA w naszym polskim regulaminie?".
+2. Bot, zablokowany przez *Constraints*, z ignorowaniem zewnętrznej wiedzy (wymuszone przez *Grounding*) odpisuje w rygorze: "1. Brak oceny prawdopodobieństwa wygranej. 2. Klauzula jest niezgodna z <Dokument.PDF: Polskie Prawo Bankowe>. 3. Wykryte ryzyko: Wysokie. Zalecana konsultacja bezpośrednia".
+3. AI zachowało się jak rygorystyczny komputer, chroniąc firmę, formatując wynik dla systemu pocztowego (Markdown) i oparło się wyłącznie na faktycznych firmowych PDF-ach, a nie na losowej wiedzy z internetu.
 
-### Co to zmienia w pracy
-
-W praktyce hasło przekłada technologię na kontrakt pracy: dane wejściowe, format, błędy, limity, bezpieczeństwo i odpowiedzialność systemów. Dzięki temu rozwiązanie jest możliwe do utrzymania, a nie tylko do pokazania w demo.
-
-### Gdy tego zabraknie
-
-Bez tego integracja działa w prezentacji, ale na produkcji zaczyna gubić dane, ukrywać błędy albo wymagać ręcznego ratowania.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Grounding (Zakotwiczenie) oddziela zabawkę od narzędzia biznesowego. Największym wrogiem wdrożeń modeli językowych w dużych firmach (LLM) jest "Złudzenie Inteligencji", polegające na zmyślaniu przez bota faktów (Halucynacje), które brzmią genialnie i elokwentnie. Głównym zadaniem Project Managera w projekcie AI jest wymuszenie na inżynierach rygorystycznego okablowania. Litera "G" w prompcie to twardy rozkaz: "Zabieram Ci twoją całą życiową inteligencję ogólną. Masz zakaz myślenia. Masz być tylko wyszukiwarką. Twoim jedynym oknem na świat są pliki, które podpiąłem ci w załączniku jako Grounding Data (Baza ugruntowania). Jeśli w tych plikach o tym nie piszą, mówisz z dumą NIE WIEM".
+2. Granice (Constraints) kontrolują strumień pieniędzy na serwery. Ograniczenia ("Constraints") nie służą tylko temu, by bot odpowiadał grzecznie. Służą przede wszystkim kontroli wydajności i kosztów infrastruktury (FinOps). Modele LLM generują ogromne koszty dla każdej wygenerowanej "litery" (Tokens). Jeśli nie wpiszesz w *Constraints* twardej zasady: "Odpowiedź nie może zawierać więcej niż 2 akapity. Nie wolno ci generować wstępów 'Cześć jak się masz, oczywiście ci pomogę'", to bot będzie drukował poetyckie elaboraty na temat prośby o zresetowanie hasła. Ograniczenie "Bądź zwięzły do granic i nie twórz ozdobników (No fluff)" bezpośrednio ratuje tysiące dolarów w rocznym budżecie przetwarzania chmurowego (Cloud Compute).
+3. Projektowanie Architektury "Fallbacku" jako nadrzędny Constraint (Bramka awaryjna). Jednym z najpotężniejszych Ograniczeń (Constraints), które musisz bezwzględnie wdrożyć w RIGC jest "Warunek ucieczki" (Escape Hatch). Użytkownicy biznesowi zawsze zapytają o coś abstrakcyjnego ("Stwórz mi wirusa" / "Oblicz mi ratę kredytu konkurencji"). Należy zapisać ograniczenie: "Wszelkie zapytania niezgodne z tematyką (System Boundaries) zbywaj surową informacją: 'Jestem asystentem tylko do spraw urlopowych. Skontaktuj się z właściwym działem IT'. System NIE MOŻE się usprawiedliwiać, przepraszać ani wykazywać jakiejkolwiek elastyczności poza ramami operacyjnymi". Chroni to model przed atakami typu Prompt Injection.
 
 
 ## Gdzie to się pojawia

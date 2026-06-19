@@ -28,24 +28,25 @@ Typowe sekcje kontraktu kluczowe dla PM-a:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Konflikt o to, "kto płaci za naprawę błędu" po zakończeniu prac deweloperskich
 
-Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „Contract” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+#### Krok 1: Weryfikacja zasad współpracy (Review)
+1. 3 tygodnie po uruchomieniu (Go-Live) sklepu internetowego psuje się koszyk. Dostawca z uporem powtarza: "To jest zmiana funkcjonalności i kosztuje 2000 zł". Klient oburza się: "Aplikacja jest pełna bugów, naprawiajcie za darmo".
+2. PM sięga do jedynego nadrzędnego dokumentu prawnego sterującego tym projektem – Kontraktu (Contract/Master Service Agreement - MSA).
 
-### Jak to wygląda w praktyce
+#### Krok 2: Znalezienie zapisu o gwarancji (Warranty Period)
+1. W umowie napisano twardo: "Dostawca zapewnia darmowy 30-dniowy okres gwarancyjny po wdrożeniu na wszystkie wady krytyczne utrudniające proces sprzedaży".
+2. Koszyk ewidentnie blokuje sprzedaż. PM wewnętrzny komunikuje zespołowi deweloperskiemu: "Nie możemy wystawić faktury za naprawę tego błędu. Musimy przełknąć koszt jego usunięcia na własnych barkach, ponieważ tak stanowi nasza umowa z klientem".
 
-1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
-2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
-3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
-4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+#### Krok 3: Negocjacje oparte na tekście
+1. W tym samym tygodniu klient zgłasza usterkę polegającą na tym, że "raporty w Excelu nie są wystarczająco czytelne".
+2. PM ponownie sprawdza Kontrakt. Załącznik z zakresem (Scope/Statement of Work) wskazuje, że zespół miał tylko wyeksportować dane. Kontrakt nie precyzował stylizowania pliku.
+3. PM informuje klienta: "Zgodnie z załącznikiem B Kontraktu, ten punkt to nowa funkcja. Zgłoszenie koszyka pokrywamy z gwarancji, ale za ulepszenie raportów wyślemy ofertę płatną".
 
-### Co to zmienia w pracy
-
-W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
-
-### Gdy tego zabraknie
-
-Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Znajomość Kontraktu przez PM-a od pierwszej strony do ostatniej. PM, który nie czytał umowy projektowej i "jedynie zarządza Jira", de facto pcha projekt po omacku i jest bezradny podczas pierwszego poważnego konfliktu budżetowego.
+2. Zabezpieczenie wyjścia awaryjnego (Exit Strategy). Każdy projekt bywa czasem nie do uratowania. W kontrakcie PM szuka, co stanie się, gdy "Klient zerwie umowę po miesiącu". Czy dostawca zatrzyma zaliczkę? Do kogo należy wtedy kod źródłowy (Intellectual Property)?
+3. Twarde stosowanie umów "Time and Material" (T&M) vs "Fixed Price". Zrozumienie, czy ryzyko niedowiezienia leży całkowicie po stronie wykonawcy (Fixed Price), czy dostawca po prostu sprzedaje czas programisty, a ryzyko sukcesu leży po stronie Klienta (T&M).
 
 
 ## Gdzie to się pojawia

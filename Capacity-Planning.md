@@ -22,24 +22,25 @@ W Agile capacity może być liczone na sprint. W projektach waterfall lub hybryd
 
 ## Przykład z projektu
 
-### Sytuacja
+### Planowanie pracy dla 5-osobowego zespołu deweloperskiego na najbliższy miesiąc (Sprint)
 
-Release aplikacji mobilnej musi wejść przed kampanią marketingową 1 października. Backend zależy od dostawcy płatności, QA potrzebuje regresji, a publikacja w sklepie może zająć kilka dni. „Capacity Planning” pokazuje, czy data jest realnym planem, czy tylko życzeniem w roadmapie.
+#### Krok 1: Ustalenie pojemności teoretycznej (Gross Capacity)
+1. PM ma w zespole 5 programistów pracujących na pełen etat (8h dziennie).
+2. Teoretycznie dla dwutygodniowego sprintu (10 dni roboczych) zespół posiada 400 godzin (5 osób * 8h * 10 dni).
 
-### Jak to wygląda w praktyce
+#### Krok 2: Odejście od idealnego świata (Deductions)
+1. PM weryfikuje kalendarz urlopowy — 2 osoby mają zaplanowany długi weekend (-32h).
+2. PM odlicza narzut organizacyjny (spotkania, daily, planningi, maile). Branżowy standard mówi, że deweloper koduje efektywnie około 5,5h do 6h dziennie (-100h).
+3. Odejmuje też czas na nieplanowane wsparcie utrzymaniowe/bugi produkcyjne, rezerwując stały bufor 20% (-50h).
 
-1. PM układa kolejność prac i zależności między zespołami.
-2. Tech lead wskazuje zadania, których nie da się prowadzić równolegle.
-3. QA rezerwuje czas na regresję i poprawki po testach.
-4. Sponsor widzi, który termin jest buforem, a który punktem bez odwrotu.
+#### Krok 3: Obliczenie pojemności rzeczywistej (Net Capacity)
+1. Z puli 400 godzin zostaje realnie zaledwie 218 godzin "czystego" developmentu.
+2. PM planuje zadania do wykonania opierając się na liczbie 218h, a nie 400h. Dzięki temu nie obiecuje biznesowi gruszek na wierzbie.
 
-### Co to zmienia w pracy
-
-W praktyce hasło porządkuje czas: pokazuje zależności, zapas, kolejność prac i momenty, w których opóźnienie staje się widoczne. Dzięki temu plan nie jest tylko datą w prezentacji, ale narzędziem sterowania delivery.
-
-### Gdy tego zabraknie
-
-Bez tego projekt wygląda dobrze na osi czasu, ale opóźnia się przez zależności, których nikt nie nazwał na etapie planowania.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Edukowanie sponsora, który widząc 5 programistów myśli "Mają 200 godzin tygodniowo na moje nowe funkcje". Pokazywanie jawnie, ile czasu "zjada" sama komunikacja i utrzymanie (Maintenance).
+2. Wliczanie "Ramp-up time" (czasu na rozruch) dla nowych członków zespołu. Nowy Senior przez pierwszy miesiąc ma ujemne capacity (nie dość, że dowozi 0, to jeszcze zabiera czas doświadczonym programistom na tłumaczenie projektu).
+3. Używanie twardych danych historycznych zespołu (Velocity) jako ostatecznej weryfikacji. Jeśli matematyczne capacity wyszło 218 godzin, a w poprzednich 5 sprintach zespół zawsze dowoził max 150 godzin, plan należy ściąć do 150h.
 
 
 ## Gdzie to się pojawia

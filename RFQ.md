@@ -22,24 +22,27 @@ Dostawca sprawdza dostępność ludzi (Bench), weryfikuje ich dopasowanie profil
 
 ## Przykład z projektu
 
-### Sytuacja
+### Odcięcie "Poezji Handlowej" na rzecz twardego Cennika 
 
-Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „RFQ (Request for Quote)” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+#### Krok 1: Kupowanie oprogramowania jak "Projektowania Domu" (Użycie RFP do prostej rzeczy)
+1. Dział HR chce zakupić 500 standardowych licencji na Microsoft Office 365 i 50 gotowych laptopów (Dell/Lenovo). Nie ma tu żadnego "wdrażania" ani wymyślania innowacji. 
+2. Niedoświadczony PM wypuszcza na rynek klasyczny, potężny dokument **RFP (Request for Proposal)**. Wymaga w nim "Opisania wizji rozwoju stanowiska pracowniczego w XXI wieku" oraz "Metodologii zarządzania projektami".
+3. Dostawcy sprzętu łapią się za głowy. Aby sprzedać pudełka z licencjami, muszą zatrudnić analityków, by napisali poetycką odpowiedź na 100 stron o "wielkiej innowacji". Koszty procesu rosną, a wycena laptopów idzie sztucznie do góry, by pokryć pracę handlowców nad bezsensownym dokumentem.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Przejście w tryb Towaru na Półce (Commodity) i wysłanie RFQ
+1. PM z działu Zakupów wyrzuca do kosza to 100-stronicowe zapytanie. Stwierdza: "My wiemy DOKŁADNIE czego chcemy co do jednej śrubki. Nie potrzebujemy ich rozwiązań architektonicznych, potrzebujemy wyłącznie najniższej stawki za sztukę".
+2. Tworzy króciutki, jednostronicowy dokument: **RFQ (Request For Quote)**.
+3. Treść RFQ brzmi brutalnie i prosto: "Szanowni Państwo. Potrzebujemy 50 sztuk laptopów Dell Latitude (Dokładny numer seryjny X) z systemem Windows 11 Pro i 500 subskrypcji Office 365 E3 na 12 miesięcy. Płatność przelewem 30 dni. Kto da najniższą kwotę łączną w załączonym jedno-komórkowym Excelu do godziny 12:00 w piątek, ten wygrywa zamówienie".
 
-1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
-2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
-3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
-4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+#### Krok 3: Aukcja cyfrowa i błyskawiczne wyłonienie taniego dostawcy
+1. Czterech dostawców (Resellerów) sprzętu otwiera krótkiego maila. Mają podaną dokładną specyfikację, więc nie tracą czasu na inżynierię wymagań.
+2. Ich jedyną pracą jest odpalenie kalkulatora i zejście z własnej marży tak bardzo, by "wyciąć konkurencję" ceną.
+3. PM otrzymuje z powrotem wypełnione kwoty: Firma A - 400 tys zł, Firma B - 380 tys zł. Proces jest tak prosty, że decyzja (Zakup od Firmy B) zapada w 10 minut i kontrakt zostaje podpisany po południu.
 
-### Co to zmienia w pracy
-
-W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
-
-### Gdy tego zabraknie
-
-Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Zrozumienie Różnicy: RFP vs RFQ (Wymyśl mi samochód vs Podaj cenę za konkretnego Golfa). Największym błędem zakupowym korporacji jest wysyłanie RFQ (Zapytania o cenę), gdy klient sam nie wie, czego chce. Jeśli chcesz zbudować nowatorski system do obsługi pacjentów i piszesz "Dajcie wycenę za system medyczny (RFQ)", zostaniesz wyśmiany przez rynek IT (dostaniesz estymacje od miliona do stu milionów). RFQ można użyć TYLKO wtedy, gdy dołączasz tzw. Specyfikację Istotnych Warunków Zamówienia (lub potężną dokumentację inżynieryjną, w której sam narysowałeś bazy danych) i traktujesz Software House jedynie jako maszynę do pisania kodu (Body Leasing/Software Factory). Jeśli chcesz by to dostawca "Wymyślił za ciebie rozwiązanie" – musisz zaprosić go przez RFP.
+2. Zero Miejsca na Kreatywność (Tnij "Wartości Dodane"). W procesach RFQ bardzo często działy sprzedaży próbują uciec od walki czysto cenowej poprzez tzw. "Upselling". Przesyłają odpowiedź: "Laptopy są u nas droższe o 5%, ALE za to dajemy wam darmowe szkolenie z Excela dla 50 pracowników!". Jako Project Manager prowadzący RFQ musisz być bezlitosny: "Dziękuję za ofertę szkolenia. Zgodnie z zasadami RFQ wasza oferta jest oceniana wyłącznie po cenie ryczałtowej za sprzęt. Przegrywacie". RFQ to "Przetarg", nie miejsce na "Poetykę".
+3. Negocjacje odwrócone (Reverse Auction). Zaawansowani menedżerowie (Procurement Managers) w korporacjach wykorzystują dokumentację RFQ do uruchomienia tzw. Aukcji Odwróconych. Zamiast prosić o Excele, wpuszczają 5 dostawców na 1 godzinę do specjalnego portalu przetargowego (e-Sourcing) i puszczają stoper na 60 minut. Firmy widzą na żywo pozycję lidera i na żywo obniżają swoją cenę zjazdową (np. ze 100 zł za godzinę developera Java na 95 zł, a potem na 90 zł), walcząc o kontrakt. To mechanika możliwa TYLKO wtedy, gdy towar jest identyczny u każdego (Commodity).
 
 
 ## Gdzie to się pojawia

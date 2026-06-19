@@ -22,24 +22,24 @@ Mając tę wiedzę i budżet całkowity, PM wylicza Runway: `Pozostały budżet 
 
 ## Przykład z projektu
 
-### Sytuacja
+### Zarządzanie finansami w dynamicznie rosnącym startupie technologicznym
 
-Zespół startupu wydaje 180 tys. zł miesięcznie na development, chmurę i support. Burn rate mówi, ile czasu firma ma do kolejnej rundy finansowania albo do momentu, gdy produkt zacznie zarabiać.
+#### Krok 1: Obliczenie miesięcznych wydatków (Gross Burn Rate)
+1. PM, we współpracy z dyrektorem finansowym (CFO), podlicza stałe koszty całego zespołu IT: wynagrodzenia dla 10 deweloperów, koszty serwerów AWS, narzędzi SaaS i biura wynoszą 200 000 PLN.
+2. Na tym etapie spółka nie ma jeszcze żadnych przychodów, ponieważ buduje dopiero pierwszą wersję MVP. Tempo spalania (Burn Rate) to równe 200 tys. PLN miesięcznie.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Określenie "Runway" (Pasa startowego)
+1. Konto firmowe zasilone z funduszu VC (Venture Capital) posiada 2 000 000 PLN.
+2. PM używa Burn Rate, by wyliczyć kluczową metrykę: "Zostało nam równo 10 miesięcy (2 mln / 200 tys.) do bankructwa, jeśli nie zmonetyzujemy produktu lub nie znajdziemy kolejnego inwestora." To jest tzw. Runway.
 
-1. Powstaje arkusz kontroli kosztów.
-2. Powstaje forecast EAC/ETC.
-3. Powstaje rejestr CR-ów.
-4. Powstaje porównanie plan vs actual.
+#### Krok 3: Analiza odchyleń i cięcie kosztów (Net Burn Rate)
+1. W piątym miesiącu projekt wchodzi na rynek i zaczyna zarabiać 50 000 PLN miesięcznie. Nowy "Net Burn Rate" (tempo spalania netto) spada z 200 tys. do 150 tys. PLN miesięcznie.
+2. Nagle "Runway" wydłuża się o kilka miesięcy, zdejmując ogromną presję finansową z barków zespołu deweloperskiego.
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia rozmowę o pieniądzach w konkret: koszt bazowy, odchylenie, forecast, fakturę albo wpływ zmiany na marżę. Dzięki temu PM może ostrzec sponsora wcześniej, zamiast tłumaczyć przekroczenie po fakcie.
-
-### Gdy tego zabraknie
-
-Projekt wygląda statusowo dobrze, ale marża znika w drobnych zmianach, niedoszacowanych testach i niepilnowanych fakturach.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Natychmiastowa reakcja, jeśli zespół w jednym miesiącu "spali" dużo więcej pieniędzy, niż zakładał plan (np. pomyłkowo podpięto najdroższe instancje serwerowe na chmurze).
+2. Świadome sterowanie tempem zatrudniania (Hiring Plan) na podstawie tego wskaźnika — zamrażanie rekrutacji, jeśli Burn Rate zaczyna niebezpiecznie zjadać cały bufor.
+3. Czytelne raportowanie "Runway" do zespołu: uczciwa informacja "Mamy pieniądze na 8 miesięcy działania" buduje zaufanie i sprawia, że deweloperzy pracują nad celem biznesowym, a nie tylko kodem.
 
 ## Gdzie to się pojawia
 

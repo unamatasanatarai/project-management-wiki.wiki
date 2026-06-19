@@ -24,24 +24,27 @@ Proces ten dzieli się na dwa etapy:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Od picia kawy z handlowcami do matematycznego wyboru
 
-Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „Vendor Evaluation (Ocena dostawców)” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+#### Krok 1: Wybór oparty na relacjach i obietnicach (Kolesiostwo)
+1. Duża korporacja szuka dostawcy systemu magazynowego (Software House). Dyrektor zaprasza na rozmowy firmy, z którymi "kiedyś tam pracował" albo gra w golfa. 
+2. Handlowcy z firmy A (Znajomi) stawiają wspaniałą kolację, uśmiechają się i prezentują slajdy obiecujące gruszki na wierzbie. 
+3. Firma A wygrywa kontrakt, ale po 2 miesiącach okazuje się, że nie mają pojęcia o integracji z nowymi chmurami, projekt stoi, a dyrektor ponosi konsekwencje za nietrafiony wybór, bo ich umiejętności nie zostały w ogóle zweryfikowane.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wdrożenie twardego procesu Vendor Evaluation
+1. Nowy Project Manager wprowadza ustrukturyzowaną matrycę **Vendor Evaluation (Oceny Dostawców)** opartą na punktacji i przetargu. 
+2. PM zaprasza 3 obce firmy. Rozdaje arkusz Excela z "Kryteriami Oceny" (Weighted Scoring Model). Przykład kryteriów: Koszt (Waga 30%), Doświadczenie w chmurze (Waga 40%), Bezpieczeństwo i certyfikat ISO (Waga 30%).
+3. Odcina się od "fajnych prezentacji". Wysyła im skomplikowane techniczne zadanie testowe (Proof of Concept - PoC), żeby udowodnili jakość kodu na żywo.
 
-1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
-2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
-3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
-4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+#### Krok 3: Analiza i decyzyjność bezlitosna dla marketingu
+1. Po otrzymaniu wyników zespół nanosi punkty do arkusza. 
+2. Ku oburzeniu handlowców, wygrywa mała, niepozorna firma z Czech (Firma B). Mieli średnią cenę, nie zabierali na kolację, ale perfekcyjnie rozwiązali zadanie testowe i przedstawili najwyższe standardy bezpieczeństwa z certyfikacją (Wynik 90/100 punktów w matrycy).
+3. Firma B dostarcza projekt w terminie, udowadniając wyższość mierzalnej analizy kompetencji nad charyzmą sprzedażową.
 
-### Co to zmienia w pracy
-
-W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
-
-### Gdy tego zabraknie
-
-Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Rozdzielenie komitetów oceniających. Niedoświadczony PM pozwala, żeby to IT decydowało o całości lub (o zgrozo) tylko dział Finansów (Który zawsze wybierze najtańszego dostawcę, niezależnie od faktu, że ich oprogramowanie się rozsypie po tygodniu). Podczas ewaluacji dostawcy (Vendor Evaluation) powołuj Niezależne Komitety. Finanse oceniają tylko kasę (w Excelu, nie wiedząc jakiej firmy to wycena). Architekci oceniają próbki kodu dostawcy (Również anonimowo! Bez logotypów). Na koniec jako PM agregujesz te oceny. Eliminujesz w ten sposób efekt halo i osobiste uprzedzenia członków firmy.
+2. Zabezpieczenia referencyjne i zasada "Back-channeling". Handlowcy dostawcy zawsze przygotują ci listę "Klientów do referencji", którzy będą opowiadać same wspaniałości (Bo dostali zniżki). Jako PM, wejdź na LinkedIn. Poszukaj byłych pracowników tej firmy programistycznej albo innych klientów z jej portfolio, których "nie ma na liście oficjalnej". Zadzwoń tam i zadaj brutalne pytania: "Jak oni naprawdę reagują na bugi w sobotę wieczorem? Jaka jest rotacja programistów w ich zespołach?". Te kuluarowe ("Back-channel") informacje mają stukrotnie większą wartość niż najpiękniejsza oferta w PowerPoincie.
+3. Klauzule ewaluacji ciągłej (Service Level Agreements - SLA). Ocena Vendora nie kończy się z dniem uściśnięcia rąk na podpisaniu umowy. Wielkim błędem PM-ów jest puszczanie dostawcy samopas po wygranej. Umowa podpisana przez PM-a musi zawierać matryce jakości wykonania – SLA i KPI (np. Czas odpowiedzi na błąd krytyczny < 4h). Jako PM, co miesiąc siadasz z opiekunem Vendora, wyciągasz waszą matrycę i mówisz: "W tym miesiącu wasza ocena jakości kodu w SonarQube spadła o 20%. Obniżam wam płatność z faktury o 10% (Kary Umowne) na podstawie wskaźnika ewaluacji". Vendor musi czuć na plecach stały oddech twojego audytu przez cały okres trwania projektu.
 
 
 ## Gdzie to się pojawia

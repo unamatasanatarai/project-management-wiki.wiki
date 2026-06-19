@@ -30,24 +30,24 @@ Jeśli korzyści nie są mierzone, organizacja nie wie, które projekty naprawd�
 
 ## Przykład z projektu
 
-### Sytuacja
+### Wdrożenie systemu samoobsługowego (Self-service Portal) w dziale HR
 
-Firma wymienia system obsługi zamówień, bo chce skrócić czas obsługi z 3 dni do 4 godzin. „Benefits Realization” pomaga połączyć codzienną pracę zespołu z celem projektu, zakresem, ograniczeniami i kryteriami sukcesu.
+#### Krok 1: Zdefiniowanie korzyści biznesowej na etapie Business Case
+1. Wniosek projektowy nie głosi: "Zbudujemy nowy portal z technologią React". Zamiast tego głosi: "Wdrożenie portalu zmniejszy liczbę mailowych zapytań pracowników o dni urlopowe do działu HR o 40% w ciągu 6 miesięcy od uruchomienia".
+2. Projekt uzyskuje finansowanie wyłącznie w oparciu o wiarę zarządu w to konkretne założenie (oszacowane oszczędności).
 
-### Jak to wygląda w praktyce
+#### Krok 2: Dowiezienie projektu (Delivery) vs Dowiezienie korzyści
+1. Zespół IT kończy wdrożenie, testy przeszły bezbłędnie, aplikacja działa. Pod kątem zarządzania zakresem (Scope), projekt jest sukcesem.
+2. Jednak dwa miesiące po starcie, pracownicy nadal nie używają portalu, bo jest nieintuicyjny, a telefony do HR nie spadły. Z perspektywy Benefits Realization projekt w tym momencie jest porażką.
 
-1. Sponsor potwierdza cel biznesowy i miernik sukcesu.
-2. PM opisuje zakres, ograniczenia i założenia startowe.
-3. Zespół wie, jakie deliverables są potrzebne do osiągnięcia rezultatu.
-4. Zmiany są oceniane przez wpływ na cel, nie tylko przez łatwość wykonania.
+#### Krok 3: Działania naprawcze i realizacja
+1. Ustalony Właściciel Korzyści (np. Szef HR) zarządza akcję szkoleniową oraz dodaje baner na Intranecie promujący nowe rozwiązanie.
+2. Po 6 miesiącach Właściciel robi oficjalny pomiar: liczba maili do HR spadła o 45%. Dopiero w tym momencie projekt zrealizował swoje korzyści i został ostatecznie zamknięty finansowo.
 
-### Co to zmienia w pracy
-
-W praktyce hasło łączy codzienną pracę z celem projektu: zakresem, rezultatem, granicami i kryteriami sukcesu. Dzięki temu zespół nie myli dostarczenia artefaktu z osiągnięciem wartości biznesowej.
-
-### Gdy tego zabraknie
-
-Bez tego zespół dowozi aktywności, ale nikt nie potrafi powiedzieć, czy projekt poprawił wynik biznesowy.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Pomoc we wskazaniu wyraźnego właściciela korzyści (Business Owner), by projekt po wdrożeniu nie został technologicznie "porzucony" bez mierzenia efektów (zespół IT nie może zmusić ludzi do klikania w system).
+2. Tworzenie mierzalnych metryk już na początku (Baseline), aby wiedzieć, jaki był stan bazowy przed wdrożeniem (np. "Obecnie dostajemy 500 zapytań o urlop miesięcznie").
+3. Świadomość, że Benefit Realization często odbywa się już po wyjściu Project Managera z projektu, dlatego kluczowe jest przekazanie dokumentacji i planu pomiarów klientowi biznesowemu.
 
 
 ## Gdzie to się pojawia

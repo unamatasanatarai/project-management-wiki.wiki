@@ -22,24 +22,27 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### "Krwiobieg z papieru" zmieniony w algorytm (Wdrożenie TMS)
 
-Portal klienta ma wysłać zamówienie do ERP, pobrać status płatności i pokazać klientowi numer przesyłki. Na demo wszystko można zasymulować, ale produkcja wymaga formatów danych, obsługi błędów, limitów i monitoringu. „TMS” pokazuje, który element techniczny trzeba doprecyzować.
+#### Krok 1: Władza "Wąsatego Dyspozytora" (Zarządzanie Manualne)
+1. Duża firma produkująca mrożonki wysyła dziennie 50 TIR-ów towaru po całym kraju. Logistyka jest sterowana przez starego, doświadczonego dyspozytora z zeszytem i wielką tablicą z magnesami.
+2. Dyspozytor robi to na wyczucie – ładuje owoce do chłodni jadącej do Gdańska, a gdy wjeżdża niezapowiedziane zamówienie z Torunia, kierowca zawraca pusty TIR. 
+3. Firma ma ciągłe spóźnienia, kierowcy jeżdżą na pusto (tzw. Puste Przebiegi to pożeracz marży), a szef firmy nie potrafi wyliczyć rentowności trasy, bo nikt poza dyspozytorem nie rozumie jego notatek. Gdy dyspozytor łapie grypę, firma zamiera.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wdrożenie systemu TMS (Transport Management System)
+1. Project Manager z branży IT Logistics zaczyna wdrażać zintegrowany **TMS**. Nie chodzi tylko o GPS-y w autach (to tzw. Telematyka). Chodzi o "Mózg" transportowy połączony z hurtownią (WMS) i księgowością (ERP).
+2. PM wgrywa do TMS matematyczne modele kosztów: koszty paliwa, normy spalania TIR-ów, czasy pauzy kierowcy (czas pracy regulowany prawem) oraz parametry samochodów (ładowność, temperatury naczep).
+3. Do systemu spływają zamówienia z całej Polski w czasie rzeczywistym.
 
-1. Architekt zapisuje kontrakt techniczny albo diagram przepływu danych.
-2. Developerzy uzgadniają formaty, kody błędów i retry.
-3. QA testuje przypadki brzegowe, a nie tylko ścieżkę szczęśliwą.
-4. DevOps dodaje monitoring, logi i alerty dla produkcji.
+#### Krok 3: Optymalizacja oparta na danych (Zysk na algorytmach)
+1. Algorytm w TMS automatycznie "układa paczki jak w grze Tetris" w optymalnych autach.
+2. System tworzy trasę: Auto 1 wyjeżdża z Warszawy, zrzuca połowę ładunku w Łodzi, a powrotem zgarnia "ładunek zewnętrzny", żeby nie wracać na pusto – co system znalazł automatycznie na elektronicznych Giełdach Transportowych (Trans, Timocom), dopinając zlecenie.
+3. Koszty spedycji w firmie natychmiast spadają o 20%. Dyrektor ma w dashboardach pełne podliczenie (w złotówkach) każdego kilometra bez pytania o to dyspozytora. 
 
-### Co to zmienia w pracy
-
-W praktyce hasło przekłada technologię na kontrakt pracy: dane wejściowe, format, błędy, limity, bezpieczeństwo i odpowiedzialność systemów. Dzięki temu rozwiązanie jest możliwe do utrzymania, a nie tylko do pokazania w demo.
-
-### Gdy tego zabraknie
-
-Bez tego integracja działa w prezentacji, ale na produkcji zaczyna gubić dane, ukrywać błędy albo wymagać ręcznego ratowania.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Walka z lękiem przed utratą statusu (Stakeholder Resistance). Przy wdrożeniach TMS największym wrogiem PM-a nie są zepsute bazy danych czy opóźnienia w kodzie. Największym wrogiem są wrogo nastawieni "Panowie Dyspozytorzy". Będą oni robić wszystko, by udowodnić zarządowi, że algorytm jest głupi i "system nic nie umie, bo on wie lepiej którędy jedzie się do Krakowa". PM nie wygra wdrażania TMS przez narzucanie instrukcji w PDF. Musisz potraktować starych dyspozytorów jak VIP-ów, wciągnąć ich w konsultacje, sprawić, by sami "nauczyli algorytm sztuczek", nazywając go "Ich Osobistym Asystentem", który zabiera im nudną papierologię, zostawiając im rolę kontrolera. 
+2. Świadomość, że TMS bez innych systemów jest "Ślepy". Młodzi kierownicy logistyki wdrażają super nowoczesny TMS i dziwią się, że projekt jest porażką. Uruchomienie TMS ma zero wartości, jeśli na wejściu nie ma integracji do ERP i do hurtowni WMS (Warehouse Management). TMS musi dokładnie wiedzieć: Czy towar jest na półce (WMS) i czy faktura na klienta została uwolniona (ERP). Dopiero wtedy ma sens wyliczenie dla niego trasy. Wdrażanie oprogramowania dla logistyki to zawsze wojna integracyjna API na wielu frontach.
+3. Polowanie na Puste Przebiegi (The Holy Grail). Biznes interesuje w TMS tak naprawdę jedna, jedyna metryka – ograniczenie kilometrów, za które nikt nie zapłacił w fakturze. Oprogramowanie TMS służy głównie do tzw. konsolidacji frachtów, tzn. jeśli masz dwie osobne palety mrożonek jadące w tą samą stronę, które kiedyś pojechałyby dwiema osobnymi chłodniami, system krzyczy, żeby przeładować to w punkcie X (Cross-Docking) do jednego wielkiego samochodu. Zwrot z inwestycji (ROI) z wdrożenia wielomilionowego systemu TMS może zwrócić się w branży spedycyjnej nawet w kilka miesięcy z samych tylko zaoszczędzonych kosztów oleju napędowego.
 
 
 ## Gdzie to się pojawia

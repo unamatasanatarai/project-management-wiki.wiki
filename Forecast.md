@@ -26,24 +26,26 @@ Typowe metody i obszary Forecastingu:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Projektowanie budżetu dla długoterminowego wdrożenia ERP
 
-Program ma pięć strumieni: integracje, migrację, UX, szkolenia i compliance. Każdy raportuje inaczej, więc sponsor widzi aktywność, ale nie widzi realnego wpływu opóźnień. „Forecast” pomaga zbudować wspólny obraz stanu projektu.
+#### Krok 1: Oparcie się tylko na "Baseline" i ułuda kontroli
+1. Projekt ma budżet bazowy (Baseline) w wysokości 2 mln PLN i zaplanowany jest na 12 miesięcy.
+2. Po 4 miesiącach PM składa raport: "Do tej pory wydaliśmy 500 tys. PLN. Mamy na koncie 1.5 mln PLN. Jesteśmy na zielono".
+3. Zarząd jest zadowolony. Nikt nie zauważa, że opóźnił się start 3 kluczowych modułów, a zespół pracuje na pełnych obrotach (wysoki Burn Rate).
 
-### Jak to wygląda w praktyce
+#### Krok 2: Użycie narzędzi prognozowania (Forecast)
+1. Doświadczony PM przejmuje projekt. Na spotkaniu pokazuje nowy raport oparty na "Forecaście" (prognozie).
+2. PM mówi: "Tak, wydaliśmy tylko 500 tys., ale nasze tempo zamykania zadań (Velocity) jest o 30% wolniejsze niż zakładaliśmy. Aby dowieźć ten zakres przy aktualnym tempie (Actuals), będziemy pracować o 4 miesiące dłużej".
+3. Wyświetla nową liczbę "EAC" (Estimate at Completion - Szacowany koszt całkowity): "Mój Forecast na koniec projektu to nie 2 mln, lecz 2.8 mln PLN". 
 
-1. PMO ustala jeden rytm raportowania i wspólne progi statusu.
-2. Decyzje, akcje, ryzyka i problemy mają ownerów oraz terminy.
-3. Status pokazuje trend i wpływ, a nie tylko listę wykonanych zadań.
-4. Komitet sterujący dostaje tematy wymagające decyzji, nie kronikę pracy zespołu.
+#### Krok 3: Wczesna interwencja
+1. Szok na spotkaniu, ale zarząd ma czas na reakcję. Zamiast obudzić się w 11. miesiącu z brakiem pieniędzy, podejmują decyzje w 4. miesiącu.
+2. Wyrzucają dwa niepotrzebne moduły ERP z zakresu. "Forecast" z powrotem spada do poziomu 2 mln PLN. Projekt odzyskuje rentowność.
 
-### Co to zmienia w pracy
-
-W praktyce hasło buduje wspólny obraz stanu projektu: decyzje, działania, ryzyka, problemy i odchylenia są widoczne w jednym rytmie raportowania. Sponsorzy dostają sygnał do decyzji, a nie kronikę aktywności.
-
-### Gdy tego zabraknie
-
-Bez tego projekt może świecić na zielono w raporcie, mimo że decyzje, zależności i ryzyka przesuwają termin.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Zasada "Actuals + Remaining = Forecast". To najprostsze równanie PM-a. Ile zapłaciliśmy do dziś + Ile w najgorszym scenariuszu wydamy na to, co zostało do zrobienia = Gdzie wylądujemy na koniec roku. Księgowość patrzy w tył, Project Manager musi patrzeć w przód.
+2. Odłączenie optymizmu od danych (Trend vs Nadzieja). Zespoły zawsze mówią "Zaczniemy pracować szybciej w przyszłym miesiącu, bo już się nauczyliśmy". Dobry PM odpowiada: "Zrobię Forecast w oparciu o waszą aktualną, słabą wydajność z ostatnich 3 sprintów. Jeśli przyspieszycie, skoryguję go w dół w przyszłym miesiącu. Nie prognozuję na bazie nadziei".
+3. Aktualizacja "ETC" (Estimate to Complete) przy każdej zmianie. Jeśli do zespołu dołącza drogi senior developer, koszt miesięczny rośnie. PM natychmiast wrzuca wyższą stawkę do arkusza i wysyła Zarządowi zaktualizowany Forecast całego projektu. Brak niespodzianek na koniec to główny cel prognozowania.
 
 
 ## Gdzie to się pojawia

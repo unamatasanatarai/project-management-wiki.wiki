@@ -32,24 +32,25 @@ W Agile change control może być lżejszy, ale nadal istnieje. Zmiana trafia do
 
 ## Przykład z projektu
 
-### Sytuacja
+### Klient chce "szybko dodać nowy przycisk" w zaawansowanej fazie testów bezpieczeństwa
 
-Klient chce dodać logowanie przez SSO po zatwierdzeniu zakresu. Change Control wymusza ocenę wpływu przed obietnicą: koszt, harmonogram, bezpieczeństwo, testy i wpływ na inne funkcje.
+#### Krok 1: Przechwycenie prośby i zamrożenie prac
+1. Na callu statusowym Klient mówi do programisty: "Ten formularz jest super, ale dodajmy jeszcze pole na nr PESEL, to chwila roboty."
+2. PM natychmiast ingeruje, uruchamiając procedurę Change Control: "Zapisujemy potrzebę, ale programiści nie dotykają kodu, dopóki nie przejdziemy przez analizę wpływu zmiany (Impact Analysis)."
 
-### Jak to wygląda w praktyce
+#### Krok 2: Analiza z wielu perspektyw
+1. Architekt sprawdza, jak nowe pole wpłynie na bazę danych.
+2. QA (Tester) informuje, że nr PESEL to dane wrażliwe (PII) i trzeba przerobić wszystkie testy bezpieczeństwa i anonimizację bazy danych, co zajmie 4 dni, a nie "chwilę".
+3. PM przelicza to na pieniądze: +40 godzin pracy, koszt: +8 000 zł, ryzyko opóźnienia startu produkcyjnego o tydzień.
 
-1. CR opisuje zmianę i uzasadnienie biznesowe.
-2. Architekt ocenia integrację z IdP i wymagania bezpieczeństwa.
-3. PM pokazuje wpływ: +12 dni pracy, +2 dni testów, przesunięcie UAT.
-4. Sponsor akceptuje zmianę albo odkłada ją do kolejnego release’u.
+#### Krok 3: Posiedzenie komitetu (Change Control Board)
+1. Zebranie CCB (np. PM, Główny Sponsor, Architekt Klienta). PM kładzie na stół wyliczenia: nowy przycisk kosztuje 8 tys. zł i opóźnia projekt.
+2. Sponsor po stronie klienta widzi twarde dane i decyduje: "Z perspektywy biznesowej ten przycisk nie jest tego wart. Odrzucamy tę zmianę, wdrożymy ją w Fazie 2 za pół roku."
 
-### Co to zmienia w pracy
-
-Po takim przykładzie wiadomo, gdzie kończy się luźna potrzeba klienta, a zaczyna zakres możliwy do zaprojektowania, przetestowania i odebrania. Hasło działa jak filtr na niejasności: wymusza dopisanie wyjątków, kryteriów i odpowiedzialności zanim praca trafi do developmentu.
-
-### Gdy tego zabraknie
-
-Bez Change Control „mała zmiana” po cichu zjada rezerwę i przesuwa termin całego wdrożenia.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Bronienie zasady, że ocena opłacalności zmiany nie należy do PM-a ani programisty. Rola PM-a to policzenie kosztów i ryzyk, ale decyzję o tym "czy warto przepalić budżet" podejmuje komitet decyzyjny (CCB/Sponsor).
+2. Ścisłe pilnowanie zasady, by żadna "mała zmiana" zgłoszona mailowo nie omijała formalnego procesu. Tzw. "Gold Plating" (dopieszczanie kodu bez wiedzy klienta i za darmo) jest najszybszą drogą do utraty marży projektu.
+3. Powiązanie Change Control z zatwierdzonym wcześniej Baseline (linią bazową budżetu i harmonogramu). Tylko zaakceptowany CR może przesunąć ramy Baseline'u w górę.
 
 ## Gdzie to się pojawia
 

@@ -28,24 +28,24 @@ Typowe zadania Account Managera:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Równoległe prowadzenie dwóch projektów u strategicznego klienta (Software House)
 
-W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Account Manager” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+#### Obszar 1: Rozwój relacji i zrozumienie biznesu (Business Alignment)
+1. Regularne organizowanie kwartalnych przeglądów biznesowych (QBR), na których Account Manager pyta klienta o nowe plany ekspansji na rynki zagraniczne, by wyprzedzić zapotrzebowanie na usługi.
+2. Zrozumienie osobistych celów Dyrektora IT po stronie klienta (np. chęć zredukowania kosztów chmury o 10%) i aktywne podpowiadanie mu rozwiązań realizujących ten cel.
 
-### Jak to wygląda w praktyce
+#### Obszar 2: Upselling i przedłużenie kontraktu (Commercials)
+1. Wykrycie przez zespół delivery, że klient ma problemy z manualnymi testami. Account Manager wkracza i proponuje rozszerzenie umowy o zespół testerów automatycznych.
+2. Pilotowanie procesu renegocjacji stawek rocznych (rate card) na 3 miesiące przed końcem obowiązującej umowy ramowej (MSA).
 
-1. PM wskazuje jednego właściciela decyzji po stronie klienta.
-2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
-3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
-4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+#### Obszar 3: Eskalacje i ochrona zespołu (Escalation Path)
+1. Przejęcie "trudnej rozmowy" o dodatkowym budżecie, gdy klient domaga się od Project Managera wdrożenia nowej dużej funkcjonalności bez przesuwania terminu oddania.
+2. Neutralizowanie emocji po stronie zarządu klienta, gdy incydent produkcyjny spowodował przerwę w działaniu ich głównego systemu sprzedażowego.
 
-### Co to zmienia w pracy
-
-W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
-
-### Gdy tego zabraknie
-
-Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Traktowanie Account Managera jako pierwszej linii wsparcia przy sporach umownych ("scope creep"), które wykraczają poza codzienne zarządzanie projektem.
+2. Informowanie go na bieżąco o zmianach personalnych i nastrojach po stronie klienta (tzw. account intelligence), by AM wiedział z jakim nastawieniem klient wejdzie na spotkanie handlowe.
+3. Wspólne uczestnictwo w spotkaniach Steering Committee, gdzie PM opowiada o postępach i metrykach, a AM pilnuje strategicznego dopasowania do celów spółki.
 
 
 ## Gdzie to się pojawia

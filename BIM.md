@@ -22,24 +22,24 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Wdrażanie narzędzi cyfrowych na wielkoskalowym placu budowy biurowca
 
-Portal klienta ma wysłać zamówienie do ERP, pobrać status płatności i pokazać klientowi numer przesyłki. Na demo wszystko można zasymulować, ale produkcja wymaga formatów danych, obsługi błędów, limitów i monitoringu. „BIM” pokazuje, który element techniczny trzeba doprecyzować.
+#### B — Building (Fizyczny Obiekt Budowlany)
+1. Inwestor buduje 20-piętrowy wieżowiec. Zamiast płaskich, papierowych rzutów 2D (CAD), powstaje jego cyfrowy "bliźniak" (Digital Twin).
+2. Projektanci, wykonawcy i podwykonawcy (np. instalatorzy klimatyzacji) pracują na jednym, wspólnym modelu przestrzennym.
 
-### Jak to wygląda w praktyce
+#### I — Information (Dane, nie tylko geometria)
+1. Model nie składa się tylko z "kreskowych" ścian i rur. Zaznaczenie drzwi w systemie BIM pokazuje od razu ich cenę, producenta, czas dostawy i klasę ognioodporności.
+2. Gdy architekt zmienia rozmiar okna na piętrze, model automatycznie przelicza, jak zmieni się zapotrzebowanie na ogrzewanie i aktualizuje kosztorys.
 
-1. Architekt zapisuje kontrakt techniczny albo diagram przepływu danych.
-2. Developerzy uzgadniają formaty, kody błędów i retry.
-3. QA testuje przypadki brzegowe, a nie tylko ścieżkę szczęśliwą.
-4. DevOps dodaje monitoring, logi i alerty dla produkcji.
+#### M — Modeling (Ciągły Proces Modelowania)
+1. Na etapie modelowania (jeszcze przed wbiciem łopaty w ziemię) system wykrywa tzw. "Clash" (kolizję) — np. rura wentylacyjna przecina się ze stalowym filarem nośnym.
+2. Błąd zostaje usunięty w modelu cyfrowym za "0 zł", zamiast powodować wstrzymanie prac na fizycznej budowie i stratę dziesiątek tysięcy złotych na przeróbki.
 
-### Co to zmienia w pracy
-
-W praktyce hasło przekłada technologię na kontrakt pracy: dane wejściowe, format, błędy, limity, bezpieczeństwo i odpowiedzialność systemów. Dzięki temu rozwiązanie jest możliwe do utrzymania, a nie tylko do pokazania w demo.
-
-### Gdy tego zabraknie
-
-Bez tego integracja działa w prezentacji, ale na produkcji zaczyna gubić dane, ukrywać błędy albo wymagać ręcznego ratowania.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Wymaganie od wszystkich podwykonawców (elektryków, hydraulików), by od pierwszego dnia dostarczali swoje projekty branżowe wyłącznie w standardzie kompatybilnym z systemem BIM.
+2. Wykorzystanie "wymiarów" BIM: 4D (harmonogramowanie powiązane z modelem) oraz 5D (automatyczne kosztorysowanie), co dramatycznie przyspiesza raportowanie dla zarządu.
+3. Organizowanie tzw. "Clash Detection Meetings" (spotkań koordynacyjnych), na których omawia się wykryte przez oprogramowanie kolizje i rozdziela zadania na ich usunięcie.
 
 
 ## Gdzie to się pojawia

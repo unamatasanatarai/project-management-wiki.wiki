@@ -22,24 +22,26 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Zabezpieczanie chatbota medycznego przed udzielaniem groźnych porad (Hallucinations)
 
-Firma wdraża asystenta AI dla supportu. Model ma podpowiadać odpowiedzi, ale nie może sam obiecywać zwrotu pieniędzy, zmieniać statusu reklamacji ani cytować nieaktualnej procedury. „Cross model feedback” pokazuje, gdzie w rozwiązaniu jest kontrola, kontekst, test lub granica automatyzacji.
+#### Krok 1: Architektura oparta na dwóch modelach (Generator i Ewaluator)
+1. Firma medyczna uruchamia bota odpowiadającego na pytania pacjentów o dawkowanie suplementów.
+2. Model A (np. tańszy i szybszy GPT-3.5) jest "Generatorem". Słucha pytań pacjentów i pisze odpowiedzi w locie, co zajmuje ułamki sekund i generuje niskie koszty w chmurze.
+3. Istnieje ryzyko, że Model A zacznie halucynować, polecając przedawkowanie witaminy.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Zastosowanie Cross-Model Feedback (Ewaluacja)
+1. Zespół inżynierów konfiguruje Model B (np. znacznie droższy i wolniejszy, ale "mądrzejszy" GPT-4).
+2. Zanim odpowiedź wygenerowana przez Model A trafi na ekran pacjenta, przechodzi przez ukryty etap (Pipeline). Model B otrzymuje tę samą odpowiedź z twardym promptem systemowym: "Zbadaj poniższy tekst pod kątem zaleceń medycznych. Jeśli tekst sugeruje dawkę większą niż X, odrzuć go".
 
-1. Owner procesu określa, które decyzje zostają u człowieka.
-2. Zespół przygotowuje prompt, źródła kontekstu i zestaw testów jakości.
-3. Odpowiedzi modelu są logowane razem ze źródłami i poprawkami konsultanta.
-4. Ryzykowne przypadki trafiają do eksperta zamiast do automatycznej odpowiedzi.
+#### Krok 3: Reakcja i skorygowanie
+1. Model A generuje niebezpieczną poradę: "Zjedz 15 tabletek magnezu".
+2. Model B to wychwytuje, blokuje wypuszczenie tej wiadomości i cofa ją z powrotem do Modelu A z komentarzem (Feedback): "Rekomendowana dawka to max 2 tabletki, napisz odpowiedź od nowa, zaznaczając konieczność wizyty u lekarza".
+3. Pacjent na końcu widzi bezpieczny, ostateczny tekst.
 
-### Co to zmienia w pracy
-
-W praktyce hasło pokazuje, gdzie w rozwiązaniu AI jest kontekst, kontrola człowieka, test jakości i granica automatyzacji. To chroni przed pewnie brzmiącą odpowiedzią modelu, która nie ma oparcia w danych lub procedurze.
-
-### Gdy tego zabraknie
-
-Bez tego AI brzmi sprawnie, ale może działać poza procedurą, powielać błędy albo podejmować decyzje bez mandatu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Rozwiązywanie dylematu "Koszt vs Bezpieczeństwo". Odrzucenie pokusy przepuszczania wszystkich zapytań tylko przez najdroższy model (bo przepali budżet) i zrzucenie masowej produkcji na tańszy model, rezerwując drogi model tylko w roli "Strażnika" (Gatekeeper).
+2. Prowadzenie precyzyjnych rejestrów (Logs) błędów wyłapanych przez Model B. Jeśli "Strażnik" blokuje 40% odpowiedzi "Generatora", PM wie, że trzeba przebudować główny prompt "Generatora" lub dostarczyć mu lepsze dane, ponieważ proces samokorekty staje się "wąskim gardłem" wydajności.
+3. Edukowanie klienta, że AI może "recenzować" AI. Kiedy biznes domaga się zatrudnienia 50 lekarzy do sprawdzania logów bota, PM udowadnia, że za ułamek tej ceny można zbudować pętlę weryfikacyjną "Cross-Model Feedback" i skierować lekarzy tylko do najtrudniejszych konfliktów.
 
 
 ## Gdzie to się pojawia

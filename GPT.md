@@ -22,24 +22,27 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Wdrożenie bota wspierającego zespół HR w tworzeniu ofert pracy
 
-Portal klienta ma wysłać zamówienie do ERP, pobrać status płatności i pokazać klientowi numer przesyłki. Na demo wszystko można zasymulować, ale produkcja wymaga formatów danych, obsługi błędów, limitów i monitoringu. „GPT” pokazuje, który element techniczny trzeba doprecyzować.
+#### Krok 1: Wąskie gardło w rekrutacji (Wysiłek manualny)
+1. Dział HR potrzebuje zatrudnić 20 nowych osób w miesiąc. Każda rekrutacja wymaga napisania długiej i unikalnej oferty pracy (Job Description), dopasowanej do specyfiki danego zespołu.
+2. Rekruterzy spędzają po 2 godziny na pisaniu jednego ogłoszenia od zera, szukając słów kluczowych i ustalając ton komunikacji z poszczególnymi Managerami.
+3. Proces przeciąga się, a najlepsi kandydaci na rynku znikają, zanim firma zdąży w ogóle opublikować ogłoszenie.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Zastosowanie technologii GPT (Generative Pre-trained Transformer)
+1. PM inicjuje mały projekt "AI for HR". Decydują się wykorzystać model językowy (np. ChatGPT w wersji Enterprise) jako "wirtualnego asystenta copywritera".
+2. Zamiast pisać ogłoszenia od zera, rekruter ładuje do systemu (przez Prompt) 5 starych, udanych ogłoszeń firmy, zasady "Tone of Voice" oraz krótką notatkę z rozmowy z Managerem: "Szukamy Senior Developera, Java 17, praca hybrydowa, miły zespół".
+3. Technologia GPT w ciągu 10 sekund przetwarza te informacje (Pre-trained wiedza z internetu połączona z lokalnym kontekstem) i generuje (Generative) gotowy, płynny i profesjonalny tekst oferty pracy.
 
-1. Architekt zapisuje kontrakt techniczny albo diagram przepływu danych.
-2. Developerzy uzgadniają formaty, kody błędów i retry.
-3. QA testuje przypadki brzegowe, a nie tylko ścieżkę szczęśliwą.
-4. DevOps dodaje monitoring, logi i alerty dla produkcji.
+#### Krok 3: Człowiek w pętli (Human-in-the-loop)
+1. Wygenerowany tekst nie trafia od razu na portal z ogłoszeniami. Rekruter czyta wygenerowaną ofertę. 
+2. Zauważa, że model wymyślił dodatkowy, nieistniejący benefit ("Darmowe lunche"). Usuwa to zdanie (Nadzór / Redakcja) i publikuje ofertę.
+3. Czas pracy spadł z 2 godzin do 15 minut na ogłoszenie. Jakość tekstów uległa standaryzacji.
 
-### Co to zmienia w pracy
-
-W praktyce hasło przekłada technologię na kontrakt pracy: dane wejściowe, format, błędy, limity, bezpieczeństwo i odpowiedzialność systemów. Dzięki temu rozwiązanie jest możliwe do utrzymania, a nie tylko do pokazania w demo.
-
-### Gdy tego zabraknie
-
-Bez tego integracja działa w prezentacji, ale na produkcji zaczyna gubić dane, ukrywać błędy albo wymagać ręcznego ratowania.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Tłumaczenie różnicy między "Szukaniem" a "Generowaniem". Słabym pomysłem jest używanie GPT jako przeglądarki internetowej (np. "Kto wygrał mecz wczoraj?"). Prawdziwa siła GPT dla PM-a to tzw. "Drafting" (Tworzenie pierwszej wersji dokumentu). Niezależnie czy to oferta pracy, ryzyk w projekcie czy szkicu maila z trudnym feedbackiem do klienta - GPT pozwala nie zaczynać od pustej kartki.
+2. Nauka "Inżynierii Promptów" (Prompt Engineering). Jakość tego, co wypluje GPT, zależy w 100% od tego, co mu zadasz na wejściu. PM powinien uczyć zespół, by nie pisać "Napisz mi ogłoszenie", ale stosować strukturę: Rola ("Jesteś ekspertem HR..."), Kontekst ("Piszesz ofertę dla firmy IT..."), Zadanie ("Napisz ogłoszenie na 300 słów..."), oraz Format ("Zwróć wynik jako tabelę z 3 kolumnami...").
+3. Świadomość halucynacji (Hallucinations). PM musi bezwzględnie wpoić zespołowi, że GPT brzmi pewnie siebie, nawet gdy całkowicie zmyśla. Każdą daną statystyczną, wygenerowany kod, albo fakt historyczny stworzony przez GPT należy potraktować jako podpowiedź i samodzielnie zweryfikować u źródła przed wysłaniem do interesariuszy.
 
 
 ## Gdzie to się pojawia

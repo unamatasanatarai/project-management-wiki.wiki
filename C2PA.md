@@ -22,24 +22,24 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Wdrażanie standardu transparentności treści w serwisie z newsami biznesowymi
 
-Firma wdraża asystenta AI dla supportu. Model ma podpowiadać odpowiedzi, ale nie może sam obiecywać zwrotu pieniędzy, zmieniać statusu reklamacji ani cytować nieaktualnej procedury. „C2PA” pokazuje, gdzie w rozwiązaniu jest kontrola, kontekst, test lub granica automatyzacji.
+#### C — Coalition for Content (Koalicja dla Treści)
+1. Redakcja portalu dołącza do inicjatywy branżowej, chcąc walczyć z plagą "Deepfake'ów" na rynku finansowym (np. fałszywych wideo z prezesem spółki giełdowej ogłaszającym bankructwo).
+2. Integracja narzędzi redakcyjnych (np. Adobe Photoshop, kamery fotoreporterów) z zewnętrznymi standardami gwarantującymi pochodzenie plików.
 
-### Jak to wygląda w praktyce
+#### P — Provenance (Pochodzenie)
+1. Do każdego wygenerowanego zdjęcia i artykułu doczepiane są metadane: kto jest autorem, jakiego sprzętu użyto i kiedy obraz został wykonany.
+2. Nawet po pobraniu i wrzuceniu na inne portale społecznościowe, metadane te pozostają przypięte do pliku "na sztywno" na poziomie cyfrowym.
 
-1. Owner procesu określa, które decyzje zostają u człowieka.
-2. Zespół przygotowuje prompt, źródła kontekstu i zestaw testów jakości.
-3. Odpowiedzi modelu są logowane razem ze źródłami i poprawkami konsultanta.
-4. Ryzykowne przypadki trafiają do eksperta zamiast do automatycznej odpowiedzi.
+#### A — and Authenticity (i Autentyczność)
+1. Kiedy dziennikarz używa ChatGPT do korekty tekstu lub Midjourney do wygenerowania ilustracji, system nakłada znacznik: "Ta grafika powstała przy użyciu generatywnego AI".
+2. Odbiorca wiadomości ma dzięki temu pewność, czy widzi prawdziwą relację ze strajku, czy syntetyczną wizję stworzoną w komputerze, co buduje zaufanie do samej gazety.
 
-### Co to zmienia w pracy
-
-W praktyce hasło pokazuje, gdzie w rozwiązaniu AI jest kontekst, kontrola człowieka, test jakości i granica automatyzacji. To chroni przed pewnie brzmiącą odpowiedzią modelu, która nie ma oparcia w danych lub procedurze.
-
-### Gdy tego zabraknie
-
-Bez tego AI brzmi sprawnie, ale może działać poza procedurą, powielać błędy albo podejmować decyzje bez mandatu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Uwzględnienie w harmonogramie (Schedule) czasu na audyt i wdrożenie bibliotek open-source wspierających weryfikację metadanych (tzw. "Content Credentials").
+2. Zarządzanie ryzykiem dezinformacji. Budowanie procesów w aplikacji, które powstrzymają publikację plików z zamazanym lub usuniętym certyfikatem (np. twarde blokady w systemie CMS).
+3. Ścisła współpraca z działem prawnym, aby regulamin portalu jasno określał, jakie narzędzia AI dziennikarze mogą wykorzystywać i jak mają je oznaczać, aby nie złamać standardów C2PA.
 
 
 ## Gdzie to się pojawia

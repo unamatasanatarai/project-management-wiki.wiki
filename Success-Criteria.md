@@ -30,24 +30,27 @@ Nie każde kryterium musi być finansowe. Ważne, żeby było możliwe do sprawd
 
 ## Przykład z projektu
 
-### Sytuacja
+### Oddzielenie Dostarczenia Kodu od Sukcesu Biznesowego
 
-Firma wymienia system obsługi zamówień, bo chce skrócić czas obsługi z 3 dni do 4 godzin. „Success Criteria” pomaga połączyć codzienną pracę zespołu z celem projektu, zakresem, ograniczeniami i kryteriami sukcesu.
+#### Krok 1: Sukces Iluzoryczny (Rozjechanie się IT i Biznesu)
+1. Firma e-commerce zamawia projekt zbudowania "Zupełnie nowej, innowacyjnej wyszukiwarki na stronie sklepu".
+2. Po 6 miesiącach ciężkiej pracy, Project Manager z dumą ogłasza zakończenie (Delivery). System oddano w terminie, w budżecie, kod nie ma błędów, design zyskał nagrody branżowe. 
+3. IT otwiera szampana. Zespół programistów dostaje premie finansowe za świetny "Projekt".
 
-### Jak to wygląda w praktyce
+#### Krok 2: Biznesowa rzeczywistość puka do drzwi (Brak Success Criteria)
+1. Trzy miesiące po wdrożeniu, Dyrektor Finansowy robi spotkanie. Nowa wyszukiwarka wprawdzie wygląda pięknie, ale jest tak "Innowacyjna" w obsłudze, że starzy klienci w ogóle z niej nie korzystają. 
+2. Sklep odnotowuje spadek sprzedaży (Conversion Rate) o 15% w stosunku do starej wyszukiwarki. 
+3. Biznes uważa, że projekt to "Największa katastrofa dekady, przepaliliśmy pieniądze na bezużyteczną zabawkę". Ale IT dalej broni się: "Przecież zrobiliśmy wszystko co było w umowie w 100%!".
 
-1. Sponsor potwierdza cel biznesowy i miernik sukcesu.
-2. PM opisuje zakres, ograniczenia i założenia startowe.
-3. Zespół wie, jakie deliverables są potrzebne do osiągnięcia rezultatu.
-4. Zmiany są oceniane przez wpływ na cel, nie tylko przez łatwość wykonania.
+#### Krok 3: Wdrożenie twardych Mierników Sukcesu (Success Criteria) przed kodowaniem
+1. W kolejnym projekcie, zanim inżynierowie zaczną pisać pierwszą linijkę kodu, PM zamyka drzwi na klucz i wymusza na Sponsorem (Biznesem) zdefiniowanie **Success Criteria (Kryteriów Sukcesu)** w ujęciu biznesowym, a nie tylko wytwórczym.
+2. PM wpisuje do Karty Projektu ostre metryki: "Projekt uznamy za ZAKOŃCZONY SUKCESEM, dopiero wtedy gdy: A) Przycisk zapłaty załaduje się poniżej 1.5 sekundy. B) Osiągniemy adopcję (Adoption Rate) na poziomie 60% w ciągu 30 dni od premiery. C) Zmniejszymy liczbę telefonów na Infolinię reklamacyjną o 20%".
+3. Teraz zespół programistów zmienia myślenie. Przestają dowozić "Nową fajną wyszukiwarkę", a zaczynają kodować tak, by osiągnąć wskaźnik konwersji, bo wiedzą z czego będą rozliczani.
 
-### Co to zmienia w pracy
-
-W praktyce hasło łączy codzienną pracę z celem projektu: zakresem, rezultatem, granicami i kryteriami sukcesu. Dzięki temu zespół nie myli dostarczenia artefaktu z osiągnięciem wartości biznesowej.
-
-### Gdy tego zabraknie
-
-Bez tego zespół dowozi aktywności, ale nikt nie potrafi powiedzieć, czy projekt poprawił wynik biznesowy.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Rozróżnienie "Project Management Success" od "Project Success". To dwa zupełnie różne światy i PM musi je uświadamiać zespołowi. "Project Management Success" (Sukces Kierownika) to sytuacja, gdy dowiozłeś projekt w Termine, w Zakresie i w Budżecie (Złoty trójkąt). Byłeś sprawnym menedżerem. Ale "Project Success" (Sukces Projektu) występuje, gdy ten dowieziony z mozołem system *faktycznie zarabia pieniądze* dla firmy. Możesz perfekcyjnie w terminie wybudować autostradę w szczerym polu, po której nikt nie jeździ. Dobry PM pilnuje kosztów, Wybitny PM (Project Leader) pilnuje rentowności biznesowej.
+2. Zamiana "ładnie brzmiących słów" na liczby. Sponsorzy na spotkaniach zawsze używają "pustych kalorii" (Buzzwords). Sponsor mówi: "Kryterium sukcesu jest to, że nowy system będzie *Intuicyjny*, *Innowacyjny* i *Zadowoli Klientów*". PM odrzuca takie kryteria ze śmiechem. Nikt nie wyda faktury na milion złotych w oparciu o "intuicyjność", bo to ocena subiektywna – pokłócą się w sądzie o definicję. PM wymusza obiektywizację: "Co to znaczy intuicyjny? Czy to znaczy, że nowy pracownik przejdzie przez formularz w 3 minuty bez instrukcji papierowej? Tak? To jest nasze Success Criteria". Zawsze żądaj licznika, wagi i zegarka w definiowaniu sukcesu.
+3. Kategoryczne definiowanie "Definition of Done" (DoD) kontra Kryteria Sukcesu. Nie myl tych dwóch pojęć w środowiskach zwinnych (Agile). Definition of Done (Kryteria Ukończenia) są robocze i mikroskopijne: np. "Funkcja Logowania jest DONE, jeśli przeszła testy jednostkowe na 80% i kod skomentowano". Ustawia je Zespół Deweloperski dla zachowania jakości inżynieryjnej. Ale Success Criteria to wielka klamra spinająca całe przedsięwzięcie ("Wzrost przychodów o 15%"). Osiągnięcie wszystkich technicznych warunków "DoD" w każdym zadaniu w Jirze absolutnie nie gwarantuje osiągnięcia globalnego "Success Criteria" na poziomie rynkowym.
 
 
 ## Gdzie to się pojawia

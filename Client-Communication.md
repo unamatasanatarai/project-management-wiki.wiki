@@ -27,24 +27,24 @@ Typowe elementy dobrze wdrożonej komunikacji:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Zarządzanie eskalacją podczas opóźnienia kluczowej fazy projektu
 
-W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Client Communication” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+#### Krok 1: Ustalenie zasad gry (Communication Plan)
+1. Na początku projektu PM wspólnie z Klientem ustala "Project Communication Plan".
+2. Definiuje on, że statusy postępu (Status Reports) wysyłamy co piątek o 15:00 na dedykowany adres grupowy, a spotkania Komitetu Sterującego (SteerCo) odbywają się raz w miesiącu, przy wsparciu prezentacji w określonym szablonie.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Transparentność w obliczu problemu (Clear Messaging)
+1. W połowie sprintu główny architekt odchodzi na zwolnienie lekarskie na miesiąc.
+2. Zamiast ukrywać problem (licząc, że "jakoś to będzie"), PM natychmiast inicjuje formalną komunikację. Wysyła maila do Głównego Sponsora po stronie Klienta, jasno określając problem i proponując 2 rozwiązania: przesunięcie terminu lub wycięcie z zakresu jednej funkcji na ten sprint.
 
-1. PM wskazuje jednego właściciela decyzji po stronie klienta.
-2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
-3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
-4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+#### Krok 3: Udokumentowanie ustaleń (Meeting Minutes)
+1. Klient zgadza się na przesunięcie terminu podczas rozmowy telefonicznej (Call).
+2. PM natychmiast po rozmowie wysyła notatkę ze spotkania (MoM - Minutes of Meeting) o treści: "Podsumowując naszą rozmowę z 14:00, potwierdzam obustronną zgodę na wydłużenie fazy testów o 4 dni. Proszę o akceptację tego maila".
 
-### Co to zmienia w pracy
-
-W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
-
-### Gdy tego zabraknie
-
-Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Edukowanie zespołu, że "wysłanie maila to nie jest zakończenie komunikacji". Komunikacja jest skuteczna tylko wtedy, gdy druga strona potwierdzi, że zrozumiała i zgadza się na treść wiadomości (Feedback Loop).
+2. Unikanie technicznego żargonu w bezpośrednich mailach do biznesu. Jeśli padła baza danych, nie piszemy "Nasz klaster Kubernetes utracił quorum przez partycję sieci". Piszemy "Ze względu na awarię sieci, aplikacja nie będzie dostępna do godziny 18:00. Uruchomiliśmy zapasowy serwer i pracujemy nad stabilizacją".
+3. Chronienie "jednego głosu" w projekcie. Zespół deweloperski nie powinien samodzielnie informować klienta o poważnych opóźnieniach na Slacku bez wiedzy PM-a, ponieważ to tworzy chaos komunikacyjny.
 
 
 ## Gdzie to się pojawia

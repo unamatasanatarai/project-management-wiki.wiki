@@ -27,24 +27,24 @@ Typowe kroki w procesie:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Zamknięcie fazy analizy i przejście do developmentu (Development Phase)
 
-W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Approval / Sign-off” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+#### Krok 1: Zebranie materiałów do akceptacji
+1. Business Analyst (BA) kompletuje dokument specyfikacji wymagań (BRD) oraz makiety interfejsu (Wireframes).
+2. Projekt nie może ruszyć z pracami programistycznymi, dopóki klient biznesowy nie zatwierdzi tych dokumentów (tzw. Stage Gate).
 
-### Jak to wygląda w praktyce
+#### Krok 2: Proces przeglądu i uzyskanie podpisu (Sign-off)
+1. Zespół przesyła dokumenty Dyrektorowi Operacyjnemu (uprawnionemu interesariuszowi) z wyznaczonym 3-dniowym oknem na komentarze.
+2. Po wyjaśnieniu uwag, Dyrektor odpisuje na oficjalnym wątku mailowym: "Zatwierdzam zakres zgodnie ze specyfikacją v1.2" (Formal Sign-off).
 
-1. PM wskazuje jednego właściciela decyzji po stronie klienta.
-2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
-3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
-4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+#### Krok 3: Wykorzystanie akceptacji jako linii odcięcia
+1. Dwa tygodnie później, ten sam Dyrektor prosi o "drobną zmianę" — dodanie nowego raportu do aplikacji.
+2. PM odwołuje się do dokumentu z oficjalnym Sign-offem, informując, że każda nowa zmiana musi od teraz przejść przez formalny proces Change Request (zarządzanie zmianą) i będzie dodatkowo płatna.
 
-### Co to zmienia w pracy
-
-W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
-
-### Gdy tego zabraknie
-
-Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Bezwzględne unikanie "cichej akceptacji" (np. "skoro nie odpisali, to znaczy, że się zgadzają"). Brak wyraźnego "Zatwierdzam" to brak Sign-offu.
+2. Zdefiniowanie na samym początku projektu tabeli RACI, aby jasno wskazać, czyj dokładnie podpis jest wymagany do zamknięcia danego etapu (uniknięcie sytuacji, w której akceptuje osoba bez kompetencji budżetowych).
+3. Zamrożenie prac zespołu (lub ich spowolnienie) w momencie braku akceptacji kluczowych kamieni milowych, co jasno komunikuje klientowi powagę sytuacji.
 
 
 ## Gdzie to się pojawia

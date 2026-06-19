@@ -22,24 +22,24 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Optymalizacja ścieżki zakupowej (Funnel) w sklepie internetowym
 
-Zespół promuje aplikację finansową dla małych firm. Pierwsze reklamy mają wysoki CTR, ale leady są słabe, bo komunikat trafia do osób ciekawych tematu, a nie do właścicieli firm z realnym problemem kosztowym. „CTA” pomaga poprawić segment, obietnicę, kreację albo CTA.
+#### C — Call (Wezwanie/Komunikat)
+1. Marketerzy decydują, że tekst na przycisku formularza nie może brzmieć "Wyślij" ani "OK", ponieważ nie budzi to żadnej emocji ani nie określa korzyści.
+2. Projektują komunikat zorientowany na akcję, np. "Zarezerwuj darmową konsultację" albo "Pobierz e-booka i oszczędź czas". Słowo użyte na początku ma charakter dyrektywny.
 
-### Jak to wygląda w praktyce
+#### T — To (Do/W kierunku)
+1. UX Designer dba o to, by przycisk prowadził użytkownika w konkretnym, jednym kierunku, bez rozpraszania go innymi opcjami (minimalizowanie Paradox of Choice).
+2. Usunięcie z landing page'a wszystkich bocznych linków i menu nawigacyjnego, aby uwaga skupiała się wyłącznie na jednym podświetlonym elemencie kierującym do koszyka.
 
-1. Marketer zapisuje hipotezę komunikatu i grupę odbiorców.
-2. Powstają dwa warianty kreacji z różnym argumentem wartości.
-3. Landing page ma jedno główne CTA i mierzoną konwersję.
-4. Po tygodniu zespół porównuje koszt leada, jakość leadów i wpływ na sprzedaż.
+#### A — Action (Konkretne działanie)
+1. Przycisk (Action Button) jest zaprojektowany w jaskrawym, kontrastującym kolorze z zachowaniem dużej przestrzeni dookoła (Whitespace).
+2. Po jego kliknięciu następuje natychmiastowe, mierzalne działanie (np. skrypt analityczny zlicza "Konwersję", a w systemie CRM zapisuje się nowy Lead).
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia pomysł kreatywny w sprawdzalny element kampanii: segment, komunikat, kreację, CTA lub miernik. Dzięki temu zespół nie ocenia reklamy gustem, tylko wpływem na zachowanie odbiorcy.
-
-### Gdy tego zabraknie
-
-Bez tego kampania może generować kliknięcia, ale nie wyjaśniać wartości produktu ani nie dostarczać leadów dla sprzedaży.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Blokowanie prób upychania 5 różnych CTA na jednym ekranie ("Kup teraz", "Zapisz się do newslettera", "Zobacz wideo", "Przeczytaj bloga"). Wymuszanie na biznesie decyzji, co jest głównym celem danej podstrony.
+2. Wymaganie prowadzenia testów A/B. PM upewnia się, że zespół nie zgaduje na podstawie "wydaje mi się", lecz programuje dwa warianty (np. zielony przycisk "Kup" vs czerwony "Zamów") i bada to na ruchu z 1000 użytkowników.
+3. Kontrolowanie spójności na linii Reklama -> CTA -> Landing Page. Jeśli reklama obiecuje "Darmowy audyt", a CTA na stronie mówi "Kup konsultację za 100 zł", klient natychmiast ucieknie (tzw. Bounce Rate).
 
 
 ## Gdzie to się pojawia

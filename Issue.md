@@ -27,24 +27,27 @@ Jeśli PM nie jest w stanie rozwiązać problemu na swoim poziomie (np. potrzebu
 
 ## Przykład z projektu
 
-### Sytuacja
+### Błąd w płatnościach na produkcji i akcja ratunkowa
 
-Migracja danych ma ruszyć w piątek, ale próbny eksport pokazuje duplikaty klientów, puste numery NIP i brak zgód marketingowych w 12% rekordów. „Issue” pomaga nazwać, czy to jeszcze ryzyko, już problem, blocker, czy temat do eskalacji.
+#### Krok 1: Transformacja Ryzyka w "Issue"
+1. Przed weekendem wyprzedażowym zespół wdrożył nową bramkę płatności. Ryzykiem w rejestrze (Risk Register) było: "Istnieje prawdopodobieństwo, że integracja nie wytrzyma dużego obciążenia".
+2. W sobotę o 10:00 klienci zaczynają masowo pisać na Facebooku: "Pieniądze zeszły z konta, ale zamówienie się nie potwierdziło". 
+3. Prawdopodobieństwo ryzyka zrównało się z 100%. Ryzyko zmaterializowało się i stało się żywym Problemem (Issue). 
 
-### Jak to wygląda w praktyce
+#### Krok 2: Rejestracja Problemu (Issue Log) i powołanie Task Force
+1. PM natychmiast rejestruje błąd w Rejestrze Problemów (Issue Log) z priorytetem "Krytyczny (P1)". 
+2. Powołuje sztab kryzysowy (Task Force) złożony z głównego architekta, dyrektora e-commerce i wsparcia klienta. Przypisuje "Właściciela Problemu" (Issue Owner) – w tym przypadku Głównego Architekta, którego celem jest technologiczne załatanie bramki w 2 godziny.
+3. PM powiadamia Sponsora i Prezesa (Eskalacja), podając twarde fakty: "Mamy Issue. Straty wynoszą 50 000 PLN na godzinę. Zespół pracuje nad obejściem, update za 60 minut".
 
-1. PM wpisuje temat do RAID logu albo risk register z konkretnym ownerem.
-2. Zespół określa wpływ na termin, koszt i jakość danych.
-3. Ustalany jest trigger eskalacji, np. próg błędnych rekordów.
-4. Plan reakcji trafia do statusu, a nie zostaje w rozmowie na Slacku.
+#### Krok 3: Obejście (Workaround) i rozwiązanie docelowe (Resolution)
+1. Architekt znajduje szybkie rozwiązanie tymczasowe (Workaround): przekierowuje wszystkie nowe płatności na starą, wolniejszą bramkę, by zatrzymać lawinę błędów. Sklep znów działa.
+2. W poniedziałek zespół deweloperski spokojnie szuka przyczyny i we wtorek wgrywa ostateczną poprawkę (Resolution).
+3. PM zamyka "Issue" w rejestrze i organizuje spotkanie Lessons Learned, aby zapobiec powtórce w przyszłym roku.
 
-### Co to zmienia w pracy
-
-W praktyce hasło pomaga odróżnić potencjalne zagrożenie od problemu, który już boli projekt. Dobre użycie oznacza ownera, trigger eskalacji, plan reakcji i jasny wpływ na termin, koszt albo zakres.
-
-### Gdy tego zabraknie
-
-Bez tego zespół długo „monitoruje sytuację”, aż temat blokuje testy, start produkcyjny albo relację z klientem.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Różnica między Risk a Issue. Jeśli coś może się wydarzyć w przyszłości to jest to Ryzyko (Risk). Jeśli uderzyło i woda wlewa się do kajaka to jest to Problem (Issue). PM zarządza Ryzykami, żeby zapobiec powstawaniu Issue. Kiedy PM krzyczy "Mamy Issue", oznacza to koniec planowania i początek pożarnictwa.
+2. Nienaganna komunikacja przy Issue (Status Update). Gdy płonie produkcja, zespół IT potrzebuje ciszy do kodowania. Najgorsze, co może się stać, to dyrektorzy dzwoniący co 5 minut do programistów z pytaniem "I jak?". Zadaniem PM-a jest zbudowanie tarczy: wzięcie na siebie całej komunikacji z interesariuszami, ustalenie rytmu (np. mail statusowy co pełną godzinę) i uwolnienie zespołu od presji z góry.
+3. Śledzenie problemów w rejestrze (Issue Log). Trzymanie problemów w mailach to gwarancja katastrofy. Każdy powazny projekt musi mieć jeden plik (lub tablicę w Jirze), gdzie wpisane jest ID problemu, Opis, Osoba Odpowiedzialna (Owner) i Data Spodziewanego Rozwiązania (Target Date). Bez przypisanego "właściciela", każdy "Issue" zginie w gąszczu korporacyjnej spychologii.
 
 
 ## Gdzie to się pojawia

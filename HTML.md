@@ -22,24 +22,26 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Odtworzenie starego portalu intranetowego i problemy z dostępnością (A11y)
 
-Portal klienta ma wysłać zamówienie do ERP, pobrać status płatności i pokazać klientowi numer przesyłki. Na demo wszystko można zasymulować, ale produkcja wymaga formatów danych, obsługi błędów, limitów i monitoringu. „HTML” pokazuje, który element techniczny trzeba doprecyzować.
+#### Krok 1: Wygląd to nie wszystko (Div Soup)
+1. Klient zamawia nową wersję firmowego portalu. Projektant dostarcza grafiki, a programista zaczyna tworzyć stronę.
+2. Programista składa całą witrynę z uniwersalnych "kwadratów" (czyli używając do wszystkiego w kodzie wyłącznie znaczników `<div>` i `<span>`), po czym tak mocno je stylował (przy pomocy CSS i skryptów JS), że na oko wszystko wyglądało jak piękna nawigacja i ładne artykuły.
+3. Po uruchomieniu na produkcję firma dostaje skargę od związku niewidomych pracowników. Ich oprogramowanie czytające ekrany (Screen Readery) na nowej stronie ogłosiło "pustkę". Program nie widział nawigacji, ani tytułów. To klasyczny błąd polegający na nieznajomości prawdziwego przeznaczenia kodu HTML.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Użycie "Semantycznego HTML"
+1. PM zatrzymuje prace i woła eksperta od dostępności (A11y Accessibility) oraz frontend developera, wymuszając by od teraz strona była opisana semantycznym kodem HTML.
+2. Programiści przepisują szkielet strony. Zamiast anonimowego "kwadratu" do górnego paska, używają znacznika `<header>`. Zamiast "kwadratu na przyciski", używają `<nav>`. Główne treści wpisują w znacznik `<article>`, a najważniejszy tytuł podpisują jako `<h1>`.
+3. Dla samej wyszukiwarki lub "czytnika ekranu" strona staje się logicznie poukładanym dokumentem z hierarchią ważności.
 
-1. Architekt zapisuje kontrakt techniczny albo diagram przepływu danych.
-2. Developerzy uzgadniają formaty, kody błędów i retry.
-3. QA testuje przypadki brzegowe, a nie tylko ścieżkę szczęśliwą.
-4. DevOps dodaje monitoring, logi i alerty dla produkcji.
+#### Krok 3: Poprawny fundament bez wizualnych sztuczek
+1. Program dla niewidomych bez problemu potrafi teraz powiedzieć użytkownikowi: "Jesteś na nowym artykule, przeskoczyć do nawigacji?".
+2. Dodatkowo Google szybciej indeksuje nową stronę (SEO), bo roboty wyszukiwarki dokładnie "rozumieją" z HTML-a, co jest tytułem, a co tylko stopką (Footer) strony.
 
-### Co to zmienia w pracy
-
-W praktyce hasło przekłada technologię na kontrakt pracy: dane wejściowe, format, błędy, limity, bezpieczeństwo i odpowiedzialność systemów. Dzięki temu rozwiązanie jest możliwe do utrzymania, a nie tylko do pokazania w demo.
-
-### Gdy tego zabraknie
-
-Bez tego integracja działa w prezentacji, ale na produkcji zaczyna gubić dane, ukrywać błędy albo wymagać ręcznego ratowania.
+##### Najbardziej praktyczne działania w takiej roli
+1. Zrozumienie Trójcy Świętej WWW (HTML, CSS, JS). Każdy PM pracujący przy aplikacjach webowych musi wiedzieć, że HTML to szkielet/fundament (np. zbudowanie z cegieł domu), CSS to wygląd/farba (np. pomalowanie ścian na niebiesko i zawieszenie obrazków), a JS (JavaScript) to mięśnie/logika (np. otworzenie bramy garażowej, gdy klikniesz na pilota). Gdy ktoś narzeka na "Zły kolor przycisku", nie dotyka się HTML-a. Kiedy narzeka, że "Nie da się zapłacić BLIKIEM", dotyka się JS.
+2. Rozdział Treści od Prezentacji. PM powinien dbać, aby zespół nie wrzucał (Hardcodował) definicji kolorów, czy rozmiarów czcionek prosto w dokument z treścią HTML. Taka praktyka zamienia projekt w koszmar do utrzymania. Treść trzyma się w jednym pliku, a styl w osobnym katalogu z arkuszami CSS.
+3. Standardy i "Walidatory". Narzędzia (takie jak W3C Validator) same w kilka sekund potrafią prześwietlić stworzony projekt i wyrzucić czerwoną listę miejsc, w których zespół napisał "Zepsuty" fundament HTML (np. niezamknięte tagi, czy 3 główne nagłówki `<h1>` na jednej stronie). PM często wprowadza ten darmowy test jako element "Akceptacji/QA" przed oddaniem aplikacji Sponsowi.
 
 
 ## Gdzie to się pojawia

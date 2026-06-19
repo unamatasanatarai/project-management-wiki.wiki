@@ -22,24 +22,25 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Sprzedaż nowej platformy e-commerce z modelem subskrypcyjnym dla prezesa dużej firmy produkcyjnej
 
-Zespół promuje aplikację finansową dla małych firm. Pierwsze reklamy mają wysoki CTR, ale leady są słabe, bo komunikat trafia do osób ciekawych tematu, a nie do właścicieli firm z realnym problemem kosztowym. „FAB” pomaga poprawić segment, obietnicę, kreację albo CTA.
+#### Krok 1: Próba sprzedaży technologii (Tylko "F" - Feature)
+1. Właściciel Software House'u próbuje sprzedać platformę na spotkaniu. Mówi do prezesa: "Nasza platforma ma integrację z bramką płatniczą przez REST API w czasie poniżej 200 milisekund i posiada system zarządzania powtarzalnym billingiem na mikroserwisach".
+2. Prezes firmy drapie się po głowie. Słowa te nie rozwiązują jego problemu. Brzmią obco. Uznaje, że "to jakaś zabawka dla IT" i waha się, czy wydać 500 tysięcy.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Użycie języka korzyści (Model FAB)
+1. Sprzedawca z IT zmienia narrację i używa struktury FAB. Zamiast opowiadać o technologii, konstruuje wypowiedź z 3 warstw:
+   - **(F) Feature (Cecha technologiczna):** "Nasz system obsługuje automatyczne pobieranie środków z karty (Recurring Billing)."
+   - **(A) Advantage (Zaleta/Zastosowanie):** "To oznacza, że pana klienci nie muszą co miesiąc pamiętać o logowaniu się i ręcznym wykonywaniu przelewu za pana usługi."
+   - **(B) Benefit (Ostateczna korzyść dla Prezesa):** "Dzięki temu wyeliminuje pan zatory płatnicze. Każdego 1-go dnia miesiąca gotówka po prostu automatycznie wpłynie na pana konto firmowe, co zdejmie pracę z pana księgowości, i da panu spokojny sen o płynność finansową."
 
-1. Marketer zapisuje hipotezę komunikatu i grupę odbiorców.
-2. Powstają dwa warianty kreacji z różnym argumentem wartości.
-3. Landing page ma jedno główne CTA i mierzoną konwersję.
-4. Po tygodniu zespół porównuje koszt leada, jakość leadów i wpływ na sprzedaż.
+#### Krok 3: Decyzja oparta o wartość
+1. Prezes natychmiast "kupuje" to rozwiązanie. Nie interesuje go już, czy pod spodem jest Java, Python, mikroserwisy czy monolit. Interesuje go to, że zyska stały, zautomatyzowany przepływ gotówki (Cashflow), co było jego największą bolączką (Pain point).
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia pomysł kreatywny w sprawdzalny element kampanii: segment, komunikat, kreację, CTA lub miernik. Dzięki temu zespół nie ocenia reklamy gustem, tylko wpływem na zachowanie odbiorcy.
-
-### Gdy tego zabraknie
-
-Bez tego kampania może generować kliknięcia, ale nie wyjaśniać wartości produktu ani nie dostarczać leadów dla sprzedaży.
+##### Najbardziej praktyczne działania w takiej roli
+1. Trening "A co z tego?" (So What?). Kiedy członek zespołu proponuje nową funkcjonalność (np. "Musimy zaktualizować framework do wersji 16"), PM/PO powinien zawsze zapytać "So what?" (I co z tego dla klienta?). Jeśli odpowiedź brzmi "No będziemy mieć nowszy framework", to jest to słabe (Brak "B"). Jeśli odpowiedź brzmi: "Dzięki temu strona załaduje się 2 sekundy szybciej, więc zmniejszymy porzucanie koszyków o 5%, co da nam 10 tys. zł dziennie", to jest to silny Benefit (B).
+2. Budowanie person. Kiedy piszesz User Story (wymagania), pisz je jako konkretny użytkownik (Benefit), a nie jako "System". (Złe: "System ma generować raport PDF"). (Dobre: "Jako Księgowy chcę wygenerować PDF za 1 kliknięciem, abym mógł pójść do domu godzinę wcześniej w trakcie zamknięcia miesiąca").
+3. Unikanie "klątwy wiedzy" podczas demówek (Sprint Reviews). Gdy zespół techniczny prezentuje aplikację Sponsorowi, nie powinien pokazywać tabel w bazie danych, ani logów z serwera. Prezentacja FAB wygląda tak: (Włącza ekran aplikacji) -> "Stworzyliśmy ten przycisk (F), on powoduje ułożenie trasy kuriera w 10 sekund (A), dzięki temu oszczędzają Państwo 50 tys. PLN na paliwie miesięcznie (B)".
 
 
 ## Gdzie to się pojawia

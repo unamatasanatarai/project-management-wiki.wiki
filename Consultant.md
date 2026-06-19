@@ -32,24 +32,24 @@ PM powinien dopilnować, żeby praca consultanta miała jasny rezultat, termin, 
 
 ## Przykład z projektu
 
-### Sytuacja
+### Wynajęcie eksperta do optymalizacji powolnej bazy danych (PostgreSQL)
 
-W projekcie platformy self-service jest kilkanaście osób: biznes, UX, backend, frontend, QA, architektura, security i klient. „Consultant” nie oznacza tytułu na slajdzie, tylko zestaw decyzji, odpowiedzialności i momentów, w których ta rola musi być dostępna.
+#### Krok 1: Definicja problemu (Business Need)
+1. Główna aplikacja klienta działa tak wolno, że użytkownicy nie mogą generować raportów. Zespół deweloperski, pracujący na co dzień nad nowymi funkcjami, rozkłada ręce.
+2. Zamiast zatrudniać kogoś na etat (co trwa miesiące), PM wynajmuje na 4 dni zewnętrznego Konsultanta (Eksperta).
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wykonanie audytu i rekomendacja (Consulting)
+1. Konsultant nie wchodzi w struktury firmy, nie przejmuje "własności" nad kodem i nie uczestniczy w codziennych spotkaniach (Daily).
+2. Spędza dwa dni na analizie zapytań SQL, po czym oddaje PM-owi raport: "Wasza baza nie ma prawidłowo założonych indeksów na tych 3 tabelach, a ten skrypt nocny blokuje pamięć".
 
-1. Rola ma przypisany obszar odpowiedzialności w RACI.
-2. Zespół wie, które decyzje ta osoba może podjąć samodzielnie.
-3. Plan uwzględnia dostępność, zastępstwo i momenty akceptacji.
-4. Eskalacje trafiają do właściciela decyzji, a nie do „całego zespołu”.
+#### Krok 3: Przejęcie odpowiedzialności za wdrożenie
+1. Konsultant przedstawia rekomendację i opuszcza projekt (wystawia fakturę za doradztwo).
+2. To wewnętrzny zespół programistów PM-a musi zaplanować w sprincie dodanie indeksów, ich przetestowanie (QA) i wypuszczenie na produkcję. Odpowiedzialność za ostateczne wdrożenie (Delivery) pozostaje u PM-a i jego zespołu.
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia stanowisko w odpowiedzialność: wiadomo, jakie decyzje należą do tej roli, kiedy jest potrzebna i gdzie kończy się jej mandat. Bez tego projekt ma ludzi, ale nie ma właścicieli decyzji.
-
-### Gdy tego zabraknie
-
-Bez tego praca wygląda na obsadzoną, ale decyzje krążą między ludźmi i blokują delivery.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Twarde wyznaczenie "Scope of Work" (SoW) dla konsultanta. Ekspert, który nie ma sprecyzowanych ram (np. ma dostarczyć raport optymalizacyjny z 5 punktami akcji do piątku), może spędzić tydzień na "akademickim" badaniu kodu i wystawić ogromną fakturę bez wartości biznesowej.
+2. Nie mylenie ról w zespole. Konsultant to nie jest dodatkowa para "tanich rąk do programowania" (Staff Augmentation). Jego rolą jest wskazać drogę (Doradztwo), a zadaniem zespołu jest tę drogę przejść (Realizacja).
+3. Upewnienie się, że wiedza nie znika wraz z konsultantem. PM organizuje sesję "Knowledge Transfer", na której ekspert tłumaczy zespołowi wewnętrznemu swoje znaleziska, by w przyszłości zespół nie popełniał tych samych błędów architektonicznych.
 
 
 ## Gdzie to się pojawia

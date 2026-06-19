@@ -22,24 +22,24 @@ Podczas realizacji projektu każda roboczogodzina zalogowana przez zespół oraz
 
 ## Przykład z projektu
 
-### Sytuacja
+### Budowa portalu e-commerce od podstaw
 
-Projekt modernizacji e-commerce ma zatwierdzony BAC 900 tys. zł. To jest finansowa obietnica dla sponsora: tyle ma kosztować uzgodniony zakres. Gdy po sześciu tygodniach actual cost wynosi 310 tys. zł, PM porównuje zużycie budżetu z postępem prac, a nie tylko z kalendarzem.
+#### B — Budget (Budżet bazowy)
+1. Inwestor i zarząd uzgadniają, że całkowity budżet przeznaczony na wynagrodzenia, licencje serwerowe i działania marketingowe wynosi równe 1 000 000 PLN.
+2. Powstaje tzw. "Cost Baseline", czyli rozłożenie tego miliona na poszczególne miesiące (np. więcej w fazie developmentu, mniej w fazie analizy).
 
-### Jak to wygląda w praktyce
+#### A — At (W momencie)
+1. Budżet ten nie jest elastycznym portfelem, lecz sztywną ramą zatwierdzoną **w momencie** oficjalnego startu prac (Project Kick-off).
+2. Jakiekolwiek przesunięcia środków po tym czasie wymagają formalnego zarządzania zmianą (Change Request) u wyższych interesariuszy.
 
-1. Powstaje arkusz kontroli kosztów.
-2. Powstaje forecast EAC/ETC.
-3. Powstaje rejestr CR-ów.
-4. Powstaje porównanie plan vs actual.
+#### C — Completion (Zakończenie)
+1. Wartość BAC to oczekiwany całkowity koszt projektu w dniu jego **zakończenia** (na koniec ostatniego sprinta).
+2. Jeśli po 4 miesiącach wydano już 800 000 PLN z puli 1 000 000 PLN (BAC), a projekt jest zaawansowany tylko w 50%, PM wie, że projekt najprawdopodobniej mocno przekroczy zatwierdzoną kwotę.
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia rozmowę o pieniądzach w konkret: koszt bazowy, odchylenie, forecast, fakturę albo wpływ zmiany na marżę. Dzięki temu PM może ostrzec sponsora wcześniej, zamiast tłumaczyć przekroczenie po fakcie.
-
-### Gdy tego zabraknie
-
-Projekt wygląda statusowo dobrze, ale marża znika w drobnych zmianach, niedoszacowanych testach i niepilnowanych fakturach.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Rozbicie BAC na mniejsze paczki i przypisanie ich do konkretnych faz w dokumencie zwanym WBS (Work Breakdown Structure). Łatwiej kontrolować budżety cząstkowe.
+2. Zabezpieczenie rezerwy na nieprzewidziane wydatki (Contingency Reserve) już na etapie zatwierdzania BAC. Zazwyczaj wynosi ona od 10% do 20% całej kwoty.
+3. Systematyczne porównywanie bieżących wydatków (Actual Cost - AC) do założonego BAC, by odpowiednio wcześnie ostrzec sponsora o widmie braku funduszy (tzw. "Overrun").
 
 ## Gdzie to się pojawia
 

@@ -26,24 +26,29 @@ Wszelkie odchylenia od Cost Baseline są natychmiast analizowane.
 
 ## Przykład z projektu
 
-### Sytuacja
+### Budowa portalu e-commerce i utrata kontroli nad rentownością
 
-Projekt e-commerce ma budżet bazowy 900 tys. zł, po sześciu tygodniach wydano 310 tys. zł, a klient prosi o dodatkową integrację z marketplace. „Financial Tracking” pomaga policzyć, czy zmiana mieści się w planie, wymaga CR-u, obniża marżę albo przesuwa forecast końcowy.
+#### Krok 1: Prowadzenie projektu "na wyczucie" (Brak Financial Tracking)
+1. Budżet projektu to 1.5 mln PLN. Po 4 miesiącach sponsor pyta PM-a: "Ile już wydaliśmy?".
+2. PM mówi: "Zespół ma 10 osób, minęły 4 miesiące, chyba idziemy zgodnie z planem, zapytajcie księgowości".
+3. Okazuje się, że zespół wpisał mnóstwo nadgodzin, kupiono licencje na chmurę z góry za 100 tys. PLN, a do tego jeden z podwykonawców wystawił niespodziewaną fakturę. Wydano już 1 mln PLN, a projekt jest ukończony dopiero w 30%. Wybucha panika.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wdrożenie twardego kontrolingu (Financial Tracking)
+1. PM włącza na siebie odpowiedzialność finansową (np. co piątek po południu).
+2. Buduje arkusz kosztów w Excelu / narzędziu PPM z podziałem na: 
+   - **Baseline Budget** (Zatwierdzony plan: 1.5M PLN).
+   - **Actuals** (Zakrapiane księgowo wydatki do dzisiaj: 1.0M PLN).
+   - **EAC - Estimate at Completion** (Nowy szacunek kosztu całkowitego na bazie bieżącego tempa: 2.5M PLN).
 
-1. PM aktualizuje arkusz kosztów o actual cost i forecast.
-2. Delivery manager sprawdza, ile capacity zostaje do końca etapu.
-3. Account manager oddziela koszt bazowy od płatnej zmiany zakresu.
-4. Sponsor dostaje informację o wpływie na budżet zanim praca zostanie obiecana klientowi.
+#### Krok 3: Działania korygujące
+1. Widząc, że projekt zakończy się gigantyczną stratą, PM nie czeka do końca roku.
+2. Szybko renegocjuje umowę na chmurę, przesuwa dwóch drogich architektów z projektu i odmawia podwykonawcy zapłaty za pracę poza zakresem. 
+3. Co miesiąc raportuje "Burn Rate" (Tempo spalania budżetu), odzyskując zaufanie Sponsora.
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia rozmowę o pieniądzach w konkret: koszt bazowy, odchylenie, forecast, fakturę albo wpływ zmiany na marżę. Dzięki temu PM może ostrzec sponsora wcześniej, zamiast tłumaczyć przekroczenie po fakcie.
-
-### Gdy tego zabraknie
-
-Bez tego projekt może być statusowo zielony, a finansowo tracić marżę przez drobne zmiany, niedoszacowane testy i niepilnowane faktury.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Tracking polega na "Prognozowaniu" a nie "Księgowaniu". Księgowość patrzy w przeszłość (na faktury już zapłacone). PM musi patrzeć w przyszłość. PM śledzi, kto "zaraportował godziny", a nie kto "dostał już wypłatę z kadr", bo to daje mu miesiąc wyprzedzenia w reagowaniu na przepalanie budżetu (Forecast).
+2. Rozbijanie kosztów na CapEx i OpEx. W dużych organizacjach PM musi rozumieć, z jakiego portfela czerpie pieniądze. CapEx (nakłady inwestycyjne) idzie na budowę trwałej wartości, OpEx (koszty operacyjne) idzie na bieżące serwery czy licencje oprogramowania w chmurze (SaaS). 
+3. Walka o odzyskanie (Recovery). Jeśli "Actuals" są na minusie (Projekt jest pod kreską), PM wycina z zakresu (Scope) "Nice-to-have" i przesuwa drogie zasoby, by dowieźć "Must-have" za resztę pieniędzy. Tracking to nie jest "bierne patrzenie jak statek tonie", to instrument do podejmowania trudnych decyzji.
 
 
 ## Gdzie to się pojawia

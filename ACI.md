@@ -22,24 +22,24 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Wprowadzenie nowej aplikacji do medytacji na rynek europejski
 
-Zespół promuje aplikację finansową dla małych firm. Pierwsze reklamy mają wysoki CTR, ale leady są słabe, bo komunikat trafia do osób ciekawych tematu, a nie do właścicieli firm z realnym problemem kosztowym. „ACI” pomaga poprawić segment, obietnicę, kreację albo CTA.
+#### A — App (Aplikacja i cel)
+1. Ustawienie jako głównego celu kampanii nie tylko samej instalacji aplikacji, ale instalacji zakończonej pierwszym uruchomieniem sesji medytacyjnej (optymalizacja pod konkretne zdarzenie w aplikacji).
+2. Połączenie konta Google Ads z konsolą dewelopera (Google Play Console) i narzędziami analitycznymi (np. Firebase).
 
-### Jak to wygląda w praktyce
+#### C — Campaigns (Automatyzacja dystrybucji)
+1. Wprowadzenie do systemu 5 różnych nagłówków tekstowych, 3 filmów wideo oraz kilku grafik w różnych orientacjach.
+2. Zdanie się na algorytmy Google, które automatycznie testują różne kombinacje tych zasobów we wszystkich dostępnych kanałach (YouTube, wyszukiwarka Google, sieć reklamowa, Google Play).
 
-1. Marketer zapisuje hipotezę komunikatu i grupę odbiorców.
-2. Powstają dwa warianty kreacji z różnym argumentem wartości.
-3. Landing page ma jedno główne CTA i mierzoną konwersję.
-4. Po tygodniu zespół porównuje koszt leada, jakość leadów i wpływ na sprzedaż.
+#### I — Installs (Optymalizacja instalacji)
+1. Ustalenie docelowego kosztu pozyskania jednej instalacji (Target CPI) na poziomie np. 8 PLN, pozwalając algorytmowi dostosowywać stawki na aukcjach.
+2. Analiza po dwóch tygodniach trwania kampanii, by wyłączyć te grafiki i hasła, które system ocenił jako najsłabiej konwertujące, i zastąpić je nowymi wariantami.
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia pomysł kreatywny w sprawdzalny element kampanii: segment, komunikat, kreację, CTA lub miernik. Dzięki temu zespół nie ocenia reklamy gustem, tylko wpływem na zachowanie odbiorcy.
-
-### Gdy tego zabraknie
-
-Bez tego kampania może generować kliknięcia, ale nie wyjaśniać wartości produktu ani nie dostarczać leadów dla sprzedaży.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Skupienie się na ciągłym dostarczaniu zespołowi marketingowemu świeżych i różnorodnych wariantów grafik i wideo, ponieważ w ACI to jakość materiałów najbardziej wpływa na wynik.
+2. Zapewnienie bezbłędnej integracji narzędzi śledzących (SDK), aby algorytm otrzymywał poprawne sygnały o tym, jacy użytkownicy po instalacji faktycznie korzystają z aplikacji.
+3. Unikanie ręcznego modyfikowania kampanii (stawek, budżetu) częściej niż co kilkanaście dni, by nie zaburzać procesu "uczenia się" maszyny (Machine Learning).
 
 
 ## Gdzie to się pojawia

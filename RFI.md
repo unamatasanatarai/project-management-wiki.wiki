@@ -25,24 +25,26 @@ Z punktu widzenia pre-sales, odpowiedź na RFI powinna być sprawna, profesjonal
 
 ## Przykład z projektu
 
-### Sytuacja
+### Sondowanie Rynku, zanim zadasz głupie pytania o Ceny
 
-Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „RFI (Request for Information)” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+#### Krok 1: Wysłanie szczegółowego RFQ i zderzenie ze ścianą (Brak zrozumienia technologii)
+1. Duży, tradycyjny Szpital uświadamia sobie, że chciałby zdigitalizować obsługę pacjenta. Dyrektor Szpitala (nie mający pojęcia o nowoczesnym oprogramowaniu i sztucznej inteligencji) od razu narzuca presję: "Zróbmy od razu wielki Przetarg i żądajmy podania wycen na wdrożenie systemu serwerów".
+2. Szpital wypuszcza tzw. Request for Proposal (RFP) na 200 stron do dziesięciu wielkich firm IT.
+3. Największe firmy patrzą na zapytanie i zbijają szpital z pantałyku. "Pytacie nas Państwo o lokalne serwery, podczas gdy cała branża medyczna na świecie siedzi w dedykowanych i certyfikowanych bezpiecznych chmurach. Chcecie zatrudniać 10 serwerowców do opieki na miejscu? Koszt w chmurze będzie trzykrotnie tańszy, ale wasze pytanie w ogóle nie obejmuje wyceny takiego modelu. Wasz dokument jest wadliwy". W przetargu nie startuje nikt poważny.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Krok w tył i wysłanie RFI (Request for Information) - Edukacja Szpitala
+1. Dyrektor ds. Zakupów wstrzymuje katastrofę. Stwierdza: "My w ogóle nie wiemy, co my chcemy i jakie teraz nowoczesne rozwiązania istnieją". Zamiast zmuszać firmy do gigantycznej estymacji wycenowej, wysyłają do topowych dostawców króciutki, nieobowiązujący dokument o nazwie **RFI (Zapytanie o Informację)**.
+2. Treść jest swobodna i badawcza: "Drodzy Dostawcy oprogramowania medycznego IT. Jesteśmy szpitalem. Mamy 2000 pacjentów dziennie i stare papiery w piwnicy. Zamierzamy wydać w przyszłym roku miliony na cyfryzację. Prosimy was o nadesłanie tzw. <<Danych firmowych>>. Ilu macie ludzi? Czy macie certyfikaty z Ministerstwa Zdrowia? Jak ogólnie buduje się dzisiaj na świecie takie systemy? Chmura czy dyski? Nie prosimy was jeszcze o wycenę budżetu, prosimy tylko opowiedzcie nam o możliwościach i waszej wydajności (Capabilities)".
 
-1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
-2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
-3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
-4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+#### Krok 3: Analiza odzewu z rynku i przygotowanie ostatecznego przetargu
+1. Dostawcy odpowiadają z ogromną chęcią. Odpisanie na RFI zajmuje im zaledwie 3 dni (Wrzucają gotowe broszury reklamowe (Company Profile), Case-Study z innych szpitali w Niemczech oraz listę referencyjną i certyfikaty ISO). 
+2. Szpital dostaje odpowiedzi od 10 firm. Na bazie RFI wyrzuca 5 mniejszych firemek, które nigdy nie wdrożyły nic w placówce medycznej. 
+3. Dopiero teraz, nauczony wiedzą od pięciu najlepszych "Graczy Rynkowych" (Market Intelligence), że najtańszym sposobem są chmury certyfikowane (Health-Cloud), szpital tworzy niezwykle precyzyjne docelowe zapytanie ustrukturyzowane (RFP) by finalnie zakupić już konkretne oprogramowanie od najsilniejszej wyselekcjonowanej Piątki.
 
-### Co to zmienia w pracy
-
-W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
-
-### Gdy tego zabraknie
-
-Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. RFI to radar, a nie miarka. Project Manager (lub Menedżer Zakupów / Procurement Manager) wysyła RFI wtedy, gdy jest "głodny wiedzy, a nie podpisów na kontrakcie". Podstawowy błąd przy procedurze zamówień B2B to zmuszanie Software Housu do wypełniania gigantycznych, 20-stronicowych tabel Excela z wycenami godzin programistów i podziału ryzyk z pytaniem na twardo "Za ile to dowieziecie?", na tym wczesnym etapie. RFI to podniesienie ręki: "Hej, czy wy w ogóle istniejecie, czy macie w firmie chociaż 50 inżynierów języka Java i czy umiecie nam pomóc ogarnąć pomysł na nowy e-commerce?". Jeśli odpiszą profesjonalnie – wciągamy ich na tzw. Short-list (Listę Krótką) zaproszonych dostawców.
+2. Wykryj ryzykownych "Krzaków" i ogranicz ryzyko przetargowe. Proces ofertowy, gdy masz zapytanie na 10 milionów złotych na budowę nowej aplikacji mobilnej, wymaga wybitnej szczelności na awarie. Nieraz wielkie projekty rozbijały się o fakt, że wygrał dostawca, który podał najniższą cenę, ale potem okazało się, że fizycznie zatrudniał tylko... 3 osoby na umowie zleceniu i poległ finansowo po miesiącu. RFI (Request For Information) żąda "twardych kwitów" udowadniających tzw. Skalę Operacyjną. Pytasz dostawców twardo o: Profil Organizacyjny (Ilu macie na etacie Senior Testerów?), Wypłacalność Finansową (Prześlijcie Raport Finansowy za ubiegły rok obrachunkowy by dowieść, że nie zbankrutujecie), Certyfikaty Bezpieczeństwa (Załącz ISO-27001 i dokumentację SOC2).
+3. Cykl Życia Postępowania – nie pomijaj drabiny ewolucyjnej (RFI -> RFP/RFQ -> SOW). Menedżer wpadający w furię skraca czas, co zwykle uderza rykoszetem w jakość zamówionego systemu IT. Podręcznikowy układ pracy (Vendor Selection Process) mówi, by iść powoli i zawężać lejek. Etap 1: Wyślij darmowe RFI (Information) do 20 firm by rzucić sieć. Wyłów 5 najlepszych i rzetelnych. Etap 2: Wyślij ukierunkowane RFP (Proposal - Oferta z rozwiązaniem problemu) i RFQ (Quote - Twarda cena i estymacje liczbowe) tylko do wyselekcjonowanej Piątki. Wyłonienie Zwycięzcy. Etap 3: Zwycięzca podpisuje SOW (Statement of Work - Umowa Prawna). To brutalne cięcie kosztów na "Czytaniu śmieciowych ofert".
 
 
 ## Gdzie to się pojawia

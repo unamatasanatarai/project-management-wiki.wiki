@@ -22,24 +22,27 @@ PM wraz z architektem rozbijają RFP na czynniki pierwsze, szukając ryzyk i nie
 
 ## Przykład z projektu
 
-### Sytuacja
+### Konstrukcja klatki na sprzedawców (Zapytanie Ofertowe)
 
-Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „RFP (Request for Proposal)” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+#### Krok 1: Kupowanie "Na Piękne Oczy" i ustne obietnice
+1. Duża firma logistyczna chce kupić nowy system do śledzenia ciężarówek (TMS). Dyrektor Operacyjny spotyka się z trzema handlowcami z różnych firm IT. 
+2. Handlowcy pokazują piękne, darmowe prezentacje w PowerPoincie (Pitch). Obiecują wdrożenie w 3 miesiące za milion złotych.
+3. Dyrektor podpisuje umowę z "Najfajniejszym Handlowcem". W trakcie projektu okazuje się, że system owszem działa, ale moduł rozliczania paliwa (który rzekomo "był oczywisty") jest płatny dodatkowo 500 tysięcy, a wdrożenie zajmuje 9 miesięcy, bo architektura nie pasuje do serwerów klienta.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Powołanie zespołu zakupowego i napisanie RFP
+1. Szef logistyki zostaje zwolniony. Nowy dyrektor zatrudnia Project Managera z doświadczeniem w przetargach. PM mówi: "Koniec z piciem kawy ze sprzedawcami. Przechodzimy na ustrukturyzowany proces".
+2. PM zamyka się z inżynierami logistyki i przez 3 tygodnie pisze 150-stronicowy, twardy dokument inżynieryjny: **RFP (Request For Proposal)**.
+3. RFP zawiera: Architekturę docelową (Wymagamy chmury AWS), 200 twardych Wymagań Funkcjonalnych w Excelu (Zaznaczcie TAK lub NIE, czy to macie w standardzie), Zasady Kar Umownych i SLA na naprawy błędów. 
 
-1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
-2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
-3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
-4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+#### Krok 3: Równa walka w ringu i ocena jabłek do jabłek
+1. Dokument RFP ląduje na biurku u pięciu starannie wybranych wcześniej Software Housów. Handlowcy przestają się uśmiechać, a ich inżynierowie muszą spędzić tydzień na wypełnieniu każdego wiersza w Excelu, przyrzekając pod rygorem prawnym, co dowożą.
+2. Dostawcy odsyłają swoje Oferty (Proposals) w formacie narzuconym przez PM-a.
+3. PM kładzie na stole 5 ofert i ma tabelę porównawczą "Jabłka do Jabłek". Firma A daje 1 mln i ma moduł paliwowy. Firma B daje 800 tys., ale odesłała excela z zaznaczonym brakiem modułu. Decyzja jest czysto matematyczna i techniczna, wolna od uroku osobistego handlowców. Wybrany zostaje dostawca najbezpieczniejszy prawnie.
 
-### Co to zmienia w pracy
-
-W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
-
-### Gdy tego zabraknie
-
-Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Zasada "Apples to Apples" (Porównywalność Ofert). Bez RFP każdy dostawca przyśle ci ofertę napisaną we własnym formacie. Jeden da 10 stron PDF-a z wyceną w dolarach za roboczogodzinę. Drugi da prezentację z obrazkami i kwotą ryczałtową w złotówkach za cały rok. PM jest bezradny, bo nie umie tego w ogóle matematycznie porównać. W dokumencie RFP absolutnie kluczowe jest dołączenie wzoru arkusza (Pricing Template) z bezwzględnym zakazem zmieniania układu komórek przez dostawców: "Macie wpisać stawkę w komórkę B2, pod rygorem odrzucenia oferty". Wtedy zdejmujesz maski sprzedażowe i kupujesz inżynierię.
+2. Zdefiniuj Kryteria Oceny (Weighting Criteria) ZANIM wyślesz zapytanie. Najczęstszy błąd korporacji: dostają 5 ofert od Software Housów, a potem kłócą się w swoim gronie, kogo wybrać, przepychając znajomych faworytów (Politics). Doświadczony PM wpisuje w dokumencie RFP (i wysyła to dostawcom!): "Wasza oferta będzie oceniana według matematycznego klucza: Cena stanowi 40% wagi. Bezpieczeństwo IT to 30%. Czas Wdrożenia to 30%". Dzięki temu dostawcy sami się optymalizują (ktoś może zbić cenę, jeśli zależy mu na szybkim wejściu), a twój zarząd ma gotowy arkusz sumujący punkty, uniemożliwiający korupcję i nepotyzm.
+3. Zamknij proces dla jednego "Miejsca Prawdy" (Single Point of Contact). Handlowcy z natury są "hakerami systemu organizacyjnego". Jeśli wyślesz do pięciu firm ogromny dokument z wymaganiami technicznego systemu, ci handlowcy natychmiast zaczną na własną rękę szukać dyrektorów po LinkedIn, dzwonić z "prywatnymi zaproszeniami na golfa" i wysyłać pytania bocznymi drzwiami. Złotą regułą dokumentu RFP jest ostra klauzula komunikacyjna: "Zabrania się kontaktowania z jakimkolwiek pracownikiem naszej firmy z wyjątkiem Kierownika Przetargu (Jana Kowalskiego) na oficjalny adres mailowy rfp@firma.pl. Pytania zadane inaczej są nieważne, a jakakolwiek próba korupcji skutkuje natychmiastowym odrzuceniem z postępowania".
 
 
 ## Gdzie to się pojawia

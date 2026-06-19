@@ -21,24 +21,23 @@ Dla PM-a to kluczowe narzędzie do zachowania spokoju i stabilności – rezerwy
 
 ## Przykład z projektu
 
-### Sytuacja
+### Zarządzanie budżetem w budowie innowacyjnej bramki płatniczej z dwoma rodzajami ryzyka
 
-Projekt e-commerce ma budżet bazowy 900 tys. zł, po sześciu tygodniach wydano 310 tys. zł, a klient prosi o dodatkową integrację z marketplace. „Contingency / Management Reserve” pomaga policzyć, czy zmiana mieści się w planie, wymaga CR-u, obniża marżę albo przesuwa forecast końcowy.
+#### Krok 1: Estymacja bazowa (Baseline)
+1. Zespół wycenia, że napisanie systemu, integracja z bankiem i testy zajmą równe 400 000 PLN. To jest koszt czystej pracy bez żadnych potknięć.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Ustanowienie Contingency Reserve (Rezerwa na znane ryzyka)
+1. Podczas analizy ryzyka PM zauważa, że istnieje 30% szans, że API banku będzie wadliwe i programiści stracą tydzień na obchodzenie błędów. Uznają to za konkretne ryzyko (Known-Unknown).
+2. Wyliczają wartość tego ryzyka na 40 000 PLN. Sponsor dorzuca tę kwotę do budżetu. Jest to "Contingency Reserve", z którego PM ma prawo korzystać samodzielnie, bez błagania o zgodę, jeśli API banku faktycznie okaże się problematyczne. Budżet z rezerwą wynosi teraz 440 000 PLN.
 
-1. PM aktualizuje arkusz kosztów o actual cost i forecast.
-2. Delivery manager sprawdza, ile capacity zostaje do końca etapu.
-3. Account manager oddziela koszt bazowy od płatnej zmiany zakresu.
-4. Sponsor dostaje informację o wpływie na budżet zanim praca zostanie obiecana klientowi.
+#### Krok 3: Ustanowienie Management Reserve (Rezerwa na zdarzenia losowe)
+1. Sponsor, mając w pamięci jak często projekty IT płoną przez rzeczy niemożliwe do przewidzenia, dorzuca na specjalne subkonto dodatkowe 60 000 PLN (tzw. Unknown-Unknowns, jak np. pożar serwerowni w chmurze lub globalna pandemia).
+2. Jest to "Management Reserve". PM **nie ma** do niego swobodnego dostępu. Musi złożyć formalny wniosek (Change Request) do sponsora/zarządu, by ruszyć te pieniądze. Całkowity budżet projektu wynosi w sumie 500 000 PLN.
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia rozmowę o pieniądzach w konkret: koszt bazowy, odchylenie, forecast, fakturę albo wpływ zmiany na marżę. Dzięki temu PM może ostrzec sponsora wcześniej, zamiast tłumaczyć przekroczenie po fakcie.
-
-### Gdy tego zabraknie
-
-Bez tego projekt może być statusowo zielony, a finansowo tracić marżę przez drobne zmiany, niedoszacowane testy i niepilnowane faktury.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Nie traktowanie "Contingency" jako "fajnego buforu na wygodniejsze życie zespołu". To są pieniądze na skwantyfikowane matematycznie ryzyka. Jeśli zespół wyrobi się gładko i z API banku nie będzie problemów, te 40 000 PLN wraca do kieszeni firmy, a nie jest "przepalane na fajne dodatkowe integracje".
+2. Rozróżnianie "Paddingu" od rezerwy. "Padding" to ukrywanie kosztów (np. programista mówi, że robił coś 4 dni, podczas gdy zajęło mu to 2). PM musi zwalczać padding, przenosząc ten czas jako jawną i oficjalną rezerwę w budżecie.
+3. Bezwzględne przestrzeganie "Management Reserve". Jeśli dojdzie do eskalacji i PM użyje pieniędzy z puli "Management" bez zgody Sponsora, ryzykuje zwolnieniem, ponieważ narusza zasady autoryzacji wydatków korporacyjnych (Governance).
 
 
 ## Gdzie to się pojawia

@@ -23,24 +23,27 @@ Jeśli firma wydaje 100 000 PLN na automatyzację obsługi faktur, a dzięki tem
 
 ## Przykład z projektu
 
-### Sytuacja
+### Zabicie fajnego pomysłu twardym kalkulatorem (Business Case)
 
-Firma rozważa automatyzację obsługi reklamacji za 300 tys. zł. ROI pokazuje, czy inwestycja ma sens ekonomiczny, a nie tylko czy brzmi nowocześnie.
+#### Krok 1: Ekscytacja "Nowoczesnością" i ignorowanie kosztów
+1. Dyrektor Sprzedaży wraca z konferencji technologicznej zafascynowany nowym pomysłem: "Musimy stworzyć aplikację mobilną z Rozszerzoną Rzeczywistością (AR), by klienci mogli w 3D oglądać nasze meble w swoim salonie przed zakupem!".
+2. Zarząd klaszcze z zachwytu. Zleca Project Managerowi natychmiastowe uruchomienie projektu.
+3. Zespół developerski podaje wstępną wycenę: stworzenie aplikacji wyniesie 500 000 zł, a wymodelowanie 1000 mebli do formatu 3D to kolejne 500 000 zł. Łączny koszt inicjalny: 1 000 000 zł.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Powołanie "Adwokata Diabła" i wyliczenie ROI
+1. Doświadczony PM zamraża projekt i mówi: "Zanim spalimy milion złotych, musimy zbudować Business Case (Uzasadnienie Biznesowe) i policzyć **ROI (Return On Investment)**".
+2. PM siada z dyrektorem e-commerce i analitykami danych, aby policzyć Zyski z projektu. Stawiają hipotezę: Aplikacja AR zmniejszy liczbę zwrotów towaru o 10% (bo ludzie lepiej dopasują mebel) i podniesie konwersję o 2%.
+3. Matematyka pokazuje bezwzględną prawdę: Te udoskonalenia wygenerują firmie dodatkowe "Zyski Netto" (Oszczędności + Nowa Marża) w wysokości zaledwie 100 000 zł rocznie.
 
-1. Obecny koszt obsługi reklamacji: 90 tys. zł miesięcznie.
-2. Automatyzacja redukuje pracę ręczną o 35%.
-3. Oszczędność roczna po kosztach utrzymania: 260 tys. zł.
-4. Zwrot następuje po około 14 miesiącach.
+#### Krok 3: Analiza Opłacalności i decyzja typu NO-GO
+1. PM zderza Koszty (1 000 000 zł) z Zyskami rocznymi (100 000 zł). Czas zwrotu inwestycji (Payback Period) wynosi równe 10 lat!
+2. Samo obliczenie wskaźnika ROI po pierwszym roku to: `((Zysk 100 000 - Koszt 1 000 000) / 1 000 000) * 100 = -90%`. Projekt przez kilka lat przynosi gigantyczną stratę dla bilansu firmy.
+3. Zarząd widząc twarde liczby wycofuje się z pomysłu, mówiąc: "Aplikacja AR to fajny gadżet PR-owy, ale biznesowo to dziura budżetowa. Pieniądze inwestujemy w optymalizację magazynu, która ma ROI na poziomie +40% w pierwszym roku".
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia rozmowę o pieniądzach w konkret: koszt bazowy, odchylenie, forecast, fakturę albo wpływ zmiany na marżę. Dzięki temu PM może ostrzec sponsora wcześniej, zamiast tłumaczyć przekroczenie po fakcie.
-
-### Gdy tego zabraknie
-
-Bez ROI projekt AI wygrywa efektem nowości, ale przegrywa przy pierwszym cięciu budżetu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Uświadomienie ukrytych kosztów (Total Cost of Ownership). Najczęstszym błędem nowicjuszy jest liczenie ROI tylko z "Kosztu Stworzenia". Zarząd myśli: "Aplikacja kosztuje milion, zarobi nam milion". W rzeczywistości oprogramowanie to "żywe zwierzę". PM musi do arkusza dodać potężną kolumnę OPEX (Koszty Operacyjne). Serwery utrzymujące system 3D, pensje dla 2 programistów podtrzymujących kod (Maintenance), regularne audyty bezpieczeństwa. Zjawisko to potrafi zniszczyć rzekomo dodatnie ROI i zamienić je w straty.
+2. Unikanie "Zysków z Powietrza" (Soft Savings). Kiedy sponsorzy chcą przepchnąć swój projekt, często zawyżają liczby za pomocą tz. miękkich oszczędności. Mówią: "Dzięki aplikacji, pracownicy obsługi klienta zaoszczędzą 5 minut dziennie, co w skali roku da nam milion złotych zwrotu!". Twardy PM odpowiada: "Czy zwolnimy z tego powodu dwóch pracowników? Nie? To żadne pieniądze nie zostały fizycznie zaoszczędzone. Dopóki ktoś pracuje na umowie i wypłacasz mu tę samą pensję, zaoszczędzone 5 minut to fikcja finansowa dla zarządu, a nie twardy cash (Hard Savings)".
+3. Ustanowienie "Hurdle Rate" (Progu opłacalności). W dojrzałych korporacjach (szczególnie Project Management Office - PMO) PM nie pozwala zgłaszać pomysłów, dopóki organizacja nie ustali rygoru. Wymaga się, aby Zarząd wydał dyrektywę np.: "Każdy projekt IT w tej firmie musi mieć ROI minimum +15% i zwrócić się w max 24 miesiące". Dzięki temu PM może automatycznie "zabijać" na bramkach decyzyjnych (Stage-Gates) szalone pomysły szefów marketingu, pokazując im twardy statut firmy, uniemożliwiając wdrożenie nierentownych przedsięwzięć na bazie emocji i polityki.
 
 ## Gdzie to się pojawia
 

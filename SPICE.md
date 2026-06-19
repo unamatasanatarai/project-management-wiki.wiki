@@ -22,24 +22,29 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Programowanie asystenta sztucznej inteligencji do spraw finansów
 
-Firma wdraża asystenta AI dla supportu. Model ma podpowiadać odpowiedzi, ale nie może sam obiecywać zwrotu pieniędzy, zmieniać statusu reklamacji ani cytować nieaktualnej procedury. „SPICE” pokazuje, gdzie w rozwiązaniu jest kontrola, kontekst, test lub granica automatyzacji.
+#### Krok 1: Naiwny Prompt (Brak frameworka SPICE)
+1. Pracownik wysyła do ChatGPT prośbę: "Napisz mi maila do klienta, że ma zapłacić fakturę".
+2. ChatGPT generuje odpowiedź: "Drogi Kliencie. Prosimy o natychmiastowe uregulowanie płatności. Z poważaniem, Dział Windykacji".
+3. Pracownik wysyła to do klienta, z którym firma współpracuje od 10 lat, a prezesi grają razem w golfa. Klient czuje się obrażony "sztywnym wezwaniem" i zrywa kontrakt. AI zniszczyło relację, bo otrzymało "gołe polecenie" bez kontekstu.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Zbudowanie Prompta z użyciem metodyki SPICE
+1. Firma zatrudnia Prompt Engineera (albo PM uczy zespół). Wdrażają żelazną zasadę dla systemów generujących tekst – każdy prompt musi mieć 5 składowych (S-P-I-C-E):
+   - **S (Setting - Otoczenie):** "Jesteśmy ekskluzywną agencją PR, obsługującą klientów Premium na rynku europejskim".
+   - **P (Persona - Rola AI):** "Jesteś dyplomatycznym, uprzejmym Dyrektorem Obsługi Klienta (Key Account Manager). Twoim celem jest ściągnięcie długu, ale z utrzymaniem doskonałych relacji przyjacielskich".
+   - **I (Information - Twarde dane):** "Faktura nr 2024/05 opiewa na 50 000 złotych. Termin minął 14 dni temu. Klient nazywa się Jan Kowalski".
+   - **C (Context - Kontekst Sytuacyjny):** "Jan to stary znajomy naszego prezesa, grają razem w golfa w każdy piątek, pewnie po prostu zapomniał zapłacić w nawale pracy".
+   - **E (Execution - Wykonanie):** "Napisz krótkiego maila na 3-4 zdania. Użyj luźnego tonu, wpleć żart o golfie na koniec. Nie używaj słowa 'Windykacja' i 'Dług'".
 
-1. Owner procesu określa, które decyzje zostają u człowieka.
-2. Zespół przygotowuje prompt, źródła kontekstu i zestaw testów jakości.
-3. Odpowiedzi modelu są logowane razem ze źródłami i poprawkami konsultanta.
-4. Ryzykowne przypadki trafiają do eksperta zamiast do automatycznej odpowiedzi.
+#### Krok 3: Generowanie bezpiecznych i kontrolowanych wyników
+1. Model AI analizuje matrycę SPICE i generuje: "Cześć Janie, sprawdzając papiery zauważyłem, że faktura 2024/05 na 50 tys. gdzieś nam umknęła. Zerknij w wolnej chwili do księgowości, pewnie zagubiła się w biurokracji. Do zobaczenia na polu golfowym w piątek!".
+2. Wdrożenie frameworka sprawia, że AI staje się przewidywalne i bezpieczne dla wizerunku firmy.
 
-### Co to zmienia w pracy
-
-W praktyce hasło pokazuje, gdzie w rozwiązaniu AI jest kontekst, kontrola człowieka, test jakości i granica automatyzacji. To chroni przed pewnie brzmiącą odpowiedzią modelu, która nie ma oparcia w danych lub procedurze.
-
-### Gdy tego zabraknie
-
-Bez tego AI brzmi sprawnie, ale może działać poza procedurą, powielać błędy albo podejmować decyzje bez mandatu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Twarde wstrzykiwanie SPICE w kod backendu. Gdy PM tworzy projekt wbudowania AI do firmowego portalu, nie może zostawić użytkownikom pustego "Okienka do wpisywania poleceń". Należy wymusić na programistach (Backend), aby kod (tzw. System Prompt) w tle *zawsze* otaczał zapytanie użytkownika parametrami SPICE. Użytkownik wpisze tylko "napisz maila o fakturze", a system sam potajemnie doklei do API OpenAI dyrektywy: "S: Jesteś bankiem, P: Jesteś prawnikiem, E: Pisz formalnie". To jedyny sposób na skalowanie jakości sztucznej inteligencji w wielkiej firmie (Governance).
+2. Wykrywanie Halucynacji przez brak parametru 'Information'. Często biznes narzeka do PM-a: "To wasze nowe AI kłamie i zmyśla dane!". W 90% przypadków wynika to z łamania reguł SPICE – zabrakło litery 'I' (Information). Jeśli zadasz AI polecenie "Napisz raport z projektu", AI go wymyśli z głowy (halucynacja). PM uczy zespół inżynierii: "Model językowy nie jest bazą wiedzy, jest tylko potężnym kalkulatorem słów. Musicie załadować mu do pamięci (Information) wszystkie 10 notatek ze spotkań, i zakazać mu wychodzenia poza te dokumenty w parametrze E (Execution)".
+3. Testowanie wielokrotne parametru Execution (Ograniczenia Formatu). Programiści mają potężne problemy z formatowaniem danych od AI (bo system czasem zwraca tekst, czasem tabelkę, a program komputerowy oczekuje konkretnego obiektu by go przetworzyć). PM musi nadzorować inżynierów podczas układania parametru E (Execution). Należy dopisać tam agresywne filtry brzegowe: "Wykonaj to jako poprawny format JSON. Nie używaj znaczników Markdown. Nie dodawaj wstępu, od razu zacznij od klamry. Jeśli to złamiesz, system zablokuje wypłatę". Zbudowanie dobrego 'E' oddziela sztuczną inteligencję w Wordzie od prawdziwej automatyzacji maszyn.
 
 
 ## Gdzie to się pojawia

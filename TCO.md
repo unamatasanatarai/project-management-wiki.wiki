@@ -28,24 +28,27 @@ W skład TCO wchodzą:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Pułapka "Darmowego Oprogramowania" (Ukryte Koszty)
 
-Projekt e-commerce ma budżet bazowy 900 tys. zł, po sześciu tygodniach wydano 310 tys. zł, a klient prosi o dodatkową integrację z marketplace. „TCO” pomaga policzyć, czy zmiana mieści się w planie, wymaga CR-u, obniża marżę albo przesuwa forecast końcowy.
+#### Krok 1: Entuzjazm Tanich Zakupów (Koszt Liniowy)
+1. Firma decyduje się na budowę nowej platformy dla 500 pracowników. Wewnętrzny dział IT mówi: "Zrobimy to na systemie Open Source (Darmowym). Koszt samego wdrożenia to tylko praca dwóch programistów przez miesiąc, wyjdzie 50 000 zł".
+2. Konkurencyjna opcja – komercyjna licencja chmurowa (SaaS) – kosztuje 10 000 zł miesięcznie i wymaga integracji za kolejne 30 000 zł.
+3. Dyrektor finansowy, patrząc powierzchownie na liczby, odrzuca system komercyjny. Wybiera "darmowy" Open Source, ciesząc się, że oszczędził budżet.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Brutalne zderzenie z rzeczywistością (Niewidoczne Rachunki)
+1. Mija rok od wdrożenia systemu Open Source. System nie ma oficjalnego wsparcia (Supportu), więc firma musi zatrudnić eksperta bezpieczeństwa (200 000 zł rocznie), by łatał luki.
+2. System wymaga własnych, dedykowanych serwerów (Koszt prądu, chłodzenia, licencji na systemy operacyjne – 80 000 zł rocznie).
+3. "Darmowa" technologia okazuje się bardzo niestabilna, więc pracownicy spędzają 10 godzin tygodniowo na resetowaniu maszyn. Kiedy psuje się w piątek, wstrzymuje to pracę całej firmy w weekend (Koszty utraconych szans rzędu 300 000 zł).
 
-1. PM aktualizuje arkusz kosztów o actual cost i forecast.
-2. Delivery manager sprawdza, ile capacity zostaje do końca etapu.
-3. Account manager oddziela koszt bazowy od płatnej zmiany zakresu.
-4. Sponsor dostaje informację o wpływie na budżet zanim praca zostanie obiecana klientowi.
+#### Krok 3: Analiza i decyzyjność w oparciu o TCO
+1. Nowy Project Manager wchodzi do firmy i zarządza podliczenie **TCO (Total Cost of Ownership - Całkowitego Kosztu Posiadania)**. 
+2. Po zsumowaniu wszystkiego wychodzi, że "darmowy" system po 3 latach kosztował firmę 1 500 000 zł (Wdrożenie + Sprzęt + Nowe etaty dla Supportu + Awarie + Migracje). 
+3. Odrzucony, komercyjny system SaaS, gdyby policzyć jego TCO na przestrzeni 3 lat, kosztowałby zaledwie ok. 400 000 zł (Tylko Abonament + Czas jednego administratora, całą resztę kosztów i awarii ponosił dostawca usługi).
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia rozmowę o pieniądzach w konkret: koszt bazowy, odchylenie, forecast, fakturę albo wpływ zmiany na marżę. Dzięki temu PM może ostrzec sponsora wcześniej, zamiast tłumaczyć przekroczenie po fakcie.
-
-### Gdy tego zabraknie
-
-Bez tego projekt może być statusowo zielony, a finansowo tracić marżę przez drobne zmiany, niedoszacowane testy i niepilnowane faktury.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Zasada "Góry Lodowej" (Iceberg Rule) w kosztach IT. Młodzi PM-owie pokazują Zarządowi koszty CapEx (Capital Expenditures – Koszt zakupu, budowy, wdrożenia). Ale to tylko czubek góry lodowej wystający ponad wodę. Wybitny PM zawsze rysuje w Excelu wielką przestrzeń pod wodą – OpEx (Operational Expenditures – Koszty działania operacyjnego przez najbliższe 3 do 5 lat). Kiedy pokazujesz koszty stworzenia aplikacji dla 10 000 pracowników, od razu wymuś wyliczenie kosztów rocznego utrzymania bazy danych, kosztów helpdesku (Kto będzie odbierał telefony, gdy pracownicy zapomną hasła?), kosztów szkolenia pracowników (Czy trzeba wydać milion na zjazd dla 10 000 osób, by pokazać jak klikać w nowy system?).
+2. Wykorzystywanie TCO do negocjacji i obrony budżetu. Kiedy PM próbuje przeforsować droższe, solidne rozwiązanie (np. kupienie gotowego silnika logistycznego od SAP zamiast taniego skryptu zrobionego przez studentów), budżet zazwyczaj zostaje ucięty. Magią jest wtedy użycie TCO. PM idzie do dyrektora i mówi: "Kupując tanie rozwiązanie wydamy 100 tysięcy w tym roku na kodowanie. Ale z tytułu TCO po 2 latach zatrudniania programistów na etacie do poprawiania tego spaghetti-kodu wydamy milion". Język TCO to jedyny język, w którym "wydanie większych pieniędzy na starcie brzmi dla finansistów jak świetna okazja biznesowa".
+3. Uwzględnianie "Kosztu Demontażu" (Exit Cost/Decommissioning). To punkt, o którym zapomina 99% ludzi budujących systemy. "Ile będzie nas kosztowało wyjście z tej technologii, gdy się zestarzeje?". Związanie się na 10 lat z przestarzałym oprogramowaniem lokalnym (On-Premise) oznacza, że w TCO za 5 lat będziesz musiał wpisać koszty migracji setek terabajtów danych, albo koszty kary zerwania licencji "Lock-In". Od samego początku w tabelce TCO planuj koszty cmentarza dla produktu, tak by decyzja finansowa na początku uwzględniała cały pełny cykl życia od "Narodzin" po "Piekło Migracji".
 
 
 ## Gdzie to się pojawia

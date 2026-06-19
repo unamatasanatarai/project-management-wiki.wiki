@@ -24,24 +24,27 @@ Gdy MSA wchodzi w życie, staje się „parasolem”. Kiedy klient potrzebuje ze
 
 ## Przykład z projektu
 
-### Sytuacja
+### Prawny koszmar i opóźnienie startu przez brak umowy ramowej
 
-Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „MSA (Master Services Agreement)” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+#### Krok 1: Negocjowanie "od zera" przy każdym zleceniu
+1. Agencja interaktywna robi dla dużej korporacji mały projekt budowy aplikacji mobilnej o wartości 50 tysięcy PLN. 
+2. Przygotowują dedykowaną, 30-stronicową umowę z klauzulami kar umownych, definicją własności intelektualnej i terminami płatności. Negocjacje prawne trwają miesiąc, w końcu umowa zostaje podpisana i projekt jest zrealizowany.
+3. Pół roku później klient wraca z nowym, pilnym projektem na moduł płatności za 30 tysięcy PLN. Chce wystartować za dwa dni. Agencja wysyła kolejną 30-stronicową umowę, zaczynając cały proces bolesnych negocjacji z prawnikami (Legal) od samego początku. Projekt opóźnia się o 4 tygodnie na samych formalnościach.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Ustanowienie Master Services Agreement (MSA)
+1. Szef działu obsługi klienta (Account Director) zmienia strategię. Odmawia podpisania umowy projektowej i wysyła prawnikom klienta MSA (Umowę Ramową).
+2. W MSA ustalają twarde, wieloletnie zasady współpracy, które nie będą się zmieniać z projektu na projekt: np. "Właścicielem praw majątkowych zawsze jest Klient, za to płaćcie nam faktury z góry w 14 dni. My nie bierzemy odpowiedzialności za straty z przerw w działaniu serwera, o ile nie powstały z rażącego niedbalstwa".
+3. Po 2 miesiącach trudnych negocjacji MSA zostaje ostatecznie podpisane przez prezesów obu firm. Przez te 2 miesiące agencja nie pisze kodu. 
 
-1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
-2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
-3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
-4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+#### Krok 3: Szybkie zlecenia dzięki Statement of Work (SoW)
+1. Rok później klient przychodzi z trzecim projektem (np. budowa Chatbota). Mówi: "Zaczynamy jutro".
+2. Ponieważ umowa ramowa MSA działa w tle, PM agencji wysyła klientowi jedynie jednostronicowy załącznik wykonawczy, tzw. Statement of Work (SoW), na którym jest tylko: Zakres Chatbota (Co robimy), Budżet (Za ile) i Harmonogram (Do kiedy). Reszta zasad to automatyczne odniesienie do MSA.
+3. Klient zatwierdza jednostronicowy SoW tego samego dnia. Prawnicy nawet go nie czytają, bo dotyczy tylko biznesu. Zespół deweloperski zaczyna pisać kod następnego ranka.
 
-### Co to zmienia w pracy
-
-W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
-
-### Gdy tego zabraknie
-
-Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Tarcza ochronna Project Managera (Eskalacja). Często w trakcie gorączki projektowej programista niszczy kod bazy danych. Klient grozi pozwem. PM w takiej sytuacji nigdy nie improwizuje i nie przyznaje się do winy w mailu. Jego pierwszym odruchem jest ściągnięcie z dysku umowy ramowej (MSA). Tam, w sekcji "Liability" (Odpowiedzialność) oraz "SLA" jest precyzyjnie zapisane, w jakiej sytuacji i jakim budżetem agencja odpowiada za błędy ludzkie. MSA to kompendium wiedzy o trybie awaryjnym (Disaster).
+2. Szybkość dzięki SoW. PM, chcąc podpisać nowe zlecenie od stałego klienta (Change Request / Extension), nie może pozwolić sobie na tonięcie w gąszczu żargonu prawnego. Jeśli prawnicy zmuszają PM-a do negocjowania własności intelektualnej przy okazji budowy małego Landing Page'a, PM powinien eskalować to wyżej z żądaniem: "Zróbcie mi ogólne MSA, a mnie zostawcie wycenę prac w SoW, żebym mógł zacząć pracować w tym stuleciu".
+3. Konflikty w trójkącie Klient-Wykonawca-Podwykonawca. W dużych projektach, wykonawca sam bierze mniejsze firmy jako Podwykonawców (Subcontractors). Dobry PM musi przypilnować modelu tzw. "Back-to-Back MSA". Jeśli Klient w głównym MSA zapisał agencji karę "10 000 zł za każdy dzień opóźnienia grafiki", to agencja w swoim własnym MSA z firmą zewnętrzną od grafiki musi przekopiować dokładnie ten sam zapis kary umownej. Inaczej ryzyko finansowe zostaje wewnątrz agencji.
 
 
 ## Gdzie to się pojawia

@@ -30,24 +30,29 @@ Mając te dane, PM oblicza kluczowe odchylenia:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Mierzenie realnego postępu w budowie linii produkcyjnej z użyciem EVM (Earned Value Management)
 
-Program ma pięć strumieni: integracje, migrację, UX, szkolenia i compliance. Każdy raportuje inaczej, więc sponsor widzi aktywność, ale nie widzi realnego wpływu opóźnień. „EV / PV / AC” pomaga zbudować wspólny obraz stanu projektu.
+#### Krok 1: Iluzja postępu i raportowania kosztów
+1. Firma wdraża nową linię produkcyjną. Plan zakłada budżet całkowity (BAC) 1 mln PLN i 10 miesięcy pracy (wydatki liniowe 100 tys. PLN / mc).
+2. Po 3 miesiącach PM raportuje: "Zgodnie z planem (Planned Value - **PV**) powinniśmy wydać 300 tys. PLN. Księgowość donosi, że wydaliśmy dokładnie 300 tys. PLN (Actual Cost - **AC**). Jesteśmy zieloni!".
+3. Zarząd jest szczęśliwy. Raport wygląda świetnie.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Brutalne zderzenie z "Wartością Wypracowaną" (Earned Value - EV)
+1. Do zespołu dołącza audytor (Inspektor PMO). Zjeżdża na halę produkcyjną i pyta kierownika robót: "Ile z planowanego zakresu dowieźliście fizycznie?".
+2. Kierownik odpowiada: "Czekaliśmy na części 4 tygodnie. Tak naprawdę wykonaliśmy fizyczną pracę wycenianą w kosztorysie na 150 tys. PLN".
+3. Audytor wpisuje tę liczbę jako Wartość Wypracowaną (Earned Value - **EV** = 150 tys. PLN).
 
-1. PMO ustala jeden rytm raportowania i wspólne progi statusu.
-2. Decyzje, akcje, ryzyka i problemy mają ownerów oraz terminy.
-3. Status pokazuje trend i wpływ, a nie tylko listę wykonanych zadań.
-4. Komitet sterujący dostaje tematy wymagające decyzji, nie kronikę pracy zespołu.
+#### Krok 3: Ujawnienie katastrofy przez EVM
+1. Audytor zderza te 3 wskaźniki na nowym raporcie:
+   - **PV** (Plan) = 300 tys. PLN
+   - **AC** (Ile wydano) = 300 tys. PLN
+   - **EV** (Co fizycznie zbudowano) = 150 tys. PLN
+2. Z raportu jasno wynika, że firma przepaliła 300 tys. złotych, budując maszyny o wartości zaledwie 150 tys. Projekt ma gigantyczne opóźnienie harmonogramowe (brakuje 150 tys. wypracowanej wartości) i jest koszmarnie nieefektywny kosztowo (wydaje 2x więcej za to samo).
 
-### Co to zmienia w pracy
-
-W praktyce hasło buduje wspólny obraz stanu projektu: decyzje, działania, ryzyka, problemy i odchylenia są widoczne w jednym rytmie raportowania. Sponsorzy dostają sygnał do decyzji, a nie kronikę aktywności.
-
-### Gdy tego zabraknie
-
-Bez tego projekt może świecić na zielono w raporcie, mimo że decyzje, zależności i ryzyka przesuwają termin.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Odrzucenie samego "Plan vs Actual". Porównywanie tylko PV i AC (jak w księgowości) to największy grzech raportowania projektów. To, że wydałeś budżet zgodnie z planem wcale nie oznacza, że wykonałeś za te pieniądze planowaną pracę (możesz równie dobrze palić gotówką w piecu). Zawsze musi pojawić się wartość fizyczna "EV".
+2. Wymuszanie twardych miar "EV" na zespole. "Wartość Wypracowana" nie może być odczuciem ("Zrobiliśmy z 80% zadania"). Należy stosować twarde zasady np. 0/100 (zaliczone 100% wartości tylko wtedy gdy kod jest na produkcji) lub zasada milestonów fizycznych (np. wylano 5 ton betonu z 10, więc EV to 50%).
+3. Stosowanie wskaźników pochodnych (SPI i CPI). Gdy masz PV, AC i EV, natychmiast liczysz wskaźniki CPI (Cost Performance Index = EV/AC) oraz SPI (Schedule Performance Index = EV/PV). Jeżeli któryś z nich jest poniżej 1.0 (w naszym przypadku to odpowiednio 0.5 i 0.5), to projekt krwawi pieniędzmi i czasem.
 
 
 ## Gdzie to się pojawia

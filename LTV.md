@@ -22,24 +22,26 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Ustalenie budżetu marketingowego dla aplikacji SaaS
 
-Zarząd patrzy na dashboard sprzedaży, ale sprzedaż liczy „aktywnego klienta” po ostatnim kontakcie, finanse po fakturze, a customer success po logowaniu do produktu. „LTV” pomaga ustalić jedną definicję liczby i decyzję, którą ta liczba ma wspierać.
+#### Krok 1: Wzrost kosztów pozyskania klienta (CAC)
+1. Firma sprzedająca oprogramowanie abonamentowe dla księgowych płaci Google Ads 300 PLN za każdego pozyskanego klienta (Customer Acquisition Cost - CAC). 
+2. Abonament miesięczny wynosi 100 PLN. 
+3. Dyrektor Finansowy (CFO) patrzy w Excela na koniec miesiąca, widzi stratę na pierwszym zakupie (Zysk z abonamentu 100 PLN - Koszt reklamy 300 PLN = strata 200 PLN) i nakazuje PM-owi: "Natychmiast wyłączamy te reklamy. Tracimy na nich pieniądze!".
 
-### Jak to wygląda w praktyce
+#### Krok 2: Analiza wartości klienta w czasie (LTV - Lifetime Value)
+1. PM prosi analityka danych o wyciągnięcie "Lifetime Value" - czyli średniej ilości pieniędzy, jaką zostawia księgowy w firmie przez CAŁY czas korzystania z oprogramowania, zanim zrezygnuje (zrobi tzw. Churn).
+2. Z danych wynika, że przeciętny księgowy korzysta z aplikacji przez 2 lata (24 miesiące). W tym czasie płaci regularnie co miesiąc i dokupuje wyższe pakiety. 
+3. Analityk wylicza: 24 miesiące * 100 PLN = 2400 PLN. To jest prawdziwe LTV (Wartość Klienta).
 
-1. Analityk zapisuje definicję metryki i źródło danych.
-2. Właściciel danych akceptuje regułę liczenia.
-3. Dashboard pokazuje trend, próg alarmowy i możliwość drill-down.
-4. Decydenci wiedzą, jaką akcję podjąć po zmianie wskaźnika.
+#### Krok 3: Zmiana strategii biznesowej
+1. PM wraca do CFO z danymi i udowadnia, że wydanie 300 PLN z góry, aby zyskać 2400 PLN rozłożone na 2 lata, to genialna inwestycja (tzw. stosunek LTV:CAC wynosi u nich aż 8:1). 
+2. Zamiast wyłączyć reklamy, firma potraja budżet marketingowy, świadomie "tracąc" w pierwszym miesiącu po to, by zbudować stabilne, wieloletnie zyski.
 
-### Co to zmienia w pracy
-
-W praktyce hasło wymusza definicję liczby: źródło, sposób liczenia, częstotliwość odświeżania i decyzję, którą dana metryka ma wspierać. To oddziela dashboard użyteczny od ładnego zestawu wykresów.
-
-### Gdy tego zabraknie
-
-Bez tego każda liczba wymaga ręcznego tłumaczenia, a raport przestaje być podstawą decyzji.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Walka z krótkowzrocznością biznesu. W projektach cyfrowych (np. aplikacje mobilne, gry z mikropłatnościami, SaaS), zyski generowane są w długim ogonie. PM nie może pozwolić, aby Zarząd oceniał projekt po zyskach z "Pierwszego zakupu". Zrozumienie metryki LTV jest kluczowe w walce o finansowanie projektu na kolejne kwartały i dowodzenie, że inwestycja się opłaca.
+2. Zwiększanie LTV a nie obniżanie CAC. Zespoły często skupiają się na cięciu kosztów (np. taniej produkować reklamę, zatrudniać tańszych programistów). Lepszy PM skupi się na podnoszeniu LTV. Inicjuje projekty tzw. "Up-sellingu" (sprzedawania droższych pakietów) i ulepszania UX, aby zmniejszyć irytację klienta i tym samym zmniejszyć Churn (wskaźnik odejść). Utrzymanie lojalnego klienta przez miesiąc dłużej dramatycznie podnosi jego LTV.
+3. Ostrożne estymowanie LTV bez danych. W nowych projektach start-upowych "Lifetime Value" jest wróżeniem z fusów. Sponsorzy często mówią "Zakładamy, że klient zostanie z nami 5 lat, więc LTV to 6000 zł". Dobry PM kwestionuje takie założenia, dopóki z analityki (np. Mixpanel) nie spłyną twarde dane kohortowe pokazujące, jak szybko po instalacji aplikacji nowi użytkownicy zapominają o jej istnieniu i ją kasują.
 
 
 ## Gdzie to się pojawia

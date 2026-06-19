@@ -23,24 +23,27 @@ Przeniesienie ryzyka prawie zawsze wiąże się z kosztem (tzw. *risk premium*) 
 
 ## Przykład z projektu
 
-### Sytuacja
+### Wynajęcie Software House'u w celu uniknięcia kar za opóźnienia
 
-Migracja danych ma ruszyć w piątek, ale próbny eksport pokazuje duplikaty klientów, puste numery NIP i brak zgód marketingowych w 12% rekordów. „Mitigation: transfer” pomaga nazwać, czy to jeszcze ryzyko, już problem, blocker, czy temat do eskalacji.
+#### Krok 1: Identyfikacja ryzyka gigantycznych kar rządowych
+1. Urząd Miasta zdobywa dotację 10 milionów złotych ze środków Unii Europejskiej na stworzenie inteligentnego systemu sterowania oświetleniem w mieście (Smart City IoT).
+2. Urzędnik pełniący funkcję PM-a identyfikuje krytyczne ryzyko w umowie o dofinansowanie. "Jeśli system nie wejdzie do użytku przed 31 grudnia tego roku, Urząd Miasta musi oddać całe 10 milionów do funduszu unijnego oraz zapłacić milion złotych odsetek karnych" (Kary umowne).
+3. Wewnętrzny dział IT w Urzędzie (liczący 5 osób) nigdy nie budował systemów IoT. Ryzyko niedotrzymania tak sztywnego, śmiertelnego terminu (Deadlinu) jest przez PM-a wyceniane na Wysokie (95%). Próba zbudowania tego systemu siłami miejskich urzędników-informatyków jest w zasadzie gwarancją katastrofy i bankructwa. 
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wdrożenie strategii "Transfer" (Przeniesienie)
+1. PM, za zgodą Prezydenta Miasta, zamiast rekrutować do Urzędu nowych programistów i "łagodzić" (Reduce) to ryzyko powolnym kodowaniem, postanawia wdrożyć strategię **Przeniesienia (Transferu)**.
+2. Urząd ogłasza zewnętrzny przetarg (Outsourcing) na wykonanie tego oprogramowania pod klucz. Przetarg wygrywa renomowana, potężna firma IT specjalizująca się w systemach IoT (Software House), wyceniając prace na 8 milionów złotych.
+3. Kluczowym momentem w tej historii nie jest zatrudnienie firmy. Kluczowym momentem jest sporządzenie Umowy. Prawnicy wpisują do umowy twardą klauzulę z karą umowną: "Firma IT gwarantuje dostarczenie działającego kodu do 15 grudnia. W przypadku najmniejszego opóźnienia, to Firma IT zobowiązuje się na własny koszt pokryć karę 11 milionów złotych nałożoną przez fundusz unijny" (Klauzula Liability / Kary Umowne Back-to-Back). Firma IT, mając na pokładzie 50 specjalistów od sprzętu, akceptuje te warunki.
 
-1. PM wpisuje temat do RAID logu albo risk register z konkretnym ownerem.
-2. Zespół określa wpływ na termin, koszt i jakość danych.
-3. Ustalany jest trigger eskalacji, np. próg błędnych rekordów.
-4. Plan reakcji trafia do statusu, a nie zostaje w rozmowie na Slacku.
+#### Krok 3: Realizacja z odseparowanym ryzykiem
+1. Miesiąc przed wdrożeniem Firma IT wpada w potężne tarapaty kadrowe - odchodzi główny architekt. 
+2. Koszt i stres znalezienia zastępstwa nie dotyka jednak Urzędu Miasta. Firma IT ściąga do projektu trzech wybitnych konsultantów z Londynu, dopłacając im podwójną stawkę (z własnej kieszeni), bojąc się wiszącej nad nimi 11-milionowej kary. 
+3. System jest gotowy na czas. Urząd Miasta wypłaca dotację. Urząd zrzucił z siebie ciężar technicznego dowożenia, płacąc prowizję ("Premium") Software House'owi za to, że ten wziął całe ryzyko finansowe na swoją głowę.
 
-### Co to zmienia w pracy
-
-W praktyce hasło pomaga odróżnić potencjalne zagrożenie od problemu, który już boli projekt. Dobre użycie oznacza ownera, trigger eskalacji, plan reakcji i jasny wpływ na termin, koszt albo zakres.
-
-### Gdy tego zabraknie
-
-Bez tego zespół długo „monitoruje sytuację”, aż temat blokuje testy, start produkcyjny albo relację z klientem.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Płacenie za zrzucenie winy (Risk Premium). Transfer nie jest darmowy. Firma zewnętrzna z przykładu podniosła wycenę do 8 milionów złotych dlatego, że do podstawowego kosztu programistów (np. 5 milionów) doliczyła sobie tzw. "Premię za Ryzyko" (Risk Premium), za podpisanie tak brutalnej klauzuli odszkodowawczej. PM kupujący zewnętrzną integrację API albo usługę (np. zamiast stawiać własne serwery, kupuje hosting na AWS/Amazonie) nie płaci tylko za moc obliczeniową. Płaci również za "Święty Spokój" (SLA 99.9%), wiedząc że w przypadku pożaru, to prawnicy Amazona będą się o to martwić. Przeniesienie kosztuje.
+2. Kupowanie polis (Ubezpieczenia w IT). Transfer kojarzy się z budowlanką, ale występuje też powszechnie w świecie usług cyfrowych. Wiele korporacji deweloperskich podpisując kontrakty B2B z zagranicznymi bankami jest zmuszana do posiadania tzw. polisy "Cyper Liability Insurance". Przenoszą oni gigantyczne ryzyko zniszczenia danych klienta z "Naszego zysku operacyjnego jako agencji" na "Międzynarodowego ubezpieczyciela", który spłaci te miliony szkód za nich w razie poważnej katastrofy prawnej. To też jest książkowy "Transfer".
+3. Ryzyko rykoszetu na wizerunku (Reputation Risk). PM musi ostrzec swoich prezesów przed jednym wielkim nieporozumieniem. Da się oddelegować i przetransferować na partnera zewnętrznego koszty finansowe, naprawcze i procesy budowania. Ale _nie da się przetransferować kosztów utraty reputacji_. Jeśli bank wynajmie agencję PR do obsługi swoich klientów na Twitterze (Transfer zlecenia), i ta agencja wycieknie bazę prywatnych wiadomości, klienci zbojkotują sam Bank, a nie anonimową agencję bez twarzy. Wizerunek (Brand) zostaje naruszony w "Spółce Matce". Dlatego nie każde ryzyko da się zamknąć samym paragrafem w umowie.
 
 
 ## Gdzie to się pojawia

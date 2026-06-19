@@ -33,24 +33,24 @@ Dobry developer komunikuje ryzyka wcześnie. Jeśli wymaganie jest niejasne, int
 
 ## Przykład z projektu
 
-### Sytuacja
+### Przebudowa modułu płatności w sklepie internetowym
 
-W projekcie platformy self-service jest kilkanaście osób: biznes, UX, backend, frontend, QA, architektura, security i klient. „Developer” nie oznacza tytułu na slajdzie, tylko zestaw decyzji, odpowiedzialności i momentów, w których ta rola musi być dostępna.
+#### Krok 1: Włączenie zespołu na wczesnym etapie (Discovery)
+1. Klient zgłasza potrzebę dodania płatności Apple Pay.
+2. Zamiast (jako PM) samodzielnie zgadywać i wyceniać tę funkcję, PM zaprasza Senior Developera (Programistę) na spotkanie analityczne.
+3. Developer słucha wymagań biznesowych i natychmiast zauważa problem techniczny: "Nasza obecna wersja biblioteki koszyka nie obsługuje tego standardu. Musimy zacząć od podniesienia jej wersji, co potrwa 3 dni, a samo Apple Pay to kolejne 2 dni".
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wytwarzanie oprogramowania (Development)
+1. Developer nie jest jedynie "koderem". Pisze kod testowy (TDD), implementuje samą funkcję, a następnie organizuje "Code Review" z innym programistą, aby sprawdzić jakość napisanej logiki.
+2. Współpracuje z inżynierem QA, podpowiadając: "Zwróć uwagę na testy przy odrzuceniu karty, tam logika jest najtrudniejsza".
 
-1. Rola ma przypisany obszar odpowiedzialności w RACI.
-2. Zespół wie, które decyzje ta osoba może podjąć samodzielnie.
-3. Plan uwzględnia dostępność, zastępstwo i momenty akceptacji.
-4. Eskalacje trafiają do właściciela decyzji, a nie do „całego zespołu”.
+#### Krok 3: Zarządzanie długiem technicznym (Maintenance)
+1. Po udanym wdrożeniu Apple Pay, ten sam Developer zgłasza zadanie techniczne (Technical Debt) do backlogu: "Kod koszyka zrobił się bardzo skomplikowany, w następnym sprincie potrzebuję 1 dnia na refaktoryzację, by uniknąć problemów w przyszłości".
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia stanowisko w odpowiedzialność: wiadomo, jakie decyzje należą do tej roli, kiedy jest potrzebna i gdzie kończy się jej mandat. Bez tego projekt ma ludzi, ale nie ma właścicieli decyzji.
-
-### Gdy tego zabraknie
-
-Bez tego praca wygląda na obsadzoną, ale decyzje krążą między ludźmi i blokują delivery.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Traktowanie Developera jako partnera biznesowego, a nie "fabryki kodu". Jeśli programista rozumie **DLACZEGO** biznes czegoś chce (np. "Chcemy Apple Pay, bo tracimy 20% klientów na kasie z powodu frustracji"), sam zaproponuje optymalniejsze i tańsze rozwiązania technologiczne.
+2. Ochrona "czasu w strefie" (Flow state). PM nie powinien odrywać developera od kodowania 5 razy dziennie wiadomościami "Jaki status?". Komunikacja powinna być ustrukturyzowana (np. statusy podczas Daily, aktualizacje bezpośrednio w Jirze).
+3. Wspieranie w walce z długiem technicznym. Biznes (Sponsor/Klient) zawsze chce "nowych funkcji". Developer chce "czystego kodu". Rolą PM-a jest zbudowanie kompromisu i wytłumaczenie biznesowi, że brak czasu na techniczne poprawki (refaktoring) dzisiaj, doprowadzi do awarii systemu w czarny piątek (Black Friday).
 
 
 ## Gdzie to się pojawia

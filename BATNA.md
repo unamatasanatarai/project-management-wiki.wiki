@@ -22,23 +22,28 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Negocjacje drastycznej obniżki stawek (Rate Card) z kluczowym klientem
 
-Dostawca negocjuje obniżkę stawek z dużym klientem. BATNA to nie tupnięcie nogą, tylko policzona alternatywa: jaki projekt możemy wziąć zamiast tego kontraktu i przy jakim rabacie przestaje się opłacać zostawać.
+#### B — Best (Najlepsza)
+1. Zespół zarządzający (PM, Sales, Zarząd) spotyka się przed twardymi negocjacjami z klientem, który żąda 25% rabatu grożąc odejściem do konkurencji.
+2. Zamiast panikować, zespół chłodno liczy i wybiera najkorzystniejszą, realistyczną opcję zapasową na rynku.
 
-### Jak to wygląda w praktyce
+#### A — Alternative (Alternatywa)
+1. Ustalenie, że zamiast zgadzać się na pracę poniżej progu rentowności, zespół 15 programistów może zostać płynnie przeniesiony na projekt wewnętrzny, który od roku czeka na zasoby.
+2. Obliczenie, że koszt zatrzymania zespołu bez projektu przez miesiąc (ławeczka/bench) jest o 10% niższy, niż praca na ujemnej marży przez cały rok.
 
-1. Powstaje minimalna marża to 22%.
-2. Alternatywny klient może kupić 60% capacity zespołu od kolejnego miesiąca.
-3. Poniżej ustalonej stawki dostawca ogranicza zakres wsparcia zamiast dopłacać do projektu.
+#### T — To a Negotiated (Dla Negocjowanego)
+1. Mając wyliczoną alternatywę, dostawca ma świadomość, że porozumienie z klientem na 25% rabacie jest po prostu matematycznie gorsze niż opcja zapasowa.
+2. Wyznaczenie twardego limitu w negocjacjach (Walk-away point) na poziomie maksymalnie 10% rabatu w zamian za podpisanie umowy na dłuższy okres.
 
-### Co to zmienia w pracy
+#### A — Agreement (Porozumienie)
+1. Jeśli klient odrzuca 10% rabatu, dostawca podaje rękę, grzecznie wycofuje się z rozmów i uruchamia przygotowaną wcześniej Najlepszą Alternatywę.
+2. Negocjatorzy nie blefowali — odrzucenie porozumienia nie oznacza katastrofy, bo firma wie dokładnie, co robić dalej.
 
-W praktyce hasło przesuwa rozmowę z prezentacji funkcji na decyzję zakupową klienta: problem, wartość, decydenci, timing i ryzyko braku działania. Dzięki temu sprzedaż wie, czy prowadzi realną szansę, czy tylko miłą rozmowę.
-
-### Gdy tego zabraknie
-
-Bez BATNA zespół akceptuje złą cenę, bo boi się utraty logo, a potem finansuje klienta własną marżą.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Nigdy nie uczestniczenie w negocjacjach kryzysowych (budżet, harmonogram), bez wcześniejszego określenia punktu "walk-away" ze swoimi przełożonymi.
+2. Przygotowanie planu demobilizacji zespołu przed spotkaniem (np. przygotowanie planu przekazania wiedzy), na wypadek gdyby klient rzeczywiście zdecydował się zerwać umowę.
+3. Budowanie świadomości w zespole projektowym, że "brak klienta" (odrzucenie toksycznego kontraktu) czasami jest lepszą decyzją projektową i biznesową niż uleganie presji.
 
 ## Gdzie to się pojawia
 

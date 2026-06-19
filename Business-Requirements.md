@@ -30,24 +30,24 @@ Z tych wymagań dopiero wynikają funkcje systemu, procesy, integracje i raporty
 
 ## Przykład z projektu
 
-### Sytuacja
+### Rozbudowa aplikacji bankowej o funkcję kredytów ratalnych
 
-Klient zamawia portal self-service i mówi: „użytkownik ma widzieć swoje dokumenty”. Dopiero po analizie wychodzi, że dla finansów są to faktury, dla prawnego umowy, a dla supportu załączniki do zgłoszeń. „Business Requirements” pomaga przełożyć tę niejasność na zakres, który da się zaprojektować, zbudować i odebrać.
+#### Krok 1: Zrozumienie celu biznesowego (Business Need)
+1. Użytkownik nie prosi o "nowy formularz" z konkretnymi polami, a biznes o "tabelę w bazie danych".
+2. Zarząd banku generuje pierwotne Business Requirement (BR): "Zwiększenie udziału banku w rynku kredytów e-commerce o 10% w ciągu dwóch kwartałów, poprzez udostępnienie funkcji mikropożyczek w koszykach popularnych sklepów internetowych."
 
-### Jak to wygląda w praktyce
+#### Krok 2: Dekompozycja na procesy i ograniczenia
+1. Z głównego celu wywodzą się podrzędne wymagania biznesowe m.in.: "Proces przyznania limitu w sklepie nie może trwać dłużej niż 3 minuty" lub "Bank musi zachować zgodność z ustawą o antypraniu brudnych pieniędzy (AML) w 100% zapytań."
+2. Business Requirements nie dyktują jednak konkretnego rozwiązania technologicznego (np. jakiego API użyją programiści) — wskazują na cel biznesowy i twarde zasady prawne/rynkowe.
 
-1. BA zapisuje konkretny element backlogu zamiast ogólnej potrzeby klienta.
-2. PO dopisuje kryteria akceptacji i przypadki brzegowe.
-3. QA na tej podstawie tworzy scenariusze testowe.
-4. PM widzi, czy temat zmienia zakres release’u albo wymaga CR-u.
+#### Krok 3: Walidacja rozwiązania ze środowiskiem (Traceability)
+1. Zespoły IT z czasem dekomponują to zadanie na setki "User Stories" i zadań technicznych.
+2. Każde, nawet najmniejsze zadanie tworzone dla programistów, np. "Ustawienie koloru czerwonego błędu w formularzu" musi być zakotwiczone w wyjściowych wymaganiach biznesowych (Macierz Śledzenia Wymagań — Traceability Matrix). Inaczej oznacza to, że tworzony jest produkt niezgodny z celem na start.
 
-### Co to zmienia w pracy
-
-Po takim przykładzie wiadomo, gdzie kończy się luźna potrzeba klienta, a zaczyna zakres możliwy do zaprojektowania, przetestowania i odebrania. Hasło działa jak filtr na niejasności: wymusza dopisanie wyjątków, kryteriów i odpowiedzialności zanim praca trafi do developmentu.
-
-### Gdy tego zabraknie
-
-Bez tego zespół buduje różne interpretacje tej samej potrzeby, a UAT zamienia się w listę odkrytych dopiero teraz założeń.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Agresywne zwalczanie podawania gotowych rozwiązań pod przykrywką wymagań biznesowych (np. gdy interesariusz biznesowy pisze: "Wymaganie: Stwórzcie w systemie 3 przyciski w kolorze niebieskim"). PM wymusza użycie formatu: "Jaki biznesowy problem rozwiązują te przyciski?".
+2. Zatrudnienie dedykowanego Analityka Biznesowego (BA), którego jedynym celem w fazie przedprojektowej jest przekuwanie mętnych pomysłów prezesów na precyzyjne dokumenty Business Requirements Document (BRD).
+3. Podpisywanie BRD formalnym dokumentem "Sign-off" — zabezpieczenie, by w połowie trwania projektu dział sprzedaży nagle nie uznał, że celem było coś zupełnie innego (niż kredyty e-commerce).
 
 
 ## Gdzie to się pojawia

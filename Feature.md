@@ -31,24 +31,24 @@ Feature nie powinien być tylko techniczną pracą wewnętrzną, chyba że jej w
 
 ## Przykład z projektu
 
-### Sytuacja
+### Wdrażanie systemu do zamawiania jedzenia online
 
-Klient zamawia portal self-service i mówi: „użytkownik ma widzieć swoje dokumenty”. Dopiero po analizie wychodzi, że dla finansów są to faktury, dla prawnego umowy, a dla supportu załączniki do zgłoszeń. „Feature” pomaga przełożyć tę niejasność na zakres, który da się zaprojektować, zbudować i odebrać.
+#### Krok 1: Wymagania opisane jako zbiór technicznych zadań
+1. Product Owner przynosi do zespołu listę zadań (Tasks): "Dodać tabelę w bazie danych do geolokalizacji", "Zbudować endpoint API do Google Maps", "Zrobić UI z mapką w aplikacji mobilnej".
+2. Programiści widzą tylko izolowane zadania techniczne i nie rozumieją, po co właściwie to robią. Jeden robi bazę, drugi UI, ale nikt nie dba o to, by te kawałki do siebie pasowały biznesowo.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Zamiana zadań w "Feature" (Funkcjonalność)
+1. PO zmienia podejście i grupuje te zadania w jeden, zrozumiały biznesowo "Feature": "Śledzenie kuriera na żywo (Live Order Tracking)".
+2. Zespół nagle widzi szerszy obraz. Celem nie jest "tabela w bazie", celem jest to, by klient na mapie widział nadjeżdżającą pizzę.
 
-1. BA zapisuje konkretny element backlogu zamiast ogólnej potrzeby klienta.
-2. PO dopisuje kryteria akceptacji i przypadki brzegowe.
-3. QA na tej podstawie tworzy scenariusze testowe.
-4. PM widzi, czy temat zmienia zakres release’u albo wymaga CR-u.
+#### Krok 3: Release dający wartość klientowi
+1. Feature składa się z 10 małych User Stories rozrzuconych po 2 sprintach.
+2. Po ich ukończeniu "Feature" zostaje "zapalone" (wydane) dla użytkowników. Klient widzi nową wartość (Śledzenie kierowcy), a biznes widzi spadek telefonów do restauracji z pytaniem "gdzie jest moje zamówienie".
 
-### Co to zmienia w pracy
-
-Po takim przykładzie wiadomo, gdzie kończy się luźna potrzeba klienta, a zaczyna zakres możliwy do zaprojektowania, przetestowania i odebrania. Hasło działa jak filtr na niejasności: wymusza dopisanie wyjątków, kryteriów i odpowiedzialności zanim praca trafi do developmentu.
-
-### Gdy tego zabraknie
-
-Bez tego zespół buduje różne interpretacje tej samej potrzeby, a UAT zamienia się w listę odkrytych dopiero teraz założeń.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Komunikowanie Feature'ów Sponsorom (Roadmapa). Zarząd i klienci rzadko interesują się "User Stories" czy "Taskami". Kiedy pytają "Co dowieziecie w Q3?", oczekują listy Feature'ów (np. "Płatność BLIK-iem", "Śledzenie zamówienia", "Logowanie odciskiem palca").
+2. Unikanie "Feature Creep" (Pełzanie Zakresu). Gdy "Feature" to "Zarządzanie Użytkownikami", klient często ma tendencję do dorzucania tam w nieskończoność nowych "fajnych" pomysłów (np. awatary 3D, statusy online). Rolą PM-a jest twarde "zamrożenie" definicji Feature'a w MVP i ucięcie dyskusji: "To wykracza poza definicję tej funkcji w tym wydaniu".
+3. Tzw. "Feature Toggles" (Zarządzanie flagami). Jeśli Feature jest duży, zespól wdraża go produkcyjnie fragmentami, ale używa techniki w kodzie, by go ukryć przed klientem końcowym (tzw. Feature Flag), aż wszystkie kawałki będą gotowe i działające jako biznesowa całość.
 
 
 ## Gdzie to się pojawia

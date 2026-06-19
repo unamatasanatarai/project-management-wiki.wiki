@@ -31,23 +31,24 @@ Backlog nie powinien rosnąć bez końca. Stare, nieaktualne lub niskowartościo
 
 ## Przykład z projektu
 
-### Sytuacja
+### Zarządzanie zakresem nowej wersji aplikacji lojalnościowej dla sieci kawiarni
 
-W projekcie portalu klienta backlog jest jedyną kolejką pracy, a nie koszem na wszystkie życzenia. Trafiają tam błędy, user stories, usprawnienia i długi techniczne, ale każdy element musi mieć wartość, priorytet i właściciela.
+#### Krok 1: Zbieranie i strukturyzowanie (Grooming)
+1. Product Owner (PO) zbiera wszystkie prośby od marketingu, np. "Chcemy wirtualne zdrapki" lub "Chcemy, by powiadomienia brzmiały śmieszniej".
+2. Zamiast wrzucać wszystko od razu do programistów, PO zapisuje je w Product Backlogu jako ustrukturyzowane User Stories (np. "Jako klient, chcę otrzymać powiadomienie PUSH blisko kawiarni, aby...").
 
-### Jak to wygląda w praktyce
+#### Krok 2: Priorytetyzacja (Ranking)
+1. Przepełniony backlog to martwy backlog. PO regularnie (np. raz w tygodniu) przegląda listę i ustawia najważniejsze zadania biznesowe na samej górze.
+2. Elementy z dołu listy (tzw. "nice-to-have" albo "kiedyś zrobimy") pozostają celowo bardzo ogólnikowe, by nie marnować czasu na opisywanie czegoś, co może nigdy nie wejść do produkcji.
 
-1. PO odrzuca wpis „poprawić dashboard” i rozbija go na konkretne potrzeby użytkownika.
-2. Bug produkcyjny ma wyższy priorytet niż kosmetyczna zmiana etykiety.
-3. Element bez kryteriów akceptacji nie wchodzi do sprint planningu.
+#### Krok 3: Refinement i Przekazanie do realizacji (Sprint Backlog)
+1. Zadania z samego szczytu (Top of the Backlog) są rozbijane na mniejsze, precyzyjne części, opatrzone Kryteriami Akceptacji i makietami.
+2. Podczas planowania (Sprint Planning) zespół wybiera te świetnie opisane zadania i przenosi je do tzw. Sprint Backlogu, blokując je przed wszelkimi zmianami w trakcie trwania iteracji.
 
-### Co to zmienia w pracy
-
-Po takim przykładzie wiadomo, gdzie kończy się luźna potrzeba klienta, a zaczyna zakres możliwy do zaprojektowania, przetestowania i odebrania. Hasło działa jak filtr na niejasności: wymusza dopisanie wyjątków, kryteriów i odpowiedzialności zanim praca trafi do developmentu.
-
-### Gdy tego zabraknie
-
-Bez higieny backlogu zespół pracuje nad tym, kto najgłośniej poprosi, a nie nad największą wartością.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Wyrobienie w interesariuszach nawyku, że "jeśli czegoś nie ma w backlogu, to znaczy, że to nie istnieje". Zapobiega to omijaniu kolejki przez tzw. "prośby mailowe do programistów".
+2. Bronienie zespołu technicznego przed pracą nad słabo opisanymi elementami (pilnowanie zasady "Definition of Ready").
+3. Świadome i asertywne "ubijanie" starych zadań — jeśli dane usprawnienie leży na dnie backlogu przez 2 lata, PO powinien mieć odwagę po prostu je trwale usunąć.
 
 ## Gdzie to się pojawia
 

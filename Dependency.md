@@ -30,24 +30,25 @@ Dependency bez ownera jest tylko nadzieją, że ktoś coś dowiezie.
 
 ## Przykład z projektu
 
-### Sytuacja
+### Zarządzanie zależnościami w budowie portalu pracowniczego
 
-Release aplikacji mobilnej musi wejść przed kampanią marketingową 1 października. Backend zależy od dostawcy płatności, QA potrzebuje regresji, a publikacja w sklepie może zająć kilka dni. „Dependency” pokazuje, czy data jest realnym planem, czy tylko życzeniem w roadmapie.
+#### Krok 1: Identyfikacja ukrytej zależności (Cross-team Dependency)
+1. Zespół A (wewnętrzny) ma zbudować aplikację mobilną do składania wniosków urlopowych przez pracowników. Zobowiązuje się oddać projekt w maju.
+2. Pod koniec kwietnia PM dowiaduje się od programistów, że aplikacja jest gotowa wizualnie, ale "nie możemy się zalogować", bo brakuje im kluczy API do głównego systemu autoryzacji (Active Directory).
+3. Systemem autoryzacji zarządza Zespół B (zewnętrzny vendor od infrastruktury). Ten zespół ma własny plan pracy i integracja jest u nich zaplanowana na... październik.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Mapowanie i wizualizacja problemu
+1. Projekt aplikacji mobilnej staje w miejscu. Kosztował 200 tys. PLN, ale bez logowania jest bezwartościowy. Zmaterializowało się ryzyko wynikające z niezidentyfikowanej Zależności (Dependency).
+2. Aby uniknąć takich sytuacji w przyszłości, PM zaczyna rysować na tablicy wszystkie połączenia przed startem projektu. Kto jest przed nami (Predecessor)? Kto jest po nas (Successor)?
 
-1. PM układa kolejność prac i zależności między zespołami.
-2. Tech lead wskazuje zadania, których nie da się prowadzić równolegle.
-3. QA rezerwuje czas na regresję i poprawki po testach.
-4. Sponsor widzi, który termin jest buforem, a który punktem bez odwrotu.
+#### Krok 3: Twarde zarządzanie oczekiwaniami
+1. W nowym podejściu, PM idzie do Sponsora i mówi: "Zbudujemy Wam aplikację w maju, ale pod twardym warunkiem (Assumption/Dependency), że do 10 kwietnia Zespół B dostarczy nam środowisko testowe logowania".
+2. W ten sposób odpowiedzialność za opóźnienie wynikające z winy kogoś innego jest przerzucona z powrotem na całą organizację.
 
-### Co to zmienia w pracy
-
-W praktyce hasło porządkuje czas: pokazuje zależności, zapas, kolejność prac i momenty, w których opóźnienie staje się widoczne. Dzięki temu plan nie jest tylko datą w prezentacji, ale narzędziem sterowania delivery.
-
-### Gdy tego zabraknie
-
-Bez tego projekt wygląda dobrze na osi czasu, ale opóźnia się przez zależności, których nikt nie nazwał na etapie planowania.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Rysowanie tzw. "Dependency Board" lub używanie mapowania zależności (np. czerwone nitki w Jira/Miro). Każdy zespół zwinny musi wiedzieć, kiedy ich praca blokuje kogoś z zewnątrz.
+2. Zrozumienie rodzajów zależności. Należy odróżnić zależność twardą/logiczną ("Nie zbuduję dachu, póki nie wylejesz fundamentów") od zależności zasobowej ("Nie zbuduję drugiej ściany, bo ten sam jeden jedyny majster maluje akurat płot"). Tę drugą da się rozwiązać, zatrudniając drugiego pracownika.
+3. Komunikacja "Hand-off" (Przekazania pałeczki). PM musi upewnić się, że Zespół B wie, że to od nich zależy los Zespołu A. Często zespoły platformowe/infrastrukturalne nie mają pojęcia, że blokują swoim opóźnieniem wielomilionowy projekt strategiczny.
 
 
 ## Gdzie to się pojawia

@@ -22,24 +22,28 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Zdobywanie pierwszych klientów na nowe narzędzie marketingowe za pomocą LinkedIn
 
-Firma sprzedaje platformę SaaS do sieci usługowej. Użytkownicy chcą krótszej obsługi zgłoszeń, CFO pyta o zwrot z inwestycji, IT wymaga SSO, a COO będzie podpisywał umowę. „CARE” pomaga prowadzić sprzedaż przez realny proces decyzyjny, nie przez samo demo produktu.
+#### C — Connect (Łącz się)
+1. Account Manager nie wysyła "zimnych maili" z załącznikiem ołowianej oferty. Zamiast tego zaprasza do sieci (Connect) dyrektorów marketingu.
+2. Wysyła zaproszenie z odwołaniem do kontekstu: "Pani Kasiu, widziałem Pani wczorajszą prelekcję o trudnościach w raportowaniu. Bardzo rezonuje z tym, nad czym obecnie pracujemy."
 
-### Jak to wygląda w praktyce
+#### A — Answer (Odpowiadaj na problemy)
+1. Gdy potencjalny klient narzeka na branżowej grupie dyskusyjnej, że ma problem z analityką danych, handlowiec oferuje konkretną, darmową wskazówkę (rozwiązanie).
+2. Buduje obraz eksperta (Trusted Advisor), a nie akwizytora, który chce wcisnąć swój produkt za wszelką cenę.
 
-1. Handlowiec mapuje decydentów, kryteria wyboru i ryzyka zakupu.
-2. Pre-sales wiąże funkcje produktu z problemem klienta.
-3. Customer success sprawdza, czy obietnice da się utrzymać po wdrożeniu.
-4. Następny krok ma właściciela, datę i oczekiwany rezultat.
+#### R — Respect (Szanuj czas i relacje)
+1. Handlowiec szanuje przestrzeń rozmówcy. Jeśli klient odpowiada: "Mamy już narzędzie i nie mamy budżetu", to akceptuje to bez wysyłania 5 kolejnych follow-upów typu "A jednak?".
+2. Skupienie się na miękkiej budowie wizerunku eksperta na przyszłość, ponieważ ci klienci za pół roku mogą szukać nowego dostawcy.
 
-### Co to zmienia w pracy
+#### E — Engage (Angażuj długoterminowo)
+1. Komentowanie i udostępnianie treści publikowanych przez interesariuszy, budowanie powolnego zaufania.
+2. Celem nie jest sprzedaż na pierwszym spotkaniu, tylko sprowokowanie sytuacji, w której klient w końcu sam mówi: "Właśnie, ty się na tym znasz, możecie nam z tym pomóc?".
 
-W praktyce hasło przesuwa rozmowę z prezentacji funkcji na decyzję zakupową klienta: problem, wartość, decydenci, timing i ryzyko braku działania. Dzięki temu sprzedaż wie, czy prowadzi realną szansę, czy tylko miłą rozmowę.
-
-### Gdy tego zabraknie
-
-Bez tego rozmowa schodzi na funkcje produktu, a nie na problem, budżet, ryzyko decyzji i realną ścieżkę zakupu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Współpraca ze sprzedażą poprzez przygotowanie "Case Studies", z których handlowiec może merytorycznie korzystać (Answer) w sieci, rozwiązując problemy klientów za pomocą realnych danych.
+2. Chronienie eksperckiego czasu zespołu technicznego — dopóki metoda "CARE" nie wygeneruje oficjalnego leada z budżetem (zakwalifikowanego w BANT), nie marnujemy godzin architektów na przedsprzedaż.
+3. Budowanie spójności komunikacji między tym, jak firma "sprzedaje wiedzę" w Internecie, a tym jak prowadzi potem faktyczne spotkania inicjujące projekt.
 
 
 ## Gdzie to się pojawia

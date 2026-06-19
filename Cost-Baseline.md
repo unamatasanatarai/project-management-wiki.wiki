@@ -22,24 +22,25 @@ Po zatwierdzeniu przez sponsora linia zostaje zamrożona. Graficznie Cost Baseli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Śledzenie wydatków w projekcie budowy portalu B2B
 
-Budżet 900 tys. zł zostaje rozłożony w czasie: analiza 80 tys., development 520 tys., testy 180 tys., wdrożenie 70 tys., rezerwa na znane ryzyka 50 tys. Cost baseline pozwala sprawdzić w maju, czy projekt zużywa pieniądze zgodnie z planem, a nie dopiero na końcu.
+#### Krok 1: Stworzenie planu bazowego (Baseline)
+1. Zespół szacuje całkowity koszt budowy portalu na 500 000 PLN.
+2. PM nie zostawia tej kwoty jako jednej liczby, lecz rozkłada ją na miesiące, tworząc "Cost Baseline" (krzywą kosztów - S-Curve).
+3. Plan zakłada: Styczeń (Analiza) - 50 tys., Luty (Design) - 100 tys., Marzec (Development) - 200 tys., Kwiecień (Development) - 100 tys., Maj (Testy i Wdrożenie) - 50 tys.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Mierzenie rzeczywistych odchyleń (Actuals vs Baseline)
+1. Pod koniec lutego PM sprawdza faktury od podwykonawców. Okazuje się, że wydano już 200 tys. PLN (zamiast planowanych 150 tys. narastająco).
+2. PM nakłada "Actual Cost" na "Cost Baseline". Widzi nie tylko, że projekt wydał za dużo pieniędzy, ale też wie dokładnie, w którym miesiącu i na jakiej fazie (Design) nastąpiło odchylenie (Cost Variance).
 
-1. Powstaje arkusz kontroli kosztów.
-2. Powstaje forecast EAC/ETC.
-3. Powstaje rejestr CR-ów.
-4. Powstaje porównanie plan vs actual.
+#### Krok 3: Wyciągnięcie wniosków analitycznych (Forecasting)
+1. Skoro faza designu kosztowała dwukrotnie więcej niż zakładano, PM musi oszacować nowy całkowity koszt projektu na koniec (EAC - Estimate at Completion).
+2. PM idzie do sponsora z wykresem i mówi: "Zgodnie z naszym Cost Baseline, przekroczyliśmy budżet w fazie drugiej. Jeśli utrzymamy to tempo, projekt na koniec maja będzie kosztował 650 tys. PLN zamiast 500 tys. Musimy albo obciąć zakres w fazie Developmentu, albo zaakceptować nowy budżet".
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia rozmowę o pieniądzach w konkret: koszt bazowy, odchylenie, forecast, fakturę albo wpływ zmiany na marżę. Dzięki temu PM może ostrzec sponsora wcześniej, zamiast tłumaczyć przekroczenie po fakcie.
-
-### Gdy tego zabraknie
-
-Projekt wygląda statusowo dobrze, ale marża znika w drobnych zmianach, niedoszacowanych testach i niepilnowanych fakturach.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Twarde "zamrożenie" linii bazowej. Cost Baseline po podpisaniu przez sponsora nie może być potajemnie zmieniany przez PM-a, żeby "ukryć" przekroczenia. Każda zmiana Baseline'u wymaga oficjalnego dokumentu Change Request.
+2. Sprawdzanie nie tylko ile wydano, ale co za to zrobiono. Wydanie mniejszych pieniędzy niż zakładał Baseline (np. 100 tys. zamiast 150 tys. w lutym) nie oznacza automatycznego sukcesu – może to po prostu oznaczać, że programiści mają gigantyczne opóźnienie w pracy.
+3. Wizualizowanie kosztów za pomocą "S-Curve". Wykres krzywej "S" jest potężnym narzędziem w rozmowach z zarządem, pokazującym kumulację wydatków w czasie w sposób uświadamiający, że "najdroższy" etap w IT zawsze znajduje się w środku (Coding), a nie na początku.
 
 ## Gdzie to się pojawia
 

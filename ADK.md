@@ -22,24 +22,24 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Tworzenie firmowego asystenta wspierającego proces onboardingu pracowników
 
-Firma wdraża asystenta AI dla supportu. Model ma podpowiadać odpowiedzi, ale nie może sam obiecywać zwrotu pieniędzy, zmieniać statusu reklamacji ani cytować nieaktualnej procedury. „ADK” pokazuje, gdzie w rozwiązaniu jest kontrola, kontekst, test lub granica automatyzacji.
+#### A — Agent (Zdefiniowanie logiki i zachowań)
+1. Wykorzystanie gotowych szablonów z ADK do zdefiniowania roli agenta ("Jesteś pomocnym przewodnikiem HR dla nowych programistów").
+2. Podpięcie bota pod modele językowe (np. GPT-4, Claude) poprzez wbudowane w ADK standardowe złącza, bez konieczności pisania własnego kodu autoryzacji do API.
 
-### Jak to wygląda w praktyce
+#### D — Development (Rozwój i integracja środowiska)
+1. Użycie gotowych bibliotek z ADK (np. konektorów do Slacka i Microsoft Teams), aby agent mógł komunikować się z pracownikiem tam, gdzie ten aktualnie pracuje.
+2. Skonfigurowanie modułów narzędziowych wbudowanych w ADK, by asystent mógł autonomicznie zakładać konta w systemach Jira i GitHub po zaakceptowaniu regulaminów przez pracownika.
 
-1. Owner procesu określa, które decyzje zostają u człowieka.
-2. Zespół przygotowuje prompt, źródła kontekstu i zestaw testów jakości.
-3. Odpowiedzi modelu są logowane razem ze źródłami i poprawkami konsultanta.
-4. Ryzykowne przypadki trafiają do eksperta zamiast do automatycznej odpowiedzi.
+#### K — Kit (Zestaw narzędzi i zarządzanie pamięcią)
+1. Wykorzystanie dostarczonego w ramach ADK systemu "Vector Database", który pozwala agentowi pamiętać kontekst rozmów z pracownikiem sprzed kilku dni.
+2. Użycie wbudowanych mechanizmów kontroli (guardrails), uniemożliwiających agentowi dostęp do plików płacowych innych pracowników podczas wyszukiwania dokumentów firmowych.
 
-### Co to zmienia w pracy
-
-W praktyce hasło pokazuje, gdzie w rozwiązaniu AI jest kontekst, kontrola człowieka, test jakości i granica automatyzacji. To chroni przed pewnie brzmiącą odpowiedzią modelu, która nie ma oparcia w danych lub procedurze.
-
-### Gdy tego zabraknie
-
-Bez tego AI brzmi sprawnie, ale może działać poza procedurą, powielać błędy albo podejmować decyzje bez mandatu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Wybór odpowiedniego zestawu ADK na starcie projektu (np. LangChain, Microsoft AutoGen, LlamaIndex), bazując na kompetencjach zespołu developerskiego.
+2. Organizacja pracy w taki sposób, aby programiści nie pisali od zera funkcji pobocznych (np. historii konwersacji), a wykorzystywali w tym celu gotowe elementy z wybranego pakietu.
+3. Ścisła współpraca z działem Security w celu sprawdzenia, jak dany ADK obsługuje przesyłanie wrażliwych danych firmowych i czy spełnia normy bezpieczeństwa (np. RODO).
 
 
 ## Gdzie to się pojawia

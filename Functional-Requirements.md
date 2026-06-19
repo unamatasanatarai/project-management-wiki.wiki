@@ -30,24 +30,28 @@ Każde wymaganie funkcjonalne powinno mieć kontekst, warunki działania i kryte
 
 ## Przykład z projektu
 
-### Sytuacja
+### Budowa sklepu internetowego (Checkout) i "domyślające się" zespoły
 
-Klient zamawia portal self-service i mówi: „użytkownik ma widzieć swoje dokumenty”. Dopiero po analizie wychodzi, że dla finansów są to faktury, dla prawnego umowy, a dla supportu załączniki do zgłoszeń. „Functional Requirements” pomaga przełożyć tę niejasność na zakres, który da się zaprojektować, zbudować i odebrać.
+#### Krok 1: Wymagania ogólnikowe i brak precyzji
+1. Product Owner wpisuje do backlogu jedno zdanie z rozmowy z Klientem: "Klient chce, żeby użytkownik mógł kupić produkty za pomocą koszyka".
+2. Programiści budują koszyk. Koszyk pozwala dodać 10 000 produktów (serwer się zawiesza) i pozwala złożyć zamówienie na -5 sztuk produktu (bug).
+3. Na testach biznes łapie się za głowę: "Przecież nikt nie kupuje minus pięciu telewizorów! Dlaczego tego nie zablokowaliście?!". Programista odpowiada mitycznym zdaniem: "Nie było tego w wymaganiach".
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wprowadzenie Wymagań Funkcjonalnych (Functional Requirements)
+1. PM zatrzymuje prace i uczy zespół pisania twardych Wymagań Funkcjonalnych w oparciu o format "System MUSI...".
+2. Rozbijają ogólne "kupowanie z koszyka" na listę konkretnych reguł biznesowych:
+   - FR1: "System musi pozwalać na dodanie maksymalnie 99 sztuk tego samego produktu".
+   - FR2: "System musi zablokować przycisk 'Kup', jeśli użytkownik wprowadzi wartość ujemną".
+   - FR3: "System musi naliczyć darmową dostawę, jeśli suma produktów w koszyku przekroczy 200 PLN".
 
-1. BA zapisuje konkretny element backlogu zamiast ogólnej potrzeby klienta.
-2. PO dopisuje kryteria akceptacji i przypadki brzegowe.
-3. QA na tej podstawie tworzy scenariusze testowe.
-4. PM widzi, czy temat zmienia zakres release’u albo wymaga CR-u.
+#### Krok 3: Testowanie oparte na wymaganiach (Traceability)
+1. Testerzy (QA) nie "klikają po aplikacji na oślep", szukając błędów. Biorą listę FR (Functional Requirements) i dla każdego wymagania piszą przypadek testowy (Test Case).
+2. Sprawdzają: "Wpisuję -5 sztuk. System pozwala? Tak. Wymaganie FR2 niezaliczone". Odbiór systemu jest zero-jedynkowy, a nie oparty na opiniach.
 
-### Co to zmienia w pracy
-
-Po takim przykładzie wiadomo, gdzie kończy się luźna potrzeba klienta, a zaczyna zakres możliwy do zaprojektowania, przetestowania i odebrania. Hasło działa jak filtr na niejasności: wymusza dopisanie wyjątków, kryteriów i odpowiedzialności zanim praca trafi do developmentu.
-
-### Gdy tego zabraknie
-
-Bez tego zespół buduje różne interpretacje tej samej potrzeby, a UAT zamienia się w listę odkrytych dopiero teraz założeń.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Rozróżnienie Functional od Non-Functional. Wymaganie funkcjonalne mówi: "System pozwala zapłacić BLIKIEM". Wymaganie Niefunkcjonalne (NFR) mówi: "Ekran płatności ładuje się poniżej 2 sekund". PM musi pilnować, by w backlogu znalazły się oba te typy. W przeciwnym razie zespół dostarczy BLIKA (FR), który ładuje się 2 minuty (brak NFR).
+2. Unikanie słowa "intuicyjny". Klienci uwielbiają dyktować: "System ma być ładny i intuicyjny do obsługi faktur". To nie jest Wymaganie Funkcjonalne. PM zamienia to na konkret: "Wymaganie (FR): Generowanie PDFa z fakturą wymaga wykonania maksymalnie dwóch kliknięć ze strony Głównej". Da się to zaprojektować i udowodnić.
+3. Sprawdzanie Kompletności Wymagań (MECE - Mutually Exclusive, Collectively Exhaustive). PM weryfikuje pracę Analityka (BA) pytając o luki. Jeśli wymaganie mówi: "Rabat 10% przyda się dla koszyków powyżej 100 zł, a rabat 20% dla koszyków powyżej 200 zł". PM pyta: "A jaki rabat dla koszyka, który ma RÓWNO 200,00 zł?". Zamknięcie tej luki to istota zbierania Wymagań Funkcjonalnych.
 
 
 ## Gdzie to się pojawia

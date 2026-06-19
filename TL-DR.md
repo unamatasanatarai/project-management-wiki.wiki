@@ -22,24 +22,30 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Od ściany tekstu do snajperskiego komunikatu
 
-Zarząd firmy usługowej rozważa zakup platformy, outsourcing procesu albo budowę własnego narzędzia. Każda opcja ma inny koszt, wpływ na ludzi, ryzyko prawne i czas wdrożenia. „TL;DR” pomaga podjąć decyzję, która nie kończy się na wyborze technologii.
+#### Krok 1: Morderstwo przez elaborat (Brak TL;DR)
+1. Project Manager kończy miesięczny audyt problemów wydajnościowych z systemem produkcyjnym.
+2. Wysyła do Komitetu Sterującego (Zarządu) 5-stronicowego maila. Opisuje w nim metodykę analizy obciążeń bazy danych, zrzuty z logów z procesorów z datami awarii na przestrzeni 30 dni, wyliczenia skoków napięcia w serwerowni i na samym dole, w 45. akapicie prosi o budżet na nowy klaster serwerowy.
+3. Prezes otwiera maila w taksówce na telefonie, widzi nienaturalnie potężną ścianę tekstu. Przewija palcem w dół, denerwuje się, zamyka maila i oznacza jako "Do przeczytania później". Decyzja o zakupie serwerów, od której zależy życie firmy, jest zablokowana przez formatowanie wiadomości.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Kompresja do sedna sprawy (Wstawienie TL;DR)
+1. Ten sam PM zmienia taktykę. Pisze tego samego 5-stronicowego maila, załączając w nim niezbędną, techniczną "podkładkę" (Dla dyrektora technicznego, który może zechce sprawdzić logi).
+2. Na samej górze wiadomości, absolutnie najwyżej jak się da, pogrubioną czcionką wpisuje znacznik: **TL;DR**.
+3. Obok znacznika umieszcza jedno potężne zdanie: "**TL;DR: Brakuje nam mocy obliczeniowej. Jeśli nie wydamy 50 tys. PLN do środy na nowe serwery, w Black Friday zablokujemy się i stracimy ok. 2 mln PLN obrotu. Proszę o decyzję: Akceptacja wydatku (TAK/NIE)?**".
 
-1. Zespół opisuje opcje i kryteria decyzji.
-2. Prawny lub compliance wskazuje ograniczenia i wymagane zgody.
-3. Liderzy operacyjni oceniają wpływ na proces oraz ludzi.
-4. Decyzja dostaje plan wdrożenia, mierniki i właściciela.
+#### Krok 3: Błyskawiczna reakcja w 5 sekund
+1. Prezes w taksówce widzi TL;DR, które zajmuje mu dokładnie pół ekranu w telefonie. 
+2. Zrozumienie zajmuje mu 5 sekund. Odpowiada jednym słowem: "TAK. Kupować".
+3. PM ma decyzję i budżet do działania w ułamku czasu, a jeśli "Techniczni" będą mieli pytania, reszta 5-stronicowego maila nadal tam jest, pełniąc funkcję referencyjną pod spodem.
 
-### Co to zmienia w pracy
-
-W praktyce hasło pomaga podjąć decyzję organizacyjną z pełnym kontekstem: cel, ograniczenia prawne, wpływ na ludzi, koszt i sposób wdrożenia. Dzięki temu strategia nie kończy się na wyborze narzędzia.
-
-### Gdy tego zabraknie
-
-Bez tego organizacja może kupić narzędzie, ale nie zmienić procesu, odpowiedzialności ani sposobu mierzenia efektu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Executive Summary to nie to samo co TL;DR. Executive Summary ("Streszczenie menedżerskie") w dokumentach formalnych i ofertach przetargowych, to wciąż zazwyczaj strona-dwie eleganckiego tekstu A4 z ładnymi grafikami o "wizji rynkowej". **TL;DR (Too Long, Didn't Read)** jest o wiele bardziej agresywne. To informacja wyciśnięta z wody. Ma być tak brutalnie krótka, by odbiorca przeczytał ją jednym ruchem oka i zobaczył w niej twardy wektor – decyzję do podjęcia. TL;DR to najpotężniejsza broń operacyjna przy eskalacji do szczebla Dyrektor / VP / C-Level (Oni nie mają litości dla 30-stronicowych analiz).
+2. Technika "Co? Dlaczego? Decyzja" (What/Why/Action). Pisząc dobre TL;DR w mailach (Albo np. na karcie w Jirze, na kanałach konwersacyjnych Slack/Teams), powinieneś stosować zawsze 3 żelazne punkty:
+   - *Co się stało?* (Mamy awarię procesora w koszyku dla klienta).
+   - *Dlaczego ma cię to obchodzić?* (Nie możemy przyjmować płatności z Niemiec, kosztuje nas to 10k Euro na dobę).
+   - *Czego wymagam jako akcji?* (Sponsor musi zatwierdzić budżet na nadgodziny dla dev-opsów na już!).
+3. Zasada pierwszego akapitu (Odwrócona Piramida). Zapożyczone z dobrego, ostrego dziennikarstwa. Nie prowadź narracji w mailach eskalacyjnych chronologicznie, typu budowanie napięcia ("Pewnego dnia w serwerowni w Monachium wydarzyła się tragedia, od początku narastało obciążenie prądem na bramkach..."). Najważniejszą, najdroższą i krytyczną biznesowo sprawę kładź na samej górze w TL;DR. Resztę argumentacji chowaj niżej do swobodnej weryfikacji przez odbiorcę. PM szanujący czas Sponsora buduje zaufanie o wiele silniej niż PM, który produkuje perfekcyjne wypracowania.
 
 
 ## Gdzie to się pojawia

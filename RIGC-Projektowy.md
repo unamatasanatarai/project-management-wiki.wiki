@@ -22,24 +22,29 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Zabicie projektu "AI dla prestiżu", zanim spali budżet Innowacyjny
 
-Zarząd firmy usługowej rozważa zakup platformy, outsourcing procesu albo budowę własnego narzędzia. Każda opcja ma inny koszt, wpływ na ludzi, ryzyko prawne i czas wdrożenia. „RIGC (Projektowy)” pomaga podjąć decyzję, która nie kończy się na wyborze technologii.
+#### Krok 1: Rzucanie się na sztuczną inteligencję bez sensu biznesowego (Shiny Object Syndrome)
+1. Prezes zarządu po powrocie z konferencji uderza w stół: "Wszyscy wkoło mają AI! Musimy stworzyć model Machine Learning, który będzie przewidywał, kiedy zepsują się nam lodówki na magazynie (Predictive Maintenance)".
+2. PM i dyrektor IT zaczynają badać sprawę. Okazuje się, że lodówki psują się niezwykle rzadko (Znikomy Impact). Co gorsza, firma nie posiada ani jednego czujnika temperatury, a dane o naprawach to puste zeszyty u starszego mechanika (Brak danych).
+3. Gdyby PM przytaknął prezesowi bez twardej weryfikacji, zbudowałby model "Przewidujący awarię bez czujników" – z przepalonym budżetem i brakiem działania.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Chłodny prysznic z tablicą RIGC (Kwalifikacja Inicjatywy)
+1. PM zwołuje warsztaty z prezesem i inżynierem danych. Wyciąga twardą macierz oceny, czyli framework **RIGC**:
+   - **R (Relevant):** Czy problem psujących się lodówek blokuje cele firmy na ten rok? (Odpowiedź: Nie, naszą bolączką jest logistyka ciężarówek, a nie chłodnia).
+   - **I (Impactful):** Czy to rozwiązanie obniży koszty bardziej niż będzie kosztować? (Odpowiedź: Oszczędzimy 5 tys zł rocznie na mrożonkach, a zespół Data Science weźmie milion. Brak Impactu).
+   - **G (Grounded in Data):** Czy mamy na tyle bogate zbiory danych, by nakarmić AI? (Odpowiedź: Nie mamy żadnych czujników telemetrycznych, zeszyty mechanika są puste).
+   - **C (Compatible):** Czy nasza infrastruktura udźwignie ten system? (Odpowiedź: W piwnicy stoją serwery z lat 90-tych, AI musiałoby działać na kartkach).
 
-1. Zespół opisuje opcje i kryteria decyzji.
-2. Prawny lub compliance wskazuje ograniczenia i wymagane zgody.
-3. Liderzy operacyjni oceniają wpływ na proces oraz ludzi.
-4. Decyzja dostaje plan wdrożenia, mierniki i właściciela.
+#### Krok 3: Zabicie projektu i przeniesienie sił na prawdziwy problem
+1. PM zarysowuje wszystkie 4 obszary RIGC na Czerwono. Raport z warsztatów jest druzgocący. 
+2. Prezes akceptuje fakty: "Sztuczna Inteligencja do lodówek to przepalenie pieniędzy". 
+3. Analiza RIGC ujawniła jednak (w trakcie rozmów o ciężarówkach), że system "Inteligentnego Ofertowania Oszczędności Przewozowych (Dynamic Pricing)" ma ogromny potencjał, gotową historyczną bazę tysięcy zrealizowanych tras (Grounded in data) i uderza od razu w marżowość transportu (Impactful). Zespół rusza z sensownym projektem o ogromnej wartości zwrotu (ROI).
 
-### Co to zmienia w pracy
-
-W praktyce hasło pomaga podjąć decyzję organizacyjną z pełnym kontekstem: cel, ograniczenia prawne, wpływ na ludzi, koszt i sposób wdrożenia. Dzięki temu strategia nie kończy się na wyborze narzędzia.
-
-### Gdy tego zabraknie
-
-Bez tego organizacja może kupić narzędzie, ale nie zmienić procesu, odpowiedzialności ani sposobu mierzenia efektu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Data-Readiness (Grounded) to "Zabójca" projektów IT. 90% pomysłów biznesu na systemy Sztucznej Inteligencji i Analityki (Big Data) rozpada się na kroku "G" (Grounded in Data). Dyrektorzy zakładają, że "AI sobie jakoś to wymyśli". Brutalna praca PM-a przed formalnym rozpoczęciem projektu Data Science (Inicjacja), to tzw. Proof of Concept (PoC) na samych danych. Jeśli prosisz mnie o zbudowanie modelu rozpoznającego raka płuc, to ja PM najpierw zamrażam wydatki na programistów, wysyłam tam Analityka i pytam: "Pokaż mi fizycznie, w tym folderze, pliki JPEG z dziesięcioma tysiącami udokumentowanych, oznaczonych ręką lekarza prześwietleń, gdzie ten rak widnieje". Jeśli biznes rozkłada ręce mówiąc "Mamy tylko sto takich na mailu", wzywasz natychmiastowego zamknięcia projektu, bo maszyna nie będzie miała paliwa do nauki (Grounded failed).
+2. Walka z Impactem z księżyca (Weryfikacja I). Biznes ma tendencję do przeszacowywania wpływu zabawek informatycznych. "Dajmy AI, która będzie odpisywała na proste maile klientów z prośbą o reset hasła!". PM nakłada miarę na literę I (Impact): "Ile sekund pracy dziennie to oszczędzi jednemu pracownikowi Call Center?". Odpowiedź biznesu: "Jakieś 30 sekund dziennie na głowę". Jeśli ten Impact zestawi się z 5-miesięcznym wytwarzaniem oprogramowania AI, kosztem serwerów operacyjnych oraz wsparciem inżynierów przez 5 lat, system zwróci się firmie "ZA 400 LAT". Obowiązkiem PM-a jest zbudowanie twardego kalkulatora zwrotu (Business Case/ROI) by udowodnić literkę "I".
+3. Kompatybilność (Compatible) jako ochrona przed wyspami IT. Biznes bardzo chętnie wymyśla nowinki, nie znając ograniczeń architektury ("Kupmy ten super nowy moduł CRM z AI"). Rolą PM-a sprawdzającego (C - Compatible) jest przyprowadzenie na spotkanie Głównego Architekta firmy. Architekt patrzy i pyta: "Słuchajcie, to rozwiązanie świetnie rysuje wykresy, ale czy ma tzw. Otwarty Interfejs API? Nasz stary system księgowy akceptuje tylko pliki po sFTP. Jeśli nowa zabaweczka w chmurze nie potrafi połączyć się w rurze transferowej z sercem naszej firmy po staremu – ta wyspa nowości nie zadziała, będziemy musieli zatrudnić "przepisywacza" danych". Wiele niesamowitych, udanych technicznie projektów ląduje w szafie, bo system po prostu "nie połączył się z istniejącą resztą fabryki".
 
 
 ## Gdzie to się pojawia

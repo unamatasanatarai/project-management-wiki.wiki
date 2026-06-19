@@ -27,24 +27,27 @@ Typowe zadania przy przygotowaniu BAFO:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Ostatni etap przetargu na wdrożenie systemu CRM
 
-Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „BAFO” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+#### B — Best (Najlepsza)
+1. Dostawca analizuje wszystkie rundy dotychczasowych negocjacji i przygotowuje ofertę, która maksymalizuje wartość dla klienta (np. dorzuca w cenie szkolenia dla administratorów, z których początkowo zrezygnowano).
+2. Zespół schodzi z marżą do absolutnego, wcześniej zatwierdzonego przez zarząd minimum, wiedząc, że to decydujące starcie.
 
-### Jak to wygląda w praktyce
+#### A — And (I)
+1. Połączenie obietnicy wyjątkowej wartości z rygorystycznymi, nieprzekraczalnymi warunkami ramowymi umowy.
 
-1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
-2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
-3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
-4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+#### F — Final (Ostateczna)
+1. Oferta zostaje wysłana z jasnym komunikatem: "To jest nasz ostateczny scenariusz. Nie ma przestrzeni na dalsze ustępstwa cenowe ani rozszerzanie zakresu na tym etapie."
+2. Klient zostaje poinformowany, że próba dalszego targowania się oznacza wycofanie się dostawcy z przetargu.
 
-### Co to zmienia w pracy
+#### O — Offer (Oferta)
+1. Dokument posiada określoną datę ważności (np. "Oferta ważna do 15 grudnia").
+2. Wymaga prostej decyzji "Take it or leave it" (Bierzesz albo zostawiasz), zamykając wielomiesięczny cykl niekończących się pytań i poprawek.
 
-W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
-
-### Gdy tego zabraknie
-
-Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Twarda odmowa rozpoczęcia jakichkolwiek prac projektowych (np. "tylko zróbmy wstępny audyt"), dopóki BAFO nie zostanie oficjalnie i formalnie zaakceptowane przez klienta.
+2. Zapewnienie, że w dokumencie BAFO są jasno wypisane wszystkie "Wykluczenia z Zakresu" (Out of Scope), by klient nie oczekiwał funkcji odrzuconych w toku negocjacji.
+3. Ścisła kooperacja z działem prawnym, ponieważ BAFO nierzadko staje się bezpośrednio załącznikiem nr 1 do głównej umowy (Statement of Work).
 
 
 ## Gdzie to się pojawia

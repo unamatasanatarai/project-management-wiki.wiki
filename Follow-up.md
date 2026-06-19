@@ -27,24 +27,27 @@ Dobry follow-up powinien zawierać:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Zespół uzgadnia architekturę API i... wszyscy o tym zapominają
 
-W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Follow-up” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+#### Krok 1: Owocne spotkanie bez formalnego "zamknięcia"
+1. PM zorganizował długie, 2-godzinne spotkanie architektów firmy A (Dostawca) i firmy B (Klient). 
+2. Na spotkaniu używano tablicy (Whiteboard), uzgodniono formaty danych JSON i ustalono, że klient zmieni porty na zaporze firewall. Wszyscy wychodzą zadowoleni, piją kawę, podają ręce.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Katastrofa 2 tygodnie później
+1. Przychodzi faza integracji (Testy). Zespół PM-a wysyła zapytania, a system klienta odpowiada błędami "Timeout" (Zablokowane). 
+2. PM dzwoni z pretensjami do Architekta klienta. Architekt mówi: "Ale na tamtym spotkaniu przecież mówiliście, że wy zrobicie szyfrowanie ze swojej strony!". Zespół PM-a odpiera: "Nic takiego nie powiedzieliśmy!". Brak dowodów, zmarnowane 2 tygodnie pracy.
 
-1. PM wskazuje jednego właściciela decyzji po stronie klienta.
-2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
-3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
-4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+#### Krok 3: Wprowadzenie obowiązku zrobienia "Follow-upu"
+1. PM wprowadza twardą zasadę. Z każdego spotkania projektowego, z każdych ustaleń korytarzowych wychodzi "Follow-up" na maila do wszystkich uczestników.
+2. Po kolejnym spotkaniu, PM pisze w mailu z listą DW (CC): 
+   - "Potwierdzam podjęte decyzje: My szyfrujemy dane, Wy odblokowujecie port 443."
+   - "Action items: Jan Kowalski przekaże nam certyfikaty do piątku."
+3. Jeśli klient nie odpisze (co oznacza akceptację w kulturze korporacyjnej) i certyfikaty nie nadejdą, w piątek rano dostaje drugiego Follow-upa ("Hi Jan, just checking in on the certificates..."). Nikt nie ma wątpliwości, po czyjej stronie leży piłka (i odpowiedzialność).
 
-### Co to zmienia w pracy
-
-W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
-
-### Gdy tego zabraknie
-
-Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Czas ma znaczenie (SLA na Follow-up). Profesjonalny PM wysyła podsumowanie ustaleń w ciągu 2 do maksymalnie 24 godzin po spotkaniu, podczas gdy wszyscy mają jeszcze świeżą pamięć. Follow-up wysłany po 3 dniach wywoła wojnę pt. "przecież ja tam tego nie pamiętam".
+2. Krótko, w wypunktowaniach, używając "Action Items". PM nie pisze eseju "Jan powiedział to, Anna odpowiedziała tamto". Używa sekcji: Decyzje, Następne Kroki (kto robi co, do kiedy). Wzrok ma skanować maila i odnajdywać "termin do" oraz "odpowiedzialnego".
+3. Żelazna dokumentacja (CyA - Cover your A*s). Follow-up to darmowa tarcza ochronna na spotkaniu ze Sponsorem za 3 miesiące. Kiedy prezes zapyta: "Czemu to nie działa?", PM odkopuje Follow-up i pokazuje: "Brakowało decyzji z waszej strony od 12 marca, trzykrotnie wysyłaliśmy follow-up przypominający".
 
 
 ## Gdzie to się pojawia

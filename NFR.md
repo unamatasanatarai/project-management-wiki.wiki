@@ -31,24 +31,27 @@ NFR trzeba uwzględnić w estymacji. Nie są „dodatkiem technicznym”, tylko 
 
 ## Przykład z projektu
 
-### Sytuacja
+### Walka o szybkość systemu, kiedy funkcjonalności są już gotowe
 
-Klient zamawia portal self-service i mówi: „użytkownik ma widzieć swoje dokumenty”. Dopiero po analizie wychodzi, że dla finansów są to faktury, dla prawnego umowy, a dla supportu załączniki do zgłoszeń. „NFR” pomaga przełożyć tę niejasność na zakres, który da się zaprojektować, zbudować i odebrać.
+#### Krok 1: Zapomnienie o wymaganiach niefunkcjonalnych w fazie Designu
+1. Bank zleca zbudowanie nowej podstrony do przeglądania wyciągów z kart kredytowych. 
+2. Product Owner skupia się tylko na wymaganiach funkcjonalnych (FR): "Aplikacja musi pobrać PDF z bazy, aplikacja musi posiadać przycisk Wstecz, aplikacja musi filtrować po dacie". 
+3. Programiści budują to idealnie. Na testach z testerami wewnętrznymi wszystko działa (baza danych ma 10 wierszy dla testowego Jana Kowalskiego). Projekt "świeci się na zielono". 
 
-### Jak to wygląda w praktyce
+#### Krok 2: Zderzenie z rzeczywistością produkcyjną (Production Go-Live)
+1. Podstrona zostaje oddana dla miliona klientów banku na produkcję. 
+2. Gdy 10 000 osób po wypłacie wchodzi na stronę wyciągów, załadowanie pojedynczego dokumentu zajmuje 45 sekund z powodu niewydajnych zapytań SQL i źle ułożonej architektury chmurowej.
+3. Użytkownicy myślą, że strona wisi, klikają "Odśwież", system dostaje kolejny milion zapytań SQL i cały bankowy serwer pada w ciągu 10 minut. Klienci są wściekli i idą do mediów.
 
-1. BA zapisuje konkretny element backlogu zamiast ogólnej potrzeby klienta.
-2. PO dopisuje kryteria akceptacji i przypadki brzegowe.
-3. QA na tej podstawie tworzy scenariusze testowe.
-4. PM widzi, czy temat zmienia zakres release’u albo wymaga CR-u.
+#### Krok 3: Ratowanie sytuacji poprzez nadanie priorytetu NFR
+1. PM zwołuje sztab kryzysowy. Tłumaczy: "Dowieźliście to czego chciał klient (Funkcję pobierania PDF), ale nie zadbaliście o NFR, czyli o WYDAJNOŚĆ (Performance/Scalability)".
+2. Zespół wstrzymuje budowę nowych guzików. Wdrażają **NFR (Non-Functional Requirement)**, który od początku powinien brzmieć: "System musi wczytać wyciąg z konta w czasie poniżej 1.5 sekundy (NFR 1) przy jednoczesnym obciążeniu wynoszącym 20 000 zapytań na sekundę (NFR 2)".
+3. Programiści przepisują aplikację, dodając warstwę Cache, by odciążyć główną bazę danych. System staje się niezawodny, nie dzięki nowym funkcjom, a dzięki spełnieniu wymogów jakościowych NFR.
 
-### Co to zmienia w pracy
-
-Po takim przykładzie wiadomo, gdzie kończy się luźna potrzeba klienta, a zaczyna zakres możliwy do zaprojektowania, przetestowania i odebrania. Hasło działa jak filtr na niejasności: wymusza dopisanie wyjątków, kryteriów i odpowiedzialności zanim praca trafi do developmentu.
-
-### Gdy tego zabraknie
-
-Bez tego zespół buduje różne interpretacje tej samej potrzeby, a UAT zamienia się w listę odkrytych dopiero teraz założeń.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. NFRy jako sztywne filtry w "Definition of Done". Głównym zadaniem dobrego Scrum Mastera/PMa jest niedopuszczenie do sytuacji, w której NFR-y leżą w zakurzonej konfluencji obok projektu. Każdy NFR (Bezpieczeństwo, Szybkość, Skalowalność, Dostępność dla niepełnosprawnych WCAG) musi być punktem kontrolnym (Checkboxem) na każdym zadaniu (User Story). Jeśli strona logowania działa, hasła zapisują się do bazy (Funkcja spełniona), ale ładuje się 8 sekund w Chrome (NFR nie spełniony) - zadanie uważa się za niewykonane i cofa się je do poprawek.
+2. Zrozumienie kosztów NFR. Biznes często krzyczy "Chcemy, by system działał idealnie non-stop (High Availability) dla milionów ludzi!". PM musi wziąć NFR-y i zamienić je na cennik chmurowy. Musi wytłumaczyć dyrektorowi: "System działający 99.0% czasu kosztuje nas na Amazonie (AWS) 2000 zł miesięcznie. Jeśli chcecie spełnić NFR pod tytułem SLA na poziomie 99.999% i mieć backup w Japonii, to będzie nas kosztować 80 000 zł miesięcznie". NFR to koszt architektury sprzętowej (DevOps), a nie tylko darmowy dopisek dla programisty.
+3. Mierzalność (Brak luźnych haseł). Zapisanie NFR pod tytułem "Aplikacja musi być użyteczna" lub "System ma działać szybko" jest bezużyteczne i żaden programista tego nie podpisze, bo to pojęcia subiektywne. NFR musi być równie twardy co matematyka. Dobrze napisany NFR brzmi: "Nawigacja w menu głównym musi renderować się na ekranie w czasie poniżej 400 milisekund u 95% użytkowników sieci LTE na urządzeniach z systemem Android 10+". W ten sposób tester wie, gdzie i jak musi kliknąć stoper.
 
 
 ## Gdzie to się pojawia

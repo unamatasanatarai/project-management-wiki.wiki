@@ -33,24 +33,27 @@ Priorytety trzeba aktualizować. To, co było najważniejsze miesiąc temu, moż
 
 ## Przykład z projektu
 
-### Sytuacja
+### Odblokowanie "zamrożonego" zespołu poprzez wyrzucenie listy rzeczy Ważnych
 
-Klient zamawia portal self-service i mówi: „użytkownik ma widzieć swoje dokumenty”. Dopiero po analizie wychodzi, że dla finansów są to faktury, dla prawnego umowy, a dla supportu załączniki do zgłoszeń. „Prioritization” pomaga przełożyć tę niejasność na zakres, który da się zaprojektować, zbudować i odebrać.
+#### Krok 1: Syndrom "Wszystko jest Priorytetem 1" (Czyli nic nim nie jest)
+1. Zespół Product Managerów i 15 programistów tworzy ogromną platformę e-commerce. Wpadają w śmiertelną pętlę. W rejestrze zadań (Backlogu) w programie Jira zalega 400 zgłoszeń od biznesu. 
+2. Prezes oznaczając wszystkie nowe pomysły jako "Krytyczne" (Blokery). 
+3. Programiści otwierają rano komputer i nie wiedzą, co robić. Mają do wyboru: załatać awarię płatności (Ważne), wdrożyć nową grafikę na Święta (Ważne) oraz przepisać stary kod, o co prosi architekt (Ważne). Rozpoczynają pracę nad pięcioma zadaniami naraz. Efekt: Przez dwa miesiące zespół nie wydaje na rynek ani jednej nowej funkcjonalności (Zator Pracy / WIP Limit Exceeded). Wszyscy są zestresowani.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Użycie tarczy priorytetyzacyjnej (np. Matrycy Eisenhowera lub MoSCoW)
+1. Project Manager / Product Owner widzi zbliżającą się katastrofę. Zatrzymuje wytwarzanie oprogramowania na jeden dzień. Zwołuje zebranie całego biznesu i wjeżdża z twardym narzędziem **Priorytetyzacji**.
+2. Rysuje na tablicy twardy model **MoSCoW (Must, Should, Could, Won't)** i kładzie na stół całe 400 zadań. Mówi Prezesowi: "Możesz mieć dzisiaj 5 rzeczy z etykietą MUST (Musimy to mieć do piątku albo firma bankrutuje). Wszystko inne musi brutalnie spaść niżej w hierarchii, inaczej nie ruszymy z miejsca".
+3. Rozpoczyna się bolesna bitwa polityczna na argumenty (Koszt vs Wartość biznesowa).
 
-1. BA zapisuje konkretny element backlogu zamiast ogólnej potrzeby klienta.
-2. PO dopisuje kryteria akceptacji i przypadki brzegowe.
-3. QA na tej podstawie tworzy scenariusze testowe.
-4. PM widzi, czy temat zmienia zakres release’u albo wymaga CR-u.
+#### Krok 3: Matematyczne cięcie listy ("Odrzucenie")
+1. Biznes uświadamia sobie, że nowa animacja koszyka (Should have) to nie jest to samo co brak zysków z powodu awarii bramki płatniczej BLIK (Must have).
+2. PM ustawia w górnej linii Backlogu dokładnie 3 elementy do pracy na najbliższy tydzień, a 300 innych spycha z uśmiechem na sam dół listy ze statusem "Może kiedyś" (Won't have right now). 
+3. Zespół w końcu może odetchnąć. Widzi zaledwie trzy rzeczy do zrobienia na ekranie, skupia się i rozwiązuje je w ciągu zaledwie 3 dni. Uwolniono moc poprzez obcięcie "rozpraszaczy".
 
-### Co to zmienia w pracy
-
-Po takim przykładzie wiadomo, gdzie kończy się luźna potrzeba klienta, a zaczyna zakres możliwy do zaprojektowania, przetestowania i odebrania. Hasło działa jak filtr na niejasności: wymusza dopisanie wyjątków, kryteriów i odpowiedzialności zanim praca trafi do developmentu.
-
-### Gdy tego zabraknie
-
-Bez tego zespół buduje różne interpretacje tej samej potrzeby, a UAT zamienia się w listę odkrytych dopiero teraz założeń.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Priorytetyzacja WSJF (Weighted Shortest Job First) zamiast krzyku Prezesa. Młodzi PM-owie ulegają zjawisku HiPPO (Highest Paid Person's Opinion), polegającym na tym, że priorytetem jest zawsze to zadanie, o którym najgłośniej krzyczy na korytarzu najlepiej opłacany Dyrektor. Profesjonalny menedżer ucina tę patologię używając matematyki. Wdraża np. model priorytetyzacji WSJF z metodyki SAFe. Ocenia na chłodno "Koszt zwłoki" (Cost of Delay) i "Wielkość zadania" i oblicza punkty dla każdego zgłoszenia. Jeżeli zadanie dyrektora dostało matematycznie na tablicy "10 punktów", a mała naprawa defektu "50 punktów" – PM podejmuje decyzję o braku wdrożenia dla dyrektora, zdejmując z siebie odium emocjonalnej walki na rzecz żelaznego excela inwestycyjnego.
+2. Bezkarne odrzucanie przez RICE. Innym genialnym narzędziem dla PM-a, który boi się asertywnie zarządzać żądaniami Biznesu, jest wzór matematyczny RICE (Reach, Impact, Confidence, Effort). Kiedy marketing przybiega z wspaniałym pomysłem nowego banera na stronie internetowej, PM zadaje cztery proste pytania: "Do ilu ludzi to dotrze w miesiąc?" (Reach: np. 10 000). "Jaki będzie wpływ finansowy na jednego klienta?" (Impact: mały). "Jak bardzo jesteście na 100% pewni, że to zadziała?" (Confidence: 20%, "zgadujemy"). Na koniec PM pyta IT: "Ile czasu zajmie zrobienie tego?" (Effort: Pół roku). Wzór wypluwa beznadziejny, nizinny wskaźnik priorytetu dla pomysłu marketingu i eliminuje go "Sam z siebie" bez kłótni.
+3. Zasada Limitowania Zadań w Toku (WIP - Work in Progress). Nawet najlepsze poukładanie listy na "Ważne, Ważniejsze, Najważniejsze" nie zda egzaminu, jeśli nie pójdzie za nim twarda blokada wykonawcza z japońskiego systemu Kanban. PM musi nałożyć kaganiec na liczbę zadań, jakie ludzie fizycznie biorą na biurko. Nazywa się to WIP Limit. Jeżeli w zespole jest 5 programistów, limit zadań otwartych "In-Progress" wynosi sztywno na tablicy "5" (Jedno zadanie na głowę). Jeśli ktokolwiek (nawet zarząd) spróbuje wepchnąć w środek dnia szósty temat (szósty Priorytet Numer Jeden), PM twardo zatrzymuje tablicę i odpowiada: "Które z tych pięciu zadań mam ubić z serwera, uśmiercić i cofnąć, żeby zwolnić Wam miejsce w kolejce do wejścia?". To przenosi trudną decyzję biznesową z ramion PM-a z powrotem na ramiona nadpobudliwych żądań Zarządu.
 
 
 ## Gdzie to się pojawia

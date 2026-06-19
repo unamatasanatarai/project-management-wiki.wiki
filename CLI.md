@@ -22,24 +22,24 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Wdrażanie setek instancji serwerowych w chmurze AWS
 
-Portal klienta ma wysłać zamówienie do ERP, pobrać status płatności i pokazać klientowi numer przesyłki. Na demo wszystko można zasymulować, ale produkcja wymaga formatów danych, obsługi błędów, limitów i monitoringu. „CLI” pokazuje, który element techniczny trzeba doprecyzować.
+#### C — Command (Polecenie)
+1. Administrator DevOps nie używa myszki, by wyklikać ustawienia serwera w przeglądarce, lecz pisze w terminalu konkretne polecenie (Command).
+2. Polecenia te to specjalne programy (np. `aws ec2 run-instances`), które wykonują operację szybciej, niż trwa samo załadowanie interfejsu graficznego.
 
-### Jak to wygląda w praktyce
+#### L — Line (Linia)
+1. Instrukcje wprowadzane są sekwencyjnie w jednej Linii (Line) znaków.
+2. Można je ze sobą łączyć (np. za pomocą potoków `|` w Linuxie), przesyłając wynik z jednego programu do drugiego w ułamku sekundy.
 
-1. Architekt zapisuje kontrakt techniczny albo diagram przepływu danych.
-2. Developerzy uzgadniają formaty, kody błędów i retry.
-3. QA testuje przypadki brzegowe, a nie tylko ścieżkę szczęśliwą.
-4. DevOps dodaje monitoring, logi i alerty dla produkcji.
+#### I — Interface (Interfejs)
+1. Narzędzie staje się Interfejsem komunikacji pomiędzy człowiekiem a jądrem systemu operacyjnego.
+2. Wynik działania, jak np. lista załadowanych serwerów, jest zwracana wyłącznie w postaci surowego tekstu, gotowego do przetworzenia przez inne skrypty.
 
-### Co to zmienia w pracy
-
-W praktyce hasło przekłada technologię na kontrakt pracy: dane wejściowe, format, błędy, limity, bezpieczeństwo i odpowiedzialność systemów. Dzięki temu rozwiązanie jest możliwe do utrzymania, a nie tylko do pokazania w demo.
-
-### Gdy tego zabraknie
-
-Bez tego integracja działa w prezentacji, ale na produkcji zaczyna gubić dane, ukrywać błędy albo wymagać ręcznego ratowania.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Zachęcanie zespołu DevOps do budowania procesów na poziomie CLI (Command Line Interface), zamiast "wyklikiwania" ich w GUI, ponieważ CLI pozwala na pełną automatyzację (np. poprzez skrypty bash).
+2. Nie wchodzenie w mikrozarządzanie inżynierami pracującymi w CLI — z perspektywy nietechnicznego PM-a ekran terminala wydaje się chaotyczny, ale dla administratorów jest to najbezpieczniejsze narzędzie pracy.
+3. Wymaganie, by każde ustawienie konfiguracyjne serwera (zmienione przez CLI) zostało odzwierciedlone w plikach konfiguracyjnych (np. Terraform) i zapisane w repozytorium kodu.
 
 
 ## Gdzie to się pojawia

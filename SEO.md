@@ -22,24 +22,29 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Walka o bycie pierwszym w Google bez płacenia za reklamy
 
-Zespół promuje aplikację finansową dla małych firm. Pierwsze reklamy mają wysoki CTR, ale leady są słabe, bo komunikat trafia do osób ciekawych tematu, a nie do właścicieli firm z realnym problemem kosztowym. „SEO” pomaga poprawić segment, obietnicę, kreację albo CTA.
+#### Krok 1: Wybudowanie "Niewidzialnego Zamku" (Brak SEO)
+1. Duża firma prawnicza inwestuje 200 tys. złotych w nową, piękną stronę internetową zbudowaną na nowoczesnym frameworku (np. React).
+2. Są świetne animacje i wideo w tle, ale wszystkie usługi ("Rozwody", "Spadki") to jednowyrazowe hasła wrzucone jako obrazki (grafiki), a nie czysty tekst.
+3. Kiedy klient wpisuje w Google "Prawnik rozwodowy Warszawa", na pierwszym miejscu pojawia się brzydka strona konkurencji z lat 90., a wspaniały nowy portal jest na siódmej stronie wyników wyszukiwania (Gdzie nikt nie zagląda). Właściciele muszą płacić tysiące złotych miesięcznie za płatne reklamy (Google Ads), aby ktoś ich znalazł.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Interwencja i techniczna optymalizacja (Technical SEO)
+1. PM zatrudnia agencję / specjalistę **SEO**. 
+2. Specjalista mówi: "Google nie ma oczu. Nie widzi animacji. Widzi kod i powiązania semantyczne". 
+3. PM zleca programistom tzw. "Optymalizację techniczną" (Technical SEO):
+   - Zamieniają obrazkowe tytuły usług na tekstowe nagłówki kodowane z hierarchią (Tagi H1 i H2 w HTML-u).
+   - "Odchudzają" gigantyczne filmy do lekkich, ułamkowych plików, by strona wczytała się w 1 sekundę na komórce (Dla wyszukiwarek czas wczytywania to krytyczny czynnik przyznawania punktów rankingowych).
+   - Tworzą "Przyjazne linki" – zamiast `kancelaria.pl/?page=45` mamy czytelne dla maszyny `kancelaria.pl/uslugi/prawo-rodzinne-warszawa`.
 
-1. Marketer zapisuje hipotezę komunikatu i grupę odbiorców.
-2. Powstają dwa warianty kreacji z różnym argumentem wartości.
-3. Landing page ma jedno główne CTA i mierzoną konwersję.
-4. Po tygodniu zespół porównuje koszt leada, jakość leadów i wpływ na sprzedaż.
+#### Krok 3: Tworzenie i optymalizacja treści (Content SEO)
+1. Po naprawie "fundamentów technicznych", kancelaria zaczyna regularnie publikować specjalistyczne, unikalne i długie artykuły prawnicze. Odpowiada na w nich na pytania najczęściej zadawane przez internautów (np. "Ile kosztuje rozwód w 2024 roku?").
+2. Po 6 miesiącach strona kancelarii naturalnie (bez płacenia ani grosza za reklamę), wskakuje na pierwszą pozycję w wynikach organicznych.
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia pomysł kreatywny w sprawdzalny element kampanii: segment, komunikat, kreację, CTA lub miernik. Dzięki temu zespół nie ocenia reklamy gustem, tylko wpływem na zachowanie odbiorcy.
-
-### Gdy tego zabraknie
-
-Bez tego kampania może generować kliknięcia, ale nie wyjaśniać wartości produktu ani nie dostarczać leadów dla sprzedaży.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Traktowanie wymagań SEO jako blokerów wdrożeniowych (Definition of Done). Bardzo częsty błąd popełniany przez PM-ów zajmujących się tworzeniem portali to "Zrobić SEO na koniec" lub oddać je specom od marketingu z zastrzeżeniem "my tu tylko kodujemy". Dobry PM wie, że techniczne reguły SEO (czyste URL-e, szybkość działania, mapa strony, tzw. Server-Side Rendering) to wymagania niefunkcjonalne (NFR), które muszą zostać "wbite" w projekt od pierwszego Sprintu. Wdrożenie portalu, który łamie reguły Google i poprawianie tego "Później", często wiąże się z przepisaniem 60% architektury po kosztach rzędu setek tysięcy złotych.
+2. Zabezpieczenie przed tzw. "Kanibalizacją" podczas odświeżania systemów (Platform Migration/Redesign). Jeśli jako PM prowadzisz projekt odświeżenia portalu firmy, która istnieje od 10 lat, ma dobrą pozycję w Google i wymieniasz stary system (CMS) na nowy. UWAGA: To jest moment, w którym firmy bankrutują z dnia na dzień. Jeśli na nowej stronie usuniesz stare podstrony i nie narzucisz zespołowi wymogu zrobienia tz. "Twardych Przekierowań Serwerowych (Redirect 301)" ze starych linków na nowe, dla Google wasza firma zniknie z sieci, tracąc dorobek dziesięciu lat. PM w projektach "Redesignu WWW" musi mieć w budżecie kilkadziesiąt roboczogodzin na tzw. "Mapowanie URL-i" zabezpieczających dorobek SEO.
+3. Kwalifikowanie wskaźników Core Web Vitals (CWV). Obecne algorytmy Google opierają swój ranking SEO w wielkiej mierze na CWV, czyli wskaźnikach szybkości ładowania oraz stabilności ekranu na komórkach, które dla wyszukiwarki są "wyznacznikiem dobrego UX". PM nie może przyjąć aplikacji webowej od zespołu programistycznego, jeśli wyniki z darmowego narzędzia (np. Google PageSpeed Insights) na komórce dają 30 punktów na 100. Wymuś testowanie tych metryk (LCP, FID, CLS) przed wejściem na produkcję.
 
 
 ## Gdzie to się pojawia

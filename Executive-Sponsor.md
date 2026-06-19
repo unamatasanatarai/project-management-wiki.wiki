@@ -28,24 +28,26 @@ Typowe zadania Executive Sponsora:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Wdrażanie systemu do oceny pracowniczej w niechętnej organizacji
 
-W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Executive Sponsor” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+#### Krok 1: Projekt napotyka na "Ścianę z Gąbki" (Opór operacyjny)
+1. Dział HR (na czele z PM-em) wdraża w firmie nowy system ocen rocznych. Koszt to 2 mln PLN.
+2. PM rozsyła maile do dyrektorów logistyki, sprzedaży i produkcji z prośbą o wypełnienie matryc kompetencji.
+3. Nikt nie odpisuje na maile. Dyrektor sprzedaży dzwoni do PM-a i mówi: "Zajmujemy się dowożeniem pieniędzy do firmy, a nie wypełnianiem tabelek dla HR. Nie mam na to czasu".
+4. PM, nie mając "władzy twardej", jest ignorowany. Projekt staje.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Użycie (Leverage) Executive Sponsora
+1. PM prosi o interwencję "Executive Sponsora" (np. Wiceprezesa ds. Operacyjnych - COO), który wyłożył pieniądze na ten projekt.
+2. Na poniedziałkowym zarządzie, Executive Sponsor nie prosi. Patrzy na Dyrektora Sprzedaży i mówi: "Nowy system HR to inicjatywa strategiczna całego zarządu. Jeśli twój dział nie wypełni matryc do piątku, wstrzymam wasze budżety premiowe".
 
-1. PM wskazuje jednego właściciela decyzji po stronie klienta.
-2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
-3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
-4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+#### Krok 3: Udane wdrożenie (Unblocking)
+1. W środę wszystkie matryce kompetencji leżą na biurku PM-a.
+2. Opór polityczny został zmiażdżony przez osobę, która dysponuje wystarczającym autorytetem na poziomie "C-level" (Zarządczym). PM wraca do swojej operacyjnej pracy.
 
-### Co to zmienia w pracy
-
-W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
-
-### Gdy tego zabraknie
-
-Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Unikanie "Sponsorów w randze Kierownika". Najczęstszy błąd: PM ma w Karcie Projektu wpisanego "Sponsora", którym okazuje się Szef Działu (Kierownik). Taki Sponsor nie ma mocy, by nakazać cokolwiek innemu równorzędnemu Kierownikowi. Executive Sponsor musi zawsze stać w strukturze wyżej niż działy, których dotyczy zmiana.
+2. Eskalowanie z kulturą ("Gotowiec dla Prezesa"). Executive Sponsorzy mają 5 minut czasu na twój projekt w skali tygodnia. Kiedy PM potrzebuje interwencji, nie wysyła długiego maila z problemem. Wysyła krótkiego SMSa/Maila: "Potrzebuję Twojego nacisku na Dyrektora X, bo blokuje nam start. Poniżej wklejam gotowego maila, proszę po prostu wyślij to do niego ze swojej skrzynki".
+3. Chronienie wizerunku (Face-saving). Dobry Executive Sponsor pozwala "Zwlewać złą krew" na siebie. Gdy wchodzi trudna zmiana w procedurach, PM mówi do zespołu: "Rozumiem wasz ból, ale to jest decyzja Zarządu (Executive Sponsora), musimy to wdrożyć". To zdejmuje z PM-a część nienawiści organizacyjnej.
 
 
 ## Gdzie to się pojawia

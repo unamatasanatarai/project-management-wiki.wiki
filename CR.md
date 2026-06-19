@@ -27,24 +27,20 @@ Typowe kroki w procesie CR:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Klient żąda dodania logowania biometrycznego do powstającej aplikacji bankowej w połowie fazy developmentu
 
-W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „CR” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+#### C — Change (Zmiana)
+1. Klient podczas spotkania rzuca hasło: "A może byśmy tak dodali odblokowanie twarzą? Konkurencja to ma." Wymaga to gruntownej przebudowy modułu logowania.
+2. Zmiana (Change) zostaje przechwycona przez PM-a, który zabrania programistom dodawania jej z "dobrego serca". Każda prośba o zmianę musi stać się formalnym wnioskiem.
 
-### Jak to wygląda w praktyce
+#### R — Request (Wniosek i procesowanie)
+1. PM tworzy formularz (Request) i razem z architektem podlicza impakt nowej funkcji: dodanie FaceID oznacza 80 dodatkowych roboczogodzin (koszt: 15 000 PLN) i przesuwa datę oddania aplikacji o 2 tygodnie.
+2. Formularz jest przedstawiany sponsorowi klienta, który staje przed decyzją opartą na danych: czy zależy mu na funkcji tak bardzo, by dopłacić i opóźnić projekt, czy ją odrzuca.
 
-1. PM wskazuje jednego właściciela decyzji po stronie klienta.
-2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
-3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
-4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
-
-### Co to zmienia w pracy
-
-W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
-
-### Gdy tego zabraknie
-
-Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Prowadzenie i bezwzględne pilnowanie "Change Logu" (Rejestru Zmian), gdzie każdy zgłoszony CR ma status: Nowy, W analizie, Odrzucony lub Zaakceptowany (Wyceniony).
+2. Edukowanie nowo dołączających członków zespołu, by odpowiadali klientom "Podejdę z tym do PM-a, ułożymy Change Request", a nie mówili "Jasne, nie ma problemu, zrobimy to w piątek".
+3. Chronienie zespołu przed tzw. Scope Creepem, czyli niezauważalnym puchnięciem zakresu (np. wprowadzaniem drobnych modyfikacji w architekturze pod pretekstem poprawiania bugów bez procesowania CR-ów).
 
 
 ## Gdzie to się pojawia

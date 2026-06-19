@@ -22,24 +22,27 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Automatyzacja przepływu ruchu na infolinii BOK, żeby nie wkurzać klientów
 
-Portal klienta ma wysłać zamówienie do ERP, pobrać status płatności i pokazać klientowi numer przesyłki. Na demo wszystko można zasymulować, ale produkcja wymaga formatów danych, obsługi błędów, limitów i monitoringu. „PBX” pokazuje, który element techniczny trzeba doprecyzować.
+#### Krok 1: Wąskie gardło na "głównym numerze" Call Center (Brak skalowania)
+1. Sklep internetowy rośnie bardzo gwałtownie, wysyłając tysiące paczek. Niestety, w stopce strony podano jeden standardowy numer "na sklep" z podłączonymi trzema fizycznymi słuchawkami na biurkach.
+2. Gdy o 10:00 dzwoni 50 osób z pytaniem "Gdzie moja paczka?", słuchawki natychmiast ulegają zapchaniu (Linia Zajęta). Klienci słyszą głuchy sygnał trąbki i trzask. 
+3. Sklep traci uwiarygodnienie na rynku, ponieważ na forach w internecie pojawiają się zarzuty, że "to firma oszustów, nikt tam nigdy nie odbiera telefonów" pomimo posiadania świetnego działu logistyki. Problem wizerunkowy stał się palący, PM IT ma to uregulować w architekturze.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wdrożenie inteligentnej centralki PBX w Chmurze (Cloud PBX / VoIP)
+1. PM wyrzuca telefony analogowe i kupuje system Wirtualnej Centralki **PBX (Private Branch Exchange)** działającej w technologii VoIP (Głos przez internet, np. za pomocą infrastruktury Twilio, czy systemów chmurowych).
+2. Oprogramowanie PBX staje się inteligentnym "rondem ruchu" (Router) dla nadchodzących sygnałów. Teraz "Pani na recepcji" zostaje zastąpiona cyfrowym algorytmem, potocznie zwanym IVR (Interactive Voice Response - "Wciśnij 1 dla Księgowości, 2 dla Zwrotów").
+3. Klient dzwoni, a zamiast sygnału zajętego numeru wita go muzyka relaksacyjna i przyjazny głos cyfrowy, który mówi: "Jesteś trzeci w kolejce. Twój przewidywany czas oczekiwania to 2 minuty. Możesz też zostawić wiadomość i zrobimy Call-Back". 
 
-1. Architekt zapisuje kontrakt techniczny albo diagram przepływu danych.
-2. Developerzy uzgadniają formaty, kody błędów i retry.
-3. QA testuje przypadki brzegowe, a nie tylko ścieżkę szczęśliwą.
-4. DevOps dodaje monitoring, logi i alerty dla produkcji.
+#### Krok 3: Zarządzanie wirtualnymi kolejkami i "przelewaniem" ekspertów
+1. W tle, silnik PBX dokonuje magii. Automatycznie sprawdza grafiki pracowników. Wie, że "Konsultant Anna" zaraz zrzuci z siebie rozmowę ze zwrotem. Silnik rezerwuje dla niej połączenie numer "trzy".
+2. Jeśli o 16:00, na koniec dnia roboczego dojdzie do piku ("Nagły Róg Obfitości") np. 200 połączeń (Bo sklep wydał chybioną reklamę), system PBX z racji przekroczenia tzw. "Overflow limitu" wykonuje ratunkowy zrzut połączeń na telefony komórkowe pracowników przebywających na L4 / urlopach jako nadmiarowe zabezpieczenie.
+3. Klienci są spokojni - wiedzą ile potrwa oczekiwanie. Raport o porzuconych rozmowach (Abandoned Call Rate) spada do niemal zera. Firma "na zewnątrz" brzmi jak ogromna korporacja dla dzwoniącego. 
 
-### Co to zmienia w pracy
-
-W praktyce hasło przekłada technologię na kontrakt pracy: dane wejściowe, format, błędy, limity, bezpieczeństwo i odpowiedzialność systemów. Dzięki temu rozwiązanie jest możliwe do utrzymania, a nie tylko do pokazania w demo.
-
-### Gdy tego zabraknie
-
-Bez tego integracja działa w prezentacji, ale na produkcji zaczyna gubić dane, ukrywać błędy albo wymagać ręcznego ratowania.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Płynne skalowanie zespołu bez ucisku lokalowego (Remote Workers). Największą zaletą nowoczesnych, "Chmurowych" centralek PBX z punktu widzenia Managera, jest to, że odcina się zespół od "biurka" i fizycznego kabla podłączonego w gniazdko. Konsultant otrzymuje laptopa i zwykłe słuchawki nagłowne (Headset) z mikrofonem z aplikacją SIP na pokładzie (np. Zoiper / 3CX). Może logować się z dowolnej kawiarni na świecie prosto do systemu firmy i być traktowanym jak węzeł z własnym "Wewnętrznym Numerem 104" w wielkim biurowcu.
+2. Zintegrowana Analityka czasu (Wielki Brat u Konsultantów). Dawniej nikt w zarządzie nie wiedział, ile czasu naprawdę dzwoni i pracuje dział Handlowy. Nowoczesny PBX daje PM-om i Szefom Sprzedaży potężne Dashboardy. Widać w czasie rzeczywistym, który z pracowników ma założony tryb pracy "Na Przerwie" od 40 minut, a kto w tym dniu zrobił (Wykonał / Odpowiedział) 200 połączeń po średnio 5 minut na sztukę (Average Handle Time - AHT). PBX z systemu dzwonienia przeobraził się we współczesny system biczowania, zarządzania czasem wolnym oraz premiowania za wykonaną pracę "Na Słuchawce".
+3. Połączenie PBX z Systemem CRM (CTI - Computer Telephony Integration). Zestawienie gołej technologii PBX z pracownikiem to dopiero podstawa. "Holy Grailem" (Świętym Grallem) każdego PMa projektującego BOK, jest wbudowanie PBX w system CRM firmy (np. Salesforce, HubSpot). Kiedy klient z Niemiec dzwoni pod główny, stacjonarny numer firmy, PBX "widzi" po numerze przychodzącym od razu w ułamku sekundy bazę danych. Zanim konsultant usłyszy "Pik" w słuchawkach podając mu rozmówcę, na ułamek sekundy przed tym na jego ekranie monitora (Screen Pop-up) wyświetla się potężna karta: "Dzwoni Hans Gruber, Numer faktury opóźnionej: 231/32, Ostatni zakup: Myszka Razer, Rozmawiał: dwa dni temu z pracownikiem Kasią, Był agresywny". Ten mikroskopijny moment wiedzy na ekranie daje konsultantowi niesamowitą władzę negocjacyjną z wściekłym Niemcem, a klient po usłyszeniu "Panie Hans, domyślam się, że dzwoni Pan w sprawie Myszki z poniedziałku" staje się od razu pokorny w starciu z korporacją.
 
 
 ## Gdzie to się pojawia

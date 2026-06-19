@@ -32,24 +32,27 @@ SME powinien być dostępny w kluczowych momentach, nie tylko na początku. Pyta
 
 ## Przykład z projektu
 
-### Sytuacja
+### Uratowanie projektu logistycznego przez człowieka z magazynu
 
-W projekcie platformy self-service jest kilkanaście osób: biznes, UX, backend, frontend, QA, architektura, security i klient. „SME” nie oznacza tytułu na slajdzie, tylko zestaw decyzji, odpowiedzialności i momentów, w których ta rola musi być dostępna.
+#### Krok 1: Programowanie z perspektywy szklanego biurowca (Brak SME)
+1. Centrala korporacji buduje system skanowania paczek kurierskich dla swoich magazynierów.
+2. Zespół programistów dostaje wymóg od dyrekcji: "Aplikacja ma wyświetlać 15 pól z detalami paczki na jednym ekranie".
+3. Projektanci UX tworzą piękny, kolorowy, dotykowy interfejs. System idzie do wdrożenia. W pierwszym dniu użycia proces sortowania zwalnia o 500%. Magazynierzy są wściekli. Okazuje się, że 15 pól na małym skanerze wymaga ciągłego przewijania palcem w dół, a oni w zimie pracują w grubych rękawicach roboczych i ekran dotykowy na nich nie reaguje.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Włączenie "Eksperta Dziedzinowego" (Subject Matter Expert)
+1. Po wstrzymaniu wdrożenia, mądry PM jedzie do magazynu. Szuka człowieka z największym stażem na wózku widłowym. To pan Jan – nie ma stopnia menedżerskiego, ale jest prawdziwym **SME (Ekspertem w tym temacie)**.
+2. PM dopisuje Jana do grupy doradczej projektu, wyciągając go z magazynu na 2 godziny w tygodniu.
+3. Pan Jan mówi na spotkaniu: "Nie potrzebujemy 15 pól. Obchodzi nas tylko waga i duże logo kuriera. Ekran dotykowy to bzdura, my mamy fizyczny żółty przycisk z boku skanera, chcemy, żeby jedno kliknięcie tego przycisku pchało formularz do przodu".
 
-1. Rola ma przypisany obszar odpowiedzialności w RACI.
-2. Zespół wie, które decyzje ta osoba może podjąć samodzielnie.
-3. Plan uwzględnia dostępność, zastępstwo i momenty akceptacji.
-4. Eskalacje trafiają do właściciela decyzji, a nie do „całego zespołu”.
+#### Krok 3: Naprawa i błyskawiczna adopcja
+1. UX przeprojektowuje ekran pod żółty przycisk, zmniejszając widok do dwóch ogromnych liter na czarnym tle. 
+2. Pan Jan testuje to przed wdrożeniem (UAT). Daje zielone światło.
+3. System wchodzi na magazyn i natychmiast przyspiesza pracę o 20%. Programiści nie wymyśliliby tego sami, a dyrektorzy w biurowcu o tym nie wiedzieli. SME zniwelował lukę między kodem a rzeczywistością.
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia stanowisko w odpowiedzialność: wiadomo, jakie decyzje należą do tej roli, kiedy jest potrzebna i gdzie kończy się jej mandat. Bez tego projekt ma ludzi, ale nie ma właścicieli decyzji.
-
-### Gdy tego zabraknie
-
-Bez tego praca wygląda na obsadzoną, ale decyzje krążą między ludźmi i blokują delivery.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Mapowanie i mianowanie decydentów technicznych. Kiedy PM zaczyna projekt (np. integrację z rządowym systemem podatkowym), pierwszym zadaniem na etapie analizy interesariuszy jest znalezienie i nazwanie SME z podatków. Czasami na zebraniach siedzi 10 menedżerów od biznesu, ale nikt z nich nie zna dokładnych zapisów ustawy KSeF. Jeśli PM nie zmusi organizacji do wskazania palcem: "Osoba X to nasz autorytet podatkowy dla tego projektu (Tax SME)", programiści będą budować logikę opartą na domysłach handlowców, co skończy się katastrofą prawną po wdrożeniu.
+2. Ochrona czasu ekspertów i unikanie Wąskich Gardeł (Bottlenecks). Wybitni specjaliści (SME) to zazwyczaj najbardziej zapracowani ludzie w firmie. Jeśli przypiszesz Głównego Architekta Bezpieczeństwa do projektu, on nie przyjdzie na twoje 5-godzinne warsztaty o kolorach przycisków. Użycie SME musi być chirurgiczne. PM organizuje agendę tak, by ekspert "wpadał" na 20 minut, weryfikował absolutnie najważniejszy schemat blokowy (Architecture Review), dawał pieczątkę "Zgoda" i wracał do swojej pracy operacyjnej. PM musi szanować czas ekspertów dziedzinowych.
+3. Odróżnienie zdania Właściciela Produktu od Wniosków SME (Sponsor vs SME). Project Manager bardzo często musi łagodzić konflikty kompetencyjne. Product Owner (Właściciel Produktu) mówi: "Chcę, by aplikacja logowała się tylko za pomocą PINu, bo to wygodne!". PM pyta SME od Cyberbezpieczeństwa. SME mówi: "Ustawa bankowa tego kategorycznie zakazuje. Musi być potwierdzenie dwuetapowe (MFA)". Gdy dochodzi do konfliktu na linii "Chcę" vs "Nie da się/Nie wolno", to twarde stanowisko SME jest dla PM-a prawem. Wymagań technicznych i prawnych (SME) nie "negocjuje" się z wizją biznesową. 
 
 
 ## Gdzie to się pojawia

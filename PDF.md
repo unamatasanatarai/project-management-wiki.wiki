@@ -22,24 +22,27 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Standaryzacja wymiany dokumentów na zewnątrz firmy zablokowana przez błędy formatowania
 
-Portal klienta ma wysłać zamówienie do ERP, pobrać status płatności i pokazać klientowi numer przesyłki. Na demo wszystko można zasymulować, ale produkcja wymaga formatów danych, obsługi błędów, limitów i monitoringu. „PDF” pokazuje, który element techniczny trzeba doprecyzować.
+#### Krok 1: Chaos w komunikacji z klientem (Zmienność formatów)
+1. Dział Handlowy firmy B2B wysyła klientom oferty opiewające na miliony złotych jako pliki Word (`.doc`, `.docx`). 
+2. Klient otwiera załącznik na starym komputerze, a inna wersja oprogramowania "rozjeżdża" mu tabelę z cennikiem i zrzuca podpisy na nową stronę. 
+3. W jednym przypadku pracownik klienta przez przypadek kasuje dwa zera w kosztorysie, zapisuje plik i wysyła z powrotem akceptację z taką wadą. Wybucha spór prawny, bo nie wiadomo, co pierwotnie wysłała firma. PM otrzymuje zadanie uszczelnienia procesu.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Ustanowienie "Single Source of Truth" przy pomocy PDF
+1. PM organizuje spotkanie z działem prawnym, sprzedaży oraz IT i ustala nową politykę "Zero Editable Formats" (Zero Edytowalnych Formatów) przy wychodzeniu dokumentu na zewnątrz firmy.
+2. Od tego momentu każda wygenerowana oferta musi być przepuszczona przez wirtualną drukarkę do formatu **PDF (Portable Document Format)**.
+3. PDF zamraża (spłaszcza) strukturę pikseli i wektorów na stronie. Klient, który odbiera załącznik, widzi ofertę dokładnie tak samo na telefonie Apple w pociągu, jak i na dużym monitorze Windows w biurze. Nie ma możliwości przypadkowej edycji cyfr z cennika.
 
-1. Architekt zapisuje kontrakt techniczny albo diagram przepływu danych.
-2. Developerzy uzgadniają formaty, kody błędów i retry.
-3. QA testuje przypadki brzegowe, a nie tylko ścieżkę szczęśliwą.
-4. DevOps dodaje monitoring, logi i alerty dla produkcji.
+#### Krok 3: Dodanie zaufania przez cyfrowy stempel
+1. IT wdraża oprogramowanie, które do każdego wygenerowanego "PeDeEfa" automatycznie "wbija" Certyfikat Podpisu Cyfrowego (Digital Signature).
+2. Jeśli jakikolwiek haker przechwyciłby plik i zedytował cyfry w programie graficznym, czerwony pasek w przeglądarce od razu pokaże klientowi, że z plikiem "kombinowano" i certyfikat został zerwany.
+3. Ryzyko sporów o błędne kwoty i "rozjechane tabelki" znika niemal do zera. 
 
-### Co to zmienia w pracy
-
-W praktyce hasło przekłada technologię na kontrakt pracy: dane wejściowe, format, błędy, limity, bezpieczeństwo i odpowiedzialność systemów. Dzięki temu rozwiązanie jest możliwe do utrzymania, a nie tylko do pokazania w demo.
-
-### Gdy tego zabraknie
-
-Bez tego integracja działa w prezentacji, ale na produkcji zaczyna gubić dane, ukrywać błędy albo wymagać ręcznego ratowania.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. PDF jako Wymóg Konkurencyjny, a nie opcja. Często młodzi analitycy przesyłają PM-owi "brudnopis" architektury albo planów w formacie natywnym (np. plik Visio). PM, który forwarduje do klienta plik, do którego odczytania wymagana jest licencja specjalistycznego oprogramowania za 1000 dolarów, popełnia błąd UX. Praktyka wymaga: jeśli wysyłasz jakikolwiek dokument projektowy poza zespół wytwórczy (do interesariuszy) – uderzaj zawsze z PDF. To gwarantuje, że sponsor na 100% zobaczy i otworzy załącznik.
+2. Integracja PDF w systemach (Automatyzacja procesów). PM odpowiadający za produkty e-commerce nie może wymagać ręcznego "zapisywania jako PDF" przy każdej fakturze przez księgową. Musi wdrożyć API usługi generującej te pliki w locie (np. integracja FPDF, wkhtmltopdf). Celem jest natychmiastowe wypchnięcie mailem "zamrożonej", legalnej faktury jako dowodu zakupu bez interwencji człowieka w sekundę po przejściu bramki płatniczej.
+3. Świadomość Pułapki "Zeskanowanego Obrazka". Kiedy PM wdraża cyfryzację obiegu (np. systemy OCR - Optical Character Recognition), musi rozumieć różnicę między "Prawdziwym PDF", który ma w sobie zaszytą cyfrową warstwę tekstową (można zaznaczyć w nim słowo myszką), a "Płaskim PDF", który jest tylko kontenerem na zwykły plik graficzny (zdjęcie jpg wklejone do PDF, bo ktoś zrobił skan starym urządzeniem na korytarzu). Jeżeli PM zaplanuje wdrożenie robota (RPA) czytającego dane z faktur PDF, a od dostawców będą przychodzić w formacie skanu (obrazek zamiast tekstu), cały projekt automatyzacji wywróci się na pierwszym teście integracyjnym, ponieważ robot nie będzie w stanie skopiować tekstu ze zdjęcia.
 
 
 ## Gdzie to się pojawia

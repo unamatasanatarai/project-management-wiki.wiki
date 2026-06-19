@@ -26,24 +26,29 @@ Dobre praktyki przy przeprowadzaniu eskalacji:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Braki w zespole programistycznym ratowane przez użycie ścieżki decyzyjnej
 
-W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Escalation” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+#### Krok 1: Wyczerpanie możliwości operacyjnych
+1. Zespół pracujący nad nową bankowością mobilną potrzebuje wiedzy specyficznej dla starego systemu autoryzacji (tzw. Legacy System).
+2. PM idzie do szefa innego działu i prosi go o przydzielenie eksperta "Jana" na zaledwie 3 dni. Szef tamtego działu mówi: "Przykro mi, Jan pracuje w 100% nad naszym projektem regulacyjnym".
+3. PM negocjuje, proponuje wymianę pracowników, ale bez skutku. Wyczerpał wszystkie swoje "operacyjne" opcje załatwienia sprawy. Projekt staje.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Przygotowanie "Eskalacji" (Escalation)
+1. PM nie zrzuca po prostu problemu na przełożonego, wysyłając maila "Szefie, nie chcą nam dać Janka, zrób coś".
+2. Pisze formalną Eskalację do Komitetu Sterującego (Sponsora), stosując format: 
+   - **Problem:** Brak dostępności eksperta Jana blokuje integrację płatności.
+   - **Skutki (Impact):** Każdy tydzień zwłoki opóźnia kampanię o 150 tys. PLN.
+   - **Opcje do wyboru:** Opcja A (przenieść Jana do nas na 3 dni i opóźnić projekt tamtego działu). Opcja B (kupić konsultanta zewnętrznego za 20 tys. PLN, czekać 3 tygodnie na onboarding).
+   - **Rekomendacja:** Proszę o decyzję w stronę Opcji A.
 
-1. PM wskazuje jednego właściciela decyzji po stronie klienta.
-2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
-3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
-4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+#### Krok 3: Rozwiązanie na poziomie zarządczym
+1. Na Komitecie Sterującym (Steering Committee) sponsorzy patrzą na biznesowy wpływ (Impact). 
+2. Widzą, że projekt mobilny jest ważniejszy dla całej firmy niż projekt drugiego działu. Podejmują strategiczną decyzję z góry: Jan przechodzi do PM-a. Szef drugiego działu musi się podporządkować. 
 
-### Co to zmienia w pracy
-
-W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
-
-### Gdy tego zabraknie
-
-Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Przestrzeganie zasady "Bring solutions, not just problems" (Przynoś rozwiązania, a nie tylko problemy). Jeśli pójdziesz ze skargą bez proponowanych wariantów rozwiązania do wyboru, wyjdziesz na osobę bezradną. Eskalacja musi być "zapakowana" tak, by decyzja szefa sprowadzała się do wyboru np. "A czy B".
+2. Oddzielenie emocji od twardych faktów. Dobra eskalacja uderza w interesy, nie w ludzi. PM nie pisze: "Ten kierownik drugiego działu jest złośliwy". Pisze: "Mamy w firmie konflikt dwóch kluczowych priorytetów biznesowych. Proszę o wytyczne, który cel jest ważniejszy z punktu widzenia całej strategii".
+3. Wybór odpowiedniego momentu (Timing). Zbyt wczesna eskalacja uczy przełożonych, że PM nic nie potrafi sam załatwić w projekcie. Zbyt późna eskalacja kończy się katastrofą (Gdy urosną nieodwracalne kary umowne, prezes pyta: "Dlaczego mówisz mi o tym dopiero dziś?!").
 
 
 ## Gdzie to się pojawia

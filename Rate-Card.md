@@ -20,24 +20,31 @@ W projektach rozliczanych w modelu **Time & Materials (T&M)**, na koniec miesią
 
 ## Przykład z projektu
 
-### Sytuacja
+### Obrona przed przepłacaniem za "Seniorów" w modelu T&M
 
-Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „Rate Card (Cennik stawek)” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+#### Krok 1: Wycena z kapelusza (Brak Rate Cardu)
+1. Korporacja finansowa zatrudnia Software House do zbudowania nowej aplikacji mobilnej w modelu Time and Material (Płacą za spalone godziny).
+2. Pod koniec miesiąca PM otrzymuje fakturę na 200 000 złotych z suchym opisem: "1000 godzin programistycznych".
+3. PM pyta: "Skąd ta kwota?". Software House odpowiada: "Pracowało u was 5 programistów, średnia stawka to 200 zł za godzinę". PM nie ma żadnej kontroli nad tym, czy przy projekcie pracowali doświadczeni inżynierowie (Senior), czy studenci na praktykach (Junior).
 
-### Jak to wygląda w praktyce
+#### Krok 2: Ustanowienie Cennika (Rate Card)
+1. Przy przedłużaniu umowy PM z pomocą Działu Zakupów (Procurement) wprowadza twardy załącznik do umowy: **Rate Card**.
+2. Wymusza na dostawcy rozpisanie stawek według siatki kompetencji (Seniority):
+   - Junior Developer: 100 zł / godz.
+   - Mid Developer: 150 zł / godz.
+   - Senior Developer: 250 zł / godz.
+   - Solution Architect: 400 zł / godz.
+3. Dodatkowo PM wpisuje zasadę: "Zakaz wprowadzania Juniorów bez mojej zgody. Maksymalny udział Juniorów w zespole (Blend Rate) to 20%".
 
-1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
-2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
-3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
-4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+#### Krok 3: Płatność za jakość, a nie za "Sztukę"
+1. Miesiąc później przychodzi nowa faktura z wydrukiem Timesheetu (Karty Czasu).
+2. PM widzi rozbicie: "Jan Kowalski (Senior) - 100h x 250 zł, Anna Nowak (Junior) - 100h x 100 zł".
+3. Okazuje się, że faktura wynosi 150 000 złotych za tę samą pracę co wcześniej. Dzięki taryfikatorowi PM zapłacił zgodnie z faktycznym doświadczeniem zespołu, a nie uśrednioną marżą wymyśloną przez handlowca.
 
-### Co to zmienia w pracy
-
-W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
-
-### Gdy tego zabraknie
-
-Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Weryfikacja CV do Rate Cardu (Audit). Dostawcy IT bardzo często próbują "podbić" marżę, przypisując programistom z dwuletnim doświadczeniem łatkę "Senior", tylko po to, by kasować według najwyższej stawki w cenniku. PM zarządzający budżetem T&M musi wymagać tzw. "Ślepych CV" (Blind CV) przed dopuszczeniem pracownika do projektu. Jeśli dostawca chce rozliczać Jana jako Seniora (250 zł/h), PM patrzy w CV i mówi: "Jan ma 1,5 roku doświadczenia komercyjnego. Według rynkowych standardów to Mid. Rozliczam go po stawce 150 zł/h albo szukajcie kogoś innego".
+2. Zarządzanie Blended Rate (Stawką uśrednioną). Gdy masz w projekcie zespół 10 osób, ciężko ręcznie śledzić każdą godzinę każdego poziomu seniority. PM-owie często negocjują na bazie Rate Cardu tzw. Blended Rate. Biorą stawkę 2 Seniorów, 5 Midów i 3 Juniorów, wyciągają średnią arytmetyczną i zapisują w umowie jedną, stałą kwotę za dowolnego pracownika w tym projekcie (np. 165 zł/h). Upraszcza to fakturowanie, ale wymaga ciągłego pilnowania, czy dostawca po cichu nie podmienił wszystkich Seniorów na Juniorów.
+3. Wskaźniki inflacyjne (Indexation). Jeśli negocjujesz Rate Card na kontrakt 3-letni, Software House nie zgodzi się na stałe kwoty (bo programiści żądają co roku podwyżek). Dobry PM w porozumieniu z działem prawnym wpisuje do Rate Cardu "Klauzulę Waloryzacyjną": "Stawki mogą rosnąć raz do roku, maksymalnie o wskaźnik inflacji GUS, pod warunkiem udowodnienia wzrostu kosztów". Chroni to budżet przed niespodziewanymi żądaniami o podwyżkę o 30% z miesiąca na miesiąc.
 
 
 ## Gdzie to się pojawia

@@ -22,24 +22,26 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Wdrażanie nowej ścieżki zakupowej i brak wiedzy o tym, "dlaczego nie kupują"
 
-Zarząd patrzy na dashboard sprzedaży, ale sprzedaż liczy „aktywnego klienta” po ostatnim kontakcie, finanse po fakturze, a customer success po logowaniu do produktu. „GA4” pomaga ustalić jedną definicję liczby i decyzję, którą ta liczba ma wspierać.
+#### Krok 1: Projekt "na ślepo" (Bez analityki ilościowej)
+1. Zespół e-commerce tworzy nowy, piękny formularz rejestracyjny z 5 krokami (Imię, Adres, Zgody, Karta, Potwierdzenie). Wydają go na produkcję i świętują sukces.
+2. Po miesiącu Sponsor dzwoni spanikowany: "Mamy o 40% mniejszą sprzedaż! Ludzie uciekają z naszej strony! Zepsujcie coś!".
+3. PM i zespół siedzą na naradzie i gdybają: "Może strona jest za wolna?", "A może nie lubią żółtego koloru?", "A może za drogo?". Nikt nie ma twardych danych.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wdrożenie i konfiguracja GA4
+1. PM prosi specjalistę od analityki (Data Analyst) o natychmiastowe zaimplementowanie i skonfigurowanie "Tagów" oraz Zdarzeń (Events) w Google Analytics 4 (GA4).
+2. Tagi zostają podpięte pod każdy przycisk na stronie: "Rozpoczął_rejestrację", "Kliknął_Zgody", "Wpisał_Karte". Wszystko trafia anonimowo, zgodnie z RODO, do darmowego panelu Google'a.
 
-1. Analityk zapisuje definicję metryki i źródło danych.
-2. Właściciel danych akceptuje regułę liczenia.
-3. Dashboard pokazuje trend, próg alarmowy i możliwość drill-down.
-4. Decydenci wiedzą, jaką akcję podjąć po zmianie wskaźnika.
+#### Krok 3: Analiza i decyzje (Data-driven decision)
+1. Po tygodniu zespól otwiera panel GA4 i patrzy na wykres typu "Lejek" (Funnel Exploration).
+2. Widzą twarde liczby: 10,000 osób wchodzi na Krok 1. 9,500 przechodzi na Krok 2. Nagle, na Kroku 3 ("Wpisał kartę") odpada aż 8,000 osób (80% Drop-off rate!). Na Kroku 4 jest już tylko 1500 osób.
+3. Zespół przestaje "gdybać o kolorach" i naprawia wyłącznie Krok 3 (okazało się, że na systemie iOS pole do wpisania karty ucinało ostatnią cyfrę). Sprzedaż wraca do normy.
 
-### Co to zmienia w pracy
-
-W praktyce hasło wymusza definicję liczby: źródło, sposób liczenia, częstotliwość odświeżania i decyzję, którą dana metryka ma wspierać. To oddziela dashboard użyteczny od ładnego zestawu wykresów.
-
-### Gdy tego zabraknie
-
-Bez tego każda liczba wymaga ręcznego tłumaczenia, a raport przestaje być podstawą decyzji.
+##### Najbardziej praktyczne działania w takiej roli
+1. "Tracking Plan" to integralna część projektu. PM nie dodaje "podpięcia analityki" po fakcie jako dodatkowego zadania w backlogu. Jeśli zespół wypuszcza nową stronę "O Nas" bez podpiętych mierników GA4 (aby wiedzieć, czy w ogóle ktokolwiek w to klika), to taki release uważany jest w dobrym projekcie za nieukończony (Definition of Done nie jest spełnione).
+2. Śledzenie Zdarzeń, a nie Odsłon (Events vs Pageviews). Stare wersje narzędzi zliczały tylko "Wejścia na stronę". GA4 bazuje w 100% na "Zdarzeniach" (Event-driven). Zespół deweloperski wspólnie z biznesem musi ustalić nazewnictwo: np. event `add_to_cart` musi być odpalany w kodzie w ułamku sekundy, w którym ktoś faktycznie kliknął ten przycisk.
+3. Wykorzystanie GA4 do weryfikacji hipotez (A/B Testing). Kiedy biznes spiera się z designerem, czy "Kup teraz" ma być u góry ekranu, czy na dole, PM ukraca dyskusję: "Zrobimy wariant A i wariant B. Wpuścimy po 50% ruchu, podepniemy GA4 i za tydzień liczby same podejmą decyzję, która opcja ma wyższy wskaźnik konwersji".
 
 
 ## Gdzie to się pojawia

@@ -22,24 +22,27 @@ Często tworzy się go ręcznie w PowerPoint, Miro lub dedykowanych narzędziach
 
 ## Przykład z projektu
 
-### Sytuacja
+### Od czarnej dziury do widocznej mapy drogowej
 
-Release aplikacji mobilnej musi wejść przed kampanią marketingową 1 października. Backend zależy od dostawcy płatności, QA potrzebuje regresji, a publikacja w sklepie może zająć kilka dni. „Timeline” pokazuje, czy data jest realnym planem, czy tylko życzeniem w roadmapie.
+#### Krok 1: Harmonogram jako tajny szyfr (Excel dla wtajemniczonych)
+1. Project Manager planuje dużą migrację chmurową. Otwiera MS Project i tworzy WBS, który ma 1500 linijek (Zadań), pełnych zależności, zasobów i ścieżek krytycznych.
+2. Idzie na Komitet Sterujący (Steering Committee) do Prezesów Zarządu i pokazuje im na projektorze MS Project. 
+3. Prezesi widzą "sieczkę" milimetrowych pasków i miliony dat. Nikt nic nie rozumie. Prezes pyta: "Słuchaj, to kiedy my w końcu wyłączymy stary serwer?". PM zaczyna szukać linii 842. Spotkanie to katastrofa komunikacyjna.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Synteza do Timelinu (Prezentacja Menadżerska)
+1. Doświadczony PM zamyka MS Project. Otwiera PowerPointa (Albo aplikację typu Miro/Roadmunk).
+2. Tworzy bardzo prosty, poziomy **Timeline (Oś Czasu)**. Zaznacza na nim tylko 5 głównych punktów. 
+3. Osie nazywa biznesowo: "Styczeń: Audyt starych danych", "Marzec: Postawienie nowej chmury", "Maj: Wyłączenie starego serwera (Kamień Milowy)". 
 
-1. PM układa kolejność prac i zależności między zespołami.
-2. Tech lead wskazuje zadania, których nie da się prowadzić równolegle.
-3. QA rezerwuje czas na regresję i poprawki po testach.
-4. Sponsor widzi, który termin jest buforem, a który punktem bez odwrotu.
+#### Krok 3: Prowadzenie spotkań przy użyciu "Osi Czasu"
+1. PM wyświetla ten prosty wykres na Zarządzie. 
+2. Prezes natychmiast widzi: "Aha, w maju stary serwer gaśnie. Rozumiem". 
+3. Jeśli zarząd zapyta o ryzyka przesunięcia, PM wskazuje na "Kwiecień na Timeline" i mówi: "Tutaj mamy bufor czasowy, więc Maj nie jest zagrożony". Timeline służy jako język "dla góry", podczas gdy szczegółowy Harmonogram pozostaje w "maszynowni" dla Inżynierów.
 
-### Co to zmienia w pracy
-
-W praktyce hasło porządkuje czas: pokazuje zależności, zapas, kolejność prac i momenty, w których opóźnienie staje się widoczne. Dzięki temu plan nie jest tylko datą w prezentacji, ale narzędziem sterowania delivery.
-
-### Gdy tego zabraknie
-
-Bez tego projekt wygląda dobrze na osi czasu, ale opóźnia się przez zależności, których nikt nie nazwał na etapie planowania.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Zasada dwóch narzędzi (Zarząd vs Zespół). Genialnym błędem młodych PM-ów jest używanie tego samego narzędzia do pracy z deweloperami, co do raportowania Sponsoringowi. Wybitny PM prowadzi podwójną księgowość dokumentacyjną. Na dole ma Jirę / MS Project / Gantta z 1000 zadań (Do egzekucji pracy). Na górze ma jeden piękny wizualnie "Timeline" w PowerPoincie, z naniesionymi 4 kamieniami milowymi. Sponsorów nie obchodzi, czy baza danych ładuje się 2 czy 4 dni. Interesuje ich kwartał, w którym zacznie przynosić to pieniądze.
+2. Zaznaczanie "Punktów bez powrotu" (Point of No Return). Na dobrze zrobionym Timeline dla interesariuszy najważniejsze nie są daty zakończenia. Najważniejsze są ikony piorunów lub blokad – momenty, w których Zarząd musi podjąć decyzję finansową. Np. "15 kwietnia – Ostatni dzień na podpisanie aneksów. Jeśli to przegapimy, cały projekt (Timeline) przesuwa się na wrzesień". Dobry Timeline krzyczy na odbiorcę wprost wymuszając na nim decyzyjność, a nie tylko pokazując upływający czas.
+3. Wykorzystywanie "Today Line" jako narzędzia psychologicznego. Czysta Oś Czasu usypia. Zawsze powinieneś w programie zaznaczyć jaskrawą, przerywaną pionową czerwoną linię z napisem "JESTEŚMY TUTAJ (Today)". Gdy pokazujesz taki wykres w Lipcu, a na prawo od czerwonej kreski tłoczy się 8 potężnych zadań do oddania w Sierpniu, cała sala natychmiast czuje presję i widzi nierealność planu. Czerwona linia bieżącego dnia uświadamia interesariuszom opóźnienia lepiej niż tysiąc wierszy w Excelu na czerwono.
 
 
 ## Gdzie to się pojawia

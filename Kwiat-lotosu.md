@@ -22,24 +22,27 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Ratowanie spadających przychodów sklepu internetowego
 
-Zespół promuje aplikację finansową dla małych firm. Pierwsze reklamy mają wysoki CTR, ale leady są słabe, bo komunikat trafia do osób ciekawych tematu, a nie do właścicieli firm z realnym problemem kosztowym. „Kwiat lotosu” pomaga poprawić segment, obietnicę, kreację albo CTA.
+#### Krok 1: Chaos informacyjny i burza mózgów bez struktury
+1. Przychody ze sklepu internetowego spadły o 20%. PM zwołuje spotkanie kryzysowe z zespołem Marketingu, Sprzedaży i IT.
+2. Burza mózgów (Brainstorming) przeradza się w festiwal krzyku: "Zróbmy wyprzedaż!", "Nie, poprawmy SEO!", "Przebudujmy koszyk!". 
+3. Pomysły wędrują w 50 różnych kierunkach, ale żaden nie jest przemyślany do końca. Spotkanie kończy się frustracją i brakiem konkretnego planu działania.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Zastosowanie struktury "Kwiatu Lotosu" (Lotus Blossom)
+1. PM wkracza z techniką moderacji. Na środku tablicy rysuje centralny problem: **"Spadek Przychodu"**. 
+2. Wymusza na zespole znalezienie dokładnie 8 głównych obszarów tego problemu (Płatki główne). Zespół wymyśla: 1) Ceny konkurencji, 2) Zepsuty koszyk, 3) Słaby ruch z Google, 4) Brak opinii, 5) Koszty dostawy, itd.
+3. Następnie PM rysuje kolejną siatkę wokół punktu np. "Słaby ruch z Google". Punkt ten staje się teraz centrum własnego, nowego kwiatu. Zespół musi wymyślić dokładnie 8 pod-pomysłów tylko w temacie SEO (np. nowe artykuły na bloga, lepsze opisy meta, optymalizacja prędkości wdrożeniem WebP).
 
-1. Marketer zapisuje hipotezę komunikatu i grupę odbiorców.
-2. Powstają dwa warianty kreacji z różnym argumentem wartości.
-3. Landing page ma jedno główne CTA i mierzoną konwersję.
-4. Po tygodniu zespół porównuje koszt leada, jakość leadów i wpływ na sprzedaż.
+#### Krok 3: Analiza i wybór najwartościowszych pomysłów
+1. Tablica zapełnia się 64 ustrukturyzowanymi karteczkami (8 głównych problemów x 8 rozwiązań podrzędnych dla każdego). Wszystko tworzy spójny obraz od ogółu do głębokiego szczegółu.
+2. Zespół głosuje za pomocą kropek (Dot Voting) na najbardziej obiecujące inicjatywy z zewnętrznych płatków.
+3. Okazuje się, że najwięcej sensownych pomysłów pojawiło się w sekcji "Zepsuty Koszyk". PM przekształca te pomysły w konkretne User Stories w backlogu Jira. Problem spadku przychodów zaczyna być systematycznie rozwiązywany.
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia pomysł kreatywny w sprawdzalny element kampanii: segment, komunikat, kreację, CTA lub miernik. Dzięki temu zespół nie ocenia reklamy gustem, tylko wpływem na zachowanie odbiorcy.
-
-### Gdy tego zabraknie
-
-Bez tego kampania może generować kliknięcia, ale nie wyjaśniać wartości produktu ani nie dostarczać leadów dla sprzedaży.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Przełamywanie blokady twórczej (Writer's Block). Kiedy zespół mówi "Nie mamy więcej pomysłów", technika Kwiatu Lotosu sztucznie "wymusza" kreatywność. Sama geometria pustych kwadratów (Płatków), które trzeba zapełnić, stymuluje mózg do poszukiwania alternatywnych dróg. PM, zmuszając do stworzenia dokładnie 8 gałęzi, wyciąga ludzi ze strefy komfortu oczywistych odpowiedzi.
+2. Wizualna strukturyzacja burzy mózgów. Zwykła lista w Wordzie nie pokazuje powiązań między pomysłami. Macierz Kwiatu Lotosu pokazuje od razu architekturę problemu. Jeśli w danym "kwiacie pobocznym" zespół wygenerował w 3 minuty 8 świetnych pomysłów, to znaczy, że znaleźliśmy żyłę złota. Jeśli przy "Cenach konkurencji" z trudem wymyślono 2 pomysły i zatrzymano się, PM wie, że to obszar ślepy, w który nie warto inwestować czasu.
+3. Odizolowanie "Silnych Osobowości" (HiPPO/Dominantów). W klasycznej burzy mózgów głośny dyrektor dominuje dyskusję i forsuje swój jeden pomysł (np. "Wina marketingu!"). Kwiat Lotosu działa jako moderator - zmusza tego dyrektora do wyjścia poza swój płatek i wymyślenia rozwiązań w pozostałych 7 obszarach narzuconych przez siatkę. Rozbija to "myślenie tunelowe" zespołu i de-eskaluje konflikty na warsztatach (Workshop).
 
 
 ## Gdzie to się pojawia

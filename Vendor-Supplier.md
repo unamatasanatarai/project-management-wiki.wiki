@@ -33,24 +33,27 @@ Dobry PM nie zakłada, że vendor „po prostu dowiezie”. Vendor wymaga takiej
 
 ## Przykład z projektu
 
-### Sytuacja
+### Od zderzenia kultur do partnerstwa na papierze
 
-W projekcie platformy self-service jest kilkanaście osób: biznes, UX, backend, frontend, QA, architektura, security i klient. „Vendor / Supplier” nie oznacza tytułu na slajdzie, tylko zestaw decyzji, odpowiedzialności i momentów, w których ta rola musi być dostępna.
+#### Krok 1: Wypożyczenie "Rąk do pracy" bez kontraktu
+1. Bank tworzy nową aplikację. Brakuje im programistów, więc wynajmują "firmę z zewnątrz" (Software House jako Vendora/Suppliera) do napisania modułu płatności.
+2. PM traktuje zewnętrznych pracowników tak samo, jak swoich wewnętrznych inżynierów. Zaprasza ich na firmowe grille, wpisuje w swoje własne tabele Excela, przydziela im urlopy.
+3. Po pół roku Vendor dostarcza fatalny kod i spóźnia się o 2 miesiące. PM banku chce ich "zwolnić" albo ukarać obcięciem pensji. Wtedy dowiaduje się od prawników: "Zaraz. To nie są nasi pracownicy. Nie możemy im obciąć pensji. To jest Vendor. A nie podpisaliśmy z nimi SLA".
 
-### Jak to wygląda w praktyce
+#### Krok 2: Ustanowienie "Twardej Linii Vendora"
+1. Prawdziwe zarządzanie projektem oddziela świat wewnętrzny (Internal) od zewnętrznego (Vendor). 
+2. Mądry PM podpisuje z Vendorem kontrakt (Statement of Work / SoW). Ustala w nim zasady gry: "Jako Vendor macie dostarczyć nam 'Moduł Płatności'. Płacimy wam kwotę X za wynik (Fixed Price), a nie za siedzenie przy biurku".
+3. PM odcina Vendora od wewnętrznych spraw korporacji. Jeśli programista Vendora ma urlop, to problem Vendora, a nie PM-a z Banku. PM banku obchodzi tylko, czy w poniedziałek kod będzie na serwerze.
 
-1. Rola ma przypisany obszar odpowiedzialności w RACI.
-2. Zespół wie, które decyzje ta osoba może podjąć samodzielnie.
-3. Plan uwzględnia dostępność, zastępstwo i momenty akceptacji.
-4. Eskalacje trafiają do właściciela decyzji, a nie do „całego zespołu”.
+#### Krok 3: Zarządzanie poprzez Contract Management
+1. Vendor wdraża moduł. Pojawiają się błędy.
+2. Zamiast krzyczeć na poszczególnych programistów z Software House'u, PM dzwoni do Delivery Managera Vendora i mówi: "Kod nie spełnia poziomu SLA zapisanego w kontrakcie. Nakładam karę umowną minus 5000 zł na kolejną fakturę. Poprawcie to do jutra".
+3. Projekt uczy się zarządzania dostawcami (Vendor Management). Emocje znikają, pojawia się bezwzględne egzekwowanie kontraktu.
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia stanowisko w odpowiedzialność: wiadomo, jakie decyzje należą do tej roli, kiedy jest potrzebna i gdzie kończy się jej mandat. Bez tego projekt ma ludzi, ale nie ma właścicieli decyzji.
-
-### Gdy tego zabraknie
-
-Bez tego praca wygląda na obsadzoną, ale decyzje krążą między ludźmi i blokują delivery.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Zasada "Jednego Punktu Kontaktu (SPoC)". Błędem PM-ów jest mikrozarządzanie zasobami dostawcy. Jako klient (Sponsor) nie powinieneś w ogóle komunikować się z szeregowymi testerami od Vendora. Tworzysz chaos. PM żąda wyznaczenia po stronie Vendora jednej, odpowiedzialnej osoby (Kierownika Projektu Dostawcy / SPoC). Kiedy jest problem na środowisku testowym, nie dzwonisz do zewnętrznego admina. Dzwonisz do Kierownika Vendora i to on ma poganiać swoich ludzi.
+2. Przerzucanie Ryzyka na Dostawcę (Risk Transfer). Głównym powodem, dla którego korporacje używają Vendorów, nie jest brak umiejętności, ale Transfer Ryzyka. Jeśli zrobisz projekt wewnętrznie i on upadnie, twój zarząd płaci za porażkę. Jeśli wynajmiesz Vendora, podpiszesz z nim pancerne umowy i projekt upadnie z jego winy – Vendor zapłaci wam milionowe odszkodowanie, a wasz budżet ocaleje. Jako PM musisz bezwzględnie pilnować u prawników, by kary umowne i definicje "Kryteriów Odbioru (Acceptance Criteria)" przenosiły ryzyko niepowodzenia na klatkę piersiową firmy zewnętrznej.
+3. Zapobieganie uzależnieniu (Vendor Lock-in). Największe zagrożenie w pracy z dostawcami technologicznymi. Firma wynajmuje "Oracle" albo "Amazon" do postawienia bazy danych. Wszystko działa super. 3 lata później Vendor podnosi ceny o 400%. Chcesz przenieść bazę danych, a Vendor mówi: "Prawa autorskie do architektury są nasze. Zapisaliście to w umowie". PM musi już w dniu podpisania umowy wymuszać zasady "Exit Strategy" – żądać oddawania kodów źródłowych (Source Code Escrow), praw autorskich i otwartych standardów danych. Vendor ma ci służyć, a nie wziąć twój projekt jako zakładnika.
 
 
 ## Gdzie to się pojawia

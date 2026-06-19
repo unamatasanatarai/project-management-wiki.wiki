@@ -31,24 +31,27 @@ Milestone nie powinien zastępować szczegółowego harmonogramu. Jest warstwą 
 
 ## Przykład z projektu
 
-### Sytuacja
+### Odblokowanie finansowania po osiągnięciu krytycznego etapu
 
-Firma wymienia system obsługi zamówień, bo chce skrócić czas obsługi z 3 dni do 4 godzin. „Milestone” pomaga połączyć codzienną pracę zespołu z celem projektu, zakresem, ograniczeniami i kryteriami sukcesu.
+#### Krok 1: Wyciek budżetu przez płacenie "za czas pracy" (Time & Material bez granic)
+1. Firma inwestuje 500 tys. złotych w zewnętrzną agencję, która ma zbudować skomplikowany portal e-commerce B2B. 
+2. Agencja wystawia faktury na 100 tys. zł co miesiąc przez 5 miesięcy. PM po stronie klienta je akceptuje, bo dostaje raporty, że "przepracowano 600 godzin programistycznych".
+3. W szóstym miesiącu budżet ulega całkowitemu wyczerpaniu, projekt miał się kończyć, a system wciąż nie potrafi przeprocesować najprostszego koszyka zakupowego. Płacono za samo "pisanie kodu", a nie za biznesowe efekty tego kodu.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wprowadzenie zarządzania opartego na Kamieniach Milowych (Milestone Billing)
+1. Projekt zostaje zatrzymany, zarząd zwalnia pierwszego PM-a. Nowy PM renegocjuje kontrakt z agencją z formy "Płaćcie nam za godziny" na kontrakt oparty o "Milestones" (Kamienie milowe).
+2. PM dzieli pozostałą kwotę i resztę zakresu na 3 bardzo precyzyjne punkty w czasie. Osiągnięcie Milestone'a to warunek konieczny do wypuszczenia jakiegokolwiek przelewu bankowego.
+3. Definiuje **Milestone 1**: "Działająca integracja płatności. Użytkownik potrafi wejść na portal testowy, dodać produkt do koszyka, kliknąć 'Kup' i bramka płatnicza (PayU/Stripe) autoryzuje próbną kartę kredytową na kwotę 1 zł".
 
-1. Sponsor potwierdza cel biznesowy i miernik sukcesu.
-2. PM opisuje zakres, ograniczenia i założenia startowe.
-3. Zespół wie, jakie deliverables są potrzebne do osiągnięcia rezultatu.
-4. Zmiany są oceniane przez wpływ na cel, nie tylko przez łatwość wykonania.
+#### Krok 3: Binarne sprawdzanie wyników (Zero-One Validation)
+1. Po miesiącu agencja wysyła maila: "Mamy to, przepracowaliśmy godziny, zrobiliśmy frontend, backend, bazę danych. Zostało nam tylko 5% poprawek w API płatności, wyślijcie nam przelew za Milestone 1".
+2. PM odmawia. Zgodnie z definicją Kamienia Milowego – test na portalu się nie udał. Bramka nie przeprocesowała karty kredytowej. Status wynosi 0%.
+3. Agencja przez tydzień nie śpi, naprawia integrację bez dodatkowego wynagrodzenia (bo budżet był ucięty). Dopiero gdy test przechodzi pomyślnie, Milestone zmienia status na "Osiągnięty", a PM akceptuje wypłatę transzy finansowej.
 
-### Co to zmienia w pracy
-
-W praktyce hasło łączy codzienną pracę z celem projektu: zakresem, rezultatem, granicami i kryteriami sukcesu. Dzięki temu zespół nie myli dostarczenia artefaktu z osiągnięciem wartości biznesowej.
-
-### Gdy tego zabraknie
-
-Bez tego zespół dowozi aktywności, ale nikt nie potrafi powiedzieć, czy projekt poprawił wynik biznesowy.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Czas Trwania = Zero (Zero Duration). Główny grzech młodych project managerów to nazywanie dużych etapów "Kamieniami milowymi" i ustawianie ich czasu trwania np. na "3 tygodnie". Kamień milowy to nie jest długa wędrówka autostradą. To bramka na autostradzie, przez którą musisz przejechać. Jest to po prostu twarda data. Ma trwać 0 dni. Reprezentuje moment decyzyjny: Czy coś zostało ukończone? (TAK/NIE). Umożliwia ucięcie długich dyskusji i raportów, redukując status projektu do wymiernego wskaźnika.
+2. Zrozumiałość dla Biznesu (Business Language). Gdy PM prezentuje sponsorom harmonogram za pomocą Milestone'ów, musi używać języka, który oni rozumieją. Nazwanie punktu "Zakończenie refaktoringu bazy SQL i migracji na Postgres" interesuje tylko IT. Dla biznesu ten sam Kamień Milowy powinien brzmieć: "System gotowy do obsługi 100 000 jednoczesnych użytkowników bez awarii serwera (Milestone 3)". Dzięki temu biznes wie, co w ogóle finansuje, a prezes i dyrektor nie przysypiają na spotkaniach Komitetu Sterującego.
+3. Powiązanie z decyzyjnością (Stage-Gates). W zaawansowanym zarządzaniu projektami Kamień Milowy pełni funkcję tzw. "Stage-Gate" (bramki etapowej) w modelu Go/No-Go. Oznacza to, że po dotarciu do tego punktu w osi czasu cała produkcja "Zatrzymuje się na twardo" i zarząd siada przy stole podejmując decyzję: "Włożyliśmy już w projekt milion, dotarliśmy do Kamienia nr 2. Analityka pokazuje, że rynek nam uciekł. Projekt traci sens biznesowy". Milestone chroni organizację przed ślepym podążaniem za zaplanowanym harmonogramem tylko dlatego, że "tak było w planie".
 
 
 ## Gdzie to się pojawia

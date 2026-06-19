@@ -1,12 +1,12 @@
 # AIDA
 
-[Strona główna](Home) | [Pełny słownik](Slownik) | [Marketing i Reklama](Marketing-i-Reklama)
+[Strona główna](https://www.google.com/search?q=Home) | [Pełny słownik](https://www.google.com/search?q=Slownik) | [Marketing i Reklama](https://www.google.com/search?q=Marketing-i-Reklama)
 
 ## Definicja
 
 Attention, Interest, Desire, Action. Klasyczny model komunikacji marketingowej opisujący etapy decyzji klienta w lejku zakupowym. Nakazuje przyciągnąć uwagę, wzbudzić zainteresowanie, wywołać pożądanie i skłonić do działania. Stosowany w reklamach i na stronach sprzedażowych.
 
-**Kategoria:** [Marketing i Reklama](Marketing-i-Reklama)
+**Kategoria:** [Marketing i Reklama](https://www.google.com/search?q=Marketing-i-Reklama)
 
 ## Po co to istnieje
 
@@ -16,50 +16,63 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się AIDA. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce AIDA służy jako inżynieryjny schemat do projektowania i audytowania architektury informacji na landing page'ach, w mailach sprzedażowych czy prezentacjach (pitch deckach). Zapobiega gubieniu użytkownika na ścieżce decyzyjnej.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy AIDA staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie sprowadza się do:
+
+1. **Mapowanie struktury (Wireframing):** PM we współpracy z zespołem UX/Marketingu nakłada model AIDA na szkielet powstającej strony lub dokumentu. Sprawdza, czy układ bloków wymusza odpowiednią sekwencję poznawczą.
+2. **Weryfikacja kroków (QA treści):** Walidacja, czy nagłówek skutecznie zatrzymuje oko (Attention), czy treść buduje logiczne argumenty (Interest) oraz wartość biznesową (Desire), oraz czy na końcu znajduje się bezbłędny technicznie i wizualnie przycisk (Action).
+3. **Diagnostyka lejka (Troubleshooting):** Przy optymalizacji konwersji, zespół dzieli ścieżkę analityczną na 4 etapy i szuka największych "drop-offów" (odrzuceń), by precyzyjnie namierzyć, z którą literą frameworku jest problem.
 
 ## Przykład z projektu
 
-### Sytuacja
+### Wprowadzenie nowej usługi konsultingowej na rynek B2B
 
-Zespół promuje aplikację finansową dla małych firm. Pierwsze reklamy mają wysoki CTR, ale leady są słabe, bo komunikat trafia do osób ciekawych tematu, a nie do właścicieli firm z realnym problemem kosztowym. „AIDA” pomaga poprawić segment, obietnicę, kreację albo CTA.
+#### A — Attention (Uwaga)
 
-### Jak to wygląda w praktyce
+1. Wykorzystaj kontrowersyjny lub intrygujący nagłówek w kampanii na LinkedIn (np. "Dlaczego 80% projektów wdrożeniowych przepala budżet w pierwszym miesiącu?").
+2. Stwórz krótkie, dynamiczne wideo edukacyjne adresujące bezpośrednio największą bolączkę Twojej grupy docelowej.
 
-1. Marketer zapisuje hipotezę komunikatu i grupę odbiorców.
-2. Powstają dwa warianty kreacji z różnym argumentem wartości.
-3. Landing page ma jedno główne CTA i mierzoną konwersję.
-4. Po tygodniu zespół porównuje koszt leada, jakość leadów i wpływ na sprzedaż.
+#### I — Interest (Zainteresowanie)
 
-### Co to zmienia w pracy
+1. W treści posta lub na stronie docelowej przytocz twarde dane, statystyki lub case study udowadniające, że problem z nagłówka można skutecznie rozwiązać.
+2. Przedstaw unikalne podejście Twojej firmy (USP), które odróżnia usługę od konkurencji.
 
-W praktyce hasło zamienia pomysł kreatywny w sprawdzalny element kampanii: segment, komunikat, kreację, CTA lub miernik. Dzięki temu zespół nie ocenia reklamy gustem, tylko wpływem na zachowanie odbiorcy.
+#### D — Desire (Pożądanie)
 
-### Gdy tego zabraknie
+1. Pokaż transformację: zaprezentuj konkretne korzyści (np. "Dzięki naszemu frameworkowi zaoszczędzisz 40 godzin w skali miesiąca").
+2. Wpleć w narrację dowód społeczny (Social Proof) — np. referencje od zadowolonego klienta (np. dyrektora operacyjnego z tej samej branży).
 
-Bez tego kampania może generować kliknięcia, ale nie wyjaśniać wartości produktu ani nie dostarczać leadów dla sprzedaży.
+#### A — Action (Działanie)
 
+1. Umieść wyraźne i pojedyncze wezwanie do działania (CTA) zachęcające do natychmiastowego kroku (np. "Pobierz darmowy audyt", "Zarezerwuj 15-minutową konsultację").
+2. Skróć formularz kontaktowy do absolutnego minimum (np. tylko adres e-mail i stanowisko), aby zmniejszyć opór przed konwersją.
+
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+
+1. Sprawdzenie wspólnie z zespołem marketingowym, czy na ścieżce użytkownika żaden z 4 etapów nie został pominięty lub zagłuszony.
+2. Weryfikacja za pomocą narzędzi analitycznych, na którym konkretnie etapie lejka AIDA użytkownicy najczęściej rezygnują z interakcji.
+3. Przeprowadzenie testów A/B dla etapów o najniższej skuteczności (np. testowanie dwóch różnych CTA w fazie Action).
 
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Projektowanie architektury informacji (IA) dla landing page'y, stron produktowych oraz formularzy konwersji (UX/UI).
+* Tworzenie, review i opiniowanie briefów kreatywnych dla agencji marketingowych, domów mediowych i copywriterów.
+* Przygotowywanie prezentacji dla interesariuszy lub komitetów sterujących (Pitch Deck), gdzie struktura slajdów musi utrzymać uwagę od zdefiniowania problemu (A/I) do podjęcia decyzji budżetowej (Action).
+* Audyty wydajności kampanii (Conversion Rate Optimization) mające na celu zbadanie powodów porzucania koszyka lub formularza.
 
 ## Powiązania
 
-* [SPIN](SPIN) - powiązane pojęcie z tego samego obszaru: Marketing i Reklama.
-* [Kwiat lotosu](Kwiat-lotosu) - powiązane pojęcie z tego samego obszaru: Marketing i Reklama.
-* [PAS](PAS) - powiązane pojęcie z tego samego obszaru: Marketing i Reklama.
-* [FAB](FAB) - powiązane pojęcie z tego samego obszaru: Marketing i Reklama.
-* [KPI](KPI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
-* [ROI](ROI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
+* [SPIN](https://www.google.com/search?q=SPIN)
+* [Kwiat lotosu](https://www.google.com/search?q=Kwiat-lotosu)
+* [PAS](https://www.google.com/search?q=PAS)
+* [FAB](https://www.google.com/search?q=FAB)
+* [KPI](https://www.google.com/search?q=KPI)
+* [ROI](https://www.google.com/search?q=ROI)
 
 ## Typowe błędy / nieporozumienia
 
-* **Używanie skrótu bez wspólnej definicji.** Ten sam termin może znaczyć coś innego dla sprzedaży, IT, marketingu i zarządu, dlatego warto dopisać roboczą interpretację w dokumentacji projektu.
-* **Traktowanie pojęcia jako celu samego w sobie.** AIDA ma pomagać w decyzjach lub pracy operacyjnej, a nie zastępować analizę problemu, danych i odpowiedzialności.
-* **Brak przełożenia na działanie.** Jeśli po użyciu pojęcia nie wiadomo, kto co robi dalej, termin nie spełnił swojej funkcji.
+* **Przedwczesny etap „Action” (Atak sprzedażowy).** Agresywne wpychanie przycisków "Kup teraz" lub "Podpisz umowę" na samej górze ścieżki, zanim użytkownik przejdzie przez fazę edukacji (Interest) i budowania potrzeby (Desire).
+* **Rozłączność logiczna (Clickbait).** Przykucie uwagi (A) chwytliwym hasłem, które nie ma odzwierciedlenia w fazie budowania zainteresowania (I). Prowadzi to do frustracji użytkownika i natychmiastowych wyjść ze strony (wysoki Bounce Rate).
+* **Paraliż decyzyjny na końcu (Rozmyte Action).** Skuteczne przeprowadzenie usera przez A, I oraz D, a następnie zaoferowanie mu 5 różnych, równorzędnych opcji na końcu (np. kup, zapisz się na newsletter, obejrzyj webinar, przeczytaj bloga). CTA musi być jednoznaczne.
+* **Zakładanie liniowości w modelu B2B.** Oczekiwanie, że decydenci B2B przejdą przez ten lejek na jednej stronie w 5 minut. W złożonych projektach poszczególne litery AIDA bywają rozłożone na tygodnie i wiele różnych kanałów styku.

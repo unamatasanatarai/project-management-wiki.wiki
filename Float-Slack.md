@@ -22,24 +22,28 @@ Float może zostać zużyty przez opóźnienia. Gdy rezerwa się skończy, zadan
 
 ## Przykład z projektu
 
-### Sytuacja
+### Harmonogramowanie zadań instalacyjnych w nowym biurowcu
 
-Release aplikacji mobilnej musi wejść przed kampanią marketingową 1 października. Backend zależy od dostawcy płatności, QA potrzebuje regresji, a publikacja w sklepie może zająć kilka dni. „Float / Slack” pokazuje, czy data jest realnym planem, czy tylko życzeniem w roadmapie.
+#### Krok 1: Zrozumienie współzależności i ścieżki krytycznej
+1. PM zarządza otwarciem nowej serwerowni w biurowcu.
+2. Zbudował wykres Gantta, na którym jasno widać dwie równoległe ścieżki zadań.
+   - Ścieżka A (Ścieżka Krytyczna): Położenie okablowania światłowodowego -> Czas: 10 dni.
+   - Ścieżka B: Montaż obudów szaf (Racków) -> Czas: 4 dni.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Identyfikacja rezerwy (Float)
+1. Uruchomienie serwerów wymaga zakończenia ZARÓWNO Ścieżki A, jak i Ścieżki B.
+2. Ponieważ Ścieżka B (4 dni) jest krótsza od najdłuższej Ścieżki A (10 dni), zadanie "Montaż obudów szaf" ma dokładnie **6 dni luzu (Float/Slack)**. 
+3. Oznacza to, że ekipa montująca szafy może rozpocząć pracę dzisiaj i skończyć w 4 dni. Może rozpocząć pracę jutro. Może spóźnić się o 5 dni, a uruchomienie serwerów (projektu) się nie opóźni.
 
-1. PM układa kolejność prac i zależności między zespołami.
-2. Tech lead wskazuje zadania, których nie da się prowadzić równolegle.
-3. QA rezerwuje czas na regresję i poprawki po testach.
-4. Sponsor widzi, który termin jest buforem, a który punktem bez odwrotu.
+#### Krok 3: Wykorzystanie Float w praktyce
+1. Wybucha pożar organizacyjny. Kluczowy monter musi pójść na urlop zdrowotny na 3 dni. 
+2. PM patrzy na wykres. Skoro "Montaż obudów" leży na ścieżce posiadającej 6 dni "Floatu", a nieobecność potrwa 3 dni, to PM po prostu odkłada rozpoczęcie prac montażowych na później bez żadnej paniki. 
+3. Gdyby monter zachorował przy "Kładzeniu okablowania" (Ścieżka Krytyczna, Float = 0 dni), cały start projektu natychmiast opóźniłby się o 3 dni.
 
-### Co to zmienia w pracy
-
-W praktyce hasło porządkuje czas: pokazuje zależności, zapas, kolejność prac i momenty, w których opóźnienie staje się widoczne. Dzięki temu plan nie jest tylko datą w prezentacji, ale narzędziem sterowania delivery.
-
-### Gdy tego zabraknie
-
-Bez tego projekt wygląda dobrze na osi czasu, ale opóźnia się przez zależności, których nikt nie nazwał na etapie planowania.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Ukrywanie "Floatu" przed zespołem. Parkinson's Law (Prawo Parkinsona) głosi, że "praca rozszerza się tak, aby wypełnić czas dostępny na jej ukończenie". Jeśli PM powie zespołowi od szaf serwerowych: "Macie 6 dni zapasu, róbcie powoli", to obudowy będą montowane dokładnie w 10 dni i projekt nagle nabędzie nową krytyczną ścieżkę.
+2. Rozwiązywanie konfliktów o zasoby (Resource Leveling). PM widząc, że na ścieżce krytycznej (Float=0) brakuje mu ludzi do kładzenia kabli, zabiera połowę zespołu instalującego szafy i przesuwa do kabli. Dlaczego? Bo szafy i tak mają luźne 6 dni. 
+3. Odróżnienie "Total Float" od "Free Float". Total Float to czas na opóźnienie bez przesunięcia finału Projektu. Free Float to opóźnienie bez naruszenia kolejnego następnego zadania. Dobry harmonogramista (np. korzystający z Microsoft Project / Jira Advanced Roadmaps) analizuje oba te wskaźniki, aby uelastycznić plan operacyjny.
 
 
 ## Gdzie to się pojawia

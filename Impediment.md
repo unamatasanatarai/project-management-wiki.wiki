@@ -22,24 +22,24 @@ Gdy członek zespołu mówi: *"Praca nad tym zadaniem idzie wolno, bo środowisk
 
 ## Przykład z projektu
 
-### Sytuacja
+### Powolne środowisko testowe w zespole Scrumowym
 
-Migracja danych ma ruszyć w piątek, ale próbny eksport pokazuje duplikaty klientów, puste numery NIP i brak zgód marketingowych w 12% rekordów. „Impediment” pomaga nazwać, czy to jeszcze ryzyko, już problem, blocker, czy temat do eskalacji.
+#### Krok 1: Identyfikacja "Impedimentu" (Przeszkody) na Daily
+1. Zespół podczas porannego Daily Scrum raportuje status. Programista (Tomek) mówi: "Wczoraj skończyłem kodowanie panelu klienta. Teraz wrzuciłem to na środowisko testowe, ale deployment trwa 4 godziny zamiast 10 minut. Kompiluje się, ale bardzo wolno. Dzisiaj będę czekał na wynik i pisał dokumentację".
+2. Tomek nie jest "Zablokowany" (Blocker) – może robić inne rzeczy (np. dokumentację). Projekt nie płonie, więc nikt nie krzyczy. Jednak środowisko testowe drastycznie spowalnia szybkość (Velocity) całego zespołu. To klasyczny **Impediment**.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Scrum Master przejmuje Impediment
+1. Scrum Master rejestruje "Wolne środowisko" w swoim rejestrze przeszkód (Impediment Log) i bierze to na siebie. 
+2. Programista wraca do pisania kodu, a SM idzie "walczyć" z organizacją. Idzie do działu DevOps, aby wynegocjować przydzielenie większej pamięci RAM do serwerów testowych dla tego zespołu.
 
-1. PM wpisuje temat do RAID logu albo risk register z konkretnym ownerem.
-2. Zespół określa wpływ na termin, koszt i jakość danych.
-3. Ustalany jest trigger eskalacji, np. próg błędnych rekordów.
-4. Plan reakcji trafia do statusu, a nie zostaje w rozmowie na Slacku.
+#### Krok 3: Usunięcie przeszkody i przyspieszenie pracy
+1. Po dwóch dniach walki z biurokracją, SM załatwia nowe serwery. Czas kompilacji spada do 5 minut.
+2. W kolejnym Sprincie zespół dowozi o 20% więcej Story Pointów, ponieważ nikt nie marnuje już połowy dnia na bezproduktywne gapienie się w paski postępu. "Impediment" został usunięty.
 
-### Co to zmienia w pracy
-
-W praktyce hasło pomaga odróżnić potencjalne zagrożenie od problemu, który już boli projekt. Dobre użycie oznacza ownera, trigger eskalacji, plan reakcji i jasny wpływ na termin, koszt albo zakres.
-
-### Gdy tego zabraknie
-
-Bez tego zespół długo „monitoruje sytuację”, aż temat blokuje testy, start produkcyjny albo relację z klientem.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Rozróżnienie Blocker vs Impediment. "Blocker" (Blokada) oznacza: "Serwer padł, 10 osób siedzi i nic nie robi, dzwonimy do Prezesa". "Impediment" (Przeszkoda) to tarcie: "Mamy stare, wolne laptopy. Pracujemy, dowieziemy projekt, ale w ogromnych bólach". Dobry PM/SM spędza większość dnia na usuwaniu właśnie tych drobnych, niewidocznych piasków w trybach maszyny.
+2. Odciążenie Zespołu Deweloperskiego. Kiedy programista nie dostaje na czas odpowiedzi na maila od Klienta (Impediment decyzyjny), z reguły rzuci to zadanie w kąt i zacznie robić coś innego, nie chcąc dzwonić i "ścigać" dyrektora po stronie klienta. Rolą PM-a jest wziąć ten Impediment na siebie – stać się "Taranem", który w imieniu zespołu wydzwania, pisze maile i uderza do sponsorów po odpowiedzi, by programiści nie odrywali rąk od klawiatury.
+3. Wizualizacja przeszkód (Impediment Board). Zespoły często potrafią narzekać miesiącami na te same rzeczy ("Znów klima nie działa", "Znów JIRA wolno chodzi"). Umieszczenie tych rzeczy na widocznej liście (np. jako żółte karteczki na fizycznej tablicy, do czasu aż SM ich nie rozwiąże) pokazuje zespołowi, że zgłaszanie problemów ma sens i ktoś nad nimi pracuje.
 
 
 ## Gdzie to się pojawia

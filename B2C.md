@@ -22,24 +22,24 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Stworzenie aplikacji mobilnej do szybkiego zamawiania jedzenia (diet pudełkowych)
 
-Sklep internetowy sprzedaje subskrypcję diety klientom indywidualnym. Użytkownik widzi reklamę na telefonie, wchodzi na landing, porównuje cenę i może kupić w ciągu kilku minut. To jest praktyka B2C: krótka ścieżka, emocjonalna decyzja, prosty komunikat i natychmiastowa płatność.
+#### B — Business (Dostawca Usługi)
+1. Firma przygotowująca posiłki potrzebuje platformy e-commerce, która będzie w stanie obsłużyć tysiące pojedynczych transakcji w krótkim czasie.
+2. Zespół skupia się na stworzeniu silnej marki, atrakcyjnego przekazu marketingowego i programu lojalnościowego dla użytkowników.
 
-### Jak to wygląda w praktyce
+#### 2 — To (Szybka i Emocjonalna Ścieżka)
+1. Ścieżka zakupowa (User Journey) musi być zoptymalizowana tak, by od zobaczenia reklamy na Instagramie do opłacenia diety na cały tydzień minęły maksymalnie 3 minuty.
+2. Nie ma tu długich negocjacji cenowych, podpisywania umów NDA ani analiz bezpieczeństwa — liczy się prostota, szybkość (np. płatność Blikiem lub Apple Pay) i user experience (UX).
 
-1. Powstaje mapa decydentów.
-2. Powstaje notatka discovery.
-3. Powstaje plan następnego kroku.
-4. Powstaje argumentacja wartości biznesowej.
+#### C — Consumer (Klient Indywidualny)
+1. Użytkownik końcowy to osoba prywatna kupująca produkt na własny użytek. Jej decyzja jest często podyktowana emocjami, designem aplikacji lub sezonową promocją.
+2. Jeśli aplikacja ładuje się o 2 sekundy za długo lub koszyk zakupowy jest nieczytelny, klient natychmiast rezygnuje i przechodzi do konkurencji, nie zgłaszając tego na infolinii.
 
-### Co to zmienia w pracy
-
-W praktyce hasło przesuwa rozmowę z prezentacji funkcji na decyzję zakupową klienta: problem, wartość, decydenci, timing i ryzyko braku działania. Dzięki temu sprzedaż wie, czy prowadzi realną szansę, czy tylko miłą rozmowę.
-
-### Gdy tego zabraknie
-
-Rozmowa schodzi na funkcje produktu, a nie na problem, budżet, ryzyko decyzji i realną ścieżkę zakupu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Obsesyjne skupienie na wskaźnikach wydajności strony/aplikacji (Core Web Vitals, Load Time) oraz optymalizacji współczynnika konwersji (Conversion Rate).
+2. Prowadzenie intensywnych testów A/B (np. sprawdzanie dwóch kolorów przycisku "Kupuję"), ponieważ przy tysiącach konsumentów nawet zmiana o 0,5% w konwersji przekłada się na realne zyski.
+3. Wdrożenie narzędzi analitycznych (jak Google Analytics, Mixpanel), aby dogłębnie analizować "porzucone koszyki" i zrozumieć, w którym miejscu ścieżki klient traci cierpliwość.
 
 ## Gdzie to się pojawia
 

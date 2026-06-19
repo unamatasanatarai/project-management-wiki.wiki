@@ -22,24 +22,26 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Przebudowa strony głównej dużej gazety i starcie prezesa z analitykami
 
-Zarząd firmy usługowej rozważa zakup platformy, outsourcing procesu albo budowę własnego narzędzia. Każda opcja ma inny koszt, wpływ na ludzi, ryzyko prawne i czas wdrożenia. „HiPPO” pomaga podjąć decyzję, która nie kończy się na wyborze technologii.
+#### Krok 1: Wkracza "Najwyżej Wynagradzana Osoba" (HiPPO)
+1. Zespół pracujący nad portalem informacyjnym dostaje zadanie: "Musimy zwiększyć liczbę kliknięć w płatne artykuły". Zespół UX projektuje 3 różne, nowoczesne warianty strony na bazie badań na użytkownikach.
+2. Na spotkanie z Zarządem wchodzi Prezes (HiPPO - Highest Paid Person's Opinion). Prezes rzuca okiem na makiety, przekreśla je i mówi: "To jest brzydkie. Strona główna ma być czerwona i mieć na środku ogromne, obracające się koło ze zdjęciami, bo widziałem to u konkurencji w Niemczech".
+3. PM i Zespół wiedzą, że karuzele ze zdjęciami to "zabójca" klikalności i nikt w to nie klika, ale boją się sprzeciwić Prezesowi.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Walka "Danych" z "Opinią" (Data vs Opinion)
+1. PM z Data Scientistami uciekają do techniki testów A/B. Na produkcję trafia wersja A (wersja Prezesa) i wersja B (Zwykła lista artykułów z polecania zespołu).
+2. Przez dwa tygodnie ruch dzieli się 50/50. Google Analytics zbiera miliardy punktów danych.
 
-1. Zespół opisuje opcje i kryteria decyzji.
-2. Prawny lub compliance wskazuje ograniczenia i wymagane zgody.
-3. Liderzy operacyjni oceniają wpływ na proces oraz ludzi.
-4. Decyzja dostaje plan wdrożenia, mierniki i właściciela.
+#### Krok 3: Konfrontacja z wynikami
+1. PM organizuje spotkanie podsumowujące. Zamiast mówić: "Panie Prezesie, Pana pomysł był słaby" (Co byłoby samobójstwem politycznym), PM wyświetla twarde liczby.
+2. Wersja Prezesa (HiPPO) wygenerowała 5000 kliknięć. Wersja oparta o dane wygenerowała 25 000 kliknięć (500% wzrostu!).
+3. Prezes patrzy na potencjalne zyski finansowe. Dane wygrywają z ego. Karuzela zostaje usunięta, a firma zyskuje nową kulturę: "Data-driven, not HiPPO-driven".
 
-### Co to zmienia w pracy
-
-W praktyce hasło pomaga podjąć decyzję organizacyjną z pełnym kontekstem: cel, ograniczenia prawne, wpływ na ludzi, koszt i sposób wdrożenia. Dzięki temu strategia nie kończy się na wyborze narzędzia.
-
-### Gdy tego zabraknie
-
-Bez tego organizacja może kupić narzędzie, ale nie zmienić procesu, odpowiedzialności ani sposobu mierzenia efektu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Przesuwanie dyskusji z subiektywnej na obiektywną. Najlepszą bronią przeciwko syndromowi HiPPO jest zrzucenie odpowiedzialności na klienta. PM nie mówi "Zespołowi się to nie podoba". PM mówi: "Panie Prezesie, to genialny pomysł. Puśćmy go w piątek na 5% naszych użytkowników i zobaczmy, jak zagłosują swoimi portfelami".
+2. Bezpieczeństwo psychologiczne zespołu (Psychological Safety). Jeśli w firmie panuje groza i PM wie, że sprzeciw na spotkaniu grozi zwolnieniem, to firma jest skazana na porażki rynkowe. Zadaniem PM-a jako "Servant Leadera" jest czasem zbudowanie tarczy (Heat Shield) i przyjęcie na siebie gniewu "HiPPO", broniąc logiki projektowej swoich inżynierów.
+3. Narzucanie "Dowodu Biznesowego" (Business Case). Gdy najdroższa osoba na spotkaniu rzuca pomysł "Budujemy aplikację na Apple Watch", PM natychmiast odpala standardową procedurę: wpisuje to do backlogu z dopiskiem "Oczekuje na zatwierdzenie ROI". Żaden projekt, nawet zrodzony w głowie CEO, nie powinien ominąć kalkulatora opłacalności finansowej.
 
 
 ## Gdzie to się pojawia

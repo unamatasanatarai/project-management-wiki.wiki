@@ -22,24 +22,23 @@ Wykresy mogą bazować na story points, liczbie zadań, godzinach albo innym mie
 
 ## Przykład z projektu
 
-### Sytuacja
+### Śledzenie postępów prac nad kluczowym modułem aplikacji mobilnej w metodyce Agile
 
-Release aplikacji mobilnej musi wejść przed kampanią marketingową 1 października. Backend zależy od dostawcy płatności, QA potrzebuje regresji, a publikacja w sklepie może zająć kilka dni. „Burndown / Burnup Chart” pokazuje, czy data jest realnym planem, czy tylko życzeniem w roadmapie.
+#### Opcja 1: Zastosowanie Burndown Chart (Wykres spalania reszty)
+1. Na początku dwutygodniowego Sprintu (iteracji), Scrum Master rysuje wykres. Oś Y pokazuje 100 punktów trudności (Story Points) zadań wybranych do realizacji, a Oś X to kolejne dni iteracji.
+2. Prowadzona jest "linia idealna" ze 100 punktów do zera, pokazująca w jakim tempie zespół powinien kończyć pracę.
+3. Gdy zespół przesuwa zadania z "Doing" do "Done", linia rzeczywista opada (np. do 80 punktów po 3 dniach). Jeśli spada wolniej niż linia idealna, to sygnał, że brakuje czasu.
+4. Cel: "Spalić" pracę, by w ostatnim dniu dotknąć punktu 0 na osi Y.
 
-### Jak to wygląda w praktyce
+#### Opcja 2: Zastosowanie Burnup Chart (Wykres budowania wartości)
+1. W przeciwieństwie do powyższego, Project Manager używa wykresu Burnup do monitorowania całego 3-miesięcznego projektu.
+2. Oś Y pokazuje sumę wszystkich stworzonych punktów z kolejnych sprintów. Z czasem czerwona linia wykresu (praca wykonana) powoli wspina się do góry, obrazując realny przyrost gotowego systemu.
+3. Dodawana jest górna "linia sufitu" (całkowity zakres - Scope). Jeśli klient dodaje nowe funkcje, sufit się podnosi, dając zespołowi jasny dowód wizualny, że pomimo rosnącej prędkości dostarczania (Velocity), cel się odsuwa (tzw. Scope Creep).
 
-1. PM układa kolejność prac i zależności między zespołami.
-2. Tech lead wskazuje zadania, których nie da się prowadzić równolegle.
-3. QA rezerwuje czas na regresję i poprawki po testach.
-4. Sponsor widzi, który termin jest buforem, a który punktem bez odwrotu.
-
-### Co to zmienia w pracy
-
-W praktyce hasło porządkuje czas: pokazuje zależności, zapas, kolejność prac i momenty, w których opóźnienie staje się widoczne. Dzięki temu plan nie jest tylko datą w prezentacji, ale narzędziem sterowania delivery.
-
-### Gdy tego zabraknie
-
-Bez tego projekt wygląda dobrze na osi czasu, ale opóźnia się przez zależności, których nikt nie nazwał na etapie planowania.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Wykorzystanie wykresu Burndown podczas codziennych spotkań (Daily) w zespole programistycznym jako namacalnego wskaźnika tego, czy dowożą to, do czego się zobowiązali.
+2. Używanie wykresu Burnup podczas spotkań z trudnymi inwestorami, aby wizualnie obronić stanowisko zespołu: "To nie my wolno pracujemy (czerwona linia idzie ostro do góry), to Wy ciągle dorzucacie nam pracę (linia sufitu wędruje równie szybko)."
+3. Uczenie zespołu unikania syndromu "Słonia": spadku punktów w Burndown Chart z 100 do 0 tylko i wyłącznie w ostatnim dniu trwania sprintu.
 
 
 ## Gdzie to się pojawia

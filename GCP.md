@@ -22,24 +22,27 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Start-up z branży VOD i skalowanie serwerów podczas premiery
 
-Portal klienta ma wysłać zamówienie do ERP, pobrać status płatności i pokazać klientowi numer przesyłki. Na demo wszystko można zasymulować, ale produkcja wymaga formatów danych, obsługi błędów, limitów i monitoringu. „GCP” pokazuje, który element techniczny trzeba doprecyzować.
+#### Krok 1: Własna serwerownia (On-premise) jako wąskie gardło
+1. Młoda firma VOD (Video on Demand) ma swoje serwery w piwnicy biura (Infrastruktura On-premise). Działają świetnie, obsługując około 500 użytkowników oglądających filmy w weekendy.
+2. Zespół kupuje prawa do transmisji głośnej gali bokserskiej, na którą sprzedają 50 000 biletów online.
+3. Tech Lead alarmuje: "Zabraknie nam mocy! Serwery w piwnicy się spalą, musimy kupić i skonfigurować 20 nowych maszyn serwerowych. Koszt: 200 tys. PLN. Czas dostawy to 3 miesiące. Nie zdążymy". Projekt zmierza ku katastrofie.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Migracja i użycie chmury obliczeniowej (Google Cloud Platform - GCP)
+1. Project Manager z Tech Leadem podejmują decyzję o natychmiastowej migracji infrastruktury wideo z własnej piwnicy do chmury obliczeniowej od Google'a (GCP).
+2. Zamiast kupować fizyczne maszyny (CapEx - wydatek z góry), wynajmują maszyny wirtualne w GCP (Compute Engine / Kubernetes Engine) w modelu pay-as-you-go (Płać za to, co zużyjesz - OpEx).
+3. Migrują bazę danych do usług chmurowych (Cloud SQL), zapewniając ogromną niezawodność, ponieważ pliki przechowywane są w rozproszonych Data Center firmy Google.
 
-1. Architekt zapisuje kontrakt techniczny albo diagram przepływu danych.
-2. Developerzy uzgadniają formaty, kody błędów i retry.
-3. QA testuje przypadki brzegowe, a nie tylko ścieżkę szczęśliwą.
-4. DevOps dodaje monitoring, logi i alerty dla produkcji.
+#### Krok 3: Automatyczne skalowanie (Auto-scaling) podczas gali
+1. W dniu premiery gali loguje się 50 000 osób jednocześnie.
+2. Serwery w chmurze (GCP) dostają ogromne obciążenie. Automatyczne reguły w chmurze powołują do życia kolejne dziesiątki serwerów wideo, w ciągu kilku sekund zapobiegając zacięciom obrazu (Auto-scaling).
+3. Po 4 godzinach walki, gdy wszyscy wylogowują się z aplikacji, GCP automatycznie ubija zbędne serwery. Firma zapłaciła Google'owi rachunek tylko za te 4 godziny wzmożonej mocy (ok. 500 PLN), zamiast inwestować 200 000 PLN w fizyczny sprzęt.
 
-### Co to zmienia w pracy
-
-W praktyce hasło przekłada technologię na kontrakt pracy: dane wejściowe, format, błędy, limity, bezpieczeństwo i odpowiedzialność systemów. Dzięki temu rozwiązanie jest możliwe do utrzymania, a nie tylko do pokazania w demo.
-
-### Gdy tego zabraknie
-
-Bez tego integracja działa w prezentacji, ale na produkcji zaczyna gubić dane, ukrywać błędy albo wymagać ręcznego ratowania.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Zarządzanie kosztami chmury (FinOps - Cloud Financial Management). Najczęstszym błędem jest to, że zespół developerski zostawia włączone najdroższe maszyny developerskie w chmurze na weekend, generując potężne koszty "za nic". Rolą PM-a (często we współpracy z DevOps) jest ścisła kontrola alertów kosztowych w panelu bilingowym GCP (np. alerty odpalane, gdy dzienny koszt przekroczy 100$).
+2. Zrozumienie SLA usług chmurowych. Kiedy biznes pyta: "Czy nasza baza na pewno nie upadnie?", PM powołuje się na to, że usługa wykupiona w chmurze GCP (np. Cloud Spanner) ma 99.999% SLA gwarantowane w kontrakcie, uwalniając lokalny zespół od stresu naprawiania dysków fizycznych o 3 nad ranem w niedzielę. Usługodawca bierze na siebie awarie fizyczne infrastruktury (IaaS/PaaS).
+3. Zarządzanie Vendor Lock-in (Uzależnienie od jednego dostawcy). Warto być czujnym, gdy zespół IT używa zaawansowanych usług "zamkniętych" specyficznych tylko dla Google'a (np. Google BigQuery). Projekt po paru latach nie będzie łatwy do przeniesienia (wymaga ogromnych zmian w kodzie) np. do AWS lub Azure. PM powinien dopytywać, czy zespół może korzystać z technologii przenośnych (jak Docker / Kubernetes), aby firma łatwiej mogła zmienić dostawcę, gdyby zaszła taka potrzeba biznesowa.
 
 
 ## Gdzie to się pojawia

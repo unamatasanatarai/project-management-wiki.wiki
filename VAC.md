@@ -27,24 +27,27 @@ Interpretacja wyniku:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Od gaszenia pożarów do matematycznej prognozy
 
-Projekt e-commerce ma budżet bazowy 900 tys. zł, po sześciu tygodniach wydano 310 tys. zł, a klient prosi o dodatkową integrację z marketplace. „VAC” pomaga policzyć, czy zmiana mieści się w planie, wymaga CR-u, obniża marżę albo przesuwa forecast końcowy.
+#### Krok 1: Metoda "Na koniec jakoś to będzie"
+1. PM prowadzi projekt budowy systemu CRM z budżetem bazowym (BAC) 500 000 zł. 
+2. W połowie projektu PM zauważa, że programiści raportują więcej godzin niż planowano. Sponsor pyta: "Jak stoimy z kasą?". PM odpowiada heurystycznie: "Wydaliśmy 200 tysięcy, jest w porządku, zmieścimy się".
+3. Projekt się kończy. Okazuje się, że ostatnie moduły były najtrudniejsze. Ostateczna faktura opiewa na 650 000 zł. Sponsor jest wściekły, odmawia zapłaty, PM zostaje zwolniony za niegospodarność.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Uruchomienie analizy VAC w locie
+1. Nowy, certyfikowany PM przejmuje projekt. Natychmiast używa metodyki **Earned Value Management (EVM)** i wylicza **VAC (Variance at Completion)**.
+2. Zamiast patrzeć ile wydano dzisiaj, PM patrzy w przyszłość. Wylicza: "Nasz pierwotny budżet (BAC) to 500k. Na podstawie obecnego spowolnienia prac (CPI), Szacowany Koszt Końcowy (EAC) wynosi 650k".
+3. PM robi równanie matematyczne: VAC = BAC (500k) - EAC (650k) = **-150 000 zł**. PM ma twardy dowód matematyczny, że na mecie braknie im 150 tysięcy złotych, na długo przed końcem projektu.
 
-1. PM aktualizuje arkusz kosztów o actual cost i forecast.
-2. Delivery manager sprawdza, ile capacity zostaje do końca etapu.
-3. Account manager oddziela koszt bazowy od płatnej zmiany zakresu.
-4. Sponsor dostaje informację o wpływie na budżet zanim praca zostanie obiecana klientowi.
+#### Krok 3: Wczesne reagowanie i minimalizacja strat
+1. PM nie czeka na koniec. Idzie do Sponsora i kładzie na stół raport VAC: "Panie Dyrektorze, w tym tempie przekroczymy budżet o 150 tysięcy na mecie".
+2. Sponsor, ostrzeżony w połowie drogi, ma pole manewru. Decyduje: "Dobrze, odcinamy od projektu niepotrzebny moduł Raportowania Zewnętrznego (Ucinamy Scope/Zakres), zredukujmy wydatki z przyszłości".
+3. Dzięki wcześniejszej analizie odchylenia VAC, projekt kończy się za równe 500 000 zł.
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia rozmowę o pieniądzach w konkret: koszt bazowy, odchylenie, forecast, fakturę albo wpływ zmiany na marżę. Dzięki temu PM może ostrzec sponsora wcześniej, zamiast tłumaczyć przekroczenie po fakcie.
-
-### Gdy tego zabraknie
-
-Bez tego projekt może być statusowo zielony, a finansowo tracić marżę przez drobne zmiany, niedoszacowane testy i niepilnowane faktury.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Nieraportowanie bieżącego spalania, ale przyszłego "Krateru". Dyrektorzy finansowi nie interesują się tym, że dzisiaj wydałeś 10 tysięcy. Interesuje ich, z czym obudzisz się w grudniu. VAC to język księgowości. Twoim głównym zadaniem na statusach jest powtarzanie jak mantry: "Dziś nasz VAC wynosi ujemne 20 tysięcy (Jesteśmy pod wodą). Nasz VAC wynosi dodatnie 5 tysięcy (Mamy oszczędności)". Kiedy VAC jest wartością ujemną, projekt pali pieniądze, których nie ma, i wiesz o tym, zanim wystawisz fakturę.
+2. Powiązanie VAC z Analizą Przyczyn (Root Cause). Kiedy VAC wchodzi na twardy minus, nie możesz jedynie zameldować tego faktum. Wybitny PM meldując negatywne odchylenie, z automatu odpala "Śledztwo". Skoro VAC = -50 000 zł, to dlaczego? Wchodzisz w Timesheety (Karty czasu pracy) i szukasz dziur. "Okej, widzę, że Senior Developer Jan siedzi od 2 tygodni nad jednym algorytmem integracji, który miał zająć 2 dni". Dopiero takie połączenie twardej liczby na górze (Minus 50k) z przyczyną na dole (Janek nie radzi sobie z API Google) pozwala PM-owi podjąć skuteczną interwencję.
+3. Budowanie Buforów Zarządczych (Management Reserve). Jeśli w połowie projektu raportujesz ujemny VAC, i idziesz prosić o pieniądze, to najgorsza pozycja negocjacyjna na świecie. Bardzo doświadczeni PM-owie na etapie wyceny ukrywają przed zespołem tzw. "Management Reserve" (Rezerwę na ryzyka). Jeśli sprzedają projekt za 100k, to zespołowi mówią "Macie budżet 85k" (To ich BAC). Jeśli VAC zaczyna być ujemny, PM zasypuje go potajemnie wyciągając pieniądze z ukrytych rezerw. Nazywa się to potocznie w branży budowlanej "Kieszenią Project Managera".
 
 
 ## Gdzie to się pojawia

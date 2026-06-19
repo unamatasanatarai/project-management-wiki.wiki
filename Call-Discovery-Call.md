@@ -27,24 +27,24 @@ Typowe działania w ramach Discovery Call:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Pierwszy kontakt handlowy z klientem chcącym "zbudować nową aplikację z AI"
 
-Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „Call / Discovery Call” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+#### Krok 1: Przygotowanie (Pre-Call Research)
+1. Zanim dojdzie do rozmowy, PM lub handlowiec sprawdza firmę klienta na LinkedIn, analizuje ich obecny produkt i szuka informacji w prasie biznesowej o ich najnowszych wyzwaniach.
+2. Ustalana jest agenda spotkania, w której wyraźnie zaznacza się, że "to nie jest spotkanie sprzedażowe ani prezentacja (Demo), lecz wywiad i zrozumienie potrzeb".
 
-### Jak to wygląda w praktyce
+#### Krok 2: Odkrywanie problemu (Discovery)
+1. Zamiast od razu pokazywać slajdy z technologiami firmy, PM spędza 80% czasu na słuchaniu i zadawaniu pytań otwartych.
+2. Przykładowe pytania: "Co dokładnie skłoniło Państwa, by szukać rozwiązania AI akurat dzisiaj?", "Jak ten problem wpływa teraz na Wasze koszty operacyjne?", "Kto w Waszej firmie najbardziej cierpi przez obecny proces?".
 
-1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
-2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
-3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
-4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+#### Krok 3: Kwalifikacja lub dyskwalifikacja (Next Steps)
+1. Na podstawie odpowiedzi, PM bada ukryte parametry BANT (Budżet, Decyzyjność, Potrzeba, Harmonogram). Okazuje się, że klient naczytał się o AI, ale nie ma na to budżetu.
+2. Rozmowa kończy się "Dyskwalifikacją" szansy. PM oszczędził zespołowi deweloperskiemu 40 godzin estymacji darmowej oferty, która i tak by nigdy nie przeszła.
 
-### Co to zmienia w pracy
-
-W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
-
-### Gdy tego zabraknie
-
-Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Bezwzględne powstrzymywanie "rozwiązującego" zapędu umysłu inżyniera. Jeśli klient na Discovery Call mówi o bólu, PM nie wymyśla od razu architektury, tylko "kopie" głębiej, pytając "A jak duży to jest ból?".
+2. Zastosowanie zasady 70/30 — na Discovery Call to klient mówi przez 70% czasu, a zespół dostawcy przez 30% (tylko nawigując rozmowę).
+3. Podsumowanie spotkania jasnym, konkretnym mailem z ustalonymi kolejnymi krokami (MoM - Minutes of Meeting) i twardą wyceną tego, czy temat przechodzi do etapu ofertowania, czy ląduje w koszu.
 
 
 ## Gdzie to się pojawia

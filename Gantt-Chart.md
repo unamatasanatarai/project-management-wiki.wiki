@@ -22,24 +22,27 @@ PM regularnie aktualizuje stan zadań. Jeśli rzeczywisty czas pracy różni si�
 
 ## Przykład z projektu
 
-### Sytuacja
+### Planowanie wielkiej fuzji dwóch firm logistycznych
 
-Release aplikacji mobilnej musi wejść przed kampanią marketingową 1 października. Backend zależy od dostawcy płatności, QA potrzebuje regresji, a publikacja w sklepie może zająć kilka dni. „Gantt Chart” pokazuje, czy data jest realnym planem, czy tylko życzeniem w roadmapie.
+#### Krok 1: Chaos tysięcy zadań i "Excelowa ślepota"
+1. Projekt fuzji (Merger) to 3000 zadań: ujednolicenie systemów IT, zwolnienia grupowe, malowanie ciężarówek, przepisywanie umów z klientami.
+2. PM próbuje zarządzać tym w wielkim arkuszu kalkulacyjnym. Ludzie gubią się w wierszach. 
+3. Dział IT mówi, że "są gotowi z przeniesieniem bazy", ale okazuje się, że Dział Prawny nie przygotował jeszcze aneksów do zgód na przetwarzanie tych danych. IT musi zatrzymać pracę. Arkusz Excel nie pokazywał, że prawnicy blokują programistów.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Zbudowanie Wykresu Gantta (Gantt Chart)
+1. PM przenosi te 3000 zadań do narzędzia harmonogramującego (np. MS Project, Smartsheet). 
+2. Narzędzie rysuje "Wykres Gantta": poziomą oś czasu (Kalendarz) i kolorowe paski reprezentujące czas trwania poszczególnych zadań. 
+3. Co kluczowe, PM łączy te paski liniami zależności (Dependencies). Np. zadanie "Migracja bazy" ma narysowaną strzałkę wychodzącą od zadania "Zgody Prawne" i regułę "Start-to-Finish" (Migracja nie może ruszyć, zanim prawnik nie skończy zadania).
 
-1. PM układa kolejność prac i zależności między zespołami.
-2. Tech lead wskazuje zadania, których nie da się prowadzić równolegle.
-3. QA rezerwuje czas na regresję i poprawki po testach.
-4. Sponsor widzi, który termin jest buforem, a który punktem bez odwrotu.
+#### Krok 3: Prowadzenie projektu z wizualnym sterowaniem
+1. Kiedy Dział Prawny spóźnia się o tydzień, PM wpisuje to opóźnienie w jedno zadanie na wykresie.
+2. Wykres Gantta automatycznie przesuwa w prawo setki powiązanych zadań (kaskada opóźnień). Cała "Ścieżka Krytyczna" zapala się na czerwono.
+3. PM natychmiast pokazuje to Sponsorowi na spotkaniu w formie prostej mapy: "Widzicie tę czerwoną linię? Przez brak jednego podpisu, cała fuzja przesunęła nam się z września na październik".
 
-### Co to zmienia w pracy
-
-W praktyce hasło porządkuje czas: pokazuje zależności, zapas, kolejność prac i momenty, w których opóźnienie staje się widoczne. Dzięki temu plan nie jest tylko datą w prezentacji, ale narzędziem sterowania delivery.
-
-### Gdy tego zabraknie
-
-Bez tego projekt wygląda dobrze na osi czasu, ale opóźnia się przez zależności, których nikt nie nazwał na etapie planowania.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Walka z pokusą "Mikro-Ganttowania". Częstym błędem jest rozpisywanie Wykresu Gantta z dokładnością do kilku godzin prac pojedynczego programisty. Wykres staje się niemożliwy do aktualizacji. Wykres Gantta powinien być sterowany pakietami roboczymi (Work Packages), np. zadaniami trwającymi 1-3 tygodnie.
+2. Aktualizowanie zależności, a nie tylko dat. Gdy zadanie się opóźnia, słaby PM po prostu wydłuża jego "pasek" w kalendarzu. Dobry PM sprawdza na Wykresie, czy opóźnienie nie przesunęło tzw. Ścieżki Krytycznej i czy nie spowodowało to zmiany w całym planie zwolnień (Resource Allocation).
+3. "Gantt" to nie wróg w świecie Agile. Choć popularne jest twierdzenie, że "Gantt to zły Waterfall", w rzeczywistości programy Agile na poziomie dużych firm i tak planuje się na zwinnych osiach czasu (np. Jira Advanced Roadmaps). Zespoły mogą pracować w 2-tygodniowych sprintach pod spodem, ale Sponsora i tak ostatecznie interesuje, w jakim miesiącu "wejdzie ustawa", a Wykres Gantta pokazuje to najdobitniej.
 
 
 ## Gdzie to się pojawia

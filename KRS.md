@@ -22,24 +22,28 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Nawiązanie współpracy z nowym dostawcą oprogramowania (Software House)
 
-Zarząd firmy usługowej rozważa zakup platformy, outsourcing procesu albo budowę własnego narzędzia. Każda opcja ma inny koszt, wpływ na ludzi, ryzyko prawne i czas wdrożenia. „KRS” pomaga podjąć decyzję, która nie kończy się na wyborze technologii.
+#### Krok 1: Entuzjazm zakupowy (Vendor Selection)
+1. Klient korporacyjny postanawia zlecić wykonanie portalu przetargowego za 1,5 miliona złotych. Zespół z działu innowacji znajduje świetny software house, który wygrywa przetarg dzięki najniższej cenie i świetnej prezentacji na demo.
+2. PM dostaje polecenie: "Podpisz z nimi umowę (NDA i MSA) i startujemy w poniedziałek, chcą 30% zaliczki (500 tys. PLN)".
 
-### Jak to wygląda w praktyce
+#### Krok 2: Weryfikacja (Due Diligence) z użyciem KRS
+1. Zanim PM wyśle zaliczkę, standardowa procedura "Know Your Vendor" (Poznaj swojego dostawcę) wymusza formalne sprawdzenie firmy. 
+2. PM pobiera bezpłatny wypis z KRS (Krajowego Rejestru Sądowego) za pomocą podanego w ofercie numeru NIP. 
+3. W rejestrze PM widzi twarde dane z sądu: 
+    - Kapitał zakładowy spółki z o.o. wynosi zaledwie 5000 PLN (najniższy możliwy).
+    - Firma została założona 3 miesiące temu, a nie 10 lat temu, jak deklarowała na stronie internetowej.
+    - Osobą uprawnioną do jednoosobowej reprezentacji (podpisania umowy) jest "Jan Kowalski", a umowę wysłaną e-mailem próbuje podpisać "Piotr Nowak", który wprawdzie jest w KRS, ale tylko jako prokurent bez pełnych praw, lub nie ma go tam w ogóle.
 
-1. Zespół opisuje opcje i kryteria decyzji.
-2. Prawny lub compliance wskazuje ograniczenia i wymagane zgody.
-3. Liderzy operacyjni oceniają wpływ na proces oraz ludzi.
-4. Decyzja dostaje plan wdrożenia, mierniki i właściciela.
+#### Krok 3: Zmiana decyzji na bazie twardych danych
+1. Zamiast zapłacić 500 tysięcy złotych zaliczki firmie - widmo, PM eskaluje sprawę do działu prawnego (Legal) i Compliance.
+2. Dział prawny żąda od dostawcy odpowiednich pełnomocnictw i gwarancji bankowej ze względu na zbyt krótki staż firmy. Gdy software house odmawia z braku środków, korporacja zrywa rozmowy, unikając potężnego ryzyka upadłości dostawcy w trakcie projektu.
 
-### Co to zmienia w pracy
-
-W praktyce hasło pomaga podjąć decyzję organizacyjną z pełnym kontekstem: cel, ograniczenia prawne, wpływ na ludzi, koszt i sposób wdrożenia. Dzięki temu strategia nie kończy się na wyborze narzędzia.
-
-### Gdy tego zabraknie
-
-Bez tego organizacja może kupić narzędzie, ale nie zmienić procesu, odpowiedzialności ani sposobu mierzenia efektu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Weryfikacja reprezentacji (Kto może podpisać umowę). W biznesie (w Polsce) to podstawowa zasada obrotu prawnego. Zanim PM da klientowi lub dostawcy do podpisania umowę ramową na kilkaset tysięcy, musi wejść w KRS i przeczytać "Sposób reprezentacji". Często wpis brzmi: "Do składania oświadczeń w imieniu spółki wymagane jest współdziałanie dwóch członków zarządu". Podpisanie umowy przez jednego dyrektora sprawia, że umowa jest prawnie nieskuteczna (Nieważna).
+2. Rozumienie konsekwencji "Spółki z ograniczoną odpowiedzialnością" (Sp. z o.o.). Powszechny mit: spółka odpowiada całym swoim majątkiem. Niestety, często tym majątkiem na papierze (w KRS) jest tylko kapitał zakładowy. W wielu przypadkach, jeśli spółka upadnie w trakcie projektu, PM będzie miał możliwość wyegzekwowania w sądzie zaledwie symbolicznych "5 tysięcy PLN", nawet jeśli klient zapłacił w fakturach miliony. Dlatego dział Procurement często odrzuca małe firmy do wielkich przetargów.
+3. Rejestr Beneficjentów Rzeczywistych (UBO / AML). Choć KRS pokazuje zarząd, wiele regulacji (np. przy finansach, kryptowalutach czy przetargach Unii Europejskiej) wymusza od PM-a lub działu prawnego weryfikację, kto faktycznie (jako osoba fizyczna) posiada akcje/udziały firmy (np. by unikać prania brudnych pieniędzy lub finansowania terroryzmu z powodu powiązań kapitałowych z podmiotami objęymi sankcjami). Sprawdzanie KRS to dla korporacji absolutny krok numer jeden w relacjach B2B.
 
 
 ## Gdzie to się pojawia

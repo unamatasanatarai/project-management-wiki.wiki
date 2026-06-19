@@ -22,24 +22,27 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Wściekły Klient na Demo testowej wersji aplikacji
 
-Firma sprzedaje platformę SaaS do sieci usługowej. Użytkownicy chcą krótszej obsługi zgłoszeń, CFO pyta o zwrot z inwestycji, IT wymaga SSO, a COO będzie podpisywał umowę. „LAER” pomaga prowadzić sprzedaż przez realny proces decyzyjny, nie przez samo demo produktu.
+#### Krok 1: Atak i emocje bez zrozumienia kontekstu
+1. PM z zespołem pokazują klientowi (Sponsorowi) po raz pierwszy w pełni działającą, testową wersję portalu B2B. 
+2. Klient patrzy na ekran i nagle wybucha: "To wygląda fatalnie! Nie po to płacę 300 tysięcy, żeby guziki miały kwadratowe krawędzie, a nie zaokrąglone! Konkurencja ma zaokrąglone. Porażka, psujecie moją markę!".
+3. Programista od razu wchodzi w tryb obronny (Defensywa): "To tylko CSS, a konkurencja ma starszy framework. Kwadratowe szybciej się wczytują...". Klient robi się jeszcze bardziej agresywny, przestając w ogóle słuchać argumentów technicznych.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Użycie modelu "LAER" w zarządzaniu konfliktem
+1. PM ucisza programistę (wycisza jego mikrofon) i przejmuje rozmowę metodą LAER. Zaczyna od **L (Listen)** – pozwala klientowi wykrzyczeć się do końca przez 2 minuty, nie przerywając.
+2. PM robi pauzę i stosuje **A (Acknowledge - Uznanie)**: "Panie Prezesie, całkowicie rozumiem Pana frustrację. Nowoczesny wizerunek to absolutna podstawa i rozumiem obawę przed wypuszczeniem czegoś, co odstaje od konkurencji". PM nie zgadza się z problemem ("Pan ma rację"), ale uznaje emocje klienta. Klient się uspokaja.
+3. PM przechodzi do **E (Explore - Zbadanie)**: "Mówi Pan o zaokrąglonych guzikach. Czy mógłby Pan doprecyzować, czy problemem jest wygląd samego guzika, czy cała księga znaków, którą dostaliśmy od państwa działu marketingu zaledwie wczoraj?". Klient reflektuje się i zauważa winę w swoim dziale.
 
-1. Handlowiec mapuje decydentów, kryteria wyboru i ryzyka zakupu.
-2. Pre-sales wiąże funkcje produktu z problemem klienta.
-3. Customer success sprawdza, czy obietnice da się utrzymać po wdrożeniu.
-4. Następny krok ma właściciela, datę i oczekiwany rezultat.
+#### Krok 3: Rzeczowa odpowiedź oparta na argumentach
+1. Gdy emocje opadły i obnażono prawdziwy problem, PM wdraża **R (Respond - Odpowiedź)**.
+2. Mówi: "Skoro używamy księgi znaków Waszego marketingu, zaimplementowaliśmy te kwadraty zgodnie ze standardem z zeszłego miesiąca. Jeśli zmieniliście decyzję na zaokrąglone, dodamy to do najbliższego Sprintu. Kosztuje to nas dwie godziny pracy Frontendowca. Zgoda?". 
+3. Klient, czując, że został wysłuchany i zrozumiany, z uśmiechem zatwierdza zmianę, a projekt toczy się dalej bez wizerunkowej wpadki.
 
-### Co to zmienia w pracy
-
-W praktyce hasło przesuwa rozmowę z prezentacji funkcji na decyzję zakupową klienta: problem, wartość, decydenci, timing i ryzyko braku działania. Dzięki temu sprzedaż wie, czy prowadzi realną szansę, czy tylko miłą rozmowę.
-
-### Gdy tego zabraknie
-
-Bez tego rozmowa schodzi na funkcje produktu, a nie na problem, budżet, ryzyko decyzji i realną ścieżkę zakupu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Zasada "Emocje na lewo, Fakty na prawo". PM często myśli, że klienci to komputery, do których można wpisać logiczny argument ("Tego nie było w umowie", "Mamy rację technicznie"), a konflikt sam się rozwiąże. Niestety, u klienta uderzenie emocjonalne wyłącza logikę. Metoda LAER wymusza na PM-ie najpierw skonsumowanie emocji klienta (Acknowledge), a dopiero potem zaserwowanie mu twardych faktów (Respond). Próba przeskoczenia z Listen prosto do Respond to gwarancja przedłużania awantury.
+2. Zbijanie obiekcji zespołu (Team Objections). LAER to nie tylko technika na klientów, ale genialne narzędzie dla Scrum Mastera czy PM-a do radzenia sobie z oporem zespołu. Kiedy tester mówi "Nie będę robił automatyzacji, to bez sensu", SM nie odpowiada "Musisz, takie są standardy". SM wchodzi w LAER: Słucha narzekań, uznaje trudność zadania, eksploruje ("Czego konkretnie brakuje ci w tym frameworku?"), po czym wspólnie z programistą budują nowy plan działania.
+3. Eskalacja problemu do rdzenia obawy (The Root Fear). Bardzo często w fazie E (Explore), PM dowiaduje się, że obiekcja klienta w ogóle nie dotyczy technologii. Klient krzyczy, że projekt ma opóźnienia, ale po pogłębieniu (Explore) okazuje się, że boi się zwolnienia z pracy, bo nie ma co pokazać na zarządzie. Wtedy Response PM-a będzie brzmiał: "Zostawmy na chwilę architekturę. Wygeneruję Panu na jutro piękny Raport Statusowy dla Zarządu, który ochroni Pana pozycję". To jest poziom ekspercki w używaniu LAER.
 
 
 ## Gdzie to się pojawia

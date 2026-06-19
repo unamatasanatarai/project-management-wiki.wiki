@@ -33,24 +33,30 @@ DoD może różnić się między zespołami, ale nie powinno być ukryte ani neg
 
 ## Przykład z projektu
 
-### Sytuacja
+### Wdrażanie formularza kontaktowego na nowej stronie internetowej
 
-Klient zamawia portal self-service i mówi: „użytkownik ma widzieć swoje dokumenty”. Dopiero po analizie wychodzi, że dla finansów są to faktury, dla prawnego umowy, a dla supportu załączniki do zgłoszeń. „DoD” pomaga przełożyć tę niejasność na zakres, który da się zaprojektować, zbudować i odebrać.
+#### Krok 1: Definicja problemu ("Prawie gotowe")
+1. Programista w połowie sprintu mówi: "Formularz jest gotowy, można zamykać zadanie".
+2. PM dziękuje i oddaje zadanie do klienta na odbiór.
+3. Klient dzwoni z pretensjami: Formularz działa, ale po kliknięciu na komórce rozjeżdża się grafika, brakuje zabezpieczenia przed spamem (reCAPTCHA) i kod nie był sprawdzony przez drugiego programistę.
+4. "Gotowe" dla programisty oznaczało "wysyła maila". "Gotowe" dla klienta oznaczało jakość produkcyjną.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Ustanowienie "Definition of Done" (DoD)
+1. PM zwołuje zespół i wspólnie spisują listę wymagań jakościowych, którą **każde** zadanie w projekcie musi przejść, zanim zostanie oznaczone jako zakończone.
+2. Ich nowe DoD to 5 punktów:
+   - Kod przeszedł Code Review przez inną osobę.
+   - Nowa funkcja ma napisany przynajmniej 1 test automatyczny.
+   - Funkcja przeszła testy manualne u inżyniera QA na urządzeniu mobilnym.
+   - Dokumentacja w Confluence została zaktualizowana.
+   - Kod został zdeployowany na środowisko testowe (Staging).
 
-1. BA zapisuje konkretny element backlogu zamiast ogólnej potrzeby klienta.
-2. PO dopisuje kryteria akceptacji i przypadki brzegowe.
-3. QA na tej podstawie tworzy scenariusze testowe.
-4. PM widzi, czy temat zmienia zakres release’u albo wymaga CR-u.
+#### Krok 3: Praca z nowym kontraktem
+1. Programista przy kolejnym zadaniu kończy pisać kod, ale nie zmienia statusu na "Gotowe". Wie, że zgodnie z DoD, dopóki tester (QA) nie potwierdzi działania na komórce, a on sam nie napisze testu automatycznego, zadanie wciąż traktowane jest jako "W toku" (In Progress).
 
-### Co to zmienia w pracy
-
-Po takim przykładzie wiadomo, gdzie kończy się luźna potrzeba klienta, a zaczyna zakres możliwy do zaprojektowania, przetestowania i odebrania. Hasło działa jak filtr na niejasności: wymusza dopisanie wyjątków, kryteriów i odpowiedzialności zanim praca trafi do developmentu.
-
-### Gdy tego zabraknie
-
-Bez tego zespół buduje różne interpretacje tej samej potrzeby, a UAT zamienia się w listę odkrytych dopiero teraz założeń.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Oddzielenie DoD od Kryteriów Akceptacji (AC). Kryteria Akceptacji mówią, "czy formularz wysyła maila do działu sprzedaży" (są specyficzne dla danego zadania). Z kolei DoD mówi "czy ten kod nie psuje standardów jakości naszej firmy" (jest uniwersalne dla wszystkich zadań, np. zawsze musi być zrobione Code Review).
+2. Traktowanie DoD jako narzędzia bezlitosnej weryfikacji. Zadanie w 95% gotowe to nadal zadanie w "0% Done". PM musi wyrzucać takie zadania ze Sprintu, nie pozwalając na kumulowanie się długów jakościowych.
+3. Ustanowienie DoD przez zespół techniczny, a nie tylko narzucenie z góry przez menedżera. Jeśli programiści i testerzy sami podpiszą się pod stworzonymi zasadami, będą ich znacznie chętniej przestrzegać, a proces Code Review przestanie być fikcją.
 
 
 ## Gdzie to się pojawia

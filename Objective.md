@@ -26,24 +26,26 @@ Dobry objective pomaga potem zdefiniować success criteria, KPI, zakres MVP i pr
 
 ## Przykład z projektu
 
-### Sytuacja
+### Budowa "Kompasu" dla błądzącego zespołu przed wdrożeniem hurtowni danych
 
-Firma wymienia system obsługi zamówień, bo chce skrócić czas obsługi z 3 dni do 4 godzin. „Objective” pomaga połączyć codzienną pracę zespołu z celem projektu, zakresem, ograniczeniami i kryteriami sukcesu.
+#### Krok 1: Syndrom pustej fabryki (Działanie bez celu)
+1. Dział techniczny w dużej sieci detalicznej przez pół roku wdraża potężną Hurtownię Danych (Data Warehouse). 
+2. Programiści "przerzucają" zera i jedynki z systemu A do systemu B z perfekcyjną wydajnością. Wszyscy są zajęci.
+3. Kiedy zewnętrzny PM wchodzi do projektu na audyt i pyta zespół "Po co wy to właściwie budujecie?", Główny Architekt odpowiada: "Zarząd kazał nam połączyć 5 systemów w 1 dużą bazę". Zespół wykonuje polecenia budowlane, ale nikt nie ma pojęcia, jak ta budowa wpłynie na cokolwiek (Brak celu / "Why").
 
-### Jak to wygląda w praktyce
+#### Krok 2: Ustalenie "Objective" z biznesem
+1. PM zwołuje spotkanie ze Sponsorem projektu i twardo przerywa dyskusję o technologiach. 
+2. Pyta: "Jaka ma być Oczekiwana Zmiana (Objective) w tej firmie, za którą Wy płacicie nam 5 milionów złotych?". 
+3. Po burzy mózgów Zarząd uświadamia sobie, po co to wszystko jest. Ustalają **Objective (Cel)**: "Chcemy, aby dyrektorzy finansowi przestali czekać 3 dni na comiesięczne raporty i mogli widzieć globalne przychody ze wszystkich spółek-córek we wtorek rano, naciskając jeden guzik, bez popełniania ręcznych błędów w Excelu".
 
-1. Sponsor potwierdza cel biznesowy i miernik sukcesu.
-2. PM opisuje zakres, ograniczenia i założenia startowe.
-3. Zespół wie, jakie deliverables są potrzebne do osiągnięcia rezultatu.
-4. Zmiany są oceniane przez wpływ na cel, nie tylko przez łatwość wykonania.
+#### Krok 3: Dopasowanie prac technicznych do kompasu
+1. PM wraca do deweloperów z nowym Objective. Nagle okazuje się, że 30% zaplanowanych integracji jest niepotrzebna, bo dyrektorzy finansowi wcale nie potrzebują danych historycznych sprzed 10 lat, żeby osiągnąć nowy, wyznaczony cel. 
+2. Zespół przestaje pisać oprogramowanie "na ślepo", a zaczyna budować interfejs kokpitu dla dyrektorów (Dashboard), który zrealizuje ich nowo zdefiniowaną potrzebę w sposób namacalny. 
 
-### Co to zmienia w pracy
-
-W praktyce hasło łączy codzienną pracę z celem projektu: zakresem, rezultatem, granicami i kryteriami sukcesu. Dzięki temu zespół nie myli dostarczenia artefaktu z osiągnięciem wartości biznesowej.
-
-### Gdy tego zabraknie
-
-Bez tego zespół dowozi aktywności, ale nikt nie potrafi powiedzieć, czy projekt poprawił wynik biznesowy.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Zasada "So What?" (I co z tego?). PM sprawdzając, czy cel projektu został poprawnie sformułowany, musi zawsze zastosować brutalny test "So What". Jeśli zapiszesz Objective jako "Wdrożenie systemu Salesforce do grudnia", zadasz pytanie "I co z tego?" i nie znajdziesz logicznej odpowiedzi o profitach – to znaczy, że sformułowałeś zły cel (To zaledwie "Task"). Dobry Objective brzmi: "Skrócenie czasu obsługi klienta na infolinii z 4 minut do 1 minuty poprzez wdrożenie systemu". Wtedy odpowiedź na "I co z tego" jest prosta: "Dzięki temu zwolnimy 20 etatów i oszczędzimy milion".
+2. Objective jako bariera tnąca Zakres (Scope Creep Filter). Idealnie sformułowany Objective to najlepsza tarcza anty-rakietowa dla Project Managera przed atakami roszczeniowego klienta. Kiedy w połowie projektu zjawia się dyrektor marketingu i mówi: "Słuchajcie, dorzućmy tu jeszcze system punktów lojalnościowych, to nam zajmie dwa tygodnie", PM podnosi w górę kartkę z Celem: "Panie dyrektorze, naszym ustalonym celem (Objective) była bezawaryjna wymiana serwera. Czy pana punkty lojalnościowe wspierają wyznaczony cel? Nie. Więc wycinamy to z zakresu. Kropka".
+3. Łączenie z kluczowymi wynikami (Key Results). Objective jest jak oświadczenie woli – brzmi ładnie, ma wielki, górnolotny wydźwięk na prezentacjach PowerPoint ("Bądźmy Liderem na rynku X"), ale ma jedną potężną wadę: jest niemierzalny. Młodzi PM-owie poprzestają na wyznaczeniu Objective i po roku dziwią się, że projekt został oceniony negatywnie. Zawodowy PM zawsze bierze miękki Objective i doczepia do niego ostre jak brzytwa Key Results (OKR). Jeśli Objectivem jest "Stworzenie wspaniałej gry", to Key Result musi mówić "Osiągnięcie ocen 90/100 na portalu Metacritic oraz sprzedanie 1 miliona kopii w tydzień". Dopiero taki zestaw zamyka projekt.
 
 
 ## Gdzie to się pojawia

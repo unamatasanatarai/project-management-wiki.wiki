@@ -22,24 +22,26 @@ Połączenie tych dwóch wymiarów pozwala wybrać jedną z czterech strategii. 
 
 ## Przykład z projektu
 
-### Sytuacja
+### Analiza kierunków rozwoju dla firmy tworzącej oprogramowanie HR
 
-Zarząd firmy usługowej rozważa zakup platformy, outsourcing procesu albo budowę własnego narzędzia. Każda opcja ma inny koszt, wpływ na ludzi, ryzyko prawne i czas wdrożenia. „Ansoff Matrix” pomaga podjąć decyzję, która nie kończy się na wyborze technologii.
+#### Krok 1: Definicja aktualnego stanu i opcji rozwoju
+1. Zespół zarządczy zbiera się na warsztacie strategicznym, aby przeanalizować, jak osiągnąć cel +20% przychodów w następnym roku.
+2. Zamiast rzucać luźnymi pomysłami, PM używa Macierzy Ansoffa do ustrukturyzowania 4 potencjalnych ścieżek.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Ewaluacja ćwiartek macierzy
+1. **Penetracja Rynku:** Sprzedaż większej liczby licencji obecnego oprogramowania obecnym klientom (najniższe ryzyko, ale rynek może być nasycony).
+2. **Rozwój Rynku:** Wejście z obecnym systemem na rynek niemiecki (średnie ryzyko, wymaga przetłumaczenia interfejsu i wiedzy o lokalnym prawie).
+3. **Rozwój Produktu:** Stworzenie nowego modułu oceny 360 stopni dla obecnych klientów w Polsce (średnie ryzyko, wymaga nakładów na R&D).
+4. **Dywersyfikacja:** Stworzenie oprogramowania medycznego dla szpitali (najwyższe ryzyko — nowy rynek i nowy produkt, ale szansa na duże zyski).
 
-1. Zespół opisuje opcje i kryteria decyzji.
-2. Prawny lub compliance wskazuje ograniczenia i wymagane zgody.
-3. Liderzy operacyjni oceniają wpływ na proces oraz ludzi.
-4. Decyzja dostaje plan wdrożenia, mierniki i właściciela.
+#### Krok 3: Wybór strategii
+1. Po analizie kosztów i kompetencji zespołu, zarząd odrzuca dywersyfikację jako zbyt ryzykowną.
+2. Decyzja pada na Rozwój Produktu — PM otwiera nowy projekt mający na celu stworzenie i wdrożenie nowego modułu dla dotychczasowych klientów.
 
-### Co to zmienia w pracy
-
-W praktyce hasło pomaga podjąć decyzję organizacyjną z pełnym kontekstem: cel, ograniczenia prawne, wpływ na ludzi, koszt i sposób wdrożenia. Dzięki temu strategia nie kończy się na wyborze narzędzia.
-
-### Gdy tego zabraknie
-
-Bez tego organizacja może kupić narzędzie, ale nie zmienić procesu, odpowiedzialności ani sposobu mierzenia efektu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Wykorzystanie macierzy do szybkiego gaszenia "szalonych" pomysłów interesariuszy poprzez wizualne pokazanie, że znajdują się one w ćwiartce o najwyższym ryzyku (Dywersyfikacja).
+2. Dopasowanie metodologii prowadzenia projektu do wybranej ćwiartki (np. penetracja rynku to proces ciągłej optymalizacji, ale rozwój nowego produktu wymaga zwinnego podejścia Agile i budowy MVP).
+3. Świadomość, że im dalej od "Penetracji Rynku", tym większy budżet i bufor czasowy (Contingency Reserve) należy zabezpieczyć na nieznane ryzyka (Unknown-Unknowns).
 
 
 ## Gdzie to się pojawia

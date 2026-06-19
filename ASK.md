@@ -22,24 +22,24 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Program transformacji cyfrowej i wdrożenie narzędzi AI w zespole księgowym
 
-Zarząd firmy usługowej rozważa zakup platformy, outsourcing procesu albo budowę własnego narzędzia. Każda opcja ma inny koszt, wpływ na ludzi, ryzyko prawne i czas wdrożenia. „ASK” pomaga podjąć decyzję, która nie kończy się na wyborze technologii.
+#### A — Attitude (Postawa)
+1. Przeprowadzenie warsztatów demistyfikujących AI, mających na celu zmianę nastawienia zespołu z "to narzędzie zabierze nam pracę" na "to narzędzie ułatwi mi codzienną rutynę".
+2. Pokazywanie "quick wins" (szybkich sukcesów) przez tzw. ambasadorów zmiany, co przełamuje opór i buduje otwartość na nowości wśród sceptyków.
 
-### Jak to wygląda w praktyce
+#### S — Skills (Umiejętności)
+1. Zorganizowanie praktycznych sesji z "prompt engineeringu" dla księgowych, pokazujących jak poprawnie formułować zapytania do firmowego chatbota.
+2. Nauka obsługi konkretnego, nowo wdrożonego systemu (np. automatycznego sczytywania faktur OCR), w formie ćwiczeń "hands-on" na żywym systemie.
 
-1. Zespół opisuje opcje i kryteria decyzji.
-2. Prawny lub compliance wskazuje ograniczenia i wymagane zgody.
-3. Liderzy operacyjni oceniają wpływ na proces oraz ludzi.
-4. Decyzja dostaje plan wdrożenia, mierniki i właściciela.
+#### K — Knowledge (Wiedza)
+1. Udostępnienie bazy wiedzy wyjaśniającej, dlaczego nowy system podjął taką, a nie inną decyzję (budowanie zrozumienia procesów uczenia maszynowego na podstawowym poziomie).
+2. Wyjaśnienie zasad bezpieczeństwa i RODO w kontekście chmury, aby zespół wiedział, jakich danych absolutnie nie wolno wprowadzać do publicznych generatorów AI.
 
-### Co to zmienia w pracy
-
-W praktyce hasło pomaga podjąć decyzję organizacyjną z pełnym kontekstem: cel, ograniczenia prawne, wpływ na ludzi, koszt i sposób wdrożenia. Dzięki temu strategia nie kończy się na wyborze narzędzia.
-
-### Gdy tego zabraknie
-
-Bez tego organizacja może kupić narzędzie, ale nie zmienić procesu, odpowiedzialności ani sposobu mierzenia efektu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Skonstruowanie planu szkoleniowego, który w pierwszej kolejności adresuje lęki i postawy (Attitude), zanim przejdzie do nauki "klikania w system" (Skills).
+2. Mierzenie sukcesu szkolenia nie tylko testem wiedzy (Knowledge), ale również ankietami gotowości do zmiany i satysfakcji użytkowników z nowego procesu.
+3. Współpraca z działem HR w celu identyfikacji naturalnych liderów w zespole, którzy swoją postawą (Attitude) najszybciej pociągną za sobą resztę grupy.
 
 
 ## Gdzie to się pojawia

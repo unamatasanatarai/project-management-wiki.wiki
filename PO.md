@@ -32,24 +32,27 @@ Dobry PO potrafi powiedzieć „nie” albo „nie teraz”. Jeśli wszystko jes
 
 ## Przykład z projektu
 
-### Sytuacja
+### Syndrom uciętej głowy: zespół ma 10 priorytetów i zero decyzyjności
 
-W projekcie platformy self-service jest kilkanaście osób: biznes, UX, backend, frontend, QA, architektura, security i klient. „PO” nie oznacza tytułu na slajdzie, tylko zestaw decyzji, odpowiedzialności i momentów, w których ta rola musi być dostępna.
+#### Krok 1: Wytwarzanie bez celu (Brak sternika)
+1. Zespół Scrumowy liczący 8 programistów buduje nową platformę e-commerce. Nie mają formalnego Product Ownera (PO). 
+2. W poniedziałek przychodzi Dyrektor Sprzedaży i mówi: "Słuchajcie, doróbcie nam natychmiast płatność BLIK-iem, to jest krytyczne". Wtorek rano przychodzi Szef Logistyki i narzuca: "Zostawcie tego BLIK-a, integracja z InPostem leży, klienci nie dostają paczek!". 
+3. Programiści próbują zadowolić każdego (People Pleasing). Rozgrzebują oba tematy na raz (Context Switching). Pod koniec dwutygodniowego Sprintu nic nie jest ukończone ani przetestowane. Obaj dyrektorzy krzyczą, że IT to "czarna dziura" kosztów.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Powołanie i upełnomocnienie "Właściciela Produktu" (PO)
+1. Zarząd zauważa chaos i powołuje jednego z analityków biznesowych na stanowisko **Product Ownera (PO)**. 
+2. PO przejmuje pełną i autorytarną władzę nad dokumentem zwanym Backlogiem (Listą życzeń). Zwołuje zebranie z Dyrektorami Sprzedaży i Logistyki.
+3. Informuje ich: "Od dzisiaj nie macie prawa wejść do pokoju programistów i o cokolwiek prosić. Każde zgłoszenie przechodzi przeze mnie. To ja jestem 'Strażnikiem Wartości' i to ja powiem zespołowi, co jest priorytetem numer 1 na najbliższe dwa tygodnie. Wy decydujecie o biznesie, ja decyduję o produkcie IT".
 
-1. Rola ma przypisany obszar odpowiedzialności w RACI.
-2. Zespół wie, które decyzje ta osoba może podjąć samodzielnie.
-3. Plan uwzględnia dostępność, zastępstwo i momenty akceptacji.
-4. Eskalacje trafiają do właściciela decyzji, a nie do „całego zespołu”.
+#### Krok 3: Zarządzanie "wartością" i odcinanie hałasu
+1. W kolejnym Sprincie PO używa matematyki i kalkulacji ROI. Stwierdza: "Brak InPostu kosztuje nas 50 tys. złotych kar dziennie, a brak BLIK-a blokuje potencjalne nowe transakcje na 10 tys.". 
+2. PO jednoznacznie układa Backlog: zadanie InPost idzie na miejsce numer 1 i jako JEDYNE wchodzi do pracy zespołu na ten tydzień.
+3. Sprzedaż jest wściekła, ale pod koniec tygodnia firma ma działającą logistykę i ucinają się koszty kar. Zespół dowiózł tzw. "Najwyższą Wartość Biznesową" (Maximized Value), bo miał jasny, jeden cel przed oczami.
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia stanowisko w odpowiedzialność: wiadomo, jakie decyzje należą do tej roli, kiedy jest potrzebna i gdzie kończy się jej mandat. Bez tego projekt ma ludzi, ale nie ma właścicieli decyzji.
-
-### Gdy tego zabraknie
-
-Bez tego praca wygląda na obsadzoną, ale decyzje krążą między ludźmi i blokują delivery.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Różnica między PM-em a PO (Podział Władzy). W wielu firmach (szczególnie w Polsce) rola Project Managera (PM) i Product Ownera (PO) często zlewa się w jedno, tworząc patologię. Dobrą praktyką jest rygorystyczny podział: PO jest "Szefem od CZEGO" (Co budujemy i dlaczego to nam da pieniądze), natomiast PM lub Scrum Master jest "Szefem od JAK i KIEDY" (Jak zorganizować proces, usunąć przeszkody i dowieźć w terminie). Jeśli jedno i drugie robi jedna osoba, zawsze dojdzie do konfliktu interesów ("Zrobię to po łebkach, żeby tylko zdążyć na czas").
+2. Umiejętność mówienia brutalnego "NIE" (Gatekeeper). Słaby Product Owner to tzw. "Kelner" (Order Taker) – przyjmuje każde zamówienie od dyrektorów i po prostu wkleja je jako ticket do Jiry bez żadnej analizy, powodując, że backlog puchnie do 1000 elementów z priorytetem "Krytyczne". Profesjonalny PO to "Bramkarz" (Gatekeeper). Jego podstawowym narzędziem pracy w firmie nie jest program do zarządzania zadaniami, ale wypowiadanie asertywnego "NIE". "Nie, nie zrobimy tego teraz", "Nie, to nie przynosi wartości klientowi".
+3. Tłumaczenie języka Biznesu na język Maszyn. Kiedy Zarząd mówi: "Chcemy, żeby aplikacja była bardziej społecznościowa", programista widząc takie zadanie odrzuca je, bo nie da się tego wprost napisać w kodzie (Definition of Ready). Złotą umiejętnością PO jest wzięcie tej abstrakcyjnej mrzonki zarządu i przetłumaczenie jej na precyzyjną tzw. User Story: "Jako użytkownik chcę mieć na karcie produktu przycisk 'Udostępnij na Facebooku', abym mógł pokazać znajomym zakupiony towar". Dopiero to zdanie trafia do zespołu IT.
 
 
 ## Gdzie to się pojawia

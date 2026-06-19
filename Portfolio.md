@@ -31,24 +31,27 @@ Portfolio wymaga aktualnych danych. Jeśli statusy, budżety i ryzyka są niepor
 
 ## Przykład z projektu
 
-### Sytuacja
+### Obrona kapitału firmy przed rozproszeniem (Syndrom tysiąca pomysłów)
 
-Firma wymienia system obsługi zamówień, bo chce skrócić czas obsługi z 3 dni do 4 godzin. „Portfolio” pomaga połączyć codzienną pracę zespołu z celem projektu, zakresem, ograniczeniami i kryteriami sukcesu.
+#### Krok 1: Wewnętrzny wyścig zbrojeń oddziałów firmy
+1. Duża firma ubezpieczeniowa posiada 4 potężne dyrekcje operacyjne (Marketing, IT, Likwidacja Szkód, HR). Pod koniec roku "spada z nieba" wolny budżet innowacyjny wynoszący 10 milionów złotych.
+2. Nagle wybucha polityczna wojna o wpływy. Każdy Dyrektor uważa, że jego pion jest "krytyczny" i inicjuje własne projekty. HR chce nowy system premiowy (za 2 miliony), Likwidacja Szkód chce Aplikację z kamerą (za 5 milionów), Marketing chce wirtualnego asystenta (za 4 miliony). 
+3. Sumarycznie żądania z dyrekcji stanowią zapotrzebowanie na 25 milionów (przy dostępnych dziesięciu) i zużyją 300% mocy przerobowych zespołu IT. Rozpoczyna się dławienie firmy. Zarząd nie wie, co wyciąć, a co zatwierdzić. Brakuje widoku na całe **Portfolio (Portfel Projektów)**.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Zbudowanie "Portfela" i zderzenie z chłodną strategią
+1. Zarząd zatrzymuje finansowanie "W ciemno" i sprowadza do firmy Portfolio Managera. Zbiera on wszystkie "Życzenia Dyrektorów" do jednego potężnego zestawienia (Wirtualnego Portfela Inwestycyjnego).
+2. Wprowadza lodowato chłodną Matematykę. Każdy z Dyrektorów musi opisać, w jaki sposób jego izolowany projekt wpisuje się w nadrzędną roczną Strategię Firmy (W tym roku strategia Zarządu to: "Zero innowacji wizerunkowych, maksymalne cięcie kosztów operacyjnych i optymalizacja Cash Flow").
+3. Narzuca na listę twarde wskaźniki ryzyka, uzależnienia od wspólnych zasobów IT oraz planowany zwrot z inwestycji (ROI).
 
-1. Sponsor potwierdza cel biznesowy i miernik sukcesu.
-2. PM opisuje zakres, ograniczenia i założenia startowe.
-3. Zespół wie, jakie deliverables są potrzebne do osiągnięcia rezultatu.
-4. Zmiany są oceniane przez wpływ na cel, nie tylko przez łatwość wykonania.
+#### Krok 3: Równoważenie Portfela (Balancing) i ucięcie głów
+1. Portfolio Manager staje z matrycą przed Radą. Wskazuje system HR: "Świetny pomysł, ale nie oszczędza nam w tym roku pieniędzy – przesuwamy do lodówki, tniemy finansowanie".
+2. Wskazuje system zgłaszania szkód z AI: "Ten projekt oszczędza 30% czasu Call Center w ciągu 6 miesięcy od wdrożenia – to jest absolutnie zbieżne z naszą strategią. Finansujemy to i rezerwujemy na to 40% zasobów całego IT w tym roku".
+3. Dzięki zebraniu inicjatyw w centralne **Portfolio**, firma przestała przypominać luźną konfederację skłóconych plemion, a zaczęła przypominać jeden, naoliwiony okręt, płynący w obranym kierunku z najlepszym użyciem paliwa (kapitału).
 
-### Co to zmienia w pracy
-
-W praktyce hasło łączy codzienną pracę z celem projektu: zakresem, rezultatem, granicami i kryteriami sukcesu. Dzięki temu zespół nie myli dostarczenia artefaktu z osiągnięciem wartości biznesowej.
-
-### Gdy tego zabraknie
-
-Bez tego zespół dowozi aktywności, ale nikt nie potrafi powiedzieć, czy projekt poprawił wynik biznesowy.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Eskalacja problemu zasobów do Portfela. Jako Project Manager liniowy, odpowiadasz tylko za zbudowanie "jednej małej kostki". Jeżeli twój kluczowy inżynier IT w połowie prac idzie na zwolnienie lekarskie, a twój projekt natychmiast "leci w dół", z reguły nie masz władzy, żeby ukraść inżyniera z sąsiedniego działu. Musisz zasygnalizować ten pożar wyżej, na "Poziom Portfela" (Portfolio Level). Rada Portfela oceni z lotu ptaka, czy to twój projekt zarabia w tym kwartale więcej dla firmy, czy projekt sąsiada. I na podstawie twardego priorytetu inwestycyjnego, dyrektywnie przesunie do ciebie programistę z sąsiedniego budynku. 
+2. Zrozumienie, że "Zabicie projektu" to często ratunek dla Portfela. PM-owie często traktują zamknięcie ich projektu jako osobistą życiową porażkę. Ale na wyższym szczeblu (W Portfelu), zabijanie projektów to higiena, a nie porażka. Jeśli w połowie twojej pracy nad nową aplikacją wchodzi na rynek nowe prawo zakazujące jej działania, twój projekt przestał przynosić "Wartość". Zamknięcie go przed czasem i zwrócenie niewykorzystanych budżetów z powrotem do puli Portfela to akt gigantycznego heroizmu menedżerskiego. Firma może wziąć ten ocalony milion i uruchomić inny, ratunkowy projekt.
+3. Różnica między Portfelem a Programem. Należy żelaznie odróżniać Portfolio od Programu. Zespół budujący w mieście 3 nowe mosty (Północny, Południowy i Środkowy), to **Program**. Te trzy projekty oddziałują na siebie nawzajem (Kierują ruchem samochodów nad wspólną rzeką) i mają ten sam operacyjny cel (Zmniejszyć korki w mieście). Natomiast jeżeli miasto buduje Most Południowy, finansuje Przedszkole na przedmieściach i stawia nową sieć światłowodów w ratuszu, to jest to **Portfolio**. Projekty nie mają ze sobą absolutnie nic wspólnego. Łączy je tylko to, że "żrą" pieniądze z jednej, wielkiej wspólnej kasy miejskiej i konkurują o ten sam podatek.
 
 
 ## Gdzie to się pojawia

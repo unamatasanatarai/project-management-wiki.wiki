@@ -22,24 +22,27 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Od publicznej tablicy ogłoszeń do cyfrowego sejfu
 
-Portal klienta ma wysłać zamówienie do ERP, pobrać status płatności i pokazać klientowi numer przesyłki. Na demo wszystko można zasymulować, ale produkcja wymaga formatów danych, obsługi błędów, limitów i monitoringu. „VPC” pokazuje, który element techniczny trzeba doprecyzować.
+#### Krok 1: Serwer na "Gołej Chmurze" (Otwarte drzwi)
+1. Startup tworzy aplikację medyczną z bazą danych pacjentów. Młody programista kupuje instancję na Amazon Web Services (AWS) i instaluje bazę MySQL. 
+2. Serwer ma publiczny adres IP (Dostępny z całego internetu dla wygody programisty). Hasło do bazy to `admin123`.
+3. W weekend zautomatyzowane boty skanujące z Rosji namierzają otwarty port bazy danych. Wchodzą na serwer, kradną 10 000 rekordów medycznych i szyfrują bazę żądając okupu w Bitcoinach. Startup ogłasza upadłość.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Architektura VPC (Twierdza Cyfrowa)
+1. Project Manager z doświadczeniem enterprise po incydencie zatrudnia Architekta Bezpieczeństwa (Cloud Architekta). 
+2. Architekt nie używa publicznych instancji. Kupuje **VPC (Virtual Private Cloud)** – wyizolowaną, prywatną sieć zbudowaną głęboko w trzewiach infrastruktury AWS.
+3. Serwer bazy danych zostaje umieszczony w tzw. "Prywatnej Podsieci (Private Subnet)" wewnątrz VPC. Serwer nie posiada adresacji publicznej. Jest fizycznie odcięty od ogólnodostępnego internetu.
 
-1. Architekt zapisuje kontrakt techniczny albo diagram przepływu danych.
-2. Developerzy uzgadniają formaty, kody błędów i retry.
-3. QA testuje przypadki brzegowe, a nie tylko ścieżkę szczęśliwą.
-4. DevOps dodaje monitoring, logi i alerty dla produkcji.
+#### Krok 3: Dostęp przez "Śluzy" (Bastian Hosts/VPN)
+1. Kiedy programista chce podłączyć się do bazy z domu, nie może wbić jej adresu w przeglądarce. 
+2. Musi uruchomić certyfikat VPN firmy, połączyć się szyfrowanym tunelem bezpośrednio z siecią VPC na Amazonie, i dopiero stamtąd zarządzać środowiskiem.
+3. Baza danych staje się "Niewidzialna" dla hakerów z zewnątrz. Dane medyczne są bezpieczne.
 
-### Co to zmienia w pracy
-
-W praktyce hasło przekłada technologię na kontrakt pracy: dane wejściowe, format, błędy, limity, bezpieczeństwo i odpowiedzialność systemów. Dzięki temu rozwiązanie jest możliwe do utrzymania, a nie tylko do pokazania w demo.
-
-### Gdy tego zabraknie
-
-Bez tego integracja działa w prezentacji, ale na produkcji zaczyna gubić dane, ukrywać błędy albo wymagać ręcznego ratowania.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Wymuszanie audytów architektury (Diagramy C4 / Network Topology). Większość PM-ów omija infrastrukturę i zajmuje się tylko "malowaniem guzików we frontendzie". To błąd prowadzący do więzienia (Ustawa RODO/GDPR). Przy starcie projektu PM musi wymusić od Architekta/DevOpsa narysowanie mapy sieci. Pytasz: "Które z tych serwerów są wystawione na zewnątrz (Public Subnet), a gdzie są Bazy Danych i Hasła?". Bazy Danych MUSZĄ być w zamkniętym VPC. Jeśli PM widzi, że kod produkcyjny jest na publicznym serwerze, zaciąga hamulec bezpieczeństwa całego projektu.
+2. Koszty infrastruktury prywatnej (Cloud Billing). Wydzielona chmura (VPC), tunele VPN, tzw. "Bramy NAT" (NAT Gateways, które pozwalają prywatnym serwerom na bezpieczne pobieranie aktualizacji) – to kosztuje ogromne pieniądze u dostawców (AWS/Azure). PM musi kontrolować koszty i uświadamiać Sponsorom: "Panie Prezesie, nasz rachunek za Amazon to 10 000 zł miesięcznie, z czego połowa to koszt opancerzenia naszej bazy z użyciem VPC. Tańsze rozwiązanie to publiczny włam i kary od UODO". Bezpieczeństwo nie jest darmowe i PM musi potrafić je wycenić.
+3. Rozdzielanie środowisk (Prod/Test w osobnych VPC). Najgłupszy błąd środowiskowy to trzymanie Bazy Testowej, na której "uczą się" juniorzy, w tej samej sieci VPC co Prawdziwe Dane Klientów. Jeden błąd w zapytaniu DELETE uruchomionym przez juniora niszczy firmę. PM z żelazną ręką wymaga zasady "Izolacji". Środowisko TEST/UAT ma swoje VPC. Środowisko PROD ma swoje, twarde, niezależne VPC z odrębnymi hasłami. Pomimo że podnosi to koszty i pracę DevOpsów, jest to absolutny fundament ciągłości biznesowej.
 
 
 ## Gdzie to się pojawia

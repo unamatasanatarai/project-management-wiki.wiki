@@ -24,24 +24,27 @@ Konstrukcja profesjonalnego MoM:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Odcięcie "zmian zdania" po gorącym spotkaniu z zarządem
 
-W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „MoM (Minutes of Meeting)” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+#### Krok 1: Wieloosobowe, chaotyczne spotkanie decyzyjne
+1. W piątek o 15:00 odbywa się spotkanie online Zarządu z zespołem PM-a, dotyczące opóźnienia modułu sklepowego. Uczestniczy w nim 6 osób, w tym Prezes, Dyrektor Finansowy i Architekt.
+2. Na spotkaniu trwa godzinna kłótnia. Ostatecznie Prezes rzuca zdanie: "Dobra, tniemy budżet na marketing, a za zaoszczędzone pieniądze zlecamy ten moduł na zewnątrz. Michał, zadzwoń do agencji zewnętrznej".
+3. Wszyscy wychodzą zadowoleni. Jednak w poniedziałek rano nikt nie pamięta dokładnych kwot, nikt nie wie, o którą agencję chodziło, a Dyrektor Finansowy twierdzi, że "on się na to w ogóle nie zgodził, to był tylko pomysł". Decyzja utknęła, zespół deweloperski dalej nie ma co robić.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Przygotowanie "Minutes of Meeting" (MoM)
+1. PM wie, że to klasyczny błąd braku "śladu na papierze" (Paper Trail). Dlatego po kolejnym spotkaniu w środę, na którym zapadają podobne decyzje, PM natychmiast działa.
+2. Maksymalnie w ciągu 24 godzin po spotkaniu przygotowuje oficjalną wiadomość mailową (MoM) zatytułowaną "MoM: Decyzje w spr. budżetu na moduł sklepowy [Data]".
+3. W mailu znajduje się uporządkowana lista: Data spotkania, Lista obecnych, Konkretne decyzje (Bullet pointy: "Zatwierdzono przesunięcie 50k PLN na outsourcing"), Otwarta kwestia ("Brak ustalonej daty przelewu") oraz co najważniejsze – "Action Items" (Kto i do kiedy ma wykonać zadanie, np. "@Michał Kowalski - wysłanie zapytania do Agencji X do 15.05.2024").
 
-1. PM wskazuje jednego właściciela decyzji po stronie klienta.
-2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
-3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
-4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+#### Krok 3: Formalne przypieczętowanie decyzji
+1. PM wysyła maila do wszystkich uczestników z klauzulą: "Poniżej znajduje się podsumowanie ustaleń. Proszę o zgłoszenie uwag w ciągu 24 godzin. Brak odpowiedzi traktuję jako akceptację i przekazuję do zespołu jako zadania na produkcję".
+2. Nikt nie protestuje. Gdy tydzień później Dyrektor Finansowy ponownie próbuje zmienić zdanie, mówiąc że "nigdy nie dał zielonego światła na 50k", PM wyciąga maila MoM.
+3. Dyrektor zmuszony jest ustąpić na bazie dowodu na piśmie, a wkurzony Prezes prosi finansowego o przestrzeganie procesów. PM obronił zespół przed politycznymi przepychankami w biurze.
 
-### Co to zmienia w pracy
-
-W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
-
-### Gdy tego zabraknie
-
-Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Czas to krytyczny czynnik (Reguła 24h). Złotą zasadą PM-a jest: "MoM wysłany po tygodniu jest wart tyle samo, co jego brak". Ustalenia, szczególnie finansowe, parują z głów ludzi z niesamowitą prędkością, a inni często świadomie modyfikują je pod swoje preferencje "na chłodno" w poniedziałek. Notatka ze spotkania ma największą siłę rażenia uderzeniowego (dowodowego) w momencie, w którym emocje z rozmowy jeszcze nie opadły, a więc najlepiej tego samego dnia wieczorem, lub natychmiast następnego dnia rano.
+2. Twarde "Action Items" (Owner + Data). Błędem nowicjuszy jest pisanie notatek historycznych: "Na spotkaniu dyskutowaliśmy o serwerach AWS. Pan X powiedział, że to drogo. Pan Y się nie zgodził". To jest stenogram, a nie MoM. Dobry MoM ma wypunktować wnioski dla biznesu. Może składać się tylko z 3 linijek, ale każda musi kończyć się poleceniem (A.I.): "1. [DECYZJA] Przechodzimy na AWS. 2. [ACTION ITEM] @Jan Kowalski ma dostarczyć cennik do piątku. 3. [ACTION ITEM] @Anna Nowak przygotuje umowę RODO do środy". Pusta notatka bez przypisanej odpowiedzialności to gwarancja porzucenia zadania.
+3. Klauzula "Milczącej Zgody". Menedżerowie i sponsorzy w korporacjach otrzymują setki maili i często ignorują podsumowania od PM-ów. Żeby uniknąć sytuacji "A ja tego maila nie czytałem", PM musi dorzucić na samym dole notatki asertywne zdanie w stylu: "W przypadku braku zastrzeżeń do końca jutrzejszego dnia roboczego, uznaję dokument za zatwierdzony Plan Zmian". Jest to prawne i procesowe zabezpieczenie – przeniesienie "ciężaru dowodu" na czytelnika.
 
 
 ## Gdzie to się pojawia

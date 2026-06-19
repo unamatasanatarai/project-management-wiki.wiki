@@ -26,24 +26,27 @@ Zarządzanie nimi wymaga:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Budowa portalu B2B i nieznany wpływ Głównego Księgowego
 
-W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Key Stakeholder” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+#### Krok 1: Identyfikacja Stakeholderów i pominięcie "Kluczowych"
+1. PM rozpoczyna projekt budowy nowej platformy zakupowej. Na spotkania projektowe zaprasza Dyrektora Sprzedaży (Sponsora) oraz szefa IT (Dostawcę technologii). 
+2. Zespół spędza 4 miesiące projektując piękny portal. Głównym celem jest wygoda użytkownika.
+3. Tydzień przed testami akceptacyjnymi (UAT), nowym systemem zaczyna interesować się Główny Księgowy, który na co dzień nie zajmował się IT.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Ujawnienie się Key Stakeholdera z mocą weta
+1. Główny Księgowy przegląda dokumentację i pyta: "Gdzie są numery kont bankowych w strukturze pliku JPK? Jak zamierzacie rozliczać faktury korygujące w nowym systemie?".
+2. PM odpowiada: "Tego nie ma w zakresie, robiliśmy system dla Sprzedaży".
+3. Główny Księgowy używa swojej władzy politycznej w firmie. Oświadcza: "Bez integracji z modułem finansowym odmawiam podpisania zgody na start produkcyjny. Uruchomienie tego systemu wygeneruje nam miesiąc ręcznej pracy w księgowości". Projekt zostaje zablokowany.
 
-1. PM wskazuje jednego właściciela decyzji po stronie klienta.
-2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
-3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
-4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+#### Krok 3: Analiza interesariuszy (Stakeholder Mapping)
+1. PM uczy się na błędzie. Przed startem nowej fazy projektu, rysuje tzw. "Macierz Wpływu i Zainteresowania" (Power/Interest Grid).
+2. Odkrywa, że Główny Księgowy ma niskie "Zainteresowanie" (nie przyjdzie sam na spotkanie z programistami), ale gigantyczny "Wpływ" (Power) - potrafi wstrzymać cały projekt jednym mailem. Kwalifikuje się do najwyższej kategorii: **Key Stakeholder**.
+3. PM wdraża strategię: Księgowy nie jest angażowany w codzienne maile, ale raz na miesiąc PM idzie do niego osobiście na 15 minut i pyta: "Panie Dyrektorze, czy ten widok faktury spełnia wymogi prawne?". Projekt rusza z miejsca bez politycznych tarć.
 
-### Co to zmienia w pracy
-
-W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
-
-### Gdy tego zabraknie
-
-Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Szukanie "Złotego Weta". Key Stakeholder to często nie jest osoba, która finansuje projekt (Sponsor). To może być Inspektor BHP, Dyrektor Prawny, a w projektach IT - Szef Architektury (Enterprise Architect). PM musi zapytać na samym początku projektu: "Czyje słowo 'NIE' spowoduje, że nie wyjdziemy z tym kodem na produkcję?". Ta osoba jest Key Stakeholderem.
+2. Definiowanie RACI. W korporacjach panuje "rozmycie odpowiedzialności" - 15 osób uważa, że ma prawo decydować. Rolą PM-a jest zbudowanie macierzy RACI i bezwzględne zmuszenie Key Stakeholderów do przypisania się do litery "A" (Accountable - ostateczny decydent). Jeśli na dokumencie "A" mają 3 osoby z różnych działów, PM ma gwarancję politycznej wojny na końcu projektu.
+3. Plan Komunikacji szyty na miarę. Nie zarządza się Key Stakeholderami masowym newsletterem. Jeśli prezes firmy jest Key Stakeholderem, PM nie wysyła mu dostępu do Jiry. PM wysyła mu raz na dwa tygodnie slajd z trzema punktami typu bullet-point na SMS lub WhatsApp, dopasowując się do "stylu konsumpcji danych" tej konkretnej, najważniejszej osoby.
 
 
 ## Gdzie to się pojawia

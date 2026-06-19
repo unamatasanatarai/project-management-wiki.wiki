@@ -27,24 +27,28 @@ Typowa struktura Escalation Path w projektach Enterprise:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Paraliż decyzyjny przy wdrażaniu nowej platformy e-learningowej
 
-W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Escalation Path” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+#### Krok 1: Chaos przy pojawieniu się problemu (Brak Ścieżki Eskalacji)
+1. Projekt ma opóźnienie, ponieważ ekspert (SME) ze strony Klienta nie dostarczył treści merytorycznych do kursów.
+2. PM dzwoni do SME, ten mówi, że "ma inne priorytety w swoim dziale".
+3. PM (z firmy dostarczającej IT) z frustracji pisze wściekłego maila bezpośrednio do Prezesa Zarządu Klienta, pomijając 4 szczeble zarządzania. Wynika z tego afera dyplomatyczna.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Ustanowienie "Ścieżki Eskalacji" (Escalation Path)
+1. Na spotkaniu naprawczym Steering Committee, obie firmy ustalają twardą i spisaną na dokumencie matrycę "Ścieżki Eskalacji".
+2. Matryca mówi jasno, do kogo trafia problem w zależności od czasu jego trwania i natury sporu:
+   - Poziom 1 (Operacyjny, 48h): Rozwiązuje Project Manager (Dostawca) z Product Ownerem (Klient).
+   - Poziom 2 (Taktyczny, Tydzień): Eskalacja do Dyrektora Delivery i Sponsora Biznesowego.
+   - Poziom 3 (Strategiczny, Zagrożenie Kontraktu): Eskalacja do CEO obu firm.
 
-1. PM wskazuje jednego właściciela decyzji po stronie klienta.
-2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
-3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
-4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+#### Krok 3: Działanie z nowymi regułami
+1. Gdy kolejnym razem inny dział nie dostarcza zgód prawnych w ciągu 48 godzin, PM powołuje się na dokument: "Zgodnie z naszą Ścieżką Eskalacji, przekazuję ten problem do mojego i Twojego Dyrektora na Poziom 2".
+2. Emocje znikają. Nikt nie czuje się obrażony, bo "donoszenie do szefa" zostało zastąpione bezstronnym procesem zarządzania ryzkiem z wpisanym SLA (np. "Dyrektor ma 2 dni robocze na podjęcie decyzji").
 
-### Co to zmienia w pracy
-
-W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
-
-### Gdy tego zabraknie
-
-Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Spisanie Ścieżki Eskalacji przed startem projektu. Najgorszy moment na szukanie "kto może to rozstrzygnąć", to moment kryzysu, w którym projekt zaczyna płonąć. PM zawsze dodaje ten slajd do spotkania "Kick-off".
+2. Kaskadowe (sekwencyjne) przekazywanie problemów. PM uczy zespół, że nie wolno "eskalować do zarządu" od razu pierwszego dnia. To zaburza pracę i irytuje szczebel wyższy ("Dlaczego zawracasz mi głowę błahostką?"). Trzeba przechodzić poziomy (L1 -> L2 -> L3).
+3. "Eskalacja" to nie wulgaryzm. W kulturach o niskim poziomie otwartości, eskalacja traktowana jest jako ostateczna, agresywna broń atomowa ("naskarżę na ciebie"). Rolą PM-a jest zbudowanie atmosfery, w której "eskaluję to na zarząd" oznacza po prostu "nie mamy na tym poziomie budżetu/mandatu do podjęcia decyzji, potrzebujemy pomocy z góry, aby ruszyć z pracą".
 
 
 ## Gdzie to się pojawia

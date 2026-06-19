@@ -28,24 +28,24 @@ Typowe kroki przy obsłudze blockera:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Wdrożenie nowej bramki płatności na platformie e-commerce
 
-Migracja danych ma ruszyć w piątek, ale próbny eksport pokazuje duplikaty klientów, puste numery NIP i brak zgód marketingowych w 12% rekordów. „Blocker” pomaga nazwać, czy to jeszcze ryzyko, już problem, blocker, czy temat do eskalacji.
+#### Krok 1: Identyfikacja rzeczywistego Blockera (Blokady)
+1. Programista zamyka laptopa, ponieważ dokumentacja API do nowej bramki płatności jest niekompletna. Nie może napisać ani linijki kodu, która by działała. To jest Blocker (Całkowita blokada).
+2. Równolegle tester zgłasza "Problem", że przycisk w koszyku ma nieodpowiedni odcień szarości, co nie blokuje całego projektu, lecz jest defektem (Bug). Ważne, by nie nazywać defektów kosmetycznych Blockerami.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Widoczność i eskalacja
+1. Na codziennym spotkaniu (Daily Standup) programista sygnalizuje Blocker. Scrum Master natychmiast oznacza zadanie czerwoną ikoną na tablicy (Jira/Trello), sygnalizując "zatrzymanie taśmy".
+2. Jeśli problemu nie da się rozwiązać wewnątrz zespołu w ciągu kilku godzin, Scrum Master eskaluje temat wyżej — kontaktuje się bezpośrednio z Managerem IT dostawcy bramki.
 
-1. PM wpisuje temat do RAID logu albo risk register z konkretnym ownerem.
-2. Zespół określa wpływ na termin, koszt i jakość danych.
-3. Ustalany jest trigger eskalacji, np. próg błędnych rekordów.
-4. Plan reakcji trafia do statusu, a nie zostaje w rozmowie na Slacku.
+#### Krok 3: Akcja i odblokowanie
+1. Zespół techniczny porzuca wszystkie zadania o niższym priorytecie (tzw. proces Swarmingu), aby wspólnymi siłami przeprocesować trudność lub obejść dokumentację metodą prób i błędów.
+2. Po uzyskaniu dostępu i wyjaśnieniu problemu, flaga Blockera zostaje zdjęta, a praca wraca do normalnego rytmu (flow).
 
-### Co to zmienia w pracy
-
-W praktyce hasło pomaga odróżnić potencjalne zagrożenie od problemu, który już boli projekt. Dobre użycie oznacza ownera, trigger eskalacji, plan reakcji i jasny wpływ na termin, koszt albo zakres.
-
-### Gdy tego zabraknie
-
-Bez tego zespół długo „monitoruje sytuację”, aż temat blokuje testy, start produkcyjny albo relację z klientem.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Natychmiastowe reagowanie na słowo "Blokuje mnie to" podczas statusów (Daily). Usuwanie przeszkód (Impediment Removal) to w tym momencie najważniejsze zadanie zarządzającego.
+2. Chronienie terminu "Blocker" przed inflacją i dewaluacją. Kiedy wszystko jest nazywane "Blockerem" przez spanikowanych interesariuszy, to z czasem nikt nie zwraca już na nie uwagi.
+3. Po rozwiązaniu palącego Blockera zorganizowanie krótkiego spotkania Post-Mortem (Retrospektywy), aby odpowiedzieć na pytanie: "Jak zmienić proces, by taka sytuacja nie zablokowała nas w przyszłości?".
 
 
 ## Gdzie to się pojawia

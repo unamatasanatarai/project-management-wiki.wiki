@@ -24,24 +24,25 @@ Dla PM-a brak aktualnego PO to czerwona flaga – oznacza ryzyko, że zespół d
 
 ## Przykład z projektu
 
-### Sytuacja
+### Praca w zaufaniu i wielomiesięczny zator płatniczy
 
-Projekt e-commerce ma budżet bazowy 900 tys. zł, po sześciu tygodniach wydano 310 tys. zł, a klient prosi o dodatkową integrację z marketplace. „Invoice / PO” pomaga policzyć, czy zmiana mieści się w planie, wymaga CR-u, obniża marżę albo przesuwa forecast końcowy.
+#### Krok 1: Praca "na słowo" bez PO (Purchase Order)
+1. PM prowadzi projekt dla korporacji farmaceutycznej. Klient dzwoni z prośbą o pilną rozbudowę modułu za 50 000 PLN. Mówi: "Działajcie już, dokumenty w księgowości podpiszemy jutro".
+2. PM wierzy w dobre relacje, odpala zespół programistów. Po dwóch miesiącach ciężkiej pracy, moduł zostaje wdrożony na produkcję. Obie strony piją szampana.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Próba wystawienia Faktury (Invoice) i blokada korporacyjna
+1. PM prosi swoją księgowość o wystawienie Faktury (Invoice) na 50 000 PLN i wysyła ją do klienta.
+2. Księgowość klienta (Dział Accounts Payable) odrzuca fakturę ze statusem "Błąd krytyczny". Pytają: "Z jakiego budżetu mamy wam zapłacić? Na fakturze nie ma numeru Zamówienia Zakupu (PO Number)! My nie wiemy, kto u nas w firmie kupił to oprogramowanie".
+3. Okazuje się, że menedżer, który zamawiał moduł przez telefon, został zwolniony tydzień wcześniej, a jego budżet anulowano.
 
-1. PM aktualizuje arkusz kosztów o actual cost i forecast.
-2. Delivery manager sprawdza, ile capacity zostaje do końca etapu.
-3. Account manager oddziela koszt bazowy od płatnej zmiany zakresu.
-4. Sponsor dostaje informację o wpływie na budżet zanim praca zostanie obiecana klientowi.
+#### Krok 3: Walka o pieniądze
+1. Projekt jest zakończony, ale PM nie dostał pieniędzy. Zaczyna się walka o to, by ktoś w korporacji wziął odpowiedzialność i formalnie wygenerował PO wstecznie, co jest procedurą bardzo bolesną dla klienta.
+2. Po tym incydencie PM wprowadza twardą zasadę procesową: "No PO, no work" (Nie ma zamówienia, nie pracujemy). Dopóki klient nie wygeneruje oficjalnego pliku PDF z podpisem w swoim systemie księgowym (PO) i nie przypisze kwoty 50 000 PLN do konkretnego budżetu firmowego (Cost Center), programista nie napisze ani jednej linijki kodu.
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia rozmowę o pieniądzach w konkret: koszt bazowy, odchylenie, forecast, fakturę albo wpływ zmiany na marżę. Dzięki temu PM może ostrzec sponsora wcześniej, zamiast tłumaczyć przekroczenie po fakcie.
-
-### Gdy tego zabraknie
-
-Bez tego projekt może być statusowo zielony, a finansowo tracić marżę przez drobne zmiany, niedoszacowane testy i niepilnowane faktury.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Rozróżnienie roli PO od Umowy Głównej (Master Service Agreement - MSA). Posiadanie podpisanej umowy ramowej z klientem nie gwarantuje, że za dany projekt ktoś zapłaci. Umowa reguluje stawki (np. 150 PLN/h). Dopiero wystawienie przez klienta dokumentu PO (Purchase Order) stanowi zabezpieczenie środków na koncie korporacyjnym klienta, uprawniając dostawcę do późniejszego wystawienia Faktury (Invoice) na ten konkretny numer PO.
+2. Monitorowanie zużycia budżetu na PO (PO Depletion). Klient często wystawia na początku roku tzw. "Blanget PO" (Ślepe zamówienie) na np. 200 000 PLN, z którego PM "odcina" kawałki co miesiąc wystawiając faktury za przepracowane godziny. Kluczową rolą finansową PM-a jest śledzenie salda. Nie można pozwolić, by zespół wypracował 210 000 PLN z puli zamówienia wynoszącego 200 000 PLN, bo te 10 000 PLN będzie niemal nieściągalne od korporacji.
+3. Terminy Płatności na Fakturze (Payment Terms). W świecie B2B faktura rzadko jest płacona "od ręki". Standardem na Invoice są terminy takie jak "Net 30" (Płatne do 30 dni od wystawienia faktury) czy nawet "Net 60". PM projektując harmonogram milestonów projektowych musi brać pod uwagę ten przepływ gotówki (Cashflow), aby jego własna firma miała środki na zapłacenie pensji programistom w terminie.
 
 
 ## Gdzie to się pojawia

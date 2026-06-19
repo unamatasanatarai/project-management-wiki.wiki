@@ -25,24 +25,28 @@ Proces ITT jest silnie sformalizowany i dzieli się na etapy:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Przetarg na wymianę systemu biletowego w komunikacji miejskiej
 
-Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „ITT” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+#### Krok 1: Publikacja ITT (Invitation to Tender) przez organizatora
+1. Miasto decyduje się na wymianę starego systemu sprzedaży biletów. Tworzy formalny dokument ITT liczący 500 stron, zawierający opis techniczny kasowników, wymagania dla serwerów oraz wzór umowy (SLA).
+2. Dokument zostaje upubliczniony. Trzy firmy informatyczne (Dostawcy) pobierają zaproszenie do przetargu i rozpoczynają analizę.
+3. Jeśli dostawca chce wziąć udział, musi odpowiedzieć dokładnie w formacie narzuconym przez ITT (np. wypełnić konkretne tabele wycen i odesłać do 15 września do godziny 12:00).
 
-### Jak to wygląda w praktyce
+#### Krok 2: Analiza ITT przez potencjalnych dostawców (Bid/No-Bid Decision)
+1. Project Manager w firmie IT siada z Architektem i dyrektorem sprzedaży, by przeczytać ITT.
+2. PM zauważa zapis: "Kary umowne za godzinę awarii wynoszą 100 000 PLN, brak górnego limitu kar". 
+3. Architekt dodaje: "Wymagają certyfikatu bezpieczeństwa, którego zrobienie zajmie nam rok, a oni chcą startu za 6 miesięcy".
+4. Zespół podejmuje twardą decyzję "No-Bid" (Nie startujemy). Ryzyko prawne i techniczne opisane w ITT jest zbyt duże.
 
-1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
-2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
-3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
-4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+#### Krok 3: Wybór dostawcy i umowa
+1. Inna firma, która ma gotowy certyfikat i akceptuje ryzyko, składa swoją odpowiedź na ITT (Bid/Proposal). 
+2. Ponieważ ich oferta spełnia 100% wymogów formalnych z zaproszenia, miasto wybiera ich ofertę. 
+3. ITT staje się automatycznie załącznikiem do umowy podpisanej przez PM-ów z obu stron.
 
-### Co to zmienia w pracy
-
-W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
-
-### Gdy tego zabraknie
-
-Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Czytanie punktacji (Evaluation Criteria). Dokument ITT zawsze określa, jak będą przydzielane punkty (np. Cena - 60%, Doświadczenie - 20%, Czas reakcji serwisu - 20%). Dobry PM podczas budowania oferty skupia wysiłki zespołu na maksymalizacji punktów w najważniejszych kategoriach, zamiast "upiększać" elementy, za które klient nie przyznaje punktów.
+2. Proces pytań i odpowiedzi (Q&A / Clarification Period). ITT jest często napisane niejasno. PM nie może "zgadywać", co klient miał na myśli. Musi wysłać listę oficjalnych pytań w wyznaczonym okienku czasowym (np. "W paragrafie 4 piszecie Państwo o integracji z systemem księgowym - z jakim dokładnie systemem?"). Odpowiedzi klienta stają się wiążącą częścią ITT dla wszystkich startujących.
+3. Unikanie "Over-engineeringu" w ofertach. Jeśli w ITT klient żąda "samochodu, który jedzie 100 km/h", dostawca nie powinien oferować "samochodu jadącego 200 km/h", jeśli podniesie to cenę. Przetargi publiczne i korporacyjne oparte na ITT są brutalne: wygrywa ten, kto spełni minimalne wymagania brzegowe przy optymalnej cenie. "Więcej i drożej" zazwyczaj oznacza przegraną.
 
 
 ## Gdzie to się pojawia

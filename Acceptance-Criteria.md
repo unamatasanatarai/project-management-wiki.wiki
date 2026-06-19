@@ -30,24 +30,24 @@ Acceptance Criteria nie zastępują pełnej analizy wymagań, ale pomagają zami
 
 ## Przykład z projektu
 
-### Sytuacja
+### Wdrożenie modułu autoryzacji dwuetapowej (2FA) w aplikacji bankowej
 
-User story brzmi: „klient może zresetować hasło”. Acceptance Criteria zamieniają to zdanie w warunki odbioru, które QA i biznes mogą sprawdzić bez domysłów.
+#### Krok 1: Definicja Scenariusza (Happy Path)
+1. Zapisanie warunku dla poprawnej ścieżki: "Kiedy użytkownik poprawnie poda login i hasło, system wysyła 6-cyfrowy kod SMS na zarejestrowany numer telefonu."
+2. "Użytkownik po wpisaniu poprawnego kodu w czasie krótszym niż 2 minuty uzyskuje pełen dostęp do swojego konta."
 
-### Jak to wygląda w praktyce
+#### Krok 2: Obsługa Błędów (Edge Cases)
+1. "Kiedy użytkownik wpisze niepoprawny kod 3 razy z rzędu, konto zostaje tymczasowo zablokowane na 15 minut, a klient otrzymuje e-mail z powiadomieniem."
+2. "Kiedy ważność kodu (2 minuty) wygaśnie, system ukrywa pole wpisywania i wyświetla przycisk «Wyślij kod ponownie»."
 
-1. Link resetu wygasa po 30 minutach.
-2. Ten sam link użyty drugi raz pokazuje komunikat o nieważności.
-3. Nowe hasło musi spełniać politykę bezpieczeństwa.
-4. Po zmianie hasła użytkownik dostaje email potwierdzający.
+#### Krok 3: Wymagania Niefunkcjonalne (NFR) wbudowane w akceptację
+1. "Wiadomość SMS musi dotrzeć na urządzenie użytkownika w czasie nie dłuższym niż 10 sekund w 95% przypadków."
+2. "Kod SMS musi być maskowany (kropkowany) po wpisaniu w interfejsie graficznym ze względów bezpieczeństwa (shoulder surfing)."
 
-### Co to zmienia w pracy
-
-Po takim przykładzie wiadomo, gdzie kończy się luźna potrzeba klienta, a zaczyna zakres możliwy do zaprojektowania, przetestowania i odebrania. Hasło działa jak filtr na niejasności: wymusza dopisanie wyjątków, kryteriów i odpowiedzialności zanim praca trafi do developmentu.
-
-### Gdy tego zabraknie
-
-Bez tych kryteriów developer dowozi formularz, ale pomija czas ważności linku, przypadki błędów i potwierdzenie dla użytkownika.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Wymuszenie dopisania szczegółowych Acceptance Criteria do zadania w systemie (np. Jira) przed jego przekazaniem na etap developmentu (spełnienie reguły Definition of Ready).
+2. Powiązanie każdego warunku akceptacji z konkretnym przypadkiem testowym pisanym przez dział QA.
+3. Przedstawienie z góry tych kryteriów interesariuszom (biznesowi), aby podczas prezentacji wyników (Demo) uniknąć zwrotów "ale ja myślałem, że to będzie działać inaczej".
 
 ## Gdzie to się pojawia
 

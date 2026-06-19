@@ -22,24 +22,25 @@ Jeśli pierwotny budżet (BAC) wynosił 200 000 PLN, a nasza efektywność koszt
 
 ## Przykład z projektu
 
-### Sytuacja
+### Prognozowanie katastrofy budżetowej w połowie projektu budowlanego
 
-Po połowie projektu wydano 520 tys. zł z budżetu 900 tys., ale ukończono tylko 42% zakresu. EAC odpowiada na pytanie sponsora: ile naprawdę będzie kosztować projekt, jeśli obecne tempo i problemy się utrzymają.
+#### Krok 1: Złudzenie "jesteśmy w połowie"
+1. Firma buduje nową halę magazynową. Budżet całkowity (BAC) to 10 mln PLN, a czas realizacji to 10 miesięcy.
+2. Po 5 miesiącach PM raportuje: "Wydaliśmy dokładnie 5 mln PLN, czyli idziemy idealnie zgodnie z budżetem".
+3. Sponsor jest zadowolony. Jednak Inżynier Projektu zauważa, że wylano dopiero fundamenty i postawiono szkielet (co stanowi 30% wartości prac, a nie 50%).
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wyliczenie wskaźnika Estimate at Completion (EAC)
+1. PM zmuszony jest policzyć twarde wskaźniki (EVM). Skoro wydano 5 mln (AC - Actual Cost) na pracę wartą tylko 3 mln (EV - Earned Value), oznacza to, że projekt przepala pieniądze znacznie szybciej, niż planowano.
+2. PM używa wzoru na EAC. Zamiast powiedzieć "Projekt będzie kosztował 10 mln", musi powiedzieć: "Biorąc pod uwagę nasze obecne problemy z podwykonawcami, prognozuję, że aby dokończyć ten sam zakres, ostatecznie wydamy **16,6 mln PLN** (EAC)".
 
-1. Powstaje arkusz kontroli kosztów.
-2. Powstaje forecast EAC/ETC.
-3. Powstaje rejestr CR-ów.
-4. Powstaje porównanie plan vs actual.
+#### Krok 3: Twarda decyzja biznesowa
+1. Sponsor, widząc liczbę 16,6 mln (EAC), łapie się za głowę. Wie, że inwestycja przestaje się opłacać przy kwocie 14 mln.
+2. Wymusza natychmiastowe cięcie zakresu (np. rezygnacja z instalacji fotowoltaicznej) oraz zmianę podwykonawcy, aby ratować pozostałą część budżetu.
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia rozmowę o pieniądzach w konkret: koszt bazowy, odchylenie, forecast, fakturę albo wpływ zmiany na marżę. Dzięki temu PM może ostrzec sponsora wcześniej, zamiast tłumaczyć przekroczenie po fakcie.
-
-### Gdy tego zabraknie
-
-Projekt wygląda statusowo dobrze, ale marża znika w drobnych zmianach, niedoszacowanych testach i niepilnowanych fakturach.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Rozróżnienie budżetu od prognozy. BAC (Budget at Completion) to życzenie z przeszłości. EAC to twarda, brutalna prognoza z teraźniejszości. PM-owie często boją się pokazać wysokie EAC, ukrywając problemy, co prowadzi do upadku projektów tuż przed metą.
+2. Ciągła re-estymacja. EAC nie liczy się raz na koniec projektu. To powinna być żywa liczba w raporcie statusowym. Gdy na spotkaniu sponsor pyta "Ile to ostatecznie będzie kosztować?", odpowiedź zawsze brzmi: "Zgodnie z wczorajszym wyliczeniem EAC, zapłacimy X".
+3. Rozumienie założeń EAC. Wzór na EAC można dostosować. Czasem zakłada się, że "początkowe problemy znikną, dalej pójdzie zgodnie z planem", a czasem "jest tak źle, że do końca utrzymamy to fatalne tempo przepalania pieniędzy". PM musi umieć obronić założenia swojej prognozy.
 
 ## Gdzie to się pojawia
 

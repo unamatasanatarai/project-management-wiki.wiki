@@ -22,24 +22,24 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Wdrożenie standardu pracy z szansami sprzedażowymi (Leads) w dziale Handlowym
 
-Firma sprzedaje platformę SaaS do sieci usługowej. Użytkownicy chcą krótszej obsługi zgłoszeń, CFO pyta o zwrot z inwestycji, IT wymaga SSO, a COO będzie podpisywał umowę. „CRM” pomaga prowadzić sprzedaż przez realny proces decyzyjny, nie przez samo demo produktu.
+#### C — Customer (Klient w centrum)
+1. Zamiast handlowców, którzy mają kontakty w "swoich głowach" lub własnych notesach, firma inwestuje w platformę, w której każde otwarte zapytanie i lead jest skrupulatnie wprowadzane do bazy z pełnymi danymi Klienta (Customer).
+2. Gdy handlowiec odchodzi z firmy, wszystkie kontakty, ustalenia i otwarte oferty pozostają w firmie, a nie znikają wraz z jego skrzynką e-mail.
 
-### Jak to wygląda w praktyce
+#### R — Relationship (Historia relacji)
+1. Przed wykonaniem telefonu do stałego klienta, doradca wchodzi w jego profil i w ułamek sekundy czyta, że "3 dni temu klient złożył reklamację na działającą usługę X".
+2. Dzięki znajomości Relacji (Relationship), doradca powstrzymuje się przed agresywną próbą sprzedaży nowego modułu (Upselling) i zaczyna rozmowę od pytania, czy wsparcie techniczne pomogło.
 
-1. Handlowiec mapuje decydentów, kryteria wyboru i ryzyka zakupu.
-2. Pre-sales wiąże funkcje produktu z problemem klienta.
-3. Customer success sprawdza, czy obietnice da się utrzymać po wdrożeniu.
-4. Następny krok ma właściciela, datę i oczekiwany rezultat.
+#### M — Management (Zarządzanie procesem i raportowanie)
+1. Zarząd (Sponsor) co piątek generuje jednolity raport postępu z lejka sprzedażowego (Sales Funnel), sprawdzając ile "zamkniętych" szans (Won) jest szacowanych na najbliższy kwartał.
+2. System Zarządzania (Management) nakłada na handlowców tzw. "Workflows" (automatyczne przypomnienia) — po wysłaniu oferty przypomina im o follow-upie za równe 48 godzin.
 
-### Co to zmienia w pracy
-
-W praktyce hasło przesuwa rozmowę z prezentacji funkcji na decyzję zakupową klienta: problem, wartość, decydenci, timing i ryzyko braku działania. Dzięki temu sprzedaż wie, czy prowadzi realną szansę, czy tylko miłą rozmowę.
-
-### Gdy tego zabraknie
-
-Bez tego rozmowa schodzi na funkcje produktu, a nie na problem, budżet, ryzyko decyzji i realną ścieżkę zakupu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Traktowanie wdrożenie systemu CRM w firmie nie jako instalacji oprogramowania (IT Project), ale jako głębokiej zmiany kulturowej (Change Management Project), z którą działy handlowe będą często walczyć, bojąc się nadmiernej inwigilacji.
+2. Budowanie silnych kryteriów wejścia (Mandatory Fields). Nie pozwalamy handlowcom zapisać szansy (Leada) w systemie bez uzupełnienia np. wartości budżetu, co wymusza jakość danych.
+3. Czyszczenie systemu (Data Hygiene). Wdrożenie reguły, która wyrzuca z głównego raportu wszystkie sprzedaże, które wiszą tam bez zmiany statusu od ponad 6 miesięcy, zaburzając widoczność prognoz (Pipeline).
 
 
 ## Gdzie to się pojawia

@@ -21,24 +21,26 @@ Te modele rozliczeń istnieją po to, aby uprościć finanse i planowanie operac
 
 ## Przykład z projektu
 
-### Sytuacja
+### Od ciągłych faktur do spokojnej współpracy z agencją (Retainer vs T&M)
 
-Projekt e-commerce ma budżet bazowy 900 tys. zł, po sześciu tygodniach wydano 310 tys. zł, a klient prosi o dodatkową integrację z marketplace. „Retainer / Unit Rate” pomaga policzyć, czy zmiana mieści się w planie, wymaga CR-u, obniża marżę albo przesuwa forecast końcowy.
+#### Krok 1: Księgowy koszmar przy drobnych zleceniach
+1. Duża firma współpracuje z agencją marketingową (Software Housem) tworzącą dla nich grafiki i poprawiającą drobne usterki na stronie WWW.
+2. Model współpracy to "Płatność za wykonane zadanie" (Fixed Price). 
+3. Gdy PM potrzebuje zmienić przycisk na stronie, musi spędzić 2 dni z programistami agencji by wyestymowali pracę (3 godziny). Następnie PM pisze formularz Zamówienia, wysyła do swoich Zakupów, Zakupy wysyłają do Agencji. Kiedy przycisk jest gotowy, przychodzi kolejna faktura na 450 zł. PM po miesiącu dusi się w papierologii dla 15 małych zmian. 
 
-### Jak to wygląda w praktyce
+#### Krok 2: Ustawienie modelu Retainer (Abonament za "Gotowość")
+1. PM mówi: "Mam dość tej administracji". Ustala z agencją roczny kontrakt wsparcia (Support Contract) w modelu **Retainer**.
+2. Klient zobowiązuje się płacić sztywno **10 000 zł miesięcznie**. W zamian za to Agencja "rezerwuje" dla nich gotowość 1 grafika i 1 programisty na pule maksymalnie 40 godzin miesięcznie.
+3. Gdy PM dzwoni rano z poprawką na stronę, agencja robi to od ręki (nie ma negocjacji i wycen, bo to schodzi z "bonu abonamentowego").
 
-1. PM aktualizuje arkusz kosztów o actual cost i forecast.
-2. Delivery manager sprawdza, ile capacity zostaje do końca etapu.
-3. Account manager oddziela koszt bazowy od płatnej zmiany zakresu.
-4. Sponsor dostaje informację o wpływie na budżet zanim praca zostanie obiecana klientowi.
+#### Krok 3: Analiza konsumpcji i ryzyko modelu
+1. W lipcu zrobiono tylko 10 godzin prac. Retainer i tak wyniósł 10 000 zł (Firma przepłaciła za brak pracy - ale kupiła "Spokój i gwarancję szybkiej reakcji").
+2. Gdy pojawia się zadanie olbrzymie (np. wybudowanie nowego modułu za 100 godzin), co nie mieści się w puli 40h Retainera, PM aktywuje mechanizm **Unit Rate** (np. "Każda nadmiarowa roboczogodzina programisty powyżej limitu kosztuje nas dodatkowo, zgodnie ze sztywnym cennikiem z umowy: 250 zł / 1h").
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia rozmowę o pieniądzach w konkret: koszt bazowy, odchylenie, forecast, fakturę albo wpływ zmiany na marżę. Dzięki temu PM może ostrzec sponsora wcześniej, zamiast tłumaczyć przekroczenie po fakcie.
-
-### Gdy tego zabraknie
-
-Bez tego projekt może być statusowo zielony, a finansowo tracić marżę przez drobne zmiany, niedoszacowane testy i niepilnowane faktury.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Twarda kontrola "Spalania" i cykl rozliczeniowy (Burn-down). Z punktu widzenia Dostawcy (Agencji), model Retainer to tzw. "Darmowe pieniądze" (Dostają przelew za nicnierobienie, jeśli klient zapomni wysłać zlecenia). Z punktu widzenia kupującego (PM-a), jest to niebezpieczeństwo zmarnowania budżetu (Waste). Doświadczony PM zarządza budżetem retencyjnym za pomocą tygodniowych dashboardów. W trzecim tygodniu miesiąca patrzy na zegar: "Z naszej puli 80h na ten miesiąc zużyliśmy dopiero 15h! Zostało nam 65h, które za 10 dni znikną (Przepadną w modelu Use-it-or-lose-it). Wymyślajcie szybko makiety, zmuszamy agencję do pracy na maksa w przyszłym tygodniu, by odebrać zainwestowane pieniądze!".
+2. Renegocjacje pojemności na podstawie statystyki. Model Retainer rzadko negocjuje się "w ciemno" na początku, bo klient zazwyczaj nie ma pojęcia, jak gęsto będzie dzwonił na wsparcie. Najpierw podpisuje się kontrakt T&M (Time and Material) na próbne 3 miesiące. PM skrupulatnie zbiera historyczne dane (np. "W marcu agencja robiła dla nas 50h, w kwietniu 55h, w maju 45h"). Dopiero na tej podstawie PM wie z matematyczną pewnością, że może bezpiecznie ustawić Retainer na twardy próg 50 godzin miesięcznie, gwarantując agencji stały dochód (za co wynegocjuje 15% zniżki) i odciążając swój dział księgowości od pojedynczych faktur. 
+3. Rollover (Przeniesienie na kolejny miesiąc). Agencje będą zawsze forsowały wariant: "Jeśli nie wykorzystacie 40 godzin w tym miesiącu, to one wam przepadają". Jest to korzystne dla agencji. Wybitny PM (lub negocjator zakupowy), wpisuje do umowy klauzulę Rollover: "Abonament to 40 godzin. Niewykorzystane 15 godzin z Czerwca przechodzi na Lipiec i powiększa nam pojemność u was do 55 godzin na lipiec. Niewykorzystana pojemność kasuje się definitywnie dopiero raz na Kwartał". To drastycznie poprawia opłacalność biznesową dla klienta w tym modelu.
 
 
 ## Gdzie to się pojawia

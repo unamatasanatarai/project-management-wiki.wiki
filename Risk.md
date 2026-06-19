@@ -27,24 +27,30 @@ Ryzyko, które się zmaterializowało, automatycznie zamyka się w rejestrze ryz
 
 ## Przykład z projektu
 
-### Sytuacja
+### Obliczanie kosztu "Nadziei" (Ryzyko jako budżet projektowy)
 
-Migracja danych ma ruszyć w piątek, ale próbny eksport pokazuje duplikaty klientów, puste numery NIP i brak zgód marketingowych w 12% rekordów. „Risk” pomaga nazwać, czy to jeszcze ryzyko, już problem, blocker, czy temat do eskalacji.
+#### Krok 1: Wróżenie z fusów (Zarządzanie bez zarządzania ryzykiem)
+1. Project Manager otrzymuje projekt zbudowania dużej aplikacji sprzedażowej za 500 000 złotych w 6 miesięcy.
+2. Sponsor pyta: "Jesteś pewien tego budżetu i terminu?". PM odpowiada: "Tak, wszystko policzyłem".
+3. W 4. miesiącu projektu zmieniają się przepisy unijne. Zespół musi wstrzymać pracę na miesiąc i dopisać wielki moduł prawny. Koszt projektu rośnie do 700 000 złotych, a termin przesuwa się o dwa miesiące. Sponsor jest wściekły, projekt uznany za porażkę.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Kategoryzacja Ryzyka przed startem prac
+1. Dobry PM podczas wyceny (Estimation) kategorycznie odmawia podania "sztywnej" kwoty na podstawie samej listy funkcji.
+2. Zwołuje zebranie (Risk Workshop). Zadaje inżynierom, prawnikom i biznesowi jedno pytanie: "Co może pójść nie tak? Bądźcie pesymistami".
+3. Powstaje lista Ryzyk, którym przypisuje się dwa parametry:
+   - **Ryzyko A (Zmiana prawa ubezpieczeniowego):** Skutek (Impact) to uderzenie w budżet o dodatkowe 200 000 zł. Prawdopodobieństwo (Probability), że ustawa przejdzie przez sejm, wynosi 50%.
+   - **Ryzyko B (Odejście Głównego Architekta z firmy):** Skutek (Opóźnienie o 1 miesiąc i rekrutacja kosztująca 50 000 zł). Prawdopodobieństwo wynosi 20%.
 
-1. PM wpisuje temat do RAID logu albo risk register z konkretnym ownerem.
-2. Zespół określa wpływ na termin, koszt i jakość danych.
-3. Ustalany jest trigger eskalacji, np. próg błędnych rekordów.
-4. Plan reakcji trafia do statusu, a nie zostaje w rozmowie na Slacku.
+#### Krok 3: Wyliczenie Rezerwy i wliczenie w kontrakt (EMV)
+1. PM zdejmuje "Strach" z projektu i nakłada na niego twardą matematykę zwaną **Wartością Oczekiwaną (EMV - Expected Monetary Value)**. 
+   - Ryzyko A: 200 000 zł x 50% = 100 000 zł
+   - Ryzyko B: 50 000 zł x 20% = 10 000 zł
+2. PM sumuje te kwoty (110 000 zł) i wchodzi do sponsora. Mówi: "Projekt kosztuje 500 000 zł za samo kodowanie. Ale matematyczna Rezerwa na Ryzyka wynosi 110 000 zł. Budżet, pod którym się podpisuję, to 610 000 zł". Jeśli ryzykownie wydarzenia nie nadejdą – firma oszczędza pieniądze. Jeśli nadejdą – PM ma z czego zapłacić bez błagania o "Dokapitalizowanie".
 
-### Co to zmienia w pracy
-
-W praktyce hasło pomaga odróżnić potencjalne zagrożenie od problemu, który już boli projekt. Dobre użycie oznacza ownera, trigger eskalacji, plan reakcji i jasny wpływ na termin, koszt albo zakres.
-
-### Gdy tego zabraknie
-
-Bez tego zespół długo „monitoruje sytuację”, aż temat blokuje testy, start produkcyjny albo relację z klientem.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Odróżnienie "Ryzyka" od "Problemu". Największy i najczęstszy błąd korporacyjny. Na zebraniu deweloper krzyczy: "Mamy potężne ryzyko, serwer wczoraj padł i skasował nam bazę danych!". PM natychmiast poprawia: "To nie jest Ryzyko. To jest Problem (Issue). Ryzyko to zdarzenie zdefiniowane przez słowo 'MOŻE'. Jeśli coś się wydarzyło wczoraj, prawdopodobieństwo wynosi 100%. Trafia do Rejestru Problemów (Issue Log) i jest gaszeniem pożaru, a nie zarządzaniem ryzykiem". 
+2. Poszukiwanie "Szans" (Positive Risks/Opportunities). Menedżerowie traktują Ryzyko wyłącznie jako karę. Metodologia (np. PMI) definiuje Ryzyko jako niepewność. A ta może być pozytywna. PM zarządza budżetem. Zauważa: "Jest 30% szansy, że Dolar amerykański mocno spadnie na jesieni. Nasze koszty serwerów Amazon AWS są w dolarach". PM traktuje to jako Ryzyko Pozytywne (Szansę) i obmyśla strategię: "Podpiszmy roczny kontrakt w grudniu, jeśli dolar spadnie. Oszczędzimy 50 000 zł, które przerzucimy na bonusy dla zespołu".
+3. Trzy pytania przy kategoryzacji. Identyfikując zagrożenia, PM musi zmusić mówcę do podania trzech elementów w jednym zdaniu: "Przyczyna - Zdarzenie - Skutek". Programista nie może powiedzieć "Ryzykiem są Słabe Serwery" (To nic nie znaczy). Musi powiedzieć: "Z powodu [Starej infrastruktury sprzętowej - Przyczyna], może dojść do [Przegrzania procesora - Zdarzenie], co poskutkuje [Zatrzymaniem sklepu w piątek wieczorem na 3 godziny - Skutek]". Dopiero z takim zdaniem można iść negocjować "Plan Awaryjny" (Odpowiedź na Ryzyko).
 
 
 ## Gdzie to się pojawia

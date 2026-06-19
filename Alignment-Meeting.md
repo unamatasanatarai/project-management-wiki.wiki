@@ -28,24 +28,24 @@ Typowe zadania w ramach Alignment Meeting:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Sprzeczne priorytety między działem marketingu a działem IT
 
-W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Alignment Meeting” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+#### Krok 1: Przygotowanie i identyfikacja rozbieżności
+1. Marketing wymaga wdrożenia nowej integracji z systemem mailingowym przed Black Friday (za 3 tygodnie), a IT twierdzi, że system nie przejdzie testów bezpieczeństwa w tym czasie.
+2. Project Manager zwołuje Alignment Meeting celowany w rozwiązanie tego jednego punktu zapalnego, zapraszając tylko decydentów z obu zespołów.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Zdefiniowanie kompromisu (Trade-offs)
+1. Przedstawienie faktów bez emocji: IT prezentuje raport z ryzyk wycieku danych, a Marketing pokazuje symulację strat sprzedażowych w przypadku braku kampanii.
+2. Zespół wypracowuje rozwiązanie hybrydowe: IT odpina najcięższe restrykcje bezpieczeństwa tylko dla wybranej, mało ryzykownej bazy, co zadowala marketing i redukuje obawy IT.
 
-1. PM wskazuje jednego właściciela decyzji po stronie klienta.
-2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
-3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
-4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+#### Krok 3: Utwierdzenie wspólnego frontu
+1. Sformułowanie jednej, wspólnej notatki dla zarządu (One-pager), pod którą podpisują się obaj dyrektorzy. Znika podział na "My kontra Oni".
+2. PM zapisuje ostateczny Action Plan z podziałem na role na najbliższe 2 tygodnie i ustawia checkpoint sprawdzający postępy.
 
-### Co to zmienia w pracy
-
-W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
-
-### Gdy tego zabraknie
-
-Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Pilnowanie wąskiej agendy spotkania. Jeśli rozmowa schodzi na poboczne pretensje między działami, natychmiastowe wrzucanie ich do strefy "Parking Lot".
+2. Przyjęcie roli bezstronnego facylitatora, który sprowadza dyskusję do cyfr, faktów i ryzyk, a nie próbuje "kibicować" któremuś z zespołów.
+3. Podsumowanie spotkania sformułowaniem: "Czy wszyscy tu obecni potwierdzają, że zgadzają się na to rozwiązanie i będą go bronić na zewnątrz?", aby zablokować ewentualny brak lojalności ustaleń po spotkaniu.
 
 
 ## Gdzie to się pojawia

@@ -22,24 +22,27 @@ Zarządzanie interesariuszami opiera się na 4 krokach:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Odkrycie i spacyfikowanie cichego sabotażysty
 
-W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Stakeholder Management (Zarządzanie interesariuszami)” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+#### Krok 1: Wdrożenie z zamkniętymi oczami (Ignorowanie Interesariuszy)
+1. Projekt: Wdrożenie potężnego, nowego systemu CRM (Zarządzania Relacjami z Klientem) dla globalnego banku.
+2. Project Manager zamyka zespół deweloperski w pokoju na 6 miesięcy. Rozmawiają tylko ze swoim głównym Sponsorem (Dyrektorem Sprzedaży, który zapłacił za projekt). 
+3. IT dowozi system. Jest piękny, szybki i mieści się w budżecie. Następuje dzień wielkiego uruchomienia (Go-Live).
 
-### Jak to wygląda w praktyce
+#### Krok 2: Zderzenie z "ukrytym murem"
+1. Tydzień po wdrożeniu PM przegląda raporty logowań. Okazuje się, że 90% z 500 doradców klienta w ogóle nie loguje się do nowego systemu. Dalej używają kartek i Excela.
+2. PM jedzie do oddziałów i odkrywa prawdę: Szefowa Związku Zawodowego Doradców rozesłała cichego maila, że nowy CRM to "narzędzie inwigilacji, które ma na celu śledzenie przerw w pracy i masowe zwolnienia". Nikt nie zapytał jej o zdanie podczas budowy systemu. Strach przed inwigilacją zablokował wielomilionową inwestycję (Cichy Sabotaż).
+3. Projekt technicznie zakończył się sukcesem, ale biznesowo był całkowitą klęską, bo zignorowano kluczowego **Interesariusza**.
 
-1. PM wskazuje jednego właściciela decyzji po stronie klienta.
-2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
-3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
-4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+#### Krok 3: Profesjonalne Zarządzanie Interesariuszami (Mitygowanie Wpływu)
+1. Nowy PM odkręca sytuację przez twardy **Stakeholder Management**. Robi spotkanie "Twarzą w Twarz" z szefową doradców. Nie mówi o kodzie, ale o jej "Bólu i obawach" (Needs & Concerns). 
+2. PM dowiaduje się o lęku przed zwolnieniami. Wspólnie z dyrektorem HR wydają oficjalny komunikat zarządu z gwarancjami zatrudnienia.
+3. PM powołuje grupę 5 "Ambasadorów Zmiany" – doradców, którzy osobiście testują, jak CRM oszczędza im 2 godziny pracy dziennie. Ambasadorzy uspokajają Szefową. Miesiąc później system działa na 100% stanowisk.
 
-### Co to zmienia w pracy
-
-W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
-
-### Gdy tego zabraknie
-
-Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Rozszerzenie definicji interesariusza (To nie tylko Klient i Szef). Młodzi PM-owie myślą, że Interesariusz to facet w garniturze dający pieniądze. Totalny błąd! Definicja mówi: "Interesariusz to KAŻDA osoba lub grupa, która może wpłynąć na projekt LUB na którą projekt może wpłynąć (pozytywnie lub negatywnie)". Kto nim jest przy wdrożeniu systemu IT? Wymieniony wcześniej Związek Zawodowy, Administrator serwerów "Starego Systemu" (bo go zwolnią i zacznie psuć kable), prawnik z działu Compliance (bo zablokuje wdrożenie jednym artykułem RODO). PM musi stworzyć wielki rejestr (Stakeholder Register) i wpisać tam absolutnie każdego, kto może wyciągnąć "zawleczkę" w tym projekcie.
+2. Odkrycie Prawdziwych Agend (What's in it for me?). Interesariusze na oficjalnych spotkaniach kłamią. Szef Działu Starego IT powie oficjalnie na Komitecie: "Ten nowy system wymaga wielomiesięcznej integracji z bazą, to za duże ryzyko bezpieczeństwa". Jako dobry PM musisz wiedzieć, że to bzdura. W rzeczywistości stary dyrektor boi się o utratę swojego "Imperium" (Wpływów w firmie), bo nowy system w chmurze ominie jego serwerownie. Zarządzanie Interesariuszami polega na rozgryzieniu tych ukrytych motywów. Zamiast kłócić się o kody zaporowe, musisz mu obiecać, że np. zarządzanie kluczami do nowej chmury przypadnie pod jego dział. Dostaje polityczny "sukces", a ty przepychasz swój projekt.
+3. Ciągły monitoring nastawienia. Nastawienie interesariuszy zmienia się jak wiatr. Dyrektor Finansowy może być twoim sojusznikiem (Champion) w Kwietniu, ale w Czerwcu firma ogłasza cięcia i nagle staje się twoim wrogiem (Blocker), szukając dziury w całym, by anulować twój budżet. PM nie może stworzyć tabelki na początku roku i schować jej do szuflady. Przed każdym ważnym kamieniem milowym (Milestone) PM musi "obejść plemiona" w firmie, napić się kawy z decydentami i zbadać temperaturę polityczną.
 
 
 ## Gdzie to się pojawia

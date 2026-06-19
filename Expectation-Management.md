@@ -27,24 +27,25 @@ Kluczowe zasady Expectation Managementu:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Wdrażanie "magicznego" systemu AI do obsługi klienta
 
-W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Expectation Management” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+#### Krok 1: Entuzjazm i niebotyczne oczekiwania
+1. Dział Innowacji (Sponsor) zleca stworzenie bota opartego na AI do obsługi zgłoszeń (Customer Service).
+2. Na spotkaniu Kick-off Sponsor, naoglądawszy się filmów w internecie, roztacza wizję: "Nasz bot zastąpi 50 konsultantów i będzie pisał z empatią odpowiadając na wszystkie trudne reklamacje klientów!".
+3. PM (z firmy IT) wie, że technologicznie są w stanie dostarczyć tylko algorytm kategoryzujący zgłoszenia z prośbą o zwrot, a resztę i tak musi załatwić człowiek.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Aktywne obniżanie oczekiwań (Expectation Management)
+1. PM nie kiwa z uśmiechem głową (co byłoby zgubne). Od razu, na tym samym spotkaniu uderza w stół: "Panie Dyrektorze, ten bot nie zwolni żadnego z waszych 50 konsultantów. On jedynie przesieje 30% najprostszych, powtarzalnych maili. Trudne reklamacje nadal będzie obsługiwał człowiek".
+2. Następuje trudna i niewygodna dyskusja (konflikt). Sponsor jest zawiedziony, poczuł się oszukany przez Dział Sprzedaży.
 
-1. PM wskazuje jednego właściciela decyzji po stronie klienta.
-2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
-3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
-4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+#### Krok 3: Ustabilizowanie rzeczywistości (Under-promise, Over-deliver)
+1. Projekt rusza na nowych, trzeźwych założeniach. "Sukcesem" nie jest już zwolnienie 50 osób (nierealne), ale oszczędzenie 2 godzin dziennie dla każdego konsultanta (realne).
+2. Po wdrożeniu okazuje się, że bot potrafi odsiać nie 30%, a 40% zgłoszeń. Sponsor jest zachwycony. Gdyby na początku PM pozwolił wierzyć w 100%, ten sam wynik 40% byłby traktowany jako gigantyczna porażka projektowa.
 
-### Co to zmienia w pracy
-
-W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
-
-### Gdy tego zabraknie
-
-Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Czerwona lampka przy "Milczącym założeniu" (Silent Assumption). Klienci rzadko mówią wprost o swoich szalonych oczekiwaniach. Trzymają je w głowie i uznają za pewnik. PM musi używać techniki "Explicit Exclusion" (Wykluczenie Wprost) – np. pisząc na pierwszym slajdzie prezentacji wielkimi literami: "CZEGO TEN SYSTEM NIE BĘDZIE ROBIŁ".
+2. Unikanie heroizmu. Najgorszy nawyk początkujących PM-ów: chcąc zadowolić klienta mówią: "Jasne, spróbujemy to dla państwa zrobić w ten weekend". Jeśli się uda – klient pomyśli "aha, czyli pracują dla mnie w weekendy". Jeśli się nie uda – klient pomyśli "obiecali i dowieźli bubla". Lepiej powiedzieć: "Rozumiem ważność, ale zrobimy to profesjonalnie we wtorek".
+3. Ciągła aktualizacja Statusu (Bad news early). Gdy PM widzi po 2 sprintach, że projekt ma miesiąc opóźnienia, nie próbuje "nadgonić" tego pracą po nocach, ukrywając problem aż do UAT. Oznajmia trudną prawdę natychmiast. Ludzie potrafią przełknąć złą wiadomość podaną w poniedziałek i przygotować plan B, ale wpadają w furię, gdy dostają ją w piątek po południu.
 
 
 ## Gdzie to się pojawia

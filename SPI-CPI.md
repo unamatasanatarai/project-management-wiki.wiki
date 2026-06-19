@@ -31,24 +31,33 @@ Wskaźniki te służą bezpośrednio do prognozowania ostatecznego kosztu projek
 
 ## Przykład z projektu
 
-### Sytuacja
+### Brutalna szczerość matematyki zamiast "Świecących Arbuzów"
 
-Program ma pięć strumieni: integracje, migrację, UX, szkolenia i compliance. Każdy raportuje inaczej, więc sponsor widzi aktywność, ale nie widzi realnego wpływu opóźnień. „SPI / CPI (Wskaźniki efektywności EVM)” pomaga zbudować wspólny obraz stanu projektu.
+#### Krok 1: Raportowanie statusu z mchu i paproci (Zarządzanie kolorkami)
+1. Trwa gigantyczny projekt wdrożenia systemu ERP (budżet 10 milionów złotych).
+2. Na cotygodniowym komitecie sterującym Zarząd widzi na slajdach piękny, ZIELONY status. Na pytanie o postępy, lider techniczny odpowiada: "Dużo kodujemy, wszyscy są bardzo zajęci, mamy lekkie opóźnienie, ale na pewno w weekend to nadrobimy". 
+3. W czwartym miesiącu nagle brakuje pieniędzy na opłacenie faktur. Z zielonego statusu z dnia na dzień robi się wielki czerwony pożar. (To tzw. Projekt-Arbuz: Zielony na zewnątrz dla sponsora, krwistoczerwony w środku w arkuszu kosztów).
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wprowadzenie żelaznej metodologii EVM (Earned Value Management)
+1. Project Manager (lub PMO) mówi: Koniec z relacjami "Na słowo". Wprowadzamy wskaźniki **CPI (Cost Performance Index)** i **SPI (Schedule Performance Index)**.
+2. Pod koniec miesiąca PM bierze 3 twarde dane z systemu JIRA oraz z działu księgowości:
+   - Ile kosztowała praca, którą faktycznie dowieźliśmy i działa? (EV - Earned Value: np. 2 miliony zł).
+   - Ile pieniędzy realnie wypłynęło z konta firmowego na wypłaty dla inżynierów? (AC - Actual Cost: 3 miliony zł).
+   - Ile pracy zakładaliśmy z góry, że dowieziemy na ten dzień? (PV - Planned Value: 4 miliony zł).
 
-1. PMO ustala jeden rytm raportowania i wspólne progi statusu.
-2. Decyzje, akcje, ryzyka i problemy mają ownerów oraz terminy.
-3. Status pokazuje trend i wpływ, a nie tylko listę wykonanych zadań.
-4. Komitet sterujący dostaje tematy wymagające decyzji, nie kronikę pracy zespołu.
+#### Krok 3: Analiza wskaźników przez Zarząd
+1. Z tych trzech liczb PM wpisuje na slajdzie tylko dwa proste ułamki:
+   - **CPI (Wydajność Kosztowa)** = EV / AC = 2M / 3M = **0.66**
+   - **SPI (Wydajność Czasowa)** = EV / PV = 2M / 4M = **0.50**
+2. Wyjaśnia Zarządowi legendę tych liczb: "Wskaźnik 1.0 to perfekcja (Jedziemy zgodnie z planem). Każdy ułamek poniżej 1.0 to strata. 
+   - Wskaźnik CPI = 0.66 oznacza, że z każdej wydanej złotówki w tym projekcie, wraca do nas tylko 66 groszy wypracowanej wartości (Przepalamy budżet).
+   - Wskaźnik SPI = 0.50 oznacza, że zespół porusza się w tempie 50% tego, co zostało ułożone w harmonogramie. Projekt jest opóźniony o połowę.".
+3. Status natychmiast zmienia kolor z zielonego na głęboką czerwień, a Zarząd wie z dokładnością do złotówki, jak wielka jest skala tragedii w 4. miesiącu i odcina finansowanie, minimalizując straty.
 
-### Co to zmienia w pracy
-
-W praktyce hasło buduje wspólny obraz stanu projektu: decyzje, działania, ryzyka, problemy i odchylenia są widoczne w jednym rytmie raportowania. Sponsorzy dostają sygnał do decyzji, a nie kronikę aktywności.
-
-### Gdy tego zabraknie
-
-Bez tego projekt może świecić na zielono w raporcie, mimo że decyzje, zależności i ryzyka przesuwają termin.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Prognozowanie "Finiszu" na bazie aktualnych błędów (EAC - Estimate at Completion). Największą mocą wskaźnika CPI nie jest patrzenie w tył, ale wróżenie z fusów przyszłości (Trend Analysis). PM musi potrafić udowodnić dyrektorowi na matematyce: "Panie dyrektorze, wskaźnik CPI wynosi 0.8. Jeśli nie zmienimy całkowicie architektury lub zarządu projektu (nie naprawimy wydajności), to mój budżet, który wynosił 10 Milionów (BAC), wyniesie na samym końcu projektu aż 12,5 Miliona (BAC / CPI). Daję wam oficjalny prognozowany rachunek końcowy na 2.5 miliona złotych straty, zanim w ogóle ten dług zdąży powstać". Ta technika działa na zarząd lepiej niż miliony słów, bo prezes widzi dziurę w portfelu.
+2. Zrozumienie relacji Czas-Budżet (Crashowanie). Menedżerowie patrząc na wskaźnik harmonogramu (SPI = 0.8) często rzucają polecenie do PM-a: "Dodaj ludzi, naprawcie tempo!". Profesjonalny PM natychmiast broni interesów firmy spoglądając na drugi wskaźnik: "Ale mój CPI (koszty) wynosi 1.1! (Projekt idzie rewelacyjnie pod względem oszczędzania pieniędzy). Jeśli na wasze żądanie wezmę z zewnątrz 5 podwykonawców z agencji, podniosę SPI do 1.0 na czas, ale wyrzucę przez to mój świetny zysk, sprowadzając budżet projektu do 0.8". Matematyka EVM pokazuje, że niemal nigdy nie da się jednocześnie oszczędzać kosztów i nadrabiać harmonogramu. Płacisz jednym za drugie.
+3. Kwalifikacja EV na podstawie twardego 'Definition of Done'. Technika EVM jest bezużyteczna, jeżeli zespół oszukuje. Metoda ta opiera się na wyliczaniu wartości wypracowanej (Earned Value - EV). W korporacyjnym środowisku programiści nagminnie deklarują przed zamknięciem miesiąca w Excelu "Ten gigantyczny moduł mam napisany w 95%!". Jeśli PM uwierzy i zaliczy te 95% do wzoru jako praca zrobiona (EV), podniesie sztucznie swoje wskaźniki zdrowia dla Szefostwa. Dwa dni później testerzy znajdą tysiąc błędów, kod zablokuje produkcję, i fałszerstwo w EVM wyrzuci w kolejnym miesiącu krach statystyk. Złotą zasadą PMO przy EVM jest Reguła 0/100%. "Praca jest warta zero punktów do matematyki, aż do momentu, w którym w 100% nie przejdzie testów UAT. Żadnych procentów pośrednich".
 
 
 ## Gdzie to się pojawia

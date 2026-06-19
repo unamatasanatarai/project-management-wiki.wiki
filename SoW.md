@@ -27,24 +27,30 @@ Prace programistyczne mogą ruszyć *dopiero po podpisaniu* SoW przez osoby upow
 
 ## Przykład z projektu
 
-### Sytuacja
+### Od "Prezesi pili kawę" do "Inżynierowie mogą pracować" (Dokument SoW)
 
-Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „SoW (Statement of Work)” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+#### Krok 1: Wróżenie z pustej Umowy Ramowej (Brak SoW)
+1. Prezesi dwóch firm (Banku i Software House'u) po miesiącach negocjacji podpisują w wielkiej sali Master Services Agreement (MSA – Umowę Ramową). W MSA prawnicy napisali, że "Firmy będą ze sobą współpracować, stawka za godzinę pracy to 200 zł, obowiązuje tajemnica NDA".
+2. Na następny dzień Zarząd Banku dzwoni do Project Managera z Software House'u: "No to panowie, umowa podpisana, zaczynajcie budować nam aplikację mobilną!".
+3. PM chwyta się za głowę. MSA nie mówi ani SŁOWA o tym, co to za aplikacja, ilu ludzi ma ją pisać, do kiedy, ani jaki jest jej budżet. Zespół inżynierów ma związane ręce, bo nie wie, co produkować.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Stworzenie Statement of Work (Wykonawczego Opisu Zakresu)
+1. PM z ramienia dostawcy, wspólnie z analitykami, spisuje dokument wykonawczy podlegający pod tamtą główną umowę (tzw. Zlecenie/**SoW**).
+2. SoW zawiera twarde, operacyjne konkrety:
+   - **Zakres (Scope):** "Wybudujemy ekran logowania oraz historię przelewów".
+   - **Harmonogram (Timeline):** "Prace potrwają od 1 Kwietnia do 30 Czerwca".
+   - **Skład Zespołu (Resources):** "1 PM, 2 Developerów iOS, 1 Tester".
+   - **Budżet (Cost):** "Zlecenie jest w modelu Time & Material, z czapką finansową (Cap) na maksymalnie 300 000 zł".
+   - **Kryteria Akceptacji:** "Odbiór nastąpi po przejściu 90% testów UAT w środowisku Banku".
 
-1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
-2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
-3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
-4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+#### Krok 3: Prawno-finansowy start pracy
+1. Ten kilkustronicowy dokument (SoW) podpisują dyrektorzy operacyjni (a nie prezesi). 
+2. Trafia on do systemu księgowego. Dopiero mając podpisany SoW, PM może wyciągnąć programistów z "ławki rezerwowej" (Bench) i wpiąć ich na projekt, a Dział Finansów wie, że 1 Lipca wystawi fakturę na konkretną kwotę. Projekt fizycznie wystartował.
 
-### Co to zmienia w pracy
-
-W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
-
-### Gdy tego zabraknie
-
-Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Różnica między MSA, SoW a SLA (Hierarchia Dokumentów). Młodzi Project Managerowie nagminnie się w tym gubią, wrzucając wymagania do złych dokumentów. Zapamiętaj: **MSA** to Prawniczy Parasol (Kary, Sądy, Prawa autorskie do kodu) – tego PM nie tyka, robią to prawnicy raz na 10 lat. **SLA** to obietnica wydajności systemu (System ma działać 99% czasu po wdrożeniu, kary za wybuchy serwera). **SoW** to fizyczna praca do wykonania ("W 3 miesiące Józek i Ania pomalują płot na zielono za 5 tysięcy"). PM zarządza wyłącznie budowaniem, pilnowaniem i domykaniem SoW. Jeśli Klient żąda "Pomalujcie mi jeszcze bramę", podpisujesz z nim nowy SoW (lub Change Request).
+2. Złota zasada Pre-conditions (Warunki Początkowe). Wybitny PM dodaje do każdego SoW paragraf z "Warunkami, które klient musi spełnić, byśmy w ogóle ruszyli z pracą". Przykład: "Firma zewnętrzna zobowiązuje się wdrożyć nowy system CRM dla Klienta, ale TYLKO POD WARUNKIEM (Pre-condition), że do 10 Maja Klient udostępni nam dostęp do swoich serwerów i wyznaczy Analityka na 4h w tygodniu". Dzięki temu, jeśli Klient zapomni dać inżynierom dostępu (VPM/VPN), projekt się opóźnia, ale PM ma dowód w sądzie: "Nasz SoW mówi twardo – zegar opóźnień bije na wasze konto, bo nie spełniliście warunków wejściowych".
+3. Kategoryczne definiowanie Deliverables (Produktów Prac). Nigdy nie pisz w SoW: "Będziemy robić wsparcie analityczne". To czarna dziura, do której biznes wciągnie miliony darmowych godzin. SoW musi być zbudowany z twardych rzeczowników (Deliverables). "Wynikiem zlecenia będą: 2 Pliki Excel z architekturą, 4 zaimplementowane ekrany w aplikacji wg makiety w Figmie, 1 Dokument PDF z instrukcją instalacji". Mając rzeczowniki, PM zawsze może na sam koniec udowodnić "Proszę, oto te rzeczy, leżą na stole, oddajcie pieniądze. Projekt zakończony".
 
 
 ## Gdzie to się pojawia

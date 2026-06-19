@@ -22,24 +22,26 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Wdrożenie infolinii dla ubezpieczyciela i utrata klientów
 
-Firma sprzedaje platformę SaaS do sieci usługowej. Użytkownicy chcą krótszej obsługi zgłoszeń, CFO pyta o zwrot z inwestycji, IT wymaga SSO, a COO będzie podpisywał umowę. „IVR” pomaga prowadzić sprzedaż przez realny proces decyzyjny, nie przez samo demo produktu.
+#### Krok 1: Wdrożenie klasycznego "Drzewa" IVR (Interactive Voice Response)
+1. Firma uruchamia nowe centrum obsługi. Klient, który ma stłuczkę, dzwoni na infolinię.
+2. Słyszy automat: "Wciśnij 1, aby zgłosić szkodę komunikacyjną. Wciśnij 2 dla ubezpieczeń na życie. Wciśnij 3...". 
+3. Klient wciska "1". Automat mówi dalej: "Wciśnij 1, jeśli masz polisę OC. Wciśnij 2, jeśli AC. Wciśnij 3, jeśli to szkoda z zagranicy". Zanim klient dociera do konsultanta, spędza 4 minuty, błądząc po klawiaturze telefonu w stresującej sytuacji.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Analiza problemu
+1. PM z zespołem analizują dane z systemu IVR. Okazuje się, że wskaźnik "Drop-off rate" (Rozłączenia) wynosi 40%. Prawie połowa klientów rozłącza się ze złości w trakcie słuchania pięciominutowego zapowiedzi w IVR.
+2. Co gorsza, wielu klientów z desperacji wciska ciągle "0", licząc na bezpośrednie połączenie z konsultantem, omijając całe żmudne sortowanie. Konsultant musi wtedy ręcznie przełączać rozmowy między działami (przeciążenie Call Center).
 
-1. Handlowiec mapuje decydentów, kryteria wyboru i ryzyka zakupu.
-2. Pre-sales wiąże funkcje produktu z problemem klienta.
-3. Customer success sprawdza, czy obietnice da się utrzymać po wdrożeniu.
-4. Następny krok ma właściciela, datę i oczekiwany rezultat.
+#### Krok 3: Optymalizacja i "Płytki IVR"
+1. Zespół przeprojektowuje system. Wdraża tzw. płytki IVR (maksymalnie jedno menu). 
+2. Nowy komunikat to: "Wciśnij 1 by zgłosić szkodę, 2 dla pozostałych spraw".
+3. System dodatkowo rozpoznaje numer telefonu (Integracja IVR z CRM) i jeśli dzwoni VIP, automat mówi: "Dzień dobry Panie Janie, widzę że ma Pan polisę VIP, łączę z priorytetowym konsultantem". Czas obsługi skraca się o 60%.
 
-### Co to zmienia w pracy
-
-W praktyce hasło przesuwa rozmowę z prezentacji funkcji na decyzję zakupową klienta: problem, wartość, decydenci, timing i ryzyko braku działania. Dzięki temu sprzedaż wie, czy prowadzi realną szansę, czy tylko miłą rozmowę.
-
-### Gdy tego zabraknie
-
-Bez tego rozmowa schodzi na funkcje produktu, a nie na problem, budżet, ryzyko decyzji i realną ścieżkę zakupu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Zasada "Escape to Human" (Ucieczka do człowieka). Niezależnie jak wspaniały i rozbudowany IVR zaprojektuje zespół, najgorszą rzeczą jest uwięzienie w nim klienta. PM musi zawsze zapewnić opcję typu "Wciśnij 0 lub powiedz Konsultant, aby połączyć się z doradcą". Użytkownik sfrustrowany walką z automatem to klient tracący lojalność do marki.
+2. Integracja IVR z CTI (Computer Telephony Integration). Kiedy IVR każe klientowi wpisać "Numer PESEL na klawiaturze", by przyspieszyć weryfikację, a potem, po połączeniu z człowiekiem, ten człowiek mówi: "Proszę podać PESEL", cały projekt IVR traci sens biznesowy. PM musi dopilnować, aby dane wpisane przez klienta na klawiaturze w IVR "wędrowały" wraz z połączeniem bezpośrednio na ekran komputera konsultanta.
+3. Przechodzenie na Voiceboty (AI/NLP). Klasyczne IVR oparte na tonowym wybieraniu cyfr (DTMF) powoli odchodzi do lamusa. Rozwijając Call Center, PM powinien kierować projekt w stronę Conversational AI (np. Google Dialogflow), gdzie klient po prostu mówi naturalnym zdaniem: "Miałem stłuczkę na parkingu", a bot sam kategoryzuje to jako wybór "1 -> Szkody majątkowe -> OC" bez narzucania drzewa decyzyjnego.
 
 
 ## Gdzie to się pojawia

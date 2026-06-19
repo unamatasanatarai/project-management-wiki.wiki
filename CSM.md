@@ -27,24 +27,24 @@ Typowe zadania Customer Success Managera:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Budowanie utrzymania po wdrożeniu skomplikowanego systemu do analityki danych
 
-W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „CSM” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+#### C — Customer (Klient w centrum uwagi)
+1. Po wdrożeniu i opłaceniu systemu przez klienta (faza Sales/Delivery się kończy), opiekę przejmuje Customer Success Manager.
+2. Zamiast reagować tylko na awarie (jak klasyczny Support/Helpdesk), CSM proaktywnie bada, czy użytkownicy po stronie klienta rzeczywiście logują się do platformy i klikają w odpowiednie raporty.
 
-### Jak to wygląda w praktyce
+#### S — Success (Zdefiniowany Sukces)
+1. CSM nie dzwoni z pytaniem "Czy wszystko działa?". Dzwoni z pytaniem: "Umawialiśmy się, że nasz system skróci Wasz czas raportowania o połowę. Czy to się właśnie dzieje?".
+2. Skupienie się na realizacji obietnicy biznesowej (Value Realization). Jeśli klient płaci, ale nie korzysta, CSM wie, że to tylko kwestia czasu, zanim klient zrezygnuje (Churn).
 
-1. PM wskazuje jednego właściciela decyzji po stronie klienta.
-2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
-3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
-4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+#### M — Manager (Zarządzanie relacją)
+1. CSM organizuje szkolenia dla opornych użytkowników, tworzy dedykowane webinary i pomaga konfigurować pierwsze dashboardy (Onboarding).
+2. Reprezentuje "głos klienta" wewnątrz własnej firmy IT, walcząc u Product Ownera o dodanie funkcji, których brakuje jego podopiecznym do osiągnięcia pełnego sukcesu.
 
-### Co to zmienia w pracy
-
-W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
-
-### Gdy tego zabraknie
-
-Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Płynny Handover (przekazanie) z Delivery do Customer Success. PM organizuje spotkanie, na którym CSM poznaje całą historię wdrożenia, frustracje klienta z fazy testów i jego ostateczne cele biznesowe.
+2. Nie mylenie CSM-a ze Wsparciem Technicznym (Support). Support rozwiązuje problem "nie mogę się zalogować" (reaktywność). CSM rozwiązuje problem "loguję się, ale ten system nie ułatwia mi pracy" (proaktywność).
+3. Ścisła współpraca z CSM na etapie zamykania projektu (Project Closure). To CSM będzie "właścicielem" projektu z perspektywy operacyjnej, więc musi zaakceptować jakość oddawanego kodu.
 
 
 ## Gdzie to się pojawia

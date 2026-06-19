@@ -28,24 +28,24 @@ Typowe zadania przy prowadzeniu Action / Decision Loga:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Trudne spotkanie Komitetu Sterującego z zarządem
 
-Program ma pięć strumieni: integracje, migrację, UX, szkolenia i compliance. Każdy raportuje inaczej, więc sponsor widzi aktywność, ale nie widzi realnego wpływu opóźnień. „Action / Decision Log” pomaga zbudować wspólny obraz stanu projektu.
+#### Obszar 1: Zapisywanie Akcji (Action)
+1. Podczas narady ustala się, że infrastruktura dla nowego systemu jest za słaba. W logu zostaje zapisana Akcja: "Przeprowadzenie analizy kosztów powiększenia klastra AWS o 30%".
+2. Do akcji zostaje natychmiast przypisany pojedynczy Właściciel (Owner) z imienia i nazwiska (np. Architekt Jan Kowalski) oraz precyzyjna data (np. najbliższy piątek do godz. 12:00).
 
-### Jak to wygląda w praktyce
+#### Obszar 2: Rejestracja Decyzji (Decision)
+1. Zarząd, widząc potencjalne ryzyko opóźnienia, decyduje się na okrojenie fazy pierwszej z funkcji pobocznych. Log przyjmuje wpis o Decyzji: "Wykresy analityczne zostają przeniesione z fazy MVP do fazy V2.0".
+2. Przy wpisie o decyzji dodane zostaje krótkie uzasadnienie (Rationale) — np. "Priorytetyzacja głównego modułu płatności", co zapobiega dyskusjom na ten temat za pół roku.
 
-1. PMO ustala jeden rytm raportowania i wspólne progi statusu.
-2. Decyzje, akcje, ryzyka i problemy mają ownerów oraz terminy.
-3. Status pokazuje trend i wpływ, a nie tylko listę wykonanych zadań.
-4. Komitet sterujący dostaje tematy wymagające decyzji, nie kronikę pracy zespołu.
+#### Obszar 3: Śledzenie statusu (Tracking)
+1. Na kolejnym spotkaniu zespołu, PM otwiera plik Action Logu z poprzedniego tygodnia i prosi ownerów o status dla każdego punktu, oznaczając je jako 'Done', 'In Progress' lub 'Overdue'.
+2. Nierozwiązane pozycje (np. blokady budżetowe) są kolorowane na czerwono i stanowią główny punkt agendy do rozwiązania na wejściu.
 
-### Co to zmienia w pracy
-
-W praktyce hasło buduje wspólny obraz stanu projektu: decyzje, działania, ryzyka, problemy i odchylenia są widoczne w jednym rytmie raportowania. Sponsorzy dostają sygnał do decyzji, a nie kronikę aktywności.
-
-### Gdy tego zabraknie
-
-Bez tego projekt może świecić na zielono w raporcie, mimo że decyzje, zależności i ryzyka przesuwają termin.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Udostępnienie Action/Decision Logu w jednym, ogólnodostępnym miejscu w chmurze (np. Confluence, SharePoint), tak by był on widocznym "pojedynczym źródłem prawdy" dla obu stron.
+2. Uzupełnianie wpisów "na żywo" udostępniając ekran podczas spotkania (screen share), co wymusza od razu korekty i zatwierdzenie treści przez wszystkich obecnych.
+3. Odnoszenie się do Decision Logu jako ostatecznej tarczy w momencie, gdy interesariusz klienta chce po kilku miesiącach wrócić do odrzuconej koncepcji, twierdząc, że "nigdy się na to nie godził".
 
 
 ## Gdzie to się pojawia

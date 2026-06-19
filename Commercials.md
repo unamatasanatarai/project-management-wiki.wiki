@@ -27,24 +27,24 @@ Typowe obszary definiowane przez Commercials:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Renegocjowanie umowy na utrzymanie starzejącego się oprogramowania
 
-Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „Commercials” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+#### Krok 1: Weryfikacja założeń kontraktowych (Commercials review)
+1. PM z ramienia dostawcy zauważa, że projekt zaczyna generować straty finansowe. Zespół programistów łata błędy aplikacji napisanej 5 lat temu.
+2. Wspólnie z działem sprzedaży, PM otwiera główny kontrakt, by sprawdzić "Commercials". Okazuje się, że stawka godzinowa programisty (Rate Card) została zablokowana w umowie bez indeksacji inflacji, a zakres darmowego wsparcia wynosi 100 godzin miesięcznie.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Przygotowanie propozycji zmiany handlowej
+1. Zamiast wysyłać agresywnego maila o podwyżkach, PM przygotowuje raport oparty na danych dla Klienta.
+2. Raport pokazuje: "Wykorzystujecie Państwo darmowe 100 godzin już 15. dnia każdego miesiąca ze względu na przestarzałą technologię. Od tego momentu każda awaria opóźnia rozwój nowych funkcji."
 
-1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
-2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
-3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
-4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+#### Krok 3: Wprowadzenie nowej struktury opłat
+1. Account Manager podczas negocjacji zmienia "Commercials".
+2. Dostawca nie podnosi po prostu starej stawki za godzinę. Wprowadza nowy model rozliczeniowy (Pricing Model) – tzw. Retainer (stała opłata gotowości) pokrywający 50h SLA i elastyczny cennik za każdą roboczogodzinę developmentu (Time & Material).
 
-### Co to zmienia w pracy
-
-W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
-
-### Gdy tego zabraknie
-
-Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Traktowanie dokumentu "Commercials" nie jako "papierologii z działu prawno-zakupowego", lecz jako najważniejszej ramy projektu (Project Boundaries). PM musi wiedzieć dokładnie, za co klient uważa, że zapłacił w ryczałcie (Fixed Price), a co może być płatne dodatkowo (Extra Charges).
+2. Edukowanie własnego zespołu technicznego. Programista nie może w mailu napisać Klientowi "jasne, dodam tę integrację w weekend za darmo", bo niszczy to misternie ustalone warunki finansowe zawarte w umowie przez dział handlowy.
+3. Bezwzględne wiązanie planowania (Schedule) z krokami fakturowymi (Milestone Billing). PM układa harmonogram w MS Project/Jira tak, by ukończenie konkretnego, mierzalnego kamienia milowego zawsze odblokowywało możliwość wystawienia faktury.
 
 
 ## Gdzie to się pojawia

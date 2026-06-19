@@ -26,24 +26,26 @@ Proces krok po kroku:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Obrona przed sprzedażą "szklanych domów" bez pokrycia
 
-Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „Pre-sales” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+#### Krok 1: Wygrywanie przetargów w oparciu o iluzję (Brak weryfikacji IT)
+1. Dział Sprzedaży w agencji technologicznej jest mocno "wygłodniały" prowizji na koniec roku (Zjawisko: Pushy Sales). Na spotkaniu z kluczowym klientem obiecuje wdrożenie potężnej hurtowni danych z automatyzacją AI w rekordowym czasie: zaledwie w 3 miesiące, za połowę rynkowej stawki.
+2. Sprzedawca z uśmiechem na ustach podpisuje rygorystyczny kontrakt (SOW - Statement of Work) z ogromnymi karami umownymi, bez konsultacji z kimkolwiek z działu wytwórczego (IT).
+3. Na drugi dzień rzuca podpisaną umowę na biurko Project Managera (PM). PM i Architekt chwytają się za głowy: wyceniony serwer kosztuje więcej niż klient zapłaci za cały projekt, a do wykonania zadania potrzeba inżynierów, których firma po prostu nie ma. Z góry wiadomo, że projekt zakończy się krwawym procesem sądowym.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Ustanowienie żelaznej zapory procesu Pre-Sales
+1. Aby uniknąć upadłości, organizacja natychmiast rewiduje proces. Zarząd zabrania handlowcom podpisywania czegokolwiek samodzielnie. Uruchamia formalny proces **Pre-Sales (Przedsprzedażowy)**.
+2. Zostaje powołana nowa jednostka: "Inżynier Przedsprzedaży / Architekt Rozwiązań" (Solution Architect) wspierany przez "Pre-Sales Managera". Od teraz, handlowiec tylko "otwiera drzwi" do klienta, a na pierwsze techniczne spotkanie musi obowiązkowo wziąć ze sobą inżyniera i PM-a w ramach fazy odkrywczej (Discovery Phase).
+3. Na spotkaniu inżynier techniczny wysłuchuje pięknych życzeń klienta i na bieżąco, asertywnie sprowadza je na ziemię: "Panie prezesie, sztucznej inteligencji nie wdrożymy w kwartał, ponieważ nie macie Państwo jeszcze uporządkowanej bazy twardych danych". 
 
-1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
-2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
-3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
-4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+#### Krok 3: Wspólne ofertowanie (Zgodność i Spokój w Delivery)
+1. W procesie Pre-sales to PM wspólnie z inżynierami estymuje (szacuje) roboczogodziny. Sprzedawca nie może sztucznie ich obciąć w Excelu, bo blokuje go proces akceptacji na poziomie CTO.
+2. Sprzedawca wysyła ofertę do klienta dopiero po jej technicznej weryfikacji. Owszem, zamyka z tego powodu mniejszą liczbę kontraktów (Conversion Rate spada), ponieważ oferty firmy stają się droższe i trwają dłużej. Ale za to podpisane projekty (Faza Delivery) po raz pierwszy od lat zaczynają na siebie zarabiać i schodzą z nich ogromne ryzyka technologiczne. 
 
-### Co to zmienia w pracy
-
-W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
-
-### Gdy tego zabraknie
-
-Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Zasada "Uświadomionych ryzyk przed podpisem". Jeśli pracujesz w Software Housie i PM nie jest w ogóle włączany w proces Pre-Sales, a tylko "dostaje projekt do realizacji", to Twoim głównym zadaniem na pierwszym statusie jest "Odtrucie" obietnic Handlowca. Musisz wyłapać wszystko to, co zostało ustalone "Na gębę" i zderzyć to z zakresem zapisanym w SOW (Karcie Projektu). Najczęściej sprzedawca uśmiechał się i mówił: "Oczywiście, dogramy też aplikację mobilną za darmo". PM na pierwszym spotkaniu po-sprzedażowym brutalnie mówi klientowi: "Sprawdziłem umowę, aplikacji mobilnej w niej nie ma, a handlowiec pomylił pakiety". To rodzi awanturę w pierwszym dniu, ale pozwala ułożyć zasady przed rozpoczęciem kodowania, a nie na jego samym końcu.
+2. PoW (Proof of Work) i PoC (Proof of Concept) w fazie Pre-Sales. Zaawansowana przedsprzedaż to nie są tylko prezentacje w PowerPoincie (tzw. "Pitch"). Najlepsi PM-owie techniczni na etapie walki o potężne budżety rządowe czy bankowe, przygotowują dla klienta namacalne, funkcjonujące środowisko. Pokazują klikalną makietę 1 do 1 albo zmuszają klienta, aby przyniósł kawałek swoich prawdziwych starych danych, które na żywo i za darmo są przepuszczane przez nowy system na oczach Zarządu. Jeśli sprzedasz projekt pokazując klientowi dowód działania, że to naprawdę działa na jego procesach – ryzyko późniejszych reklamacji na etapie wdrożenia spada niemal do zera.
+3. Kontrolowanie "Słomianego Zapału" (Scope Creep) na wczesnym etapie. Faza przedsprzedażowa to jedyny moment, w którym klient nie wie jeszcze, ile projekt będzie go kosztował, więc "Puszcza wodze fantazji" (Chce mieć w systemie wszystko). Architekt lub PM biorący udział w tych rozmowach, pełnią rolę filtru tnącego marzenia. Każde zdanie klienta "Byłoby fajnie mieć również powiadomienia na zegarkach smartwatch" powinno zostać natychmiast uchwycone w notatkach z zebrania z brutalną flagą czerwoną na marginesie: "Nice to have - Niewyestymowane - Będzie kosztować +20 tysięcy extra". Bez takiego dokumentowania w fazie Pre-Sales, za pół roku na testach odbiorczych (UAT) klient ze zdziwieniem zapyta: "A gdzie są moje powiadomienia na zegarki? Przecież mówiłem Wam o tym na naszym pierwszym obiedzie w restauracji".
 
 
 ## Gdzie to się pojawia

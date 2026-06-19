@@ -25,24 +25,26 @@ Wpis w rejestrze nie może być ogólny. Musi zawierać:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Uniknięcie błędu za milion dzięki rejestrowi z poprzedniego wdrożenia
 
-Program ma pięć strumieni: integracje, migrację, UX, szkolenia i compliance. Każdy raportuje inaczej, więc sponsor widzi aktywność, ale nie widzi realnego wpływu opóźnień. „Lessons Learned Register” pomaga zbudować wspólny obraz stanu projektu.
+#### Krok 1: "Odkrywanie ameryki na nowo" w każdym projekcie
+1. Korporacja finansowa wdraża system CRM w swoim dziale detalicznym (Retail). Projekt spóźnia się o 4 miesiące. Jedną z głównych przyczyn było zignorowanie tzw. "Ustawy o kredycie konsumenckim". Prawnicy zablokowali wdrożenie systemu w dniu premiery ze względu na braki w klauzulach akceptacji. Prawników zignorowano, by oszczędzić czas.
+2. Pół roku później, na nowym zespole, uruchomiony zostaje siostrzany projekt: wdrożenie CRM dla działu klientów korporacyjnych (Corporate).
+3. Nowy PM nie ma dostępu do wiedzy z zakończonego projektu detalicznego i zmierza dokładnie w tę samą pułapkę. Nikt nie pomyślał, by zaprosić prawników w fazie analizy.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Użycie Rejestru Wniosków przez PMO
+1. Organizacja posiada jednak dojrzałe PMO (Project Management Office), w którym zmuszano zespoły do wypełniania "Lessons Learned Register" w zamknięciu każdego projektu.
+2. Pracownik PMO wyszukuje w systemie JIRA hasło "Wdrożenie CRM". Rejestr wyświetla rekord z oceną "Krytyczny wpływ na harmonogram". W opisie widnieje: "Brak konsultacji modułu komunikacji mailowej z Departamentem Prawnym (Legal) we wczesnej fazie. Rozwiązanie: Na Kick-Offie żądać oddelegowania prawnika na 5 godzin w tygodniu".
+3. Pracownik PMO przesyła ten zapis do nowego PM-a z adnotacją: "Sugeruję wdrożyć rekomendację".
 
-1. PMO ustala jeden rytm raportowania i wspólne progi statusu.
-2. Decyzje, akcje, ryzyka i problemy mają ownerów oraz terminy.
-3. Status pokazuje trend i wpływ, a nie tylko listę wykonanych zadań.
-4. Komitet sterujący dostaje tematy wymagające decyzji, nie kronikę pracy zespołu.
+#### Krok 3: Reakcja prewencyjna w nowym projekcie
+1. Zamiast czekać na testy końcowe (UAT), nowy PM uwzględnia udział Departamentu Prawnego już podczas wstępnego planowania sprintów (Sprint Planning). Prawnicy od razu blokują błędne procesy. 
+2. Usterki architektoniczne zostają zatrzymane na etapie rysunków, zanim zapłacono programistom za kodowanie. Projekt "Corporate" dostarcza system 2 miesiące przed terminem. 
 
-### Co to zmienia w pracy
-
-W praktyce hasło buduje wspólny obraz stanu projektu: decyzje, działania, ryzyka, problemy i odchylenia są widoczne w jednym rytmie raportowania. Sponsorzy dostają sygnał do decyzji, a nie kronikę aktywności.
-
-### Gdy tego zabraknie
-
-Bez tego projekt może świecić na zielono w raporcie, mimo że decyzje, zależności i ryzyka przesuwają termin.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. To nie to samo co Retrospektywa. Retro w metodykach zwinnych ma służyć szybkiemu doskonaleniu konkretnego zespołu z dwutygodniowych sprintów i często dotyczy relacji ("Mamy za długie statusy"). "Lessons Learned Register" zbiera grube, potężne wnioski strategiczne ("Nie ufajcie temu serwerowi API", "Dostawca odmawia współpracy bez opłaconej zaliczki"), które trzeba zachować na 5 lat, aby uchronić przyszłych Project Managerów przed wpadkami biznesowymi.
+2. Forma wpisu to twarda rekomendacja, a nie żal. Najgorszy wpis to "Aplikacja działała wolno, zespół był zmęczony". To nikomu nie pomoże za dwa lata. Dobry wpis to precyzyjny zapis: 1) Jaki był problem, 2) Jaki miało to skutek na trójkąt projektowy (np. 15 tys. PLN dodatkowych kosztów z tytułu nadgodzin), 3) Co należy zrobić następnym razem (Rekomendacja).
+3. Kiedy aktualizować Rejestr? Powszechnie uważa się, że Lessons Learned spisuje się na samym końcu w fazie zamknięcia. PM musi pamiętać, że nikt pod koniec wyczerpującego projektu nie ma siły ani ochoty pamiętać porażek sprzed roku. Najlepsi Project Managerowie dodają punkt "Lessons Learned Update" jako stały, 5-minutowy slot przy kamieniach milowych (Milestones) lub podczas prezentacji statusu na poziomie zarządu. Wpisy muszą odbywać się "Na bieżąco".
 
 
 ## Gdzie to się pojawia

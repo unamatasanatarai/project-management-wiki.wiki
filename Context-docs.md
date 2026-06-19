@@ -22,24 +22,25 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Budowa wewnętrznego chatbota AI (RAG) odpowiadającego na pytania pracowników o urlopy
 
-Firma wdraża asystenta AI dla supportu. Model ma podpowiadać odpowiedzi, ale nie może sam obiecywać zwrotu pieniędzy, zmieniać statusu reklamacji ani cytować nieaktualnej procedury. „Context docs” pokazuje, gdzie w rozwiązaniu jest kontrola, kontekst, test lub granica automatyzacji.
+#### Krok 1: Identyfikacja problemu z wiedzą ogólną AI
+1. PM uruchamia pierwszą wersję asystenta opartego na modelu językowym (LLM) dla działu HR.
+2. Pracownik zadaje pytanie: "Ile przysługuje mi urlopu?". AI na podstawie wiedzy z Internetu odpowiada: "Zgodnie z polskim prawem, 20 lub 26 dni".
+3. Jest to odpowiedź prawnie poprawna, ale całkowicie błędna biznesowo, ponieważ w tej konkretnej firmie korporacyjnej każdy pracownik dostaje dodatkowe 4 dni urlopu regeneracyjnego. AI o tym nie wie.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wstrzyknięcie dokumentów kontekstowych (Context Docs)
+1. PM zbiera wewnętrzne regulaminy firmy (pliki PDF), aneksy do umów (Word) i politykę benefitów z intranetu (HTML). To są właśnie "Context Docs".
+2. Zespół techniczny wgrywa te dokumenty do wektorowej bazy danych połączonej z chatbotem (architektura Retrieval-Augmented Generation).
 
-1. Owner procesu określa, które decyzje zostają u człowieka.
-2. Zespół przygotowuje prompt, źródła kontekstu i zestaw testów jakości.
-3. Odpowiedzi modelu są logowane razem ze źródłami i poprawkami konsultanta.
-4. Ryzykowne przypadki trafiają do eksperta zamiast do automatycznej odpowiedzi.
+#### Krok 3: Uzyskanie trafnej, sfokusowanej odpowiedzi
+1. Pracownik ponownie pyta o urlop. Asystent AI najpierw przeszukuje dostarczone "Context Docs", znajduje w nich fragment o benefitach, a następnie formuje z niego odpowiedź.
+2. Tym razem pracownik czyta: "Zgodnie z naszym regulaminem wewnętrznym (strona 12), przysługuje Ci standardowy urlop oraz 4 dni urlopu regeneracyjnego. Skontaktuj się z HR". Asystent podaje rozwiązanie specyficzne dla firmy, a nie wiedzę z wyszukiwarki internetowej.
 
-### Co to zmienia w pracy
-
-W praktyce hasło pokazuje, gdzie w rozwiązaniu AI jest kontekst, kontrola człowieka, test jakości i granica automatyzacji. To chroni przed pewnie brzmiącą odpowiedzią modelu, która nie ma oparcia w danych lub procedurze.
-
-### Gdy tego zabraknie
-
-Bez tego AI brzmi sprawnie, ale może działać poza procedurą, powielać błędy albo podejmować decyzje bez mandatu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Zarządzanie aktualnością plików. Jeśli Dział HR zaktualizuje PDF z regulaminem, a zespół IT nie podmieni "Context Docs" w bazie bota, AI zacznie kłamać pracownikom na podstawie starych danych. To proces kluczowy dla utrzymania systemu.
+2. Zabezpieczenie danych wrażliwych. PM musi pilnować, by w paczce "Context Docs" dostarczanej modelowi nie znalazły się przypadkowo dokumenty zawierające poufne zarobki (Payroll) poszczególnych osób, bo chatbot bardzo chętnie odpowie na pytanie "Kto w firmie zarabia najwięcej?".
+3. Oddzielenie wiedzy od samego modelu AI. PM edukuje biznes, że sam model językowy jest tylko "inteligentnym silnikiem rozumiejącym tekst", a to jakość dostarczonych "Context Docs" definiuje, jak mądre odpowiedzi dostanie użytkownik.
 
 
 ## Gdzie to się pojawia

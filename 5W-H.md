@@ -22,24 +22,36 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Planowanie nowej kampanii wprowadzającej produkt B2B na rynek
 
-Marketing przygotowuje kampanię webinaru dla CFO. 5W+H pilnuje, żeby brief nie był zbiorem haseł, tylko kompletną odpowiedzią: kto ma przyjść, co ma zrobić, kiedy reklama startuje, gdzie kieruje ruch, dlaczego odbiorca ma zaufać i jak mierzymy zapis.
+#### W — Who (Kto)
+1. Zdefiniuj dokładną personę decydenta, do którego kierowana jest kampania (np. Dyrektor IT w firmie pow. 500 pracowników).
+2. Ustal, kto w Twoim zespole odpowiada za dostarczenie poszczególnych materiałów (grafik, copywriter, specjalista SEO).
 
-### Jak to wygląda w praktyce
+#### W — What (Co)
+1. Określ konkretny format dostarczanej wartości — np. darmowy raport rynkowy, webinarium lub wersja demo.
+2. Sformułuj główny komunikat (Key Message), który produkt ma przekazać, np. "Obniż koszty utrzymania serwerów o 30%".
 
-1. Who: CFO i Head of Finance w firmach 100-500 osób.
-2. What: zapis na webinar o kontroli kosztów IT.
-3. Why: obawa przed niekontrolowanym wzrostem subskrypcji SaaS.
-4. How: kampania LinkedIn plus follow-up mailowy z case study.
+#### W — When (Kiedy)
+1. Stwórz precyzyjny harmonogram startu kampanii, uwzględniający sezony budżetowe (np. start w połowie Q3, by trafić w planowanie na kolejny rok).
+2. Zaplanuj częstotliwość wysyłki maili (np. co 3 dni) i czas trwania okna sprzedażowego.
 
-### Co to zmienia w pracy
+#### W — Where (Gdzie)
+1. Wybierz główne kanały dystrybucji dopasowane do persony (np. LinkedIn Ads i artykuły sponsorowane w prasie branżowej).
+2. Zdefiniuj, na jaki landing page (adres URL) będzie kierowany cały ruch z kampanii.
 
-W praktyce hasło zamienia pomysł kreatywny w sprawdzalny element kampanii: segment, komunikat, kreację, CTA lub miernik. Dzięki temu zespół nie ocenia reklamy gustem, tylko wpływem na zachowanie odbiorcy.
+#### W — Why (Dlaczego)
+1. Zrozum i zapisz motywację klienta do zmiany — dlaczego miałby porzucić obecne rozwiązanie na rzecz Twojego?
+2. Określ cel biznesowy samej kampanii (np. wygenerowanie 50 kwalifikowanych leadów, a nie tylko zdobycie 1000 kliknięć).
 
-### Gdy tego zabraknie
+#### H — How (Jak)
+1. Ustal budżet kampanii i model rozliczeń (np. 15 000 PLN w modelu Cost Per Lead).
+2. Zdefiniuj sposób mierzenia sukcesu, dobierając narzędzia analityczne i konkretne wskaźniki (np. integracja formularza z systemem CRM).
 
-Bez 5W+H powstaje ładna kreacja, ale sprzedaż dostaje leady spoza grupy docelowej.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Przekształcenie modelu 5W+H w oficjalny, obowiązkowy szablon briefu dla każdej nowej kampanii marketingowej.
+2. Zablokowanie startu jakichkolwiek prac kreatywnych do momentu, aż zespół nie odpowie wyczerpująco na wszystkie 6 pytań.
+3. Wykorzystanie metody podczas spotkania Kick-off z klientem, by uporządkować dyskusję wokół konkretnych faktów i oczekiwań.
 
 ## Gdzie to się pojawia
 

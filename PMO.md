@@ -32,24 +32,26 @@ Dobre PMO nie jest tylko „biurem slajdów”. Powinno pomagać podejmować dec
 
 ## Przykład z projektu
 
-### Sytuacja
+### Ratowanie firmy przed zjawiskiem zwanym "Projektami-Zombi" przy pomocy parasola PMO
 
-Firma wymienia system obsługi zamówień, bo chce skrócić czas obsługi z 3 dni do 4 godzin. „PMO” pomaga połączyć codzienną pracę zespołu z celem projektu, zakresem, ograniczeniami i kryteriami sukcesu.
+#### Krok 1: Korporacyjna Anarchia Projektowa (Silosy i ukryte wydatki)
+1. Duża organizacja bankowa ma "Genialną" strategię, w której dyrektorzy działów (np. HR, IT, Marketing, Operacje) inicjują projekty wedle własnego uznania. Każdy walczy o zasoby IT dla swoich potrzeb, tworząc istne państwo w państwie.
+2. Po roku firma prowadzi równolegle 150 projektów (!!!). Trzy zespoły robią dokładnie ten sam system powiadomień SMS pod inną nazwą, kompletnie o sobie nie wiedząc. Menedżerowie raportują o sukcesach na swoich zielonych prezentacjach (Statusy Arbuzowe – "Green on the outside, red on the inside"), ale w rzeczywConfigured w rzeczywistości pracownicy są zajeżdżani pracą na 200% normy pracując po nocach (Over-allocation), ponieważ programista musi pracować dla trzech różnych "Szefów Projektu" jednocześnie.
+3. Kasa z budżetu przecieka przez palce. Zarząd nie ma jakiegokolwiek centralnego "Kokpitu" z widokiem na to, co firma aktualnie buduje, za ile i po co.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Uruchomienie jednostki dowodzenia (Project Management Office)
+1. Do firmy zostaje zatrudniony nowy Dyrektor Operacyjny (COO). Natychmiast powołuje jednostkę policji projektowej pod nazwą **PMO (Project Management Office - Biuro Zarządzania Projektami)**.
+2. Pracownicy PMO w ciągu miesiąca robią inwentaryzację (Audyt). Brutalnie zamykają 60 z "Projektów-Zombi", które nie miały sponsora ani budżetu i nikt nawet nie pamiętał, co miały dowieźć. Uwalniają z nich tysiące roboczogodzin wykwalifikowanych programistów i przydzielają ich do trzech najważniejszych inicjatyw strategicznych firmy (np. System Kredytowy).
+3. PMO tworzy twardy "Proces Gated" (Bramki Weryfikacyjne). Od tego momentu żaden Dyrektor nie ma prawa pójść na papierosa z programistą i zmusić go do "zrobienia mu nowej apki". Każdy, nowy pomysł na projekt musi przejść przez Biuro PMO, wypełnić biznesowy dokument ("Business Case") ze wskaźnikami zysków strat (ROI) i obronić przed Kapitułą Finansową konieczność wydania miliona złotych. 
 
-1. Sponsor potwierdza cel biznesowy i miernik sukcesu.
-2. PM opisuje zakres, ograniczenia i założenia startowe.
-3. Zespół wie, jakie deliverables są potrzebne do osiągnięcia rezultatu.
-4. Zmiany są oceniane przez wpływ na cel, nie tylko przez łatwość wykonania.
+#### Krok 3: Wymuszenie twardego Governance (Raportowania jednym głosem)
+1. PMO narzuca standard metodologiczny na całą korporację. Każdy PM, z każdego działu – od budowy dróg po IT – musi korzystać z tego samego oprogramowania i dostarczać ujednolicony "Raport Statusu" w ten sam piątek na to samo biurko. Znika kolorowanie trawy na zielono, bo wskaźniki na czerwono zaczęły być wymuszane z twardych danych u pracowników ("Timesheety").
+2. Zarząd zyskuje centralny "Dashboard" władzy (Zarządzanie Portfelem). Widzą wszystko "z lotu ptaka", a pracownicy w końcu odzyskali uregulowany 8-godzinny czas pracy. PMO ustabilizowało firmę i uratowało wielomilionowy budżet przed zgniciem.
 
-### Co to zmienia w pracy
-
-W praktyce hasło łączy codzienną pracę z celem projektu: zakresem, rezultatem, granicami i kryteriami sukcesu. Dzięki temu zespół nie myli dostarczenia artefaktu z osiągnięciem wartości biznesowej.
-
-### Gdy tego zabraknie
-
-Bez tego zespół dowozi aktywności, ale nikt nie potrafi powiedzieć, czy projekt poprawił wynik biznesowy.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Czerpanie korzyści z PMO (Wsparcie i Templates). PM-owie często traktują dział PMO jak wrogą inkwizycję, która przychodzi kontrolować ich dokumenty w piątek o 15:00, psując im weekend i grożąc sankcjami (Audyt). Profesjonalny PM postępuje dokładnie odwrotnie. Traktuje PMO jako swoją darmową "Zbrojownię". Każde dojrzałe PMO posiada w bibliotece tysiące standardowych procedur operacyjnych (SOP), pięknych szablonów rejestrów ryzyk w Excelu, wzorców komunikacji dla szefostwa, a nawet historię i mądrość (Lessons Learned) z innych "spalonych projektów", tak aby nowy PM nie musiał wejść drugi raz w to samo bagno (np. zatrudniając trefnego zewnętrznego podwykonawcę do spraw SEO, z którym inna komórka właśnie zerwała kontakt). Nie musisz uczyć się od nowa tego, czego korporacja nauczyła się za miliardy złotych w zeszłym roku, PMO ci to da na tacy. 
+2. PMO w ratowaniu Projektu jako Escallation Point. Project Manager zwalczający polityczne wojny podjazdowe, zawsze powinien dążąć do włączenia Biura PMO w krąg dystrybucji na maile (W "Do Wiadomości" - CC). Kiedy zjawia się dyrektor bardzo bogatego pionu z firmy żądając nagłej przeróbki połowy planu pod jego widzimisię, PM wcale nie musi na siłę z nim walczyć jeden na jeden w sali konferencyjnej. PM może poinformować, że z powodów zgodności ze strategią, musi oddać to zgłoszenie (Eskalować je w górę) do decyzyjności Komisji z ramienia Biura Projektów (Project Governance Board). Odejmując uderzenie od swojej piersi i puszczając je na potężne tarcze "prawa korporacyjnego" bronionego przez dedykowany Urząd, PM zdejmuje z siebie odium kłótni.
+3. Świadomość trzech poziomów PMO. PM pracując w dużej organizacji musi w pierwszym tygodniu pracy szybko zbadać jakiego poziomu PMO spotkał w danej fabryce, żeby wiedzieć czego ma się obawiać, a z czym współpracować. **1) PMO Wspierające ("Biblioteka")** - Nie mają nad Tobą władzy, służą tylko poradą, narzędziami, dają zlewki i fiolki, nic nie mogą kazać. **2) PMO Kontrolujące ("Audyt i Policja Drogowa")** - Narzucają konkretne ramy metodologii (Np. wymuszają zrobienie metodyki PRINCE2), sprawdzają, karają za nie raportowanie, dają radary prędkości. Trzeba uważać na wskaźniki i pisać formalnie. **3) PMO Dyrektywne ("Twardi Szefowie na górze")** - Najgroźniejsza i najpotężniejsza forma. W tej matrycy ty – jako Project Manager – jesteś dosłownie zatrudniony na etacie bezpośrednio przez szefa PMO. Twój własny szef "Wypożycza" Cię do biznesu niczym najemnika. W razie problemu, masz zbrojne ramię najcięższej wagi po swojej stronie, ale podlegasz również bardzo potężnej ocenie przez nich. Zrozumienie tych dynamik determinuje sukces menedżerski.
 
 
 ## Gdzie to się pojawia

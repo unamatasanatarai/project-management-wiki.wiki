@@ -22,24 +22,31 @@ Na podstawie velocity zespołu szacuje się, w której iteracji dany zakres zost
 
 ## Przykład z projektu
 
-### Sytuacja
+### Skoordynowanie wielkiego wypuszczenia (Big Bang vs Phased Rollout)
 
-Release aplikacji mobilnej musi wejść przed kampanią marketingową 1 października. Backend zależy od dostawcy płatności, QA potrzebuje regresji, a publikacja w sklepie może zająć kilka dni. „Release Plan” pokazuje, czy data jest realnym planem, czy tylko życzeniem w roadmapie.
+#### Krok 1: Wypuszczenie bez planu ("Wrzucamy na produkcję i zobaczymy")
+1. Zespół kończy półroczną pracę nad nowym systemem bilingowym (wystawiania faktur) dla telekomu. 
+2. Product Owner mówi rano na Daily: "Koledzy, kod wygląda dobrze, puszczamy dzisiaj w nocy na środowisko produkcyjne (Live)".
+3. O 8 rano następuje armagedon. Serwery nie wytrzymują obciążenia. Klienci dzwonią na Call Center, ale konsultanci nie widzieli nowego interfejsu i nie umieją nikomu pomóc. Marketing posłał rano milion ulotek ze złym linkiem do płatności. Projekt kończy się potężnym kryzysem wizerunkowym, bo zapomniano o warstwie organizacyjnej.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Zatrzymanie chaosu i budowa Release Planu (Planu Wdrożenia)
+1. PM przejmuje kontrolę. Cofa system do starej wersji i ogłasza 3-tygodniowe zamrożenie prac (Code Freeze).
+2. PM rysuje w Excelu potężny dokument zarządzający: **Release Plan**. To nie jest plan programowania, to plan zsynchronizowanego ataku całej firmy.
+3. W planie pojawiają się twarde kamienie milowe (Milestones):
+   - Tydzień 1: Przeszkolenie całego Call Center na środowisku testowym. (Dział Szkoleń).
+   - Tydzień 2: Wygenerowanie poprawionych linków (Dział Marketingu).
+   - Tydzień 3 - Środa: Przekierowanie ruchu po cichu dla 5% wybranych, "bezpiecznych" klientów (Canary Release).
+   - Tydzień 3 - Piątek noc: Całkowity "Cut-over" (Odcięcie starego systemu).
 
-1. PM układa kolejność prac i zależności między zespołami.
-2. Tech lead wskazuje zadania, których nie da się prowadzić równolegle.
-3. QA rezerwuje czas na regresję i poprawki po testach.
-4. Sponsor widzi, który termin jest buforem, a który punktem bez odwrotu.
+#### Krok 3: Egzekucja ze sztabem kryzysowym (Go/No-Go)
+1. Podczas nocy wdrożeniowej (Release Night) wszyscy menedżerowie siedzą na tzw. Moście Konferencyjnym (War Room). PM odhacza kolejne punkty ze skryptu z dokładnością co do minuty.
+2. Zespół testowy o 3 nad ranem stwierdza błąd krytyczny w module fakturowania firm (B2B). 
+3. Ponieważ PM zapisał to w Planie Wdrożenia, pyta: "Jaki jest nasz Roll-back Plan (Plan powrotu)?". Inżynierowie płynnie przywracają kopię zapasową starego bilingu dla firm, a zostawiają nowy dla klientów indywidualnych. Rano nikt nie widzi różnicy, Call Center jest spokojne.
 
-### Co to zmienia w pracy
-
-W praktyce hasło porządkuje czas: pokazuje zależności, zapas, kolejność prac i momenty, w których opóźnienie staje się widoczne. Dzięki temu plan nie jest tylko datą w prezentacji, ale narzędziem sterowania delivery.
-
-### Gdy tego zabraknie
-
-Bez tego projekt wygląda dobrze na osi czasu, ale opóźnia się przez zależności, których nikt nie nazwał na etapie planowania.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Skrypt odcięcia minuty po minucie (Cut-over / Runbook). Najbardziej niedocenianym elementem planowania wdrożenia jest noc, w której przełączasz wajchę. PM musi wymusić od inżynierów i biznesu tzw. Runbook. To dosłownie wojskowa checklista z zapisanym czasem np.: "22:00 - Jan Kowalski blokuje bazę danych; 22:15 - Kasia odpala skrypt migracyjny; 23:45 - Anna wchodzi i sprawdza ręcznie, czy widzi 5 testowych faktur". Brak tego arkusza skutkuje paniką, gdy 2 nad ranem zmęczeni ludzie o czymś zapomną.
+2. Architektura planu powrotu (Roll-back Plan) jako bramka bezpieczeństwa (Go/No-Go). W zarządzaniu wdrożeniem złota zasada brzmi: Nigdy nie wykonuj wdrożenia "Bez drogi powrotnej". Na kilka godzin przed wciśnięciem guzika "Deploy", PM zwołuje spotkanie decyzyjne (Go/No-Go Meeting). Pada tam absolutnie kluczowe pytanie: "Gdy w połowie wdrożenia prąd padnie, albo odkryjemy lukę bezpieczeństwa – ile czasu zajmie nam przywrócenie systemu ze wczoraj?". Jeśli IT mówi "Trudno powiedzieć", PM kategorycznie stawia "No-Go" (Zakaz wdrażania). Zabezpiecza to biznes przed "zamurowaniem się w spalonej piwnicy".
+3. Okno biznesowe zamiast weekendowego bohaterstwa (Maintenance Window). W organizacjach bez kultury wdrożeń, informatycy z dumą chwalą się robieniem releasów w niedzielę o 4 nad ranem, "żeby nie psuć biznesowi pracy". PM niszczy to zachowanie. Wdrożenie zrobione o 4 w nocy wybuchnie o 8 rano w poniedziałek, kiedy wszyscy programiści... pójdą spać po 20 godzinach pracy, a dyrektor finansowy zacznie krzyczeć. Dobry Release Plan ustanawia tzw. Okna Serwisowe – powtarzalne, znane dni (np. Środy między 20 a 22), kiedy firma ma obowiązek zaakceptować przestój systemu, a cały zespół jest obecny, wyspany i gotowy do naprawiania błędów (Hypercare).
 
 
 ## Gdzie to się pojawia

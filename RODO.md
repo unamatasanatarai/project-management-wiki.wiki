@@ -22,24 +22,27 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Wypadek przy wdrażaniu nowej bazy klientów (Privacy by Design)
 
-Zarząd firmy usługowej rozważa zakup platformy, outsourcing procesu albo budowę własnego narzędzia. Każda opcja ma inny koszt, wpływ na ludzi, ryzyko prawne i czas wdrożenia. „RODO” pomaga podjąć decyzję, która nie kończy się na wyborze technologii.
+#### Krok 1: Entuzjazm i projektowanie funkcjonalności bez prawnika (Brak RODO)
+1. Firma e-commerce zamawia u PM-a nową aplikację lojalnościową. Wymagania biznesu: "Chcemy, żeby aplikacja śledziła, co klienci kupują, a potem wysyłała im maile z życzeniami urodzinowymi i specjalną ofertą na produkty, które najczęściej oglądają".
+2. Zespół developerski zachwycony technicznym wyzwaniem buduje system. Zbierają imiona, nazwiska, daty urodzenia, adresy domowe i pełną historię przeglądania.
+3. Przed samym uruchomieniem (Go-Live) aplikację ogląda nowo zatrudniony Inspektor Ochrony Danych (DPO - Data Protection Officer).
 
-### Jak to wygląda w praktyce
+#### Krok 2: Twarde zderzenie z prawem (Audyt RODO)
+1. Inspektor łapie się za głowę: "Gdzie wy macie zgody (Opt-in) na profilowanie? Dlaczego w bazie danych hasła i daty urodzenia leżą jawnym tekstem, a nie są zaszyfrowane? Co się stanie, jak klient kliknie 'Chcę usunąć konto' (Prawo do bycia zapomnianym)?".
+2. PM dowiaduje się, że wypuszczenie tego na rynek europejski grozi firmie karą w wysokości 20 milionów Euro (lub 4% światowego obrotu). Aplikacja zostaje zablokowana.
+3. Projekt cofa się o 3 miesiące w harmonogramie.
 
-1. Zespół opisuje opcje i kryteria decyzji.
-2. Prawny lub compliance wskazuje ograniczenia i wymagane zgody.
-3. Liderzy operacyjni oceniają wpływ na proces oraz ludzi.
-4. Decyzja dostaje plan wdrożenia, mierniki i właściciela.
+#### Krok 3: Wdrożenie mechanizmów "Privacy by Design"
+1. PM przeorganizowuje architekturę systemu wspólnie z prawnikiem.
+2. Zespół dodaje mechanizmy szyfrowania (Animizacja i Pseudonimizacja). Dodają checkboxy ze zgodą, które domyślnie są ODFajkowane (Puste), wymuszając świadome kliknięcie przez użytkownika.
+3. Programiści piszą specjalny skrypt "Zapomnij mnie", który jednym kliknięciem trwale niszczy dane użytkownika we wszystkich powiązanych bazach ERP. Aplikacja wchodzi na rynek zgodnie z prawem.
 
-### Co to zmienia w pracy
-
-W praktyce hasło pomaga podjąć decyzję organizacyjną z pełnym kontekstem: cel, ograniczenia prawne, wpływ na ludzi, koszt i sposób wdrożenia. Dzięki temu strategia nie kończy się na wyborze narzędzia.
-
-### Gdy tego zabraknie
-
-Bez tego organizacja może kupić narzędzie, ale nie zmienić procesu, odpowiedzialności ani sposobu mierzenia efektu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. RODO od pierwszego dnia (Privacy by Design / Default). Najdroższym błędem jest budowanie systemu IT i wołanie prawnika na sam koniec do "zaopiniowania". PM musi wdrożyć zasadę, że IOD (Inspektor Ochrony Danych) jest obecny już na etapie zbierania wymagań (Requirements Gathering). Architektura bazy danych (co szyfrujemy, ile czasu trzymamy logi) to wymóg architektoniczny (Non-Functional Requirement), a nie prawniczy dopisek w regulaminie.
+2. Minimalizacja Danych (Data Minimization). Biznes ma chorobliwą tendencję do "Chomikowania Danych". Na prośbę "Zbierajmy PESEL w formularzu kontaktowym na wypadek, gdybyśmy kiedyś chcieli dać kredyt", PM musi wejść i uciąć temat: "Zgodnie z RODO nie masz prawa zbierać danych, których nie potrafisz uzasadnić w momencie zbierania. Usuwamy pole PESEL". Im mniej danych masz w bazie, tym mniejszy problem, gdy baza wycieknie do internetu.
+3. Wdrożenie procedury naruszenia (Data Breach Response Plan). RODO nakazuje, że jeśli hakerzy ukradną waszą bazę, firma ma zaledwie 72 godziny na zgłoszenie tego faktu do urzędu (UODO) i poinformowanie klientów. PM zarządza budową i testowaniem "Planu awaryjnego". Raz w roku wywołuje sztuczny pożar: "Wyciekła nam baza, mierzmy stoperem, kto dzwoni do prawnika, kto pisze maila do klientów i kto odłącza serwer". Bez tego, w dniu ataku, panika w firmie prowadzi do gigantycznych kar za ukrywanie incydentu.
 
 
 ## Gdzie to się pojawia

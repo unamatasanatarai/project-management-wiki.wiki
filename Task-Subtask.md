@@ -22,24 +22,30 @@ Zasada operacyjna mówi, że pojedynczy Task nie powinien przekraczać 1-2 dni p
 
 ## Przykład z projektu
 
-### Sytuacja
+### Od zawału serca do atomowej kontroli nad postępem
 
-Release aplikacji mobilnej musi wejść przed kampanią marketingową 1 października. Backend zależy od dostawcy płatności, QA potrzebuje regresji, a publikacja w sklepie może zająć kilka dni. „Task / Subtask” pokazuje, czy data jest realnym planem, czy tylko życzeniem w roadmapie.
+#### Krok 1: Metoda rzucania workami (Wielkie "Taski")
+1. Zespół pracujący w agencji reklamowej startuje z projektem "Wypuszczenie zimowej kampanii z influencerami dla giganta kosmetycznego".
+2. Project Manager wrzuca na tablicę cyfrową wielką karteczkę, którą nazywa jako główny **Task (Zadanie)**: "Kampania Kosmetyki". Wręcza przypisanie dwóm osobom z zespołu.
+3. Mijają dwa tygodnie, do deadline'u zostało 4 dni. PM patrzy na ten jeden wielki Task na tablicy. Jest on "In Progress". PM nie ma zielonego pojęcia co to właściwie znaczy – czy skończyli 10% czy 90%. Zespół biega w panice, bo okazało się, że nie przygotowali umów prawnych i grafik, "myśląc, że ktoś to zrobi". Task jest wielkim czarnym workiem.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Rozbicie głazu (Task i Subtaski)
+1. W nowym projekcie PM używa radykalnej granularności (rozdrabniania). 
+2. Tworzy duży, wartościowy biznesowo **Task**: "Zabezpieczenie kontraktów z Influencerami". Taki task to rezultat dla klienta.
+3. Natychmiast jednak PM wraz z zespołem tnie tego Taska na części pierwsze – w środku budują twardą hierarchię tzw. **Subtasków (Podzadań)**. Task staje się "Matką", z którego wyrastają "Dzieci" (Subtaski):
+   - Subtask 1: "Znaleźć kontakty do managerów i wysłać 20 maili ofertowych" (Owner: Ania z PR).
+   - Subtask 2: "Dostać od działu prawnego wzór umowy NDA z klauzulami kary" (Owner: Piotr).
+   - Subtask 3: "Skonfigurować z IT bramkę płatności zaliczkowych" (Owner: Kamil).
 
-1. PM układa kolejność prac i zależności między zespołami.
-2. Tech lead wskazuje zadania, których nie da się prowadzić równolegle.
-3. QA rezerwuje czas na regresję i poprawki po testach.
-4. Sponsor widzi, który termin jest buforem, a który punktem bez odwrotu.
+#### Krok 3: Atomowe raportowanie postępu (Burn-down kontrola)
+1. Kiedy mija pierwszy tydzień, PM robi przegląd (Status/Stand-up). Wielki Task "Zabezpieczenie Kontraktów" nadal nie jest zrobiony (Jest "In Progress"), ale PM widzi strukturę podrzędną (Subtaski). 
+2. PM od razu dostrzega: "Aha, Ania rozesłała już 20 ofert (Subtask 1 = DONE), prawnicy napisali umowy (Subtask 2 = DONE), problem leży u Kamila, który jest zablokowany z płatnościami (Subtask 3 = BLOCKED)". 
+3. Posiadanie podzadań (Subtasków) z chirurgiczną precyzją wskazuje wąskie gardło, gdzie PM musi interweniować, nie tracąc kontroli nad ogólnym statusem postępu całego bloku pracy (Tasku).
 
-### Co to zmienia w pracy
-
-W praktyce hasło porządkuje czas: pokazuje zależności, zapas, kolejność prac i momenty, w których opóźnienie staje się widoczne. Dzięki temu plan nie jest tylko datą w prezentacji, ale narzędziem sterowania delivery.
-
-### Gdy tego zabraknie
-
-Bez tego projekt wygląda dobrze na osi czasu, ale opóźnia się przez zależności, których nikt nie nazwał na etapie planowania.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Reguła 8 do 80 godzin dla Tasków. Jako lider musisz nauczyć zespół pilnować skali. Największym problemem jest ustalenie, kiedy mówimy o Tasku (Zadaniu), a kiedy o Feature / Epie (Ogromnym systemie), a kiedy to już Subtask (Malutka część). Praktyczna zasada: Wielkość "Taska" przypisanego komuś nie powinna zajmować mniej niż 8 roboczogodzin i nie więcej niż 80 (czyli max. 2 tygodnie pracy). Jeśli zadanie wykracza poza 80 godzin ("Zrobić cały silnik bazy danych"), to nie jest to Task, tylko Epic (Worek na Taski). Musisz go zniszczyć (Rozbić) uderzeniem młotka do postaci mniejszych zadań, by ludzie "spalali" je częściej niż raz w miesiącu i czuli dynamikę.
+2. Przypisanie odpowiedzialności na samym dole łańcucha (Subtask Ownership). Gigantycznym i bardzo powszechnym błędem jest przypisywanie "Trzech osób" do głównego (nadrzędnego) Tasku. "Zbudowanie kampanii zimowej - Przypisani: Ania, Basia, Krzysiek". Kiedy są trzy osoby na jednym stanowisku – to znaczy, że nie odpowiada nikt (Zjawisko rozmycia odpowiedzialności / Social Loafing). Poprawne metodycznie zagranie to: Główny Task wisi na Menedżerze Funkcji / Tech Leadzie. Ale Subtask musi mieć wpisanego **Tylko Jednego, Własnego Właściciela**. Gdy Ania ma pod swoim nazwiskiem własnego Subtaska pt. "Kopia dla reklam Instagramowych", nie może zrzucić winy, że czekała na Krzyśka. Odpowiada za to swoimi rękami przed zespołem.
+3. Task to "CO", Subtask to "JAK" (Perspektywa klienta). Kiedy klient loguje się na tablicę w Trello/Jira by sprawdzić, co robicie – widok wielkich Tasków musi być napisany w jego języku. Task powinien nazywać się "Klient widzi swój profil użytkownika" albo "Baza danych obsługuje tysiąc osób w sekundę". Ale gdy rozbijasz te elementy w zespole programistycznym (Subtaski), nie pokazuj ich klientowi. Wewnątrz Tasku, Subtaski mają mieć wybitnie techniczne i wulgarne brzmienie jak: "Skonfigurowanie serwerów Nginx" i "Podbicie wersji Node.js do 18". Używaj Tasków by opowiadać historię biznesową (Biznes to zatwierdza), a Subtasków jako czysto zbrojeniowej taśmy produkcyjnej w zespole inżynierów.
 
 
 ## Gdzie to się pojawia

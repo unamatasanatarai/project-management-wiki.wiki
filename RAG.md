@@ -22,24 +22,27 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Od "Zmyślającego Halucynatora" do "Opartego na dowodach Eksperta"
 
-Firma wdraża asystenta dla konsultantów supportu. Klient pyta: „czy mogę anulować zamówienie po wysyłce?”. Bez RAG model może odpowiedzieć z pamięci treningowej albo ogólnej wiedzy. Z RAG najpierw pobiera aktualny fragment regulaminu, procedury zwrotów i status zamówienia, a dopiero potem układa odpowiedź.
+#### Krok 1: Wdrożenie AI, które "Zmyśla" (Czysty LLM)
+1. Kancelaria Prawnicza wdraża na swojej wewnętrznej platformie wirtualnego asystenta AI dla Młodszych Prawników, chcąc przyspieszyć obsługę klientów. Firma podpina "Goły" model językowy (Large Language Model), który był szkolony na otwartym internecie.
+2. Młodszy prawnik pyta chatbota: "Jakie są nasze wewnętrzne procedury obsługi roszczeń dla Klienta X z branży medycznej?". 
+3. Model językowy nie zna wewnętrznych tajnych dokumentów Kancelarii, bo nie było ich w internecie. By "zadowolić" użytkownika, AI generuje piękną, przekonującą "Halucynację" – wymyśla nieistniejącą procedurę i powołuje się na zmyślony paragraf w umowie. Prawnik używa tej rady i kompromituje kancelarię przed sądem. Projekt jest katastrofą.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Zbudowanie RAG (Retrieval-Augmented Generation) jako nakładki
+1. Zespół Data Science Kancelarii, pod okiem PM-a, zatrzymuje system. Uruchamiają proces zwany **RAG**. Zamiast pozwalać modelowi myśleć samodzielnie z "własnej pamięci", tworzą bezpieczną furtkę.
+2. Wgrywają do ukrytej bazy danych (Wektorowej bazy) 10 000 tysięcy rzeczywistych, tajnych dokumentów prawnych, procedur Kancelarii i umów ubezpieczeniowych w formie zindeksowanych fragmentów (Chunków).
+3. "Panie Sztuczna Inteligencja. Od teraz, zanim otworzysz usta, twój system najpierw po cichu wyszuka odpowiedni dokument w naszej własnej bazie, przeczyta go, i DOPIERO W OPARCIU o niego ułoży odpowiedź".
 
-1. Baza wiedzy jest podzielona na krótkie fragmenty z metadanymi: produkt, kraj, data obowiązywania i właściciel treści.
-2. Zapytanie użytkownika uruchamia wyszukiwanie semantyczne, które zwraca 3-5 najbardziej trafnych fragmentów.
-3. Prompt wymaga cytowania źródła i zakazuje odpowiedzi, jeśli znaleziony kontekst nie zawiera reguły dla danego przypadku.
-4. QA testuje pytania graniczne: zwrot po wysyłce, produkt cyfrowy, zamówienie firmowe i wyjątek dla programu lojalnościowego.
+#### Krok 3: Prawnik zadaje pytanie, AI odpowiada cytując PDF-a
+1. Młodszy Prawnik ponownie wpisuje w okno chata: "Jaka jest kara za opóźnienie u Klienta X?".
+2. Silnik wyszukiwarki najpierw nurkuje do zamkniętej, wektorowej bazy, wyciąga 3 wycinki tekstu ze skanów "Umowy z Klientem X 2024.pdf" i wkleja to jako ukryty kontekst do modelu AI.
+3. Chatbot generuje bezpieczną odpowiedź: "Zgodnie z procedurą w załączniku (Umowa z Klientem X 2024, Paragraf 4), kara wynosi 5000 zł dziennie. Oto link do źródłowego dokumentu". AI uratowane przed halucynacją dzięki mechanice RAG.
 
-### Co to zmienia w pracy
-
-RAG przenosi ciężar z „model coś wie” na „model korzysta z kontrolowanego źródła”. Dzięki temu owner bazy wiedzy może poprawić procedurę, QA może odtworzyć odpowiedź, a konsultant widzi, na jakim fragmencie dokumentu opiera się sugestia.
-
-### Gdy tego zabraknie
-
-Asystent brzmi pewnie, ale miesza stare i nowe zasady zwrotów. Support traci zaufanie do narzędzia, a klient dostaje odpowiedź, której firma nie może potem obronić regulaminem.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Twardy nakaz cytowania (Śledzenie Źródła). Bez mechaniki "Cytowań" (Citations), Twoi pracownicy biznesowi i tak nie zaufają systemowi, uznając go za "czarną skrzynkę". Największą wartością biznesową architektury RAG jest możliwość zbudowania promptu i mechanizmu w taki sposób, by AI do każdej udzielonej odpowiedzi doklejało klikalny link (Hiperłącze) prowadzące prosto do strony w firmowym dokumencie SharePoint / PDF. Kiedy użytkownik widzi, z której strony regulaminu sztuczna inteligencja "Pobrała ten wniosek", jego zaufanie do narzędzia wzrasta tysiąckrotnie (Weryfikowalność).
+2. Jakość wsadu, a jakość wylotu (Garbage In, Garbage Out). Jeśli jako Project Manager każesz zespołowi inżynierów wdrożyć mechanikę RAG i wrzucisz im do silnika wyszukiwania 500 plików Word, z czego połowa to nieaktualne cenniki sprzed 4 lat, brudne skany z błędami OCR oraz duplikaty umów roboczych z dopiskiem "draft" – twoje RAG AI wygeneruje precyzyjne, elokwentne GŁUPOTY. Ponad 80% pracy przy skutecznych projektach RAG to nie jest praca z samą "Sztuczną inteligencją", to praca Analityków Danych i ekspertów dziedzinowych nad czyszczeniem, tagowaniem i dzieleniem firmowej biblioteki wiedzy (Data Preparation) zanim ta w ogóle wpadnie do maszyny.
+3. Fallback (Tarcza Awaryjna – "Nie Wiem"). Nauczenie sztucznej inteligencji, by z dumą odmawiała odpowiedzi, to klucz do sukcesu w korporacjach. Dobry Project Manager w projekcie RAG wymusza na inżynierach ustawienie restrykcyjnego promptu dla modelu: "Jesteś asystentem prawnym firmy X. Zawsze odpowiadaj tylko i wyłącznie na podstawie bazy dokumentów dostarczonych poniżej. Jeśli w dokumentach NIE ZNALEZIONO odpowiedzi na pytanie pracownika, absolutnie nie wolno ci niczego wymyślać ani szukać w internecie. Masz odpowiedzieć słowami: Nie znalazłem w wewnętrznej bazie danych informacji na ten temat. Skonsultuj się z Głównym Radcą". To chroni firmę przed odpowiedzialnością karną za wygenerowane rady.
 
 ## Gdzie to się pojawia
 

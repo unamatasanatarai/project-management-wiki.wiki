@@ -22,24 +22,28 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Przegrany przetarg przez błędną ocenę szans sprzedażowych
 
-Firma sprzedaje platformę SaaS do sieci usługowej. Użytkownicy chcą krótszej obsługi zgłoszeń, CFO pyta o zwrot z inwestycji, IT wymaga SSO, a COO będzie podpisywał umowę. „MEDDIC” pomaga prowadzić sprzedaż przez realny proces decyzyjny, nie przez samo demo produktu.
+#### Krok 1: Entuzjazm i marnowanie zasobów (Pre-sales)
+1. Handlowiec IT (Account Manager) po jednym udanym spotkaniu wraca do biura z entuzjazmem: "Mamy świetny nowy Lead na 2 miliony złotych z Banku X. Pokazałem im system, byli zachwyceni!".
+2. PM angażuje zespół architektów na 3 tygodnie do stworzenia drogiego i skomplikowanego "Proof of Concept" (PoC).
+3. Po miesiącu Bank X przestaje odpisywać na maile. Zespół spalił 40 tys. PLN w roboczogodzinach na szansę, która nigdy nie istniała.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wdrożenie kwalifikacji MEDDIC
+1. Dyrektor Sprzedaży zmusza zespół do oceny każdego Leada za pomocą ramy MEDDIC, zanim inżynierowie napiszą choćby linijkę kodu z budżetu Pre-sales.
+2. Handlowiec w kolejnym potencjalnym kontrakcie zmuszony jest odpowiedzieć na trudne pytania:
+   - **M (Metrics):** "Czy Bank X pokazał nam twarde liczby? Np. że tracą milion złotych kwartalnie bez naszego systemu?". (Odpowiedź: Nie, po prostu chcieli nową technologię).
+   - **E (Economic Buyer):** "Z kim rozmawiałeś? Z analitykiem, czy z osobą trzymającą budżet?". (Rozmawiał z analitykiem bez mocy decyzyjnej).
+   - **C (Champion):** "Kto wewnątrz tego Banku położy na szali swoją karierę i zaryzykuje konflikt z zarządem, by wymusić na nich zakup naszego rozwiązania?". (Odpowiedź: Nikt. Nie mamy tam 'Bohatera').
 
-1. Handlowiec mapuje decydentów, kryteria wyboru i ryzyka zakupu.
-2. Pre-sales wiąże funkcje produktu z problemem klienta.
-3. Customer success sprawdza, czy obietnice da się utrzymać po wdrożeniu.
-4. Następny krok ma właściciela, datę i oczekiwany rezultat.
+#### Krok 3: Skupienie na rokujących kontraktach
+1. Dzięki MEDDIC firma IT natychmiast klasyfikuje ten entuzjastyczny Lead jako "Śmieciowy" (Low Probability).
+2. Oszczędza zasoby analityków i przesuwa ich do projektu z innej firmy, w którym zidentyfikowano **Economic Buyera** z twardym **Budżetem** i konkretnym **Bólem (Identify Pain)** do uśmierzenia. W efekcie wygrywa przetarg.
 
-### Co to zmienia w pracy
-
-W praktyce hasło przesuwa rozmowę z prezentacji funkcji na decyzję zakupową klienta: problem, wartość, decydenci, timing i ryzyko braku działania. Dzięki temu sprzedaż wie, czy prowadzi realną szansę, czy tylko miłą rozmowę.
-
-### Gdy tego zabraknie
-
-Bez tego rozmowa schodzi na funkcje produktu, a nie na problem, budżet, ryzyko decyzji i realną ścieżkę zakupu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Blokowanie "Darmowej pracy" w Pre-sales. Handlowcy uwielbiają rozdawać "Darmowe analizy" i czas architektów po to, by podtrzymywać relację z klientem. PM (w szczególności w Software House'ach) pełni często rolę strażnika progu. Użycie MEDDIC to tarcza PM-a: "Nie zrobimy wam tej estymacji technicznej, dopóki nie dowiecie się od klienta, kto dokładnie jest Economic Buyerem i z jakiego rocznego budżetu to zostanie sfinansowane".
+2. Szukanie Championa. System MEDDIC świetnie uczy, że firmom nie sprzedaje się "Najlepszego produktu". Sprzedaje się dzięki konkretnej, zdeterminowanej osobie po stronie Klienta (Champion), która bardzo chce awansować dzięki wdrożeniu tego systemu. Zadaniem PM-a i analityka na pierwszych spotkaniach jest wyłuskanie tej osoby i dostarczanie jej doskonałych materiałów (prezentacji, analiz), by zaniosła je do swojego szefa i obroniła pomysł zakupu.
+3. Quantyfikowanie bólu klienta (Identify Pain + Metrics). "Mamy stary system" to nie jest Ból. Ból pojawia się, gdy system przynosi straty. MEDDIC wymusza zamianę luźnego narzekania na Twarde Liczby. Dopóki klient nie jest w stanie powiedzieć "Ten stary system powoduje odejście 5% klientów rocznie, co kosztuje nas 400 tys. Euro", sprzedaż prawdopodobnie się nie uda, bo klient uzna na końcu procesu, że "Projekt kosztuje za dużo" w stosunku do mało palącego problemu.
 
 
 ## Gdzie to się pojawia

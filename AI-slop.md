@@ -22,24 +22,24 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Wdrażanie masowego generowania artykułów na bloga firmowego
 
-Firma wdraża asystenta AI dla supportu. Model ma podpowiadać odpowiedzi, ale nie może sam obiecywać zwrotu pieniędzy, zmieniać statusu reklamacji ani cytować nieaktualnej procedury. „AI slop” pokazuje, gdzie w rozwiązaniu jest kontrola, kontekst, test lub granica automatyzacji.
+#### Krok 1: Weryfikacja jakości promptu i źródeł
+1. Zanim zespół wygeneruje 100 artykułów, sprawdza na próbie 5 tekstów, czy model nie produkuje pustych frazesów (tzw. AI slop).
+2. Prompty są wzbogacane o konkretne dane firmowe, wywiady z ekspertami (SME) oraz twarde wytyczne dotyczące stylu (Tone of Voice), aby uniknąć generyczności.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wprowadzenie elementu "Human in the Loop"
+1. Ustalenie procesu, w którym żaden wygenerowany tekst nie trafia na produkcję (publikacja) bez przeczytania i merytorycznej edycji przez ludzkiego redaktora.
+2. Oznaczenie tekstów flagami jakości w systemie CMS, dopóki ekspert nie potwierdzi zgodności faktów (brak halucynacji).
 
-1. Owner procesu określa, które decyzje zostają u człowieka.
-2. Zespół przygotowuje prompt, źródła kontekstu i zestaw testów jakości.
-3. Odpowiedzi modelu są logowane razem ze źródłami i poprawkami konsultanta.
-4. Ryzykowne przypadki trafiają do eksperta zamiast do automatycznej odpowiedzi.
+#### Krok 3: Analiza wartości dodanej i wpływu na SEO
+1. Audyt wygenerowanych treści pod kątem ich unikalności; jeśli artykuł nie wnosi nowej wiedzy w porównaniu do 10 pierwszych wyników w Google, jest odrzucany.
+2. Monitorowanie wskaźnika odrzuceń (Bounce Rate) — jeśli użytkownicy masowo opuszczają stronę po kilku sekundach, oznacza to, że trafili na bezwartościowy "slop".
 
-### Co to zmienia w pracy
-
-W praktyce hasło pokazuje, gdzie w rozwiązaniu AI jest kontekst, kontrola człowieka, test jakości i granica automatyzacji. To chroni przed pewnie brzmiącą odpowiedzią modelu, która nie ma oparcia w danych lub procedurze.
-
-### Gdy tego zabraknie
-
-Bez tego AI brzmi sprawnie, ale może działać poza procedurą, powielać błędy albo podejmować decyzje bez mandatu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Ustalenie metryk jakościowych (np. wskaźnik zaangażowania, liczba udostępnień), a nie tylko ilościowych (liczba artykułów miesięcznie).
+2. Edukacja zespołu marketingowego z zagrożeń związanych z publikowaniem AI slop (m.in. spadki w rankingach wyszukiwarek, utrata wiarygodności marki).
+3. Pilnowanie balansu pomiędzy automatyzacją a jakością — czasem lepiej wygenerować 10 świetnych artykułów wspartych AI niż 100 bezwartościowych zapychaczy.
 
 
 ## Gdzie to się pojawia

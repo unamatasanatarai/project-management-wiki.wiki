@@ -28,24 +28,26 @@ Typowe zadania Engagement Managera:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Kryzys na linii Klient-Dostawca w potężnym wdrożeniu SAP
 
-W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Engagement Manager” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+#### Krok 1: Frustracja techniczna i eskalacja po obu stronach
+1. Zespół (Vendor) wdraża system ERP dla wielkiej korporacji. PM po stronie Vendora codziennie dzwoni do PM-a po stronie Klienta, prosząc o specyfikacje i akceptacje testów.
+2. Zespół klienta jest opóźniony, przez co dostawca nie może fakturować swojej pracy. Rozmowy stają się nerwowe. PM-owie zaczynają obrzucać się mailami typu "Zgodnie z paragrafem...".
+3. Projekt technicznie działa, ale relacja biznesowa umiera, a Klient grozi zerwaniem kontraktu.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wejście Engagement Managera jako "Rozjemcy Biznesowego"
+1. W firmie dostarczającej (Vendor) do gry wkracza Engagement Manager (często o klasę wyżej w hierarchii niż Project Manager).
+2. Jego celem nie jest dowożenie zadań w Jirze. Zabiera on Dyrektora Finansowego klienta na obiad.
+3. Podczas spotkania nie rozmawiają o testach. EM pyta o presję wewnętrzną u klienta, tłumaczy sytuację zespołu technicznego i ustala polityczny kompromis, aby obie strony zeszły z "wojennej ścieżki".
 
-1. PM wskazuje jednego właściciela decyzji po stronie klienta.
-2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
-3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
-4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+#### Krok 3: Restrukturyzacja procesu wsparcia
+1. EM wraca do swojego zespołu i mówi PM-owi: "Wiem, że masz rację formalną w tych mailach, ale klient walczy o przetrwanie w swojej firmie. Dajmy mu więcej czasu na testy bez grożenia karami, ale w zamian ja wynegocjowałem, że zapłacą nam z góry za licencje".
+2. Następuje obniżenie napięcia (De-escalation). Projekt wraca na właściwe tory, a PM może skupić się na dostarczaniu, zamiast na polityce.
 
-### Co to zmienia w pracy
-
-W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
-
-### Gdy tego zabraknie
-
-Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+##### Najbardziej praktyczne działania w takiej roli
+1. Rola "Złego Gliniarza, Dobrego Gliniarza". Czasem PM musi być twardym "Złym Gliniarzem" egzekwującym zakres od klienta, by bronić budżetu. Wtedy Engagement Manager pełni rolę "Dobrego Gliniarza", który dba o relacje (Account Management), zbierając feedback i głaszcząc sponsora klienta po głowie.
+2. Eskalacja omija projekt. Gdy na poziomie PM-PM dochodzi do klinczu (tzw. deadlock), Engagement Manager bierze telefon i dzwoni do swojego odpowiednika (np. członka zarządu klienta). Omijają operacyjny poziom, co pozwala szybko odblokować projekt od góry.
+3. Rozszerzanie kontraktu (Upselling). Kiedy projekt ma się dobrze, to EM (a nie PM) wyczuwa szansę u klienta i mówi: "Słuchaj, wdrożyliśmy wam fajny moduł HR, a jak radzicie sobie z logistyką? Mamy gotowe rozwiązanie". EM odpowiada za wzrost wartości klienta (Customer Lifetime Value).
 
 
 ## Gdzie to się pojawia

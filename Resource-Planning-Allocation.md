@@ -22,24 +22,30 @@ Zasób zostaje przypisany w systemie PPM (Project Portfolio Management). Od tego
 
 ## Przykład z projektu
 
-### Sytuacja
+### Od "Zrobimy to jakoś" do matematycznego przydziału zadań (Capacity vs Demand)
 
-Release aplikacji mobilnej musi wejść przed kampanią marketingową 1 października. Backend zależy od dostawcy płatności, QA potrzebuje regresji, a publikacja w sklepie może zająć kilka dni. „Resource Planning / Allocation” pokazuje, czy data jest realnym planem, czy tylko życzeniem w roadmapie.
+#### Krok 1: Obiecywanie niemożliwego (Over-allocation)
+1. Dział sprzedaży (Sales) sprzedaje ogromny projekt wdrożenia systemu ERP w 3 miesiące.
+2. Sprzedawca obiecuje klientowi: "Spokojnie, wrzucimy na to naszych 5 najlepszych senior developerów".
+3. Gdy umowa jest podpisana, Project Manager sprawdza rzeczywistość. Ci "najlepsi" programiści są już przypisani na 80% etatu do utrzymania starych klientów (SLA). PM uświadamia sobie, że aby dowieźć nowy projekt, ci ludzie musieliby pracować 16 godzin na dobę (200% Capacity). Projekt jest skazany na porażkę od pierwszego dnia.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wejście twardej matematyki (Resource Planning)
+1. Doświadczony PM wprowadza w firmie proces **Resource Planning & Allocation**. Koniec z wróżeniem z fusów.
+2. PM rysuje dwa zbiory danych:
+   - **Podaż (Capacity/Supply):** Firma ma 5 programistów. Przyjmując urlopy i szkolenia, mają oni łącznie dostępnych 600 roboczogodzin w miesiącu do sprzedaży.
+   - **Popyt (Demand):** Utrzymanie starych klientów pożera 400 roboczogodzin. 
+3. Wynik równania (Net Capacity): Na nowy system ERP zostało fizycznie tylko 200 godzin (czyli 1,2 etatu ludzkiego). PM oficjalnie zgłasza do Zarządu: "Firma nie posiada mocy przerobowych, aby wystartować z tym projektem od jutra".
 
-1. PM układa kolejność prac i zależności między zespołami.
-2. Tech lead wskazuje zadania, których nie da się prowadzić równolegle.
-3. QA rezerwuje czas na regresję i poprawki po testach.
-4. Sponsor widzi, który termin jest buforem, a który punktem bez odwrotu.
+#### Krok 3: Decyzje Alokacyjne (Resolution)
+1. Ponieważ nie da się nagiąć fizyki, zarząd musi podjąć decyzję z zakresu Alokacji Zasobów. Wybiera dwie ścieżki:
+   - Część starych, mało dochodowych klientów zostaje "zdegradowana" – odcinają od nich 2 seniorów, zwalniając 300 godzin.
+   - PM na te wolne miejsca przydziela 2 freelancerów (Zasoby Zewnętrzne), łatając braki.
+2. Projekt ERP startuje bezpiecznie, a zespół nie pracuje po nocach, bo cyfry w arkuszu alokacji zgadzają się na 100%.
 
-### Co to zmienia w pracy
-
-W praktyce hasło porządkuje czas: pokazuje zależności, zapas, kolejność prac i momenty, w których opóźnienie staje się widoczne. Dzięki temu plan nie jest tylko datą w prezentacji, ale narzędziem sterowania delivery.
-
-### Gdy tego zabraknie
-
-Bez tego projekt wygląda dobrze na osi czasu, ale opóźnia się przez zależności, których nikt nie nazwał na etapie planowania.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Walka o "Realistyczny" czas pracy (Tłumienie Optymizmu). W procesie planowania zasobów biznes zakłada, że pracownik pracuje 8 godzin na rzecz projektu. Matematyka PM-a to tzw. "Productivity Factor" (Współczynnik wydajności). Dobre PMO zakłada, że efektywny czas pracy programisty to 6 do 6.5 godzin na dzień. Jeśli liczyłeś alokację z mnożnikiem x8, zabraknie ci na koniec miesiąca prawie tygodnia na jednego pracownika. Ten ubytek to tzw. "Context Switching" (czytanie maili, przerwy na kawę, odpowiadanie na Slacku, spotkania ogólnofirmowe). Nie przydzielaj (Allocate) ludzi na 100%.
+2. Rozwiązywanie konfliktów z priorytetami firmy (Matrix Management). Częstą chorobą w korporacjach o strukturze macierzowej (gdzie pracownik ma szefa liniowego oraz szefa projektu) jest to, że PM alokuje programistę do pracy na czwartek, a w czwartek szef tego programisty zabiera go na wyjazd integracyjny działu. Planując zasoby, PM musi zdobyć fizyczny "Commitment" (Podpis) Menadżerów Funkcjonalnych (Line Managers) pod planem alokacji, inaczej wyliczenia będą fikcją.
+3. Ustanowienie linii brzegowej (Baselining Resource Plan). Jak zrobisz plan, to za 3 dni on się zmieni (ktoś zachoruje). Narzędzia klasy PPM (Project Portfolio Management) w rękach PM-a służą do tzw. zamrożenia planu pierwotnego (Baseline). Jeśli projekt opóźnia się o 2 miesiące, PM wyciąga zamrożony, stary plan alokacji i pokazuje Prezesowi: "Zgodziliśmy się na alokację Jana na 100%, po czym Pan w połowie drogi kazał Jankowi zająć się pożarem w księgowości i uciął alokację do 20%. Mój Baseline udowadnia, że to zmiana w zasobach położyła termin, a nie błędy w estymacjach".
 
 
 ## Gdzie to się pojawia

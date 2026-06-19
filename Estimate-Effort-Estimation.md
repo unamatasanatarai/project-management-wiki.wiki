@@ -33,24 +33,26 @@ Im mniej wiadomo o wymaganiu, tym większa powinna być niepewność estymacji.
 
 ## Przykład z projektu
 
-### Sytuacja
+### Estymowanie budowy nowej funkcji logowania społecznościowego (SSO)
 
-Release aplikacji mobilnej musi wejść przed kampanią marketingową 1 października. Backend zależy od dostawcy płatności, QA potrzebuje regresji, a publikacja w sklepie może zająć kilka dni. „Estimate / Effort Estimation” pokazuje, czy data jest realnym planem, czy tylko życzeniem w roadmapie.
+#### Krok 1: Wycena pod presją jako "Obietnica" (Złe podejście)
+1. Na spotkaniu statusowym Sponsor pyta Tech Leada: "Ile wam zajmie dodanie logowania przez Google i Facebooka?".
+2. Tech Lead, czując presję wzroku wszystkich na sali, mówi: "Trzy dni, to proste API".
+3. Tydzień później funkcja nie działa, bo stare certyfikaty na serwerze zablokowały ruch. Sponsor krzyczy: "Przecież obiecaliście, że to zajmie trzy dni!". Zespół wpadł w pułapkę mylenia Estymaty z Obietnicą.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wycena z buforem i założeniami (Dobre podejście)
+1. PM zatrzymuje tę praktykę i wprowadza zasady prawidłowej "Estymacji". Kiedy Sponsor pyta o wycenę, PM odpowiada: "Daj nam 24 godziny na sprawdzenie założeń".
+2. Zespół robi "Poker Planning" (lub inną formę dyskusji). Programiści zgłaszają, że z samym kodem wyrobią się w 3 dni, ale środowiska testowe często nie działają, więc muszą dodać margines.
+3. PM buduje oficjalną estymatę (Estimate): "Zakładając, że (Założenie nr 1) środowiska testowe są stabilne i (Założenie nr 2) nie zmienimy biblioteki frontowej, szacujemy to zadanie na **5 do 7 dni roboczych**".
 
-1. PM układa kolejność prac i zależności między zespołami.
-2. Tech lead wskazuje zadania, których nie da się prowadzić równolegle.
-3. QA rezerwuje czas na regresję i poprawki po testach.
-4. Sponsor widzi, który termin jest buforem, a który punktem bez odwrotu.
+#### Krok 3: Obrona estymaty i komunikacja ryzyka
+1. Kiedy po 5 dniach napotykają problemy z certyfikatami, PM komunikuje to Sponsorowi nie jako "złamanie obietnicy", lecz jako "odchylenie od założeń estymaty".
+2. Rozmowa toczy się wokół faktu, jak naprawić certyfikat, a nie o tym, dlaczego "programiści pracują za wolno".
 
-### Co to zmienia w pracy
-
-W praktyce hasło porządkuje czas: pokazuje zależności, zapas, kolejność prac i momenty, w których opóźnienie staje się widoczne. Dzięki temu plan nie jest tylko datą w prezentacji, ale narzędziem sterowania delivery.
-
-### Gdy tego zabraknie
-
-Bez tego projekt wygląda dobrze na osi czasu, ale opóźnia się przez zależności, których nikt nie nazwał na etapie planowania.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Rozróżnienie Estimate od Target (Celu). Sponsor mówi: "Chcę to mieć do 1 maja" (To jest Cel). Zespół mówi: "Nasza Estymata to 15 maja" (To jest Prognoza). PM nie może "kazać" zespołowi wyestymować na 1 maja. Jeśli Cel nie spina się z Estymatą, jedyną dźwignią PM-a jest wycięcie kawałka zakresu (np. "Rezygnujemy z logowania przez Facebooka, robimy tylko Google, wtedy zdążymy na 1 maja").
+2. Estymowanie przy użyciu "Stożka Niepewności" (Cone of Uncertainty). PM musi uczyć Sponsora, że wycena podana w fazie "Analizy" ma błąd rzędu +/- 50%. Wymuszanie twardych, co do dnia wycen przed rozpoczęciem projektowania, jest powodem większości projektowych katastrof budżetowych.
+3. Estymowanie w Story Pointach (w środowisku Agile). Zmuszanie programistów do mówienia "Zajmie mi to 14 godzin i 30 minut" często mija się z celem w pracy kreatywnej. Warto używać jednostek abstrakcyjnych (Story Points), estymując "stopień skomplikowania" zamiast "czasu" (np. "To zadanie jest 2x trudniejsze niż poprzednie").
 
 
 ## Gdzie to się pojawia

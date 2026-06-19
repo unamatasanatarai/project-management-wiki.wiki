@@ -22,24 +22,27 @@ Po spotkaniu nie wysyła się wielostronicowego MoM – wystarczy krótka notatk
 
 ## Przykład z projektu
 
-### Sytuacja
+### Od dwugodzinnych narad do snajperskich synchronizacji
 
-W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Touchpoint (Punkt styku / Krótki status)” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+#### Krok 1: Kultura Wielkich Spotkań (Zmarnowany czas)
+1. Project Manager prowadzi duży program. Żeby wiedzieć co się dzieje, ustala "Cotygodniowy Status Projektowy" trwający 2 godziny w czwartki, zapraszając 15 osób (od dyrektora po junior testera).
+2. Podczas spotkania PM przez 1.5 godziny omawia techniczne problemy bazy danych z architektem. Pozostałe 13 osób patrzy w telefony i "wyłącza się", czując, że marnuje swój cenny czas.
+3. Po miesiącu kluczowi ludzie przestają przychodzić na spotkanie, zasłaniając się "Błędami na produkcji". Komunikacja w projekcie upada.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wprowadzenie "Touchpointów" (Mikro-Spotkań)
+1. PM kasuje wielkie, dwugodzinne spotkanie. Wprowadza architekturę **Touchpointów**.
+2. Umawia się z Architektem na "Tech-Touchpoint" (15 minut we wtorki o 9:00). Z Account Managerem na "Biznes-Touchpoint" (10 minut w środy rano). 
+3. Zasada brzmi: Brak agendy? Spotkanie jest anulowane. Wchodzimy, rzucamy temat: "Serwer X zablokowany, co robisz?", otrzymuje odpowiedź: "Wdrażam poprawkę Y". 
 
-1. PM wskazuje jednego właściciela decyzji po stronie klienta.
-2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
-3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
-4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+#### Krok 3: Błyskawiczne decyzje bez formalności
+1. Dzięki Touchpointom PM nie musi czekać całego tygodnia, żeby zatwierdzić małą zmianę u Sponsora. 
+2. Łapie go na 10 minut na Teamsach lub przy kawie: "Mamy nadgodziny na 2000 zł, akceptujesz?". Sponsor rzuca "Tak". 
+3. PM wraca do zespołu. Utrzymano ciągłość decyzyjną bez pisania oficjalnych notatek (MoM) czy rozsyłania prezentacji. Projekt "płynie".
 
-### Co to zmienia w pracy
-
-W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
-
-### Gdy tego zabraknie
-
-Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Bezkompromisowe zarządzanie czasem (Cut-off). Jeśli ustawiasz z kimś Touchpoint na 15 minut, a w 14. minucie jesteście w połowie tematu, NIE przedłużaj spotkania o godzinę. Mówisz: "Stop, koniec czasu. Jeśli jest ważny, zróbmy z tego formalne warsztaty rozwiązujące problem z odpowiednimi ludźmi". Touchpoint to "Puls" projektu – ma być krótki, ostry i na temat. Jeśli zamienia się w "Session Problem Solving", to znaczy, że zepsułeś format i kradniesz czas ekspertom.
+2. Agresywne filtrowanie Uczestników (Zasada 1-na-1 lub 1-na-2). Touchpoint NIE JEST statusem projektowym. Jeśli masz Touchpoint z szefem Działu UX na temat makiet, absolutnie zabraniaj mu przyprowadzania "Na wszelki wypadek" dwóch młodych grafików, by posłuchali. Więcej ludzi w pokoju matematycznie spowalnia dynamikę rozmowy i zmusza uczestników do "Popisywania się". Utrzymuj Touchpointy jako elitarne i bardzo małe (najlepiej w cztery oczy) kanały błyskawicznej komunikacji na szczeblu liderskim.
+3. Prawo "Cancel Without Guilt" (Anulowanie bez winy). Najlepszą cechą dobrych Touchpointów jest to, że nie zawsze muszą się odbyć. Wybitny PM pisze rano na Slacku do Tech Leada: "Mamy dzisiaj 10:15 Touchpoint. Z mojej strony nie ma blokerów, a u ciebie?". Tech Lead odpisuje "Czysto". PM odpowiada "Anuluję kalendarz, oddaję ci 15 minut życia". To buduje w zespole gigantyczny szacunek do PM-a, który jest postrzegany jako menedżer dbający o wydajność operacyjną i spokój inżynierów, a nie o uprawianie "Sztuki dla sztuki" (Micro-Management).
 
 
 ## Gdzie to się pojawia

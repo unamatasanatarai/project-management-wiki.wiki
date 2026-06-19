@@ -22,24 +22,28 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Tworzenie bota do ofertowania dla działu Handlowego (B2B)
 
-Firma wdraża asystenta AI dla supportu. Model ma podpowiadać odpowiedzi, ale nie może sam obiecywać zwrotu pieniędzy, zmieniać statusu reklamacji ani cytować nieaktualnej procedury. „DELTA” pokazuje, gdzie w rozwiązaniu jest kontrola, kontekst, test lub granica automatyzacji.
+#### Krok 1: Problem z "leniwymi" promptami
+1. Zespół sprzedaży używa AI wpisując: "Napisz mi ofertę na system CRM dla firmy Kowalski i Syn".
+2. AI generuje generyczny, 5-stronicowy, nudny tekst pełen marketingowego żargonu, w dodatku obiecując darmowy miesiąc wsparcia, chociaż firma takich promocji nie ma.
+3. PM wdraża zasady inżynierii promptów używając struktury rozwijającej skrót DELTA (**D**ata, **E**xact task, **L**imits, **T**one, **A**ction).
 
-### Jak to wygląda w praktyce
+#### Krok 2: Zbudowanie idealnego promptu systemowego
+PM tłumaczy ten skrótowiec i wymusza na zespole tworzenie zapytań o stałym szkielecie:
+1. **D (Data - Dane):** "Firma to Kowalski i Syn, branża logistyczna. Nasz system kosztuje 10 tys. zł rocznie. Mają problem z gubieniem paczek."
+2. **E (Exact task - Dokładne zadanie):** "Napisz spersonalizowanego maila sprzedażowego (Cold Email) proponującego nasze narzędzie."
+3. **L (Limits - Ograniczenia):** "Nie przekraczaj 150 słów. Nigdy nie obiecuj darmowych testów ani zniżek. Nie wymyślaj żadnych danych finansowych, których nie ma w sekcji Data."
+4. **T (Tone - Ton):** "Bądź bezpośredni, profesjonalny, pisz w formie bierno-agresywnej jak prawnik." (Żart, ale tu PM zaznacza konkretnie: "Styl luźny B2B, empatyczny wobec ich problemu zgubionych paczek, ale bardzo formalny na końcu").
+5. **A (Action - Akcja/Format wyjściowy):** "Zwróć wynik jako tabelę z dwoma wariantami maila (jeden krótki, drugi dłuższy), gotową do skopiowania do narzędzia Mailchimp."
 
-1. Owner procesu określa, które decyzje zostają u człowieka.
-2. Zespół przygotowuje prompt, źródła kontekstu i zestaw testów jakości.
-3. Odpowiedzi modelu są logowane razem ze źródłami i poprawkami konsultanta.
-4. Ryzykowne przypadki trafiają do eksperta zamiast do automatycznej odpowiedzi.
+#### Krok 3: Standaryzacja wyników
+1. Dzięki frameworkowi DELTA, AI nagle przestaje halucynować, nie wymyśla rabatów, zamyka się w limitach znaków i podaje wynik w formie tabeli, czego oczekiwał handlowiec.
 
-### Co to zmienia w pracy
-
-W praktyce hasło pokazuje, gdzie w rozwiązaniu AI jest kontekst, kontrola człowieka, test jakości i granica automatyzacji. To chroni przed pewnie brzmiącą odpowiedzią modelu, która nie ma oparcia w danych lub procedurze.
-
-### Gdy tego zabraknie
-
-Bez tego AI brzmi sprawnie, ale może działać poza procedurą, powielać błędy albo podejmować decyzje bez mandatu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Umieszczanie "Limits" (ograniczeń) jako najważniejszego elementu bezpieczeństwa. Modele językowe naturalnie lubią zadowalać użytkownika wymyślaniem rzeczy. PM musi spędzać 80% czasu promptingu na precyzowaniu "czego modelowi absolutnie NIE WOLNO robić".
+2. Traktowanie struktury DELTA jako narzędzia szkoleniowego dla organizacji. PM buduje z niego szablony w Wiki projektowym i zmusza analityków (BA) oraz handlowców, by nie zgłaszali "błędów w AI", dopóki nie przepuszczą swojego pytania przez ten framework.
+3. Ustanowienie "Action" (Formatowania) jako punktu styku z innymi systemami. PM upewnia się, że nakazanie AI sformatowania outputu do formatu JSON lub struktury Markdown pozwala zautomatyzować wklejenie tych danych przez skrypty dalej (np. prosto do bazy danych CRM).
 
 
 ## Gdzie to się pojawia

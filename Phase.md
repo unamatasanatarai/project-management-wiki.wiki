@@ -31,24 +31,28 @@ W modelu waterfall fazy często następują po sobie formalnie. W Agile fazy mog
 
 ## Przykład z projektu
 
-### Sytuacja
+### Obrona przed przepaleniem miliona złotych jednym cięciem
 
-Firma wymienia system obsługi zamówień, bo chce skrócić czas obsługi z 3 dni do 4 godzin. „Phase” pomaga połączyć codzienną pracę zespołu z celem projektu, zakresem, ograniczeniami i kryteriami sukcesu.
+#### Krok 1: Model "wszystko naraz" i niekończąca się wędrówka we mgle
+1. Agencja Software House wygrywa wielki przetarg na stworzenie "Automatycznej platformy dla branży rolniczej do obsługi Dronów rozpylających nawozy" dla rządu. Projekt to gigant ("The Monolith"). 
+2. PM zaczyna pracę "hurraoptymistycznie" nad wszystkimi wymiarami na raz: od budowania baz danych, przez projektowanie interfejsów dronów, aż po moduł księgowy. 
+3. Po 8 miesiącach pracy, z budżetu zniknęło 2 miliony złotych. Klient wzywa zespół na dywanik i pyta: "Gdzie są drony?". Zespół odpowiada: "Wszystko jest rozgrzebane w 60%, ale niczego jeszcze nie można użyć na polu uprawnym, dajcie nam jeszcze pół miliona". Klient zrywa kontrakt i grozi sądem. Projekt wybucha.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wprowadzenie twardego podziału na Fazy i Bramki Decyzyjne (Phases)
+1. Gdy do zespołu wchodzi "Starszy PM po przejściach", aby uratować umowę z inwestorem, nakazuje absolutne wstrzymanie kodu (Code Freeze) i "rozkrojenie Słonia" na mniejsze, bezpieczne etapy operacyjne – **Fazy (Phases)**.
+2. Przedstawia Inwestorowi całkowicie nowy plan z twardymi zaporami (Tollgates):
+   - **Faza 1 (Wizja i Technologia - tzw. Proof of Concept):** Tylko jeden dron, podłączony kablem do laptopa na pustym boisku musi wysłać jeden sygnał "Jestem tutaj". Jeśli to nie zadziała w miesiąc za 50 tysięcy złotych – natychmiast ubijamy (Zamykamy) cały dwuletni projekt ratując miliony. 
+   - **Faza 2 (Core System):** Dron musi przelecieć nad uprawą z iPada i wyrzucić bezpiecznie nawozy, bez żadnego skomplikowanego systemu do generowania faktur w tle (Minimum Viable Product).
+   - **Faza 3 (Dodatki - Skalowanie):** Integracja fakturowania i panel do obsługi księgowej (The "Nice to haves").
 
-1. Sponsor potwierdza cel biznesowy i miernik sukcesu.
-2. PM opisuje zakres, ograniczenia i założenia startowe.
-3. Zespół wie, jakie deliverables są potrzebne do osiągnięcia rezultatu.
-4. Zmiany są oceniane przez wpływ na cel, nie tylko przez łatwość wykonania.
+#### Krok 3: Odbudowa zaufania przez wyizolowany dowóz wartości
+1. Sponsor łagodzi nerwy i zgadza się opłacić małą Fazę numer 1. Zespół przestaje biegać jak we mgle i po miesiącu wykonuje poprawny start drona na lokalnym testowisku. 
+2. Po przekroczeniu "Bramki Decyzyjnej" przychodzi uroczysty protokół odbioru "Zamknięcia Fazy". Klient podpisuje papier, przelewa transze, i dopiero to (Tzw. Odblokowanie kolejnego budżetu / Phase Gate) otwiera drzwi PM-owi na zamówienie serwerów do Fazy nr 2. Odcięto ryzyko krwotoku finansowego na skale firmy.
 
-### Co to zmienia w pracy
-
-W praktyce hasło łączy codzienną pracę z celem projektu: zakresem, rezultatem, granicami i kryteriami sukcesu. Dzięki temu zespół nie myli dostarczenia artefaktu z osiągnięciem wartości biznesowej.
-
-### Gdy tego zabraknie
-
-Bez tego zespół dowozi aktywności, ale nikt nie potrafi powiedzieć, czy projekt poprawił wynik biznesowy.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Faza ratuje przed "Syndromem Zatopionych Kosztów" (Sunk Cost Fallacy). Nikt nie lubi zabijać duż projects i przyznawać się do pomyłki. Biznes, który wydał 2 miliony na oprogramowanie, zazwyczaj "zainwestuje jeszcze kolejny milion, bo przecież szkoda wyrzucać to do śmieci, może się w końcu uda" – i bankrutuje. Wprowadzanie precyzyjnych Faz pozwala inwestorowi "Odciąć tlen" i bezpiecznie powiedzieć: "Ukończyliśmy Fazę Pierwszą, zebraliśmy 100% informacji zwrotnej z rynku, wniosek brzmi: Nikt tego nie kupi. Odstrzeliwujemy ten projekt i anulujemy Fazę Drugą. Rozchodzimy się w pokoju, tracąc tylko 100 tysięcy". To szczyt dojrzałości menedżerskiej.
+2. Bramka Fazy to "Zło Konieczne" (Stage-Gate Process). Zespół kończący daną sekwencję (Faza pierwsza zakończona w piątek), nie może nigdy pod własnym uznaniem przejść w poniedziałek do programowania Fazy drugiej (Phase Overlap). Najważniejszym momentem w metodologii (np. PRINCE2) jest "Bramka" na samym jej końcu. PM wymusza na biznesie formalne posiedzenie Komitetu Sterującego (Steering Committee). Pokazuje: Koszty do teraz, Wyniki, Ryzyka na nową Fazę, i czeka na twardy wyrok "Go / No-Go". Jeśli Sponsor po przeanalizowaniu zysków podniesie kciuk "No-Go" – projekt umiera. Brak takiej twardej procedury to zgoda na powstawanie korporacyjnych Projektów-Zombie.
+3. Różnica między Sprinami a Fazą. Młodzi Agile-owcy (Scrum) często mylą "Sprinty" z "Fazą" i uciekają od słowa "Phase" jako zaszłości z kaskadowego Waterfall'a. Błąd leży w definicji. Sprint (Zazwyczaj 2 tygodnie) to czysty rytm produkcyjny, cykl bicia serca zespołu (Heartbeat). Ale "Faza" to gigantyczny, biznesowy worek na te Sprinty. "Faza 1 - Wdrożenie Logistyki", może w sobie zamknąć (pochłonąć) 10 następujących po sobie dwutygodniowych Sprintów IT. Faza określa makro-zakres celów dla portfela biznesowego, podczas gdy sprint to operacyjna siekiera dla deweloperów. 
 
 
 ## Gdzie to się pojawia

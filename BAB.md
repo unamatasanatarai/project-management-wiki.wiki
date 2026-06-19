@@ -22,24 +22,24 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Tworzenie kampanii reklamowej dla nowego narzędzia do zarządzania projektami (SaaS)
 
-Zespół promuje aplikację finansową dla małych firm. Pierwsze reklamy mają wysoki CTR, ale leady są słabe, bo komunikat trafia do osób ciekawych tematu, a nie do właścicieli firm z realnym problemem kosztowym. „BAB” pomaga poprawić segment, obietnicę, kreację albo CTA.
+#### B — Before (Świat klienta dzisiaj - Ból)
+1. Marketer opisuje codzienną frustrację docelowego odbiorcy: "Twój zespół tonie w Excelach, maile z ustaleniami gubią się w wątkach, a Ty dowiadujesz się o opóźnieniach na dzień przed dedlajnem."
+2. Skupienie się na wywołaniu emocjonalnego dyskomfortu związanego z obecnym, chaotycznym procesem pracy.
 
-### Jak to wygląda w praktyce
+#### A — After (Świat klienta w przyszłości - Ulga)
+1. Przedstawienie kontrastowej, idealnej sytuacji: "Wyobraź sobie, że wchodzisz rano do biura, otwierasz jeden pulpit i widzisz na zielono, że wszystkie zadania na ten tydzień są realizowane zgodnie z planem."
+2. Malowanie obrazu sukcesu: "Żadnych pytań na Slacku o to, kto co robi. Pełna kontrola i spokój umysłu."
 
-1. Marketer zapisuje hipotezę komunikatu i grupę odbiorców.
-2. Powstają dwa warianty kreacji z różnym argumentem wartości.
-3. Landing page ma jedno główne CTA i mierzoną konwersję.
-4. Po tygodniu zespół porównuje koszt leada, jakość leadów i wpływ na sprzedaż.
+#### B — Bridge (Pomost - Rozwiązanie)
+1. Wprowadzenie produktu jako jedynego łącznika między bolesnym "Teraz" a idealnym "Potem": "Właśnie dlatego stworzyliśmy aplikację X — system, który automatyzuje rozdzielanie zadań w 5 minut."
+2. Dodanie silnego wezwania do działania (Call to Action): "Zbuduj swój pierwszy czysty harmonogram za darmo. Kliknij tutaj."
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia pomysł kreatywny w sprawdzalny element kampanii: segment, komunikat, kreację, CTA lub miernik. Dzięki temu zespół nie ocenia reklamy gustem, tylko wpływem na zachowanie odbiorcy.
-
-### Gdy tego zabraknie
-
-Bez tego kampania może generować kliknięcia, ale nie wyjaśniać wartości produktu ani nie dostarczać leadów dla sprzedaży.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Weryfikacja z analitykiem biznesowym, czy opisywany ból ("Before") jest faktycznym problemem na rynku, a nie tylko wymysłem agencji kreatywnej.
+2. Pilnowanie, by sekcja "Bridge" jasno prezentowała unikalną propozycję wartości (USP), by klient nie użył tej samej motywacji do kupienia produktu konkurencji.
+3. Testowanie A/B dwóch różnych wersji bólu w fazie "Before" (np. brak czasu vs utrata pieniędzy), aby sprawdzić, co lepiej konwertuje w kampaniach.
 
 
 ## Gdzie to się pojawia

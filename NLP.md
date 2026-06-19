@@ -22,24 +22,27 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Automatyzacja segregacji tysięcy maili w supporcie korporacyjnym
 
-Firma wdraża asystenta AI dla supportu. Model ma podpowiadać odpowiedzi, ale nie może sam obiecywać zwrotu pieniędzy, zmieniać statusu reklamacji ani cytować nieaktualnej procedury. „NLP” pokazuje, gdzie w rozwiązaniu jest kontrola, kontekst, test lub granica automatyzacji.
+#### Krok 1: Wąskie gardło na "Bramce B1" (First-line support)
+1. Duża firma logistyczna otrzymuje 10 000 e-maili dziennie na ogólną skrzynkę "kontakt@firma.pl". Zgłoszenia dotyczą wszystkiego: zagubionych paczek, skarg na kurierów, zapytań o ofertę B2B i faktur z błędnym NIP-em.
+2. Trzydziestu pracowników na pierwszej linii (First Line Support) spędza połowę dnia wyłącznie na ręcznym czytaniu tych maili i klikaniu przycisku "Przekaż" do odpowiedniego działu (Księgowość, Sprzedaż, Reklamacje). 
+3. Przez to ręczne "przerzucanie paczek" odpisywanie na krytyczne reklamacje wydłuża się z 2 godzin do 2 dni roboczych. PM IT dostaje zadanie naprawy tego archaicznego systemu bez zatrudniania kolejnych 30 osób.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Analiza sentymentu i intencji przez system NLP (Natural Language Processing)
+1. PM zatrudnia inżyniera AI, który wdraża silnik **NLP**. System zostaje "wpięty" prosto pod skrzynkę pocztową kontakt@. Od tej pory żaden człowiek nie dotyka nieprzeczytanego maila.
+2. Algorytm NLP nie działa na głupich "słowach kluczowych". Kiedy klient pisze w mailu zdanie "Jestem wściekły, paczki z prezentem dla matki nie ma, a apka pokazuje doręczenie", stary system zignorowałby to. 
+3. System NLP dzięki analizie języka ludzkiego (Intent Recognition) rozumie kontekst zdania: wyciąga z niego emocję Negatywną (Sentyment = Wściekłość), identyfikuje Intencja (Intencja = Zgłoszenie Kradzieży Paczki) oraz wyciąga obiekty poboczne potocznie zwane Encjami (Encja = Prezent).
 
-1. Owner procesu określa, które decyzje zostają u człowieka.
-2. Zespół przygotowuje prompt, źródła kontekstu i zestaw testów jakości.
-3. Odpowiedzi modelu są logowane razem ze źródłami i poprawkami konsultanta.
-4. Ryzykowne przypadki trafiają do eksperta zamiast do automatycznej odpowiedzi.
+#### Krok 3: Inteligentny routing bez udziału człowieka
+1. Silnik NLP w ułamku sekundy nakleja na ten mail twarde etykiety systemowe: PRIORYTET_WYSOKI, DZIAŁ_ZAGUBIENIA, STAN_EMOCJONALNY_KRYTYCZNY.
+2. Skrypt przekazuje tak oznakowanego maila z pominięciem kolejki prosto na pulpit wyspecjalizowanego Agenta ds. Reklamacji. Agent nie musi tego czytać, widzi z etykiet, że w mailu jest mowa o zagubieniu i wściekłym kliencie, więc przygotowuje od razu formularz ugody finansowej.
+3. Wdrożenie NLP obcina potrzebę ręcznej segregacji z 30 osób na zero. Zespół supportu odpowiada na wściekłe maile w 15 minut, a dział sprzedaży błyskawicznie "odławia" maile pytające o cenniki wysyłek hurtowych B2B.
 
-### Co to zmienia w pracy
-
-W praktyce hasło pokazuje, gdzie w rozwiązaniu AI jest kontekst, kontrola człowieka, test jakości i granica automatyzacji. To chroni przed pewnie brzmiącą odpowiedzią modelu, która nie ma oparcia w danych lub procedurze.
-
-### Gdy tego zabraknie
-
-Bez tego AI brzmi sprawnie, ale może działać poza procedurą, powielać błędy albo podejmować decyzje bez mandatu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Czystość bazy uczącej. NLP, tak jak każde uczenie maszynowe (Machine Learning), uczy się na danych historycznych. Jeśli PM weźmie z serwera 100 tysięcy maili sprzed 5 lat i nakaże modelowi NLP się z nich uczyć języka klientów, projekt może upaść. Stare maile były segregowane przez zmęczonych konsultantów, którzy z lenistwa często klikali "Inne / Pozostałe" (Błędy oznaczania danych). Jeśli wpuścisz śmieciowy język i śmieciowe etykiety do modelu trenującego NLP, model na produkcji będzie tak samo z lenistwa "omijał zasady" i masowo wrzucał reklamacje do folderu spam ("Garbage in, Garbage out"). PM musi dopilnować ręcznego oczyszczenia bazy treningowej.
+2. Zrozumienie intencji vs Wykrywanie słów (Keyword vs Intent). PM musi być edukatorem dla swojego sponsora (np. Dyrektora Call Center). Dyrektor często myśli, że kupuje drogiego Chatbota, który zaledwie szuka słów kluczowych "faktura". Dobry PM tłumaczy siłę modelu NLP (NLU - Natural Language Understanding): "Nasz system połączy na infolinii osobę, która pyta 'Dlaczego zeszło mi więcej z konta za chleb?' mimo że w jej zdaniu nie padły słowa Reklamacja ani Płatność. NLP z mapy wektorów wyciąga cel (intencję) wypowiedzi, radząc sobie z sarkazmem, potoczyzmami i literówkami klientów, co na zawsze eliminuje problemy skryptów opartych na drzewkach decyzyjnych".
+3. Granica automatyzacji i twardy Fallback do człowieka (Human-in-the-loop). Sztuczna Inteligencja ma tendencję do "Halucynacji" (wymądrzania się i zmyślania odpowiedzi, w celu ugodzenia rozmówcy) oraz do drastycznego spadku zaufania do swoich analiz w przypadku niszowych zapytań (np. "Chciałbym ożenić się z waszym paczkomatem"). Dobry PM projektując architekturę wykorzystującą NLP (Boty głosowe na infoliniach, segregacja maili, czat na stronie) zawsze wpisuje twardy węzeł decyzyjny przed wyjściem na świat: "Jeśli współczynnik pewności NLP (Confidence Score) wynosi poniżej 85%, natychmiast przekaż rozmowę do najżywszego, prawdziwego Konsultanta". NLP nie powinno stanowić taniego zamiennika jakości, lecz jej wsparcie (Augmentation).
 
 
 ## Gdzie to się pojawia

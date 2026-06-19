@@ -22,24 +22,26 @@ Najpierw identyfikuje się zadania, czas trwania i zależności. Potem ustala si
 
 ## Przykład z projektu
 
-### Sytuacja
+### Planowanie kampanii startowej nowej gry mobilnej
 
-Release aplikacji mobilnej musi wejść przed kampanią marketingową 1 października. Backend zależy od dostawcy płatności, QA potrzebuje regresji, a publikacja w sklepie może zająć kilka dni. „Critical Path” pokazuje, czy data jest realnym planem, czy tylko życzeniem w roadmapie.
+#### Krok 1: Identyfikacja wszystkich zadań i zależności
+1. PM planuje uruchomienie (Launch) gry. Ma wiele zadań m.in.: Programowanie logiki (4 tygodnie), Tworzenie grafik (3 tygodnie), Nagrywanie muzyki (2 tygodnie), Tłumaczenia (1 tydzień) oraz Testy (2 tygodnie).
+2. Testy nie mogą zacząć się przed końcem programowania i grafik, a publikacja nie może wydarzyć się przed końcem testów. Muzyka może być dodana na samym końcu, przed samą publikacją.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wyznaczenie Ścieżki Krytycznej (Critical Path Method)
+1. PM analizuje najdłuższą ścieżkę logiki:
+   Ścieżka A: Programowanie (4t) -> Testy (2t) -> Publikacja = 6 tygodni.
+   Ścieżka B: Grafika (3t) -> Testy (2t) -> Publikacja = 5 tygodni.
+2. Ścieżką krytyczną jest Ścieżka A (6 tygodni). To absolutne minimum, by wydać grę. Zadania graficzne i muzyczne mają tzw. "zapas czasu" (Float/Slack).
 
-1. PM układa kolejność prac i zależności między zespołami.
-2. Tech lead wskazuje zadania, których nie da się prowadzić równolegle.
-3. QA rezerwuje czas na regresję i poprawki po testach.
-4. Sponsor widzi, który termin jest buforem, a który punktem bez odwrotu.
+#### Krok 3: Reakcja na opóźnienia i ochrona ścieżki
+1. Grafik łamie rękę i dostarczenie tekstur zajmie 4 zamiast 3 tygodni. Sponsor wpada w panikę. PM mówi: "Grafika miała tydzień zapasu. Ten incydent nie opóźni daty premiery gry".
+2. Tydzień później główny programista choruje przez 3 dni. PM reaguje natychmiast, eskalując problem do sponsora i zlecając nadgodziny (Crashing), ponieważ zadanie "Programowanie logiki" leży na ścieżce krytycznej. Każdy dzień opóźnienia programisty, to matematycznie jeden dzień opóźnienia premiery całej gry.
 
-### Co to zmienia w pracy
-
-W praktyce hasło porządkuje czas: pokazuje zależności, zapas, kolejność prac i momenty, w których opóźnienie staje się widoczne. Dzięki temu plan nie jest tylko datą w prezentacji, ale narzędziem sterowania delivery.
-
-### Gdy tego zabraknie
-
-Bez tego projekt wygląda dobrze na osi czasu, ale opóźnia się przez zależności, których nikt nie nazwał na etapie planowania.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Bezustanne monitorowanie zadań ze ścieżki krytycznej. Zadania, które nie mają zapasu czasowego (Zero Float), są priorytetem we wszystkich raportach statusowych, Daily i rozmowach ze sponsorem.
+2. Zrozumienie, że "Critical Path" jest ścieżką czasową, a nie priorytetową dla biznesu. Wstawienie luksusowego "Złotego Pudełka" z edycji kolekcjonerskiej może leżeć na ścieżce krytycznej (bo fabryka rzeźbi to 3 miesiące w Chinach), podczas gdy kluczowy moduł płatności ma krótki czas realizacji i leży poza nią.
+3. Aktualizowanie ścieżki w trakcie trwania projektu. Kiedy zadania poboczne (np. grafika) opóźnią się bardzo mocno, zużyją swój zapas czasowy i same staną się nową Ścieżką Krytyczną, zmieniając całą dynamikę zarządzania czasem przez PM-a.
 
 
 ## Gdzie to się pojawia

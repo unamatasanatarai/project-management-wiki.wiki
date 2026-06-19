@@ -22,24 +22,28 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Odłączenie stratnych reklam i uratowanie budżetu
 
-Zarząd patrzy na dashboard sprzedaży, ale sprzedaż liczy „aktywnego klienta” po ostatnim kontakcie, finanse po fakturze, a customer success po logowaniu do produktu. „ROAS” pomaga ustalić jedną definicję liczby i decyzję, którą ta liczba ma wspierać.
+#### Krok 1: Przepalanie budżetu na "Lajki" (Vanity Metrics)
+1. Dział marketingu wypuszcza nową kampanię ubrań w internecie z budżetem 50 tys. złotych.
+2. Po miesiącu agencja reklamowa raportuje z dumą: "Mamy świetne wyniki! Reklama ma milion wyświetleń, 10 tysięcy kliknięć i mnóstwo polubień".
+3. Dyrektor Finansowy (CFO) sprawdza konto bankowe i mówi: "To wspaniale, że nas lajkują, ale sprzedaż w sklepie wzrosła zaledwie o 10 tysięcy złotych. Właśnie straciliśmy 40 tysięcy na waszej kampanii".
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wdrożenie twardej analityki (Mierzenie ROAS)
+1. PM odpowiedzialny za e-commerce wkracza do akcji. Instaluje analitykę, która łączy system reklamowy (Google Ads/Facebook) z systemem kasowym sklepu.
+2. Od teraz system nie liczy tylko "Kliknięć", ale patrzy, czy człowiek, który kliknął, faktycznie wrzucił coś do koszyka i zapłacił.
+3. PM zaczyna mierzyć wskaźnik **ROAS (Return On Ad Spend)** dla każdej poszczególnej reklamy osobno.
 
-1. Analityk zapisuje definicję metryki i źródło danych.
-2. Właściciel danych akceptuje regułę liczenia.
-3. Dashboard pokazuje trend, próg alarmowy i możliwość drill-down.
-4. Decydenci wiedzą, jaką akcję podjąć po zmianie wskaźnika.
+#### Krok 3: Wyłączenie "ładnych" reklam i skalowanie "brzydkich", ale zyskownych
+1. PM widzi na pulpicie dwie reklamy:
+   - Reklama A (Piękne wideo z modelką): Kosztowała 1000 zł, przyniosła 500 zł sprzedaży. **ROAS = 0.5 (Stratna, zarabia 50 groszy z każdej wydanej złotówki)**.
+   - Reklama B (Brzydkie zdjęcie buta na białym tle z napisem "-20%"): Kosztowała 1000 zł, przyniosła 5000 zł sprzedaży. **ROAS = 5.0 (Zyskowna, zarabia 5 zł z każdej wydanej złotówki)**.
+2. PM natychmiast wyłącza Reklamę A pomimo tego, że miała dużo lajków, a cały budżet przesuwa na Reklamę B. Firma zaczyna zarabiać realne pieniądze.
 
-### Co to zmienia w pracy
-
-W praktyce hasło wymusza definicję liczby: źródło, sposób liczenia, częstotliwość odświeżania i decyzję, którą dana metryka ma wspierać. To oddziela dashboard użyteczny od ładnego zestawu wykresów.
-
-### Gdy tego zabraknie
-
-Bez tego każda liczba wymaga ręcznego tłumaczenia, a raport przestaje być podstawą decyzji.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Ustalenie progu rentowności (Break-Even ROAS). Nowicjusze myślą, że ROAS na poziomie 1.0 (Wydajesz złotówkę, wraca złotówka z utargu) to wyjście na zero. To absolutny błąd! Jeśli sprzedajesz fizyczny produkt (np. buty), musisz opłacić koszt produkcji buta, magazyn i podatki. Jeśli but kosztuje cię 50 zł, a sprzedajesz go za 100 zł (marża 50%), to twój próg rentowności wynosi 2.0. PM musi wyliczyć tę matematykę dla biznesu i zapisać: "Każda reklama, która ma ROAS poniżej 2.5, jest automatycznie wyłączana, bo powoduje stratę netto".
+2. Różnica między ROAS a ROI (Marketing vs Cały Projekt). Musisz wiedzieć, z kim rozmawiasz. Specjalista od marketingu zawsze operuje wskaźnikiem ROAS (Bo obchodzi go tylko koszt reklamy vs przychód ze sklepu). Prezesa obchodzi ROI (Return on Investment) – on do kosztu reklamy musi doliczyć jeszcze twoją pensję PM-a, koszt agencji, koszt serwerów i prawnika. Często agencja chwali się, że ma "Świetny ROAS = 4.0", a firma i tak traci pieniądze, bo ma gigantyczne koszty operacyjne (słabe ROI). Pilnuj tego rozróżnienia na spotkaniach zarządu.
+3. Okna Atrybucji (Attribution Window) jako największa pułapka na danych. Klient często klika w reklamę w poniedziałek w tramwaju, ale kupuje produkt w piątek wieczorem na komputerze żony. PM uczy analityków ustawiania tzw. Okien Atrybucji (np. 7-day click). Oznacza to, że system "czeka" 7 dni, zanim ostatecznie oceni, czy reklama wygenerowała sprzedaż. Zbyt pochopne wyłączanie reklam (np. po 2 dniach) to błąd zniecierpliwionych juniorów.
 
 
 ## Gdzie to się pojawia

@@ -31,24 +31,33 @@ Wymagania powinny być jasne, testowalne, spójne i powiązane z celem. Jeśli w
 
 ## Przykład z projektu
 
-### Sytuacja
+### Oddzielenie marzeń od twardej specyfikacji
 
-Klient zamawia portal self-service i mówi: „użytkownik ma widzieć swoje dokumenty”. Dopiero po analizie wychodzi, że dla finansów są to faktury, dla prawnego umowy, a dla supportu załączniki do zgłoszeń. „Requirements” pomaga przełożyć tę niejasność na zakres, który da się zaprojektować, zbudować i odebrać.
+#### Krok 1: Wymagania jako "Poezja na chusteczce" (Brak profesjonalizmu)
+1. Prezes spotyka Project Managera na korytarzu i mówi: "Zróbmy system HR. Ma być szybki, ładny, przyjazny i ma wyręczać asystentki w papierkowej robocie".
+2. PM wraca do zespołu i zapisuje na tablicy jedno wymaganie: "Zbudować ładny system, który przyspiesza pracę HR".
+3. Zespół przez 3 miesiące buduje system. System loguje pracownika, ale zajmuje to 15 sekund (Bo co to znaczy "Szybki"?). Przycisk "Wyślij urlop" chowa się pod suwakiem. Asystentki nienawidzą go jeszcze bardziej, bo muszą klikać w 10 dziwnych ikon, żeby wygenerować prosty raport w PDF-ie.
+4. Prezes jest wściekły i żąda poprawek, projekt zostaje wstrzymany.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wprowadzenie Analityka Biznesowego i klasyfikacji Wymagań
+1. PM wstrzymuje chaotyczne programowanie. Wynajmuje Analityka Biznesowego (BA), który ma "wydobyć" (Elicitation) z asystentek prawdziwe potrzeby.
+2. BA organizuje warsztaty z użytkownikami, zamieniając "Chcemy, by było fajnie", na kategoryczne i twarde **Requirements (Wymagania)** rozbite na dwie klasy:
+   - **Wymagania Funkcjonalne (Co system robi):** 
+     - *REQ-01:* System musi pozwalać pracownikowi złożyć wniosek urlopowy jednym kliknięciem. 
+     - *REQ-02:* System musi automatycznie zaciągnąć ilość pozostałych dni z bazy płacowej.
+   - **Wymagania Niefunkcjonalne (Jak dobrze system to robi / NFR):** 
+     - *NFR-01:* Strona główna musi załadować się w czasie poniżej 1.5 sekundy. 
+     - *NFR-02:* Aplikacja musi obsłużyć 500 użytkowników logujących się jednocześnie o 8:00 rano bez zawieszenia serwera.
 
-1. BA zapisuje konkretny element backlogu zamiast ogólnej potrzeby klienta.
-2. PO dopisuje kryteria akceptacji i przypadki brzegowe.
-3. QA na tej podstawie tworzy scenariusze testowe.
-4. PM widzi, czy temat zmienia zakres release’u albo wymaga CR-u.
+#### Krok 3: Walidacja, Testy i Odbiór
+1. Programiści widząc np. NFR-02, natychmiast kupują odpowiednią moc serwerów (bo wiedzą, jaki mają pułap).
+2. Gdy system jest gotowy, Tester (QA) bierze tabelę z Wymaganiami. Nie pyta "Czy to jest ładne?". Odpala automat, loguje 500 wirtualnych ludzików i sprawdza, czy serwer przeżył. Serwer wyciągnął, strona załadowała się w 1 sekundę. Wymaganie NFR-01 i 02 ma status "PASS" (Zaliczony). 
+3. PM daje prezesowi protokół odbioru udowadniając linijka po linijce, że dowieziono to, o co prosił.
 
-### Co to zmienia w pracy
-
-Po takim przykładzie wiadomo, gdzie kończy się luźna potrzeba klienta, a zaczyna zakres możliwy do zaprojektowania, przetestowania i odebrania. Hasło działa jak filtr na niejasności: wymusza dopisanie wyjątków, kryteriów i odpowiedzialności zanim praca trafi do developmentu.
-
-### Gdy tego zabraknie
-
-Bez tego zespół buduje różne interpretacje tej samej potrzeby, a UAT zamienia się w listę odkrytych dopiero teraz założeń.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Zasada "Testowalności Wymagań". Jednym z najczęstszych błędów biznesowych jest zapisywanie wymagań "niezmierzalnych", takich jak "System musi być łatwy w użyciu" (User-friendly). Jeśli inżynier zaprogramuje szary kwadrat i powie "Dla mnie to jest łatwe w użyciu", to PM nie ma absolutnie żadnej prawnej, matematycznej bazy do podważenia jego słów. Jako zarządzający projektem musisz zamienić każde "Słowo opisowe" na test: Zamiast "Łatwy w użyciu", zapisz: "Nowo zatrudniony pracownik musi złożyć wniosek urlopowy w czasie krótszym niż 45 sekund, nie używając instrukcji PDF". To można zmierzyć stoperem.
+2. Matryca Śledzenia Wymagań (Requirements Traceability Matrix). Gdy projekt rozrasta się do setek ekranów, analitycy tworzą pliki na 300 stron, z czego programiści dowiozą połowę, a testerzy przetestują ćwierć (gubiąc się w bałaganie). PM w bardzo trudnych, sformalizowanych środowiskach (np. bankowość lub systemy medyczne) używa Matrycy (RTM). Jest to po prostu Excel pokazujący w jednym wierszu: Wytyczna z prawa bankowego -> Wymaganie biznesowe REQ-05 -> Kod z Jiry napisany przez Tomka -> Scenariusz Testowy numer 15 zatwierdzony przez Asię. Taka ścieżka od Biznesu do Kodu pozwala jednym kliknięciem powiedzieć sponsorowi, że wymaganie "jest w systemie" i "udowodniono, że działa".
+3. Oddzielenie "Solution" (Rozwiązania) od "Requirement" (Potrzeby). Klienci uwielbiają przychodzić do zespołów IT mówiąc od razu o rozwiązaniach: "Chcę, żebyście dodali wielki czerwony przycisk z napisem PDF na głównej stronie!". Zły PM zapisze "Wielki czerwony przycisk" jako Requirement. Dobry PM zapyta z pozycji analityka (Technika 5-Whys): "Dlaczego?". Klient: "Bo muszę drukować te raporty dla księgowej". Wtedy PM odkrywa prawdziwe wymaganie: "System musi pozwalać na wyeksportowanie miesięcznego zestawienia wydatków". Prawdziwe wymaganie (Eksport), otwiera drogę architektom, by zrobili to np. jako automatyczny mail wysyłany do księgowej raz w miesiącu, oszczędzając czas na kodowanie "Czerwonego przycisku". Nie projektuj interfejsów za pomocą dokumentu Wymagań.
 
 
 ## Gdzie to się pojawia

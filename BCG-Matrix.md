@@ -22,24 +22,26 @@ Na podstawie tych danych produkty trafiają do jednej z czterech kategorii. Każ
 
 ## Przykład z projektu
 
-### Sytuacja
+### Przegląd portfolio produktów w firmie tworzącej oprogramowanie (Software House z własnymi produktami)
 
-Zarząd firmy usługowej rozważa zakup platformy, outsourcing procesu albo budowę własnego narzędzia. Każda opcja ma inny koszt, wpływ na ludzi, ryzyko prawne i czas wdrożenia. „BCG Matrix” pomaga podjąć decyzję, która nie kończy się na wyborze technologii.
+#### Krok 1: Kategoryzacja portfolio
+1. Zarząd, razem z szefami produktów (Product Owners), organizuje kwartalny przegląd wszystkich aktywnych projektów.
+2. Projekty zostają przypisane do jednej z 4 ćwiartek na podstawie danych finansowych (wzrost rynku vs udział produktu w tym rynku).
 
-### Jak to wygląda w praktyce
+#### Krok 2: Analiza ćwiartek i decyzje strategiczne
+1. **Dojna Krowa (Cash Cow):** Stary, stabilny system księgowy, który przynosi firmie 60% zysków, ale rynek już nie rośnie. Decyzja: Ucinamy budżet na nowości, utrzymujemy system, a zyski transferujemy na inne innowacje.
+2. **Gwiazda (Star):** Nowa aplikacja AI, która dominuje w dynamicznie rosnącym sektorze. Decyzja: Podwajamy budżet marketingowy i zatrudniamy 5 nowych deweloperów, aby uciec konkurencji.
+3. **Znak Zapytania (Question Mark):** Startupowy projekt aplikacji VR. Rynek rośnie błyskawicznie, ale produkt ma tylko 1% udziału. Decyzja: Dajemy PM-owi 3 miesiące na agresywne testy rynkowe, by sprawdzić, czy zrobimy z tego "Gwiazdę".
+4. **Pies (Dog):** Aplikacja webowa z technologii Flash/starego Angulara, z której korzysta 50 klientów. Decyzja: Kill the project (zamknięcie projektu) i migracja obecnych klientów na nowsze platformy.
 
-1. Zespół opisuje opcje i kryteria decyzji.
-2. Prawny lub compliance wskazuje ograniczenia i wymagane zgody.
-3. Liderzy operacyjni oceniają wpływ na proces oraz ludzi.
-4. Decyzja dostaje plan wdrożenia, mierniki i właściciela.
+#### Krok 3: Wdrożenie i komunikacja
+1. Zamrożenie rekrutacji do projektów z kategorii "Pies".
+2. Transfer kluczowych "talentów" (najlepszych Senior Developerów) z "Dojnych Krów" do projektów z kategorii "Gwiazda".
 
-### Co to zmienia w pracy
-
-W praktyce hasło pomaga podjąć decyzję organizacyjną z pełnym kontekstem: cel, ograniczenia prawne, wpływ na ludzi, koszt i sposób wdrożenia. Dzięki temu strategia nie kończy się na wyborze narzędzia.
-
-### Gdy tego zabraknie
-
-Bez tego organizacja może kupić narzędzie, ale nie zmienić procesu, odpowiedzialności ani sposobu mierzenia efektu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Ochrona zespołu pracującego nad "Dojną Krową" przed demotywacją wynikającą ze świadomości, że tworzą produkt bez przyszłości rozwojowej (tzw. "utrzymaniówka").
+2. Akceptacja faktu, że projekt w fazie "Znak Zapytania" będzie przepalał gotówkę, a rola PM-a to szybkie walidowanie hipotez (Fail Fast), a nie szlifowanie kodu do perfekcji.
+3. Zastosowanie Macierzy BCG jako tarczy przy odmowie interesariuszom domagającym się dodawania drogich "ficzerów" do produktów typu "Pies".
 
 
 ## Gdzie to się pojawia

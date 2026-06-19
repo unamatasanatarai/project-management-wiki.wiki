@@ -28,24 +28,24 @@ Typowe elementy agendy QBR:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Spotkanie podsumowujące po pół roku działania platformy B2B u klienta
 
-W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Business Review / QBR” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+#### Q — Quarterly (Kwartalne tempo)
+1. Account Manager nie czeka na moment, aż klient zacznie narzekać. Regularnie, co 3 miesiące, inicjuje spotkanie, aby podsumować osiągnięte rezultaty.
+2. Zespół po stronie klienta jest przyzwyczajony do cyklu: raz na kwartał weryfikujemy sens płacenia za usługę (abonament/kontrakt wsparcia).
 
-### Jak to wygląda w praktyce
+#### B — Business (Biznesowe, a nie techniczne)
+1. To nie jest spotkanie o "czasie ładowania bazy danych", lecz o tym, że "system zaoszczędził Wam w tym kwartale 200 roboczogodzin działu księgowości, co daje 40 tysięcy złotych".
+2. Udział biorą decydenci (Sponsor, Dyrektor Operacyjny), a nie tylko administratorzy czy testerzy. Rozmowa toczy się wokół wartości, strategii i celów na kolejny rok.
 
-1. PM wskazuje jednego właściciela decyzji po stronie klienta.
-2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
-3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
-4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+#### R — Review (Przegląd i analiza)
+1. Dostawca (Vendor) transparentnie pokazuje, czego **nie** udało się dowieźć i dlaczego (np. opóźniona integracja z SAP-em z winy podwykonawcy).
+2. Wykorzystanie wykresów, twardych KPI (np. SLA utrzymane na poziomie 99,8%) oraz sformułowanie precyzyjnych Action Points na kolejne 3 miesiące.
 
-### Co to zmienia w pracy
-
-W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
-
-### Gdy tego zabraknie
-
-Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Eskalowanie braku zaangażowania biznesu. Jeśli na QBR przychodzą wyłącznie programiści klienta, to jest to sygnał, że projekt traci strategiczne znaczenie.
+2. Używanie QBR do wczesnego identyfikowania "Churnu" (ryzyka odejścia klienta do konkurencji) — brak uwag od klienta jest często gorszym sygnałem niż konstruktywna krytyka.
+3. Ścisła współpraca z Account Managerem, aby oddzielić na QBR tematy sprzedażowe (Up-selling, nowe moduły) od twardych raportów wykonania projektu (Delivery).
 
 
 ## Gdzie to się pojawia

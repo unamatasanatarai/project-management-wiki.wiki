@@ -22,24 +22,26 @@ Istnieją dwie główne metody wyliczania ETC:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Ratowanie projektu budowy farmy wiatrowej po zejściu podwykonawcy
 
-Projekt wydał już 520 tys. zł, ale do zrobienia zostały testy integracyjne, poprawki po UAT i wdrożenie produkcyjne. ETC liczy koszt pozostałej pracy, bez mieszania go z pieniędzmi już wydanymi.
+#### Krok 1: Pożar i ucieczka głównego wykonawcy
+1. Farma wiatrowa ma budżet 50 mln PLN. Do tej pory postawiono połowę wiatraków i wydano na to 30 mln PLN (Sunk Cost).
+2. Główny podwykonawca bankrutuje i schodzi z placu budowy.
+3. Zarząd dzwoni do PM-a (Dyrektora Kontraktu) w panice: "Co dalej? Mamy jeszcze 20 mln PLN w budżecie. Czy to wystarczy?".
 
-### Jak to wygląda w praktyce
+#### Krok 2: Odcięcie przeszłości i wyliczenie ETC (Estimate to Complete)
+1. PM zwołuje inżynierów. Ignorują oni zupełnie te 30 mln PLN, które już wydano. Tych pieniędzy nie ma. Skupiają się wyłącznie na tym, co "zostało do zrobienia".
+2. Nowi podwykonawcy na rynku są drożsi. Po kalkulacji wychodzi na to, że dokończenie reszty wiatraków będzie kosztowało 28 mln PLN.
+3. Ta wartość to właśnie **ETC** (Estimate to Complete) – koszt drogi do mety od dzisiaj.
 
-1. Powstaje arkusz kontroli kosztów.
-2. Powstaje forecast EAC/ETC.
-3. Powstaje rejestr CR-ów.
-4. Powstaje porównanie plan vs actual.
+#### Krok 3: Zderzenie ETC z rzeczywistością
+1. PM wraca do Zarządu: "Aby zamknąć projekt, potrzebuję na dzisiaj 28 mln PLN (ETC). Zostało mi w pierwotnym budżecie tylko 20 mln PLN. Brakuje nam 8 mln PLN, musicie dofinansować projekt, albo zostawiamy te fundamenty do zardzewienia".
+2. Zarząd, widząc precyzyjne wyliczenie ETC, podejmuje decyzję o dofinansowaniu z puli rezerw firmy.
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia rozmowę o pieniądzach w konkret: koszt bazowy, odchylenie, forecast, fakturę albo wpływ zmiany na marżę. Dzięki temu PM może ostrzec sponsora wcześniej, zamiast tłumaczyć przekroczenie po fakcie.
-
-### Gdy tego zabraknie
-
-Projekt wygląda statusowo dobrze, ale marża znika w drobnych zmianach, niedoszacowanych testach i niepilnowanych fakturach.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Oddzielenie ETC od historycznych porażek. Koszty już poniesione nazywa się "Sunk Costs" (koszty utopione). Najgorsze co może zrobić PM przy problemach, to próbować "jakoś zmieścić się" w pierwotnym budżecie kosztem jakości. ETC to trzeźwe spojrzenie na rynek z dzisiejszej perspektywy.
+2. Regularna wycena ryzyka w ETC. Jeśli PM wie, że zbliża się zima, a praca na zewnątrz będzie trudniejsza i powolniejsza, to nowe wyliczenie ETC musi zawierać dodatkowe koszty i rezerwy z tym związane.
+3. Wykorzystanie metody Bottom-Up ETC. Nie wylicza się tego wskaźnika tylko ze wzorów (bazując na przeszłej wydajności). Zamiast tego PM siada z zespołem, dzieli pozostałą pracę od nowa na zadania i wycenia je od zera (tzw. "re-baseline"). To najdokładniejsza, choć najbardziej czasochłonna metoda.
 
 ## Gdzie to się pojawia
 

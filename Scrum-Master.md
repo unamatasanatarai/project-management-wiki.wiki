@@ -32,24 +32,27 @@ Dobry Scrum Master nie robi pracy za zespół. Pomaga zespołowi zobaczyć probl
 
 ## Przykład z projektu
 
-### Sytuacja
+### Od "Pani od Notatek" do "Inżyniera Procesu"
 
-W projekcie platformy self-service jest kilkanaście osób: biznes, UX, backend, frontend, QA, architektura, security i klient. „Scrum Master” nie oznacza tytułu na slajdzie, tylko zestaw decyzji, odpowiedzialności i momentów, w których ta rola musi być dostępna.
+#### Krok 1: Patologia roli (Scrum Master jako sekretarka)
+1. Korporacja finansowa wdraża "Agile". Zatrudniają studentkę z certyfikatem PSM I na stanowisko **Scrum Mastera**.
+2. Jej obowiązki sprowadzają się do: rezerwowania sal w Outlooku, kupowania pączków na spotkania, przesuwania myszką karteczek w Jirze, kiedy programistom się nie chce, oraz pytania o 9:00 rano "Co wczoraj robiłeś?".
+3. Zespół nienawidzi tych spotkań (Daily), traktując je jako mikrozarządzanie. Scrum Master nie rozwiązuje żadnych technicznych problemów zespołu, jest kosztem, który nie przynosi wartości (Overhead).
 
-### Jak to wygląda w praktyce
+#### Krok 2: Prawdziwa rola Servant-Leadera (Usuwanie przeszkód)
+1. Firma zwalnia sekretarkę i zatrudnia doświadczonego Scrum Mastera (który wcześniej np. był analitykiem albo programistą). 
+2. Na pierwszym Daily (Porannym spotkaniu), zespół narzeka: "Od tygodnia nie możemy wypuścić nowej wersji aplikacji, bo dział bezpieczeństwa (Security) nie odpowiada na nasze maile z prośbą o audyt kodu".
+3. Nowy Scrum Master nie notuje tego w zeszycie. Mówi: "Zablokowany proces to mój problem (Impediment). Ja to przejmę, wy wracajcie do kodowania".
 
-1. Rola ma przypisany obszar odpowiedzialności w RACI.
-2. Zespół wie, które decyzje ta osoba może podjąć samodzielnie.
-3. Plan uwzględnia dostępność, zastępstwo i momenty akceptacji.
-4. Eskalacje trafiają do właściciela decyzji, a nie do „całego zespołu”.
+#### Krok 3: Egzekucja zmian w organizacji (Facylitacja systemowa)
+1. Scrum Master idzie fizycznie do Dyrektora Bezpieczeństwa (CISO). Odkrywa awarię procesu: maile trafiały do spamu.
+2. Wspólnie budują szybki, zautomatyzowany tunel w komunikatorze (Slack) łączący inżynierów z ekspertami od zabezpieczeń, omijając pocztę e-mail.
+3. Wracając do zespołu komunikuje: "Droga wolna, audyt potrwa 2 godziny. System naprawiony na zawsze". Zespół oszczędził tydzień pracy, a SM zyskał szacunek jako "Buldożer do czyszczenia drogi".
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia stanowisko w odpowiedzialność: wiadomo, jakie decyzje należą do tej roli, kiedy jest potrzebna i gdzie kończy się jej mandat. Bez tego projekt ma ludzi, ale nie ma właścicieli decyzji.
-
-### Gdy tego zabraknie
-
-Bez tego praca wygląda na obsadzoną, ale decyzje krążą między ludźmi i blokują delivery.
+##### Najbardziej praktyczne działania PM-a/SM-a w takiej sytuacji
+1. Różnica między Scrum Masterem a Project Managerem (Władza vs Proces). Największe konflikty w firmach IT rodzą się z nierozumienia tych dwóch ról. Project Manager odpowiada za *Sukces Projektu* (Budżet, Terminy, Zakres) i często ma władzę, by nakazać inżynierowi nadgodziny, by ratować deadline. Scrum Master odpowiada *wyłącznie za zdrowie Procesu i Zespołu*. Jeśli PM chce zmusić zespół do pracy w weekend, dobry SM wchodzi z nim w twardy konflikt, krzycząc na spotkaniu: "Ustaliliśmy zasady zrównoważonego tempa pracy (Sustainable Pace)! Jeśli zniszczymy zespół wypaleniem, w następnym miesiącu nasze Velocity (prędkość) spadnie do zera!". SM to strażnik konstytucji Agile przed chaosem biznesu.
+2. Ochrona Zespołu przed Właścicielem Produktu (Product Ownerem). Bardzo często biznes (PO) w połowie 2-tygodniowego Sprintu wpada w panikę i każe deweloperom porzucić obecne zadania i pisać nowe funkcje "na wczoraj". Zespół bez SM-a ulega, przez co nigdy nie dowozi jakości, a w kodzie powstaje gigantyczny dług technologiczny (Bug za bugiem). Profesjonalny SM staje fizycznie w drzwiach i mówi do PO: "Sprint to świętość. Zmiany wejdą za tydzień. Nie pozwolę wam dotykać kodu w trakcie iteracji, bo zepsujecie architekturę".
+3. Zabijanie Zombie Scruma. Jeśli zespół od 2 lat siedzi na tzw. Retrospektywach i jedyne co pisze na karteczkach to "Fajnie, że dowieźliśmy, minusem było to, że Jira wolno działa", to mamy do czynienia z martwym procesem (Zombie Scrum). Nikt nie ulepsza firmy, ludzie odhaczają spotkania dla szefa. Doświadczony Scrum Master niszczy schemat. Kasuje nudne pytania. Rysuje na tablicy bombę zegarową i pyta brutalnie: "Co w naszej firmie wybuchnie za miesiąc, jeśli nie zwolnimy z dowozem kodu i nie naprawimy tych zepsutych testów automatycznych?". SM to agent zmiany – ma wywoływać dyskomfort w organizacji, aż patologie zostaną usunięte.
 
 
 ## Gdzie to się pojawia

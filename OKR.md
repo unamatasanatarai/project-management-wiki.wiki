@@ -33,24 +33,31 @@ W trakcie kwartału zespół na cotygodniowych statusach (Check-ins) ocenia pewn
 
 ## Przykład z projektu
 
-### Sytuacja
+### Odklejenie zespołu od "dowożenia tasków" i skupienie go na wyniku (Outcome)
 
-Program ma pięć strumieni: integracje, migrację, UX, szkolenia i compliance. Każdy raportuje inaczej, więc sponsor widzi aktywność, ale nie widzi realnego wpływu opóźnień. „OKR (Objectives and Key Results)” pomaga zbudować wspólny obraz stanu projektu.
+#### Krok 1: Pułapka "Dowożenia Cech" (Feature Factory)
+1. Dział IT w wielkiej korporacji medialnej w pocie czoła dowozi zadania (Taski) w modelu zwinnego Scruma. Co sprint wydają z dumą nowe aplikacje (np. "Moduł Udostępniania artykułów na LinkedIn", "Guzik polubienia", "Ciemny motyw na stronie").
+2. PM odhacza w systemie Jira zadania na 100%. "Velocity jest wspaniałe". W tym samym czasie Dyrektor Sprzedaży z przerażeniem patrzy na wyniki kwartalne na spotkaniu zarządu – liczba czytelników płacących abonament premium właśnie spadła o 15%.
+3. System jest chory: Zespoły pracują ciężko tworząc nowe linijki kodu, ale te funkcjonalności "nie robią żadnej różnicy" dla rentowności biznesu. Mierzenie sukcesu ilością zrobionych zadań doprowadziło firmę na granicę przetrwania. Przechodzimy z Output (Dowiezienie) na Outcome (Wartość).
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wprowadzenie ram zarządzania celami (Metodologii OKR)
+1. Prezes (C-Level Executive) uderza pięścią w stół i kasuje sztywny "roczny plan funkcji (Roadmapę)" narzucony zespołowi, wdrażając metodę **Objectives and Key Results (OKR)** na ten kwartał.
+2. Wspólnie ustalają na wielkim warsztacie korporacyjnym "Gwiazdę Północną":
+   - **O (Objective/Cel):** Zbudować najbardziej angażującą i wciągającą platformę dziennikarską na rynku, na której czytelnicy uwielbiają zostawiać pieniądze za jakość (Uwaga: Cel musi być jakościowy, inspirujący, wyznaczający kierunek niczym kompas. Nie ma w nim liczb).
+3. "Jak udowodnimy, że staliśmy się wciągający?". Prezes dopina twarde liczby (KR):
+   - **KR 1:** Zwiększyć średni czas przebywania czytelnika w artykule z 2 minut do 4 minut.
+   - **KR 2:** Zwiększyć współczynnik konwersji (z darmowego wpisu na płatną prenumeratę) z 1% do 3%.
+   - **KR 3:** Zmniejszyć wskaźnik porzucania koszyka na bramce płatniczej o 20%.
 
-1. PMO ustala jeden rytm raportowania i wspólne progi statusu.
-2. Decyzje, akcje, ryzyka i problemy mają ownerów oraz terminy.
-3. Status pokazuje trend i wpływ, a nie tylko listę wykonanych zadań.
-4. Komitet sterujący dostaje tematy wymagające decyzji, nie kronikę pracy zespołu.
+#### Krok 3: Autonomia zespołu w poszukiwaniu sposobów na wyniki
+1. Od teraz PM i Product Owner schodzą do zespołu programistów. Nie przynoszą im listy zadań (User Story) zatytułowanych: "Musicie zrobić guzik logowania by Facebook". Przynoszą im tablicę OKR-ów na bieżący kwartał (Q3).
+2. PM komunikuje: "Nasz Key Result to wydłużyć czas przebywania w aplikacji. Jesteście genialnymi inżynierami, powiedzcie mi, jakie eksperymenty w oprogramowaniu musimy wprowadzić, żeby ta miara w Google Analytics nam urosła?".
+3. Zespół jest zmotywowany. Zaczynają testować różne pomysły (A/B Testy). Puszczają do użytkowników zautomatyzowane rekomendacje pod artykułami, chowają męczące reklamy z prawego paska. Na cotygodniowym "Check-in'ie" PM nie pyta ich "Czy zamknąłeś task z ciemnym motywem?", tylko pyta: "Czy nasz KR przesunął się chociaż o sekundę do góry?". Po miesiącu cel zostaje osiągnięty. Cały zespół uderzył do wspólnej bramki.
 
-### Co to zmienia w pracy
-
-W praktyce hasło buduje wspólny obraz stanu projektu: decyzje, działania, ryzyka, problemy i odchylenia są widoczne w jednym rytmie raportowania. Sponsorzy dostają sygnał do decyzji, a nie kronikę aktywności.
-
-### Gdy tego zabraknie
-
-Bez tego projekt może świecić na zielono w raporcie, mimo że decyzje, zależności i ryzyka przesuwają termin.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Key Results to Wynik (Outcome), a nie Lista Zadań (Output). Największy i najbardziej destrukcyjny błąd młodych managerów podczas wdrażania OKR, to ukrycie listy To-Do (Rzeczy do zrobienia) w przebraniu Kluczowych Wyników. Zły KR brzmi: "Zrobienie szkolenia, Wdrożenie serwera, Stworzenie strony internetowej do 15 maja". Odrzuć to od razu. Poprawny Key Result mówi o skutku biznesowym podjęcia jakiejś akcji. Stworzenie strony jest Outputem. To, że "Strona zarobi 10 tysięcy i sprowadzi 5 leadów do handlowców" jest Wynikiem (Outcomem). Jeśli napisałeś świetny kod, postawiłeś serwer w AWS i zbudowałeś interfejs, ale nikt nic nie kupił - w metodyce OKR poniosłeś bolesną porażkę, masz twarde 0%. 
+2. Rozłączenie OKR-ów od Tabeli Premiowej w HR. Wyznacznikiem potężnego OKR-u jest to, że jest skrajnie ambitny (potocznie tzw. "Moonshot"). W firmach takich jak Google uważa się, że osiągnięcie 70% wartości w Key Resulcie po zakończeniu kwartału jest rewelacyjnym sukcesem. Jeśli firma wiąże osiągnięcie wskaźnika OKR ze sztywną premią pracownika za wyniki "albo masz sto procent KR-u, albo ucinamy ci pensję", wystąpi zjawisko Piaskowania (Sandbagging). Zespół na warsztacie planistycznym celowo zgłosi łatwy, mało ambitny i bezpieczny cel. OKR to nie system oceniania ludzi, lecz kompas strategiczny. Służy rzucaniu zespołu na najtrudniejsze problemy rynkowe bez strachu przed karą finansową za innowacyjny eksperyment.
+3. Cotygodniowe Check-iny (Zamiast wstawienia celu na rok do szuflady). Cel rzucony przed zespół w styczniu na cały rok traci ważność pod koniec lutego (ludzie zapominają o istnieniu slajdów od zarządu). Rolą PM-a nie jest ustawienie OKR, rolą PM jest utrzymywanie napięcia na cel. Podczas każdego spotkania projektowego w każdym tygodniu praca lidera polega na zadaniu pytania: "Jak ta funkcja, którą dziś programujemy, uderzy i zrealizuje ten KR na górze, do którego wszyscy dążymy? A jeśli nam go nie przesunie i nie ruszy igły (Needle-moving) – to dlaczego my to właściwie dzisiaj robimy, a nie skupiamy sił gdzie indziej?". To nazywa się dyscypliną OKR-ową (Rhythm).
 
 
 ## Gdzie to się pojawia

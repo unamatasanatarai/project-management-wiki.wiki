@@ -22,24 +22,29 @@ Każda akceptacja ryzyka, zwłaszcza o średnim lub wysokim wpływie, musi być 
 
 ## Przykład z projektu
 
-### Sytuacja
+### Świadoma zgoda na braki w dokumentacji dla dotrzymania terminu (Time-to-Market)
 
-Migracja danych ma ruszyć w piątek, ale próbny eksport pokazuje duplikaty klientów, puste numery NIP i brak zgód marketingowych w 12% rekordów. „Mitigation: accept” pomaga nazwać, czy to jeszcze ryzyko, już problem, blocker, czy temat do eskalacji.
+#### Krok 1: Identyfikacja ryzyka opóźnienia
+1. Projekt wdrożenia nowego oprogramowania (ERP) dla firmy logistycznej wchodzi w decydującą fazę. Premiera zaplanowana jest na 1 stycznia, kiedy zaczyna się nowy rok obrachunkowy. Przesunięcie tej daty oznacza konieczność podwójnego księgowania w starym i nowym systemie przez cały styczeń, co kosztowałoby firmę dodatkowe 100 tysięcy PLN w nadgodzinach księgowych.
+2. W grudniu PM aktualizuje Rejestr Ryzyk (Risk Register). Otrzymuje zgłoszenie od lidera zespołu szkoleniowego: "Brakuje nam ludzi. Nie zdążymy napisać pełnej instrukcji użytkownika (User Manual) ani nakręcić filmów instruktażowych dla pracowników magazynu przed startem. Brakuje nam co najmniej 3 tygodni".
+3. PM klasyfikuje zagrożenie: "Ryzyko niedostarczenia pełnej bazy wiedzy szkoleniowej na dzień wejścia systemu na produkcję (Go-Live)". Ocenia prawdopodobieństwo na Wysokie (90%) oraz Wpływ jako Średni.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Analiza kosztów reakcji (Cost-Benefit Analysis)
+1. PM organizuje Komitet Sterujący (Steering Committee) ze Sponsorem (Dyrektorem Logistyki). 
+2. PM przedstawia opcje przeciwdziałania (Mitigacji):
+   - **Opcja A (Uniknięcie - Avoid):** Przesuwamy start systemu na 1 lutego, żeby zdążyć z instrukcjami. Koszt: 100 tys. PLN za podwójne księgowanie w styczniu.
+   - **Opcja B (Złagodzenie - Mitigate):** Zlecamy błyskawiczne napisanie instrukcji zewnętrznej agencji z zewnątrz na cito (overtime). Koszt: 40 tys. PLN ekstra.
+3. Dyrektor Logistyki patrzy na zestawienie kosztów. "100 tysięcy to absurd. 40 tysięcy to za dużo za pliki PDF, których i tak nikt w magazynie nie przeczyta od razu w pierwszym tygodniu, bo będą się uczyć systemu, klikając go z pomocą naszych liderów zmian. System musi wystartować 1 stycznia".
 
-1. PM wpisuje temat do RAID logu albo risk register z konkretnym ownerem.
-2. Zespół określa wpływ na termin, koszt i jakość danych.
-3. Ustalany jest trigger eskalacji, np. próg błędnych rekordów.
-4. Plan reakcji trafia do statusu, a nie zostaje w rozmowie na Slacku.
+#### Krok 3: Akceptacja ryzyka na twardo (Acceptance Strategy)
+1. Sponsor i PM formalnie wybierają strategię **Accept (Akceptacja)**. 
+2. Podejmują _świadomą i udokumentowaną_ decyzję, że nie podejmą żadnych dodatkowych działań zaradczych. Wiedzą, że system wejdzie z brakami w dokumentacji szkoleniowej, godzą się na przejściowy chaos na magazynie i więcej zapytań do działu wsparcia (Helpdesk). Koszt obsługi tego chaosu wyceniają na ok. 10 tys. PLN (w straconym czasie liderów magazynu), co wciąż jest tańsze niż Opcja A (100k) i Opcja B (40k).
+3. PM wpisuje to do Rejestru Ryzyk (Risk Register) i projekt wchodzi na Produkcję 1 stycznia. Błąd jest zidentyfikowany, ale całkowicie akceptowalny biznesowo.
 
-### Co to zmienia w pracy
-
-W praktyce hasło pomaga odróżnić potencjalne zagrożenie od problemu, który już boli projekt. Dobre użycie oznacza ownera, trigger eskalacji, plan reakcji i jasny wpływ na termin, koszt albo zakres.
-
-### Gdy tego zabraknie
-
-Bez tego zespół długo „monitoruje sytuację”, aż temat blokuje testy, start produkcyjny albo relację z klientem.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Różnica między pasywną Akceptacją a brakiem zarządzania ryzykiem. Młodzi PM-owie często mówią "akceptujemy to ryzyko", gdy w rzeczywistości oznacza to po prostu "ignorujemy to ryzyko, bo nie wiemy, co z tym zrobić" albo "chowamy głowę w piasek". Profesjonalna akceptacja ryzyka (Active Acceptance) to twardy proces decyzyjny. Oznacza on, że PM usiadł, przeanalizował inne warianty (unikanie, łagodzenie, przeniesienie), obliczył ich koszty (finansowe, czasowe) i matematycznie udowodnił, że "nicnierobienie" to najbardziej opłacalna finansowo ścieżka dla tej organizacji na ten moment. 
+2. Ustanowienie rezerwy (Contingency Reserve). Kiedy PM dokonuje aktywnej akceptacji ryzyka finansowego (np. "akceptujemy, że z powodu zmiany dostawcy kabli 5% wyprodukowanych u nas drukarek może wrócić w ramach reklamacji w pierwszym miesiącu"), nie może po prostu o tym zapomnieć. Musi odłożyć tzw. budżet awaryjny (Rezerwę na ryzyko / Contingency Reserve). Skoro godzi się na potencjalną katastrofę na poziomie 5%, musi zapewnić w budżecie projektu pieniądze lub czas na szybką wymianę tych kabli w razie wystąpienia problemu, tzw. Plan Awaryjny (Fall-back Plan).
+3. Akceptacja a eskalacja w górę. O ile Project Manager ma prawo samodzielnie akceptować ryzyka, które dotyczą przesunięcia zadania podrzędnego o dwa dni lub opóźnienia drobnego raportu dla klienta wewnętrznego, to nie wolno mu "zaakceptować w imieniu klienta" zepsucia krytycznego zabezpieczenia (Security) albo przekroczenia kontraktowej daty wejścia na rynek. Każda decyzja o akceptacji ryzyka, która przekracza twarde granice narzucone PM-owi przez Komitet Sterujący, nazywane mądrze (Risk Tolerance - Tolerancją na Ryzyko), musi być udokumentowana, sformułowana na piśmie i formalnie podpisana własnoręcznie przez Sponsora Projektu.
 
 
 ## Gdzie to się pojawia

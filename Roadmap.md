@@ -22,24 +22,31 @@ W miarę upływu czasu i zbierania feedbacku z rynku, roadmapa podlega regularne
 
 ## Przykład z projektu
 
-### Sytuacja
+### Przejście z "Harmonogramu" na komunikację "Wartością"
 
-Release aplikacji mobilnej musi wejść przed kampanią marketingową 1 października. Backend zależy od dostawcy płatności, QA potrzebuje regresji, a publikacja w sklepie może zająć kilka dni. „Roadmap” pokazuje, czy data jest realnym planem, czy tylko życzeniem w roadmapie.
+#### Krok 1: Harmonogram Ganta pomylony z Roadmapą (Zarządzanie Datami)
+1. Zarząd prosi Product Managera o prezentację "Roadmapy" nowego portalu B2B dla inwestorów.
+2. PM wyświetla na projektorze wykres Gantta z MS Project z 400 wierszami. 
+3. "Panowie, od 14 kwietnia do 22 kwietnia robimy tabelę w bazie danych. Od 23 kwietnia programujemy guziki. Szacuję koniec na 14 października".
+4. Zarząd po 5 minutach traci zainteresowanie, a Dział Sprzedaży wychodzi z krzykiem: "Dalej nie wiemy, kiedy możemy zacząć sprzedawać ten system klientom!". To był harmonogram (Delivery Plan), a nie Roadmapa.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Zmiana perspektywy z "Kodu" na "Funkcjonalności"
+1. PM zamyka Excela i wyciąga wirtualną tablicę (Miro/Mural). Buduje na niej trzy gigantyczne kolumny (Now / Next / Later – Teraz, Następnie, Później).
+2. Zamiast terminów technologicznych (np. "Migracja bazy SQL"), używa Języka Korzyści Biznesowych.
+3. Przypina kolorowe klocki:
+   - **Now (Q1):** Logowanie bez haseł (Biometria) oraz Szybki podgląd portfela dla Klientów VIP.
+   - **Next (Q2):** Moduł samodzielnego kupowania akcji bez dzwonienia do brokera.
+   - **Later (Q3/Q4):** Algorytmy sztucznej inteligencji podpowiadające inwestycje.
 
-1. PM układa kolejność prac i zależności między zespołami.
-2. Tech lead wskazuje zadania, których nie da się prowadzić równolegle.
-3. QA rezerwuje czas na regresję i poprawki po testach.
-4. Sponsor widzi, który termin jest buforem, a który punktem bez odwrotu.
+#### Krok 3: Narzędzie polityczne do zarządzania oczekiwaniami
+1. Miesiąc później do PM-a przychodzi dyrektor Sprzedaży: "Musimy natychmiast, w tym tygodniu dodać do aplikacji Czatbota, bo konkurencja to ma!".
+2. PM nie tłumaczy mu architekury. Włącza Roadmapę i mówi: "Popatrz, rozmawiamy teraz o okienku 'Now'. Jeśli przesunę Czatbota z 'Later' na 'Now', będę musiał wyrzucić z 'Now' wasz system do kupowania akcji. Klienci zaczną szybciej gadać z botem, ale wy nie zarobicie ani grosza przez pół roku na prowizjach. Decyduj, zamieniamy?".
+3. Dyrektor Sprzedaży natychmiast się wycofuje. Roadmapa posłużyła jako "Tarcza taktyczna".
 
-### Co to zmienia w pracy
-
-W praktyce hasło porządkuje czas: pokazuje zależności, zapas, kolejność prac i momenty, w których opóźnienie staje się widoczne. Dzięki temu plan nie jest tylko datą w prezentacji, ale narzędziem sterowania delivery.
-
-### Gdy tego zabraknie
-
-Bez tego projekt wygląda dobrze na osi czasu, ale opóźnia się przez zależności, których nikt nie nazwał na etapie planowania.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Unikanie twardych dat za wszelką cenę. Największym grzechem PM-a jest napisanie na Roadmapie: "Moduł Płatności - 14 Maja". Jeśli to napiszesz, dla sponsora jest to tzw. Wypisane Krwią zobowiązanie prawne. Jeśli wypuścisz to 16 Maja, projekt uchodzi za opóźniony. Doświadczony PM/PO tworzy Roadmapy używając okien kwartalnych ("Q2 2024") lub faz "H1 / H2" (First Half, Second Half of the year). To daje inżynierom miękki "Bufor lądowania" (Buffer), podczas gdy biznes otrzymuje kierunek strategiczny.
+2. Zmiana Roadmapy jako formalny proces. Roadmapa nie jest dokumentem w Wordzie u jednego PM-a. Jeśli w połowie Q2 biznes mówi "Zmieniły się priorytety, kasujemy moduł księgowy", nie wystarczy wymazać kwadracika z prezentacji. Taka zmiana wpływa na rekrutację (HR szukał księgowego analityka), na marketing (który kupił już billboardy) i na budżet. PM traktuje Roadmapę jak Konstytucję – można ją zmienić, ale tylko poprzez formalny komitet sterujący (Steering Committee), aby cała organizacja wiedziała o zmianie kursu.
+3. Budowanie Roadmapy Tematycznej (Theme-based). Nowoczesne zespoły odeszły od wypisywania "Funkcji" ("Dodamy przycisk", "Zrobimy nową listę rozwijaną"). Dobry PM układa mapę na podstawie tzw. Osi Tematycznych (Themes). Kwartał pierwszy nazywa się: "Zmniejszenie czasu logowania dla klientów starszych". W ramach tego Tematu, inżynierowie mogą wymyślić odcisk palca, rozpoznawanie twarzy, lub dużą klawiaturę. Temat (Theme) mówi Zarządowi "Dlaczego to robimy i jaką wartość budujemy", pozwalając programistom decydować "Jak to technicznie dowieźć" w swoim wewnętrznym harmonogramie (Delivery).
 
 
 ## Gdzie to się pojawia

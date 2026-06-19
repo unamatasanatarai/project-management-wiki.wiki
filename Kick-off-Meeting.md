@@ -29,24 +29,30 @@ Spotkanie kończy się sesją pytań i odpowiedzi oraz rozesłaniem podsumowania
 
 ## Przykład z projektu
 
-### Sytuacja
+### Start projektu wdrożenia ERP w międzynarodowej korporacji
 
-W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Kick-off Meeting” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+#### Krok 1: Wrzucenie ludzi do projektu "na maila"
+1. Dyrektor IT wysyła maila do zespołu z Polski, Niemiec i dostawcy z Indii: "Od jutra zaczynamy wdrożenie modułu HR. Załączam umowę. Do roboty".
+2. Po dwóch tygodniach dostawca pisze kod w technologii Java, mimo że w umowie wpisano .NET. Niemcy nie odpowiadają na maile, bo uważają, że to projekt polski. Polacy czekają na harmonogram od dostawcy, a dostawca czeka na wymagania od Polaków.
+3. Projekt konsumuje budżet, ale nikt nie wie, po co go właściwie robimy i kto ma decydujące słowo. Panuje całkowity chaos (Misalignment).
 
-### Jak to wygląda w praktyce
+#### Krok 2: Zatrzymanie prac i organizacja Kick-off Meeting
+1. Nowy Project Manager zatrzymuje prace. Wysyła oficjalne zaproszenie na dwugodzinne, obowiązkowe spotkanie o nazwie "Project Kick-off". 
+2. PM żąda obecności Głównego Sponsora, żeby "nadał rangę" projektowi.
+3. Spotkanie nie służy pisaniu kodu ani dyskusjom technicznym. Ma jeden cel: wyrównanie wiedzy (Alignment) i zdefiniowanie "Zasad Gry".
 
-1. PM wskazuje jednego właściciela decyzji po stronie klienta.
-2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
-3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
-4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+#### Krok 3: Agenda profesjonalnego Kick-offu
+1. PM prowadzi spotkanie według ścisłej agendy:
+   - **Cel Biznesowy (Why):** Sponsor przez 5 minut mówi, dlaczego wydajemy te miliony i co to zmieni w firmie.
+   - **Zakres (What):** PM jasno określa, co jest In-Scope, a co Out-of-Scope.
+   - **Role i Obowiązki (Who):** PM pokazuje diagram. "Zespołem polskim zarządza Anna. Akceptacji kodu z Indii dokonuje Thomas z Niemiec. Nikt nie kontaktuje się z biznesem bez wiedzy Anny".
+   - **Metodyka (How):** "Pracujemy w Scrumie. Mamy spotkania codziennie o 10:00 w Teams. Statusy wysyłam w piątki".
+2. Po Kick-offie każdy uczestnik wychodzi z jednym obrazem projektu w głowie. Zespół przestaje błądzić i zaczyna pracować.
 
-### Co to zmienia w pracy
-
-W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
-
-### Gdy tego zabraknie
-
-Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Sponsor jako otwierający spotkanie. Najgorszy Kick-off to taki, na którym PM czyta przez godzinę slajdy, a zespół patrzy w telefony. Dobry PM zawsze prosi Sponsora (np. Dyrektora, Prezesa), aby przez pierwsze 5 minut nakreślił potężną "Wizję" projektu. Autorytet sponsora ucisza wewnętrzne spory i zmusza zespoły do poważnego traktowania PM-a, który ten projekt prowadzi.
+2. Oddzielenie Kick-offu wewnętrznego od zewnętrznego (Internal vs External Kick-off). Częsty błąd to zaproszenie klienta od razu na start. PM w IT zawsze organizuje najpierw mały, wewnętrzny Kick-off ze swoim zespołem technicznym, aby wspólnie ustalić stanowisko, omówić ryzyka i zablokować ewentualne konflikty ("Pranie brudów w domu"). Dopiero przygotowany, zjednoczony front spotyka się na Zewnętrznym Kick-offie z klientem.
+3. Kick-off to podpisywanie społecznego kontraktu. Ostatnim slajdem powinny być zasady współpracy (Rules of Engagement). Np.: "Maile odpowiadamy w 24h", "Brak akceptacji dokumentu przez 3 dni oznacza jego automatyczne przyjęcie", "Problemy zgłaszamy od razu, nie ukrywamy ich do piątku". Kick-off to jedyny moment, w którym wszyscy przytakują głowami, co daje PM-owi mandat do późniejszego egzekwowania tych zasad.
 
 
 ## Gdzie to się pojawia

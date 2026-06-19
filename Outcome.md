@@ -29,24 +29,27 @@ Outcome wymaga pomiaru. Jeśli nie da się wskazać metryki lub obserwowalnej zm
 
 ## Przykład z projektu
 
-### Sytuacja
+### Pułapka perfekcyjnej aplikacji bez klientów
 
-Firma wymienia system obsługi zamówień, bo chce skrócić czas obsługi z 3 dni do 4 godzin. „Outcome” pomaga połączyć codzienną pracę zespołu z celem projektu, zakresem, ograniczeniami i kryteriami sukcesu.
+#### Krok 1: Sukces Wdrożenia vs. Porażka Biznesowa
+1. Zespół IT w banku dostaje gigantyczny budżet na stworzenie nowej, zaawansowanej aplikacji mobilnej dla segmentu "Kredytów Hipotecznych". 
+2. PM dowozi projekt w terminie, w budżecie (On-time, On-budget) i z pełnym zakresem zdefiniowanych funkcjonalności (Output). Wszyscy sobie gratulują, PM dostaje premię kwartalną.
+3. Mija sześć miesięcy. Aplikacja działa bezbłędnie (Zero Bugów), ale z analityki wynika, że zaciągnięto przez nią... zero kredytów hipotecznych, ponieważ formularz wymusza zrobienie 40 zdjęć dokumentów i klienci z frustracji po prostu idą do fizycznego oddziału porozmawiać z człowiekiem.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Uświadomienie sobie różnicy między Output a Outcome
+1. Sponsor ze strony Zarządu zwołuje zebranie i wściekły informuje: "Wyrzuciliśmy w błoto 10 milionów złotych. Nie obchodzi mnie, że aplikacja ma 10/10 w teście bezpieczeństwa (Output). Nikt z niej nie korzysta!".
+2. Project Manager staje przed lustrem i uświadamia sobie bolesną prawdę. Skupił się na dowozie oprogramowania (Output), a nie na wywołaniu zmiany w zachowaniu konsumenta (Outcome).
+3. Cel zapisany na początku projektu był zły: brzmiał "Zbudować nową aplikację" zamiast "Zwiększyć o 15% procent liczbę hipotek przyznanych kanałem zdalnym z pominięciem placówek". Gdyby tak brzmiał cel, nikt nie dopuściłby do projektowania zaporowych formularzy ze zdjęciami.
 
-1. Sponsor potwierdza cel biznesowy i miernik sukcesu.
-2. PM opisuje zakres, ograniczenia i założenia startowe.
-3. Zespół wie, jakie deliverables są potrzebne do osiągnięcia rezultatu.
-4. Zmiany są oceniane przez wpływ na cel, nie tylko przez łatwość wykonania.
+#### Krok 3: Restrukturyzacja prac pod konkretny Efekt
+1. Zespół wyrzuca na śmietnik "piękny design" i analizuje punkt po punkcie, gdzie uciekają klienci (Lejek konwersji). 
+2. Programiści skracają aplikację do trzech pól tekstowych i przycisku "Zadzwoń do eksperta", obcinając większość "wspaniałych" funkcjonalności (Feature Cut).
+3. Efekt wdrożenia jest paskudny wizualnie i mało skomplikowany (Słaby Output), ale aplikacja zaczyna generować 30 umów hipotecznych dziennie. Zmiana zachowania klienta (Zwiększenie sprzedaży o x%) to twardy i dowieziony **Outcome**.
 
-### Co to zmienia w pracy
-
-W praktyce hasło łączy codzienną pracę z celem projektu: zakresem, rezultatem, granicami i kryteriami sukcesu. Dzięki temu zespół nie myli dostarczenia artefaktu z osiągnięciem wartości biznesowej.
-
-### Gdy tego zabraknie
-
-Bez tego zespół dowozi aktywności, ale nikt nie potrafi powiedzieć, czy projekt poprawił wynik biznesowy.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Zasada "Użytkownik Cię oceni". Sukcesem projektu dla PM-a nie powinno być zamknięcie Jira Boarda, tylko wpływ na cyfry po stronie P&L (Profit and Loss). Najłatwiejszym sposobem do rozróżnienia tych pojęć jest zrozumienie procesu produkcji samochodu. Skonstruowanie fabryki, robotów i złożenie w niej 10 000 aut – to jest OUTPUT (Dowiezienie na plac wyrobu). Ale to, że klienci tym autem dojadą bezpiecznie na wakacje bez awarii, a firma odnotuje 20% wzrostu zadowolenia na rynku – to jest OUTCOME. PM, który kończy pracę na etapie fabryki i nie patrzy, jak produkt żyje na rynku, staje się PM-em administrującym porażką biznesową.
+2. Sprzedawanie Wartości, a nie Funkcjonalności. Kiedy PM rozmawia z Zarządem lub Sponsorem, zawsze powinien unikać technicznego "Outputowego" bełkotu. Kiedy Sponsor pyta na statusie "Co nam daje wdrożenie tego SSO (Single Sign On)?", tragiczny PM powie: "Łączy nam bazę tokenów Active Directory z aplikacją Webową" (Output/Feature). Genialny PM powie: "Użytkownicy w firmie nie będą musieli co rano resetować 3 haseł i zablokują z frustracji uderzania w HelpDesk, co skróci czas do rozpoczęcia właściwej pracy o 15 minut dziennie w całej korporacji" (Outcome). 
+3. Wymuszanie Mierników Zmiany (KPI dla Outcome). Jeżeli "Outcome" to pozytywny wpływ biznesowy (jak obniżenie kosztów, wzrost adopcji oprogramowania, spadek rotacji pracowników), to nie da się tego wdrożyć bez wpisania liczb. Każdy Project Manager zaczynając Charter Projektu musi żądać od sponsora odpowiedzi na pytanie: "Jak pan zmierzy za pół roku, czy to co zbudujemy odniosło sukces? Czym pan to zmierzy? Google Analyticsem? Excelem? Proszę podać twardą cyfrę (Baseline), z jakiego progu startujemy i dokąd w liczbach idziemy". Dopiero takie ramy uodparniają zespół przed tworzeniem rzeźb w kodzie dla samej sztuki programowania.
 
 
 ## Gdzie to się pojawia

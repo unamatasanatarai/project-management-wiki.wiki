@@ -30,24 +30,27 @@ Skuteczna mitygacja musi kosztować mniej niż potencjalne straty wywołane prze
 
 ## Przykład z projektu
 
-### Sytuacja
+### Zarządzanie ryzykiem braku serwerów przed testami wydajnościowymi
 
-Migracja danych ma ruszyć w piątek, ale próbny eksport pokazuje duplikaty klientów, puste numery NIP i brak zgód marketingowych w 12% rekordów. „Mitigation” pomaga nazwać, czy to jeszcze ryzyko, już problem, blocker, czy temat do eskalacji.
+#### Krok 1: Wpisanie zagrożenia na listę i wycena impaktu (Risk Identification)
+1. Zespół pracujący nad aplikacją medyczną dowiaduje się od dostawcy chmurowego, że od przyszłego miesiąca brakuje na rynku chipów i serwery z certyfikatem medycznym mogą być niedostępne.
+2. PM nie traktuje tego jako narzekania na korytarzu, tylko wpisuje formalny punkt do Rejestru Ryzyk (Risk Register): "Możliwy brak infrastruktury przed fazą testów we wrześniu". 
+3. PM określa szanse na Prawdopodobne (70%), a Wpływ jako Krytyczny (brak serwerów oznacza 100% stop projektu na nieokreślony czas).
 
-### Jak to wygląda w praktyce
+#### Krok 2: Opracowanie planu mitygacji (Mitigation Strategy)
+1. Ponieważ ryzyko jest krytyczne, PM nie może go ani zignorować, ani po prostu zaakceptować. Próbuje "Mitygować", czyli je zmniejszyć lub wyeliminować.
+2. PM zaprasza Głównego Architekta i wymyśla plan **Redukcji (Reduce)**: "Wykupmy z miesięcznym wyprzedzeniem rezerwację trzech serwerów, zanim skończą się w hurtowni chmurowej. Będzie to kosztować dodatkowe 10 000 zł".
+3. Równocześnie PM wprowadza drugie działanie łagodzące, czyli **Plan Awaryjny (Contingency Plan)**: "Jeśli serwerów mimo to zabraknie, wdrożymy sztuczne środowisko testowe (tzw. Mocki) na zwykłych serwerach domowych za 500 zł, żeby programiści mogli testować logikę biznesową, omijając wąskie gardło aż do grudnia".
 
-1. PM wpisuje temat do RAID logu albo risk register z konkretnym ownerem.
-2. Zespół określa wpływ na termin, koszt i jakość danych.
-3. Ustalany jest trigger eskalacji, np. próg błędnych rekordów.
-4. Plan reakcji trafia do statusu, a nie zostaje w rozmowie na Slacku.
+#### Krok 3: Udowodnienie rentowności (Cost-Benefit Analysis) przed Sponsorem
+1. PM na Komitecie Sterującym (Steering Committee) pokazuje problem i prosi Sponsora o 10 000 zł z budżetu awaryjnego.
+2. Sponsor pyta, po co wydawać te pieniądze. PM wyciąga liczby: "Jeśli staniemy na 3 miesiące z powodu braku serwerów, zapłacimy zespołowi 400 000 zł pensji za bezczynność". 
+3. Sponsor bez mrugnięcia okiem zatwierdza 10 000 zł na wcześniejszy wykup maszyn. Ryzyko zostało w dużej mierze "Zmitygowane" przed wystąpieniem.
 
-### Co to zmienia w pracy
-
-W praktyce hasło pomaga odróżnić potencjalne zagrożenie od problemu, który już boli projekt. Dobre użycie oznacza ownera, trigger eskalacji, plan reakcji i jasny wpływ na termin, koszt albo zakres.
-
-### Gdy tego zabraknie
-
-Bez tego zespół długo „monitoruje sytuację”, aż temat blokuje testy, start produkcyjny albo relację z klientem.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Mitygacja to ubezpieczenie, a nie wydatek. Młodzi PM-owie boją się prosić o budżet na plan B, bo wydaje im się, że zawyżają koszty projektu. Mitygacja to "Premium" (składka) za ubezpieczenie. W biznesie płaci się za redukowanie szans na katastrofę. Dobry PM idzie do biznesu z prostym matematycznym równaniem ("Proszę o 5k, żeby uniknąć strat na 100k"), dzięki czemu z "tego co przynosi problemy", staje się "managerem kontrolującym wydatki firmy".
+2. Cykliczny przegląd mitygacji. Najgorsze co można zrobić, to zapisać świetny plan mitygacji na początku projektu na spotkaniu Kick-off i schować go do pliku Excel. Ryzyka w IT zmieniają się co tydzień. To, że wymyśliliśmy w marcu wykupienie serwerów, w maju może być już niemożliwe. PM musi mieć status "Risk Review" przynajmniej raz w miesiącu, a w metodykach zwinnych wpisany jest jako stały element w Retrospektywach (Sprint Retro).
+3. Wybór odpowiedniej broni (Rodzaje Mitygacji). PM musi rozróżniać, że Mitigation to pojęcie - parasol. Do wyboru ma zawsze kilka zagrań w szachy: może Uniknąć problemu z serwerami wycinając testy u tego dostawcy z zakresu (Avoid), Przenieść problem kupując gotowy certyfikowany program (Transfer), Zredukować skutki kupując środowisko domowe (Reduce), lub brutalnie Zaakceptować ewentualne 400 tys. strat (Accept). Sztuką nie jest wybranie czegokolwiek, sztuką jest wybranie strategii, na którą obecnie stać firmę.
 
 
 ## Gdzie to się pojawia

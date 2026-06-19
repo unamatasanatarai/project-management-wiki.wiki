@@ -30,24 +30,29 @@ W projektach fixed price deliverables często są powiązane z płatnościami i 
 
 ## Przykład z projektu
 
-### Sytuacja
+### Zamykanie etapu "Analizy" przed rozpoczęciem programowania
 
-Firma wymienia system obsługi zamówień, bo chce skrócić czas obsługi z 3 dni do 4 godzin. „Deliverable” pomaga połączyć codzienną pracę zespołu z celem projektu, zakresem, ograniczeniami i kryteriami sukcesu.
+#### Krok 1: Definicja niejasnego celu
+1. PM zarządza budową nowej aplikacji. Pierwszy miesiąc to tzw. "Faza Analizy Wymagań".
+2. Po 4 tygodniach sponsor pyta analityka: "Skończyliście analizę?". Analityk odpowiada: "Tak, dużo rozmawialiśmy z biznesem, procesy są już dość jasne, można kodować".
+3. Taka odpowiedź jest bezużyteczna biznesowo, ponieważ faza nie wygenerowała żadnego weryfikowalnego "Deliverable" (rezultatu).
 
-### Jak to wygląda w praktyce
+#### Krok 2: Ustalenie twardych produktów prac (Deliverables)
+1. PM zmusza zespół do zdefiniowania "Co konkretnie ma wyjść z tej fazy?".
+2. Wpisują do harmonogramu (WBS), że produktem fazy Analizy są 3 konkretne "Deliverables": 
+   - D1: Dokument Specyfikacji Wymagań (BRD) liczący minimum 30 stron.
+   - D2: Interaktywny prototyp aplikacji (Makiety UX w narzędziu Figma).
+   - D3: Zatwierdzony Log Architektury (Architecture Decision Log).
 
-1. Sponsor potwierdza cel biznesowy i miernik sukcesu.
-2. PM opisuje zakres, ograniczenia i założenia startowe.
-3. Zespół wie, jakie deliverables są potrzebne do osiągnięcia rezultatu.
-4. Zmiany są oceniane przez wpływ na cel, nie tylko przez łatwość wykonania.
+#### Krok 3: Weryfikacja i Akceptacja (Sign-off)
+1. Faza kończy się nie wtedy, gdy "minie miesiąc" albo "zespół jest zmęczony analizą".
+2. Faza kończy się wyłącznie wtedy, gdy Klient otrzymuje fizycznie te 3 "Deliverables", czyta je i podpisuje formalny protokół odbioru (Sign-off).
+3. To chroni zespół, bo jeśli w trakcie kodowania Klient powie "Ale ja chciałem inny przycisk", PM wyciąga Deliverable D2 (Makiety) i mówi: "To zostało zaakceptowane".
 
-### Co to zmienia w pracy
-
-W praktyce hasło łączy codzienną pracę z celem projektu: zakresem, rezultatem, granicami i kryteriami sukcesu. Dzięki temu zespół nie myli dostarczenia artefaktu z osiągnięciem wartości biznesowej.
-
-### Gdy tego zabraknie
-
-Bez tego zespół dowozi aktywności, ale nikt nie potrafi powiedzieć, czy projekt poprawił wynik biznesowy.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Stosowanie zasady "Noun vs Verb" (Rzeczownik zamiast czasownika). W harmonogramie nie wpisujemy zadań jako "Projektowanie Bazy Danych" (to jest czynność). Wpisujemy "Projekt Bazy Danych" (Schemat ERD) – to jest fizyczny, mierzalny Deliverable.
+2. Wiązanie fakturowania z Deliverables (Milestone Billing). Klient nie powinien płacić za to, że 5 programistów przepracowało u niego miesiąc (jeśli nie jest to czysty wynajem ciał - T&M). Powinien płacić za dostarczenie konkretnego modułu oprogramowania (Release).
+3. Przypisywanie kryteriów akceptacji do każdego Deliverable. Jeśli PM obiecuje dostarczyć "Podręcznik Użytkownika", musi zdefiniować: W jakim formacie (PDF/Wiki)? Jak długi? Czy musi zawierać screeny? W przeciwnym razie klient może go odrzucić, domagając się interaktywnego kursu wideo.
 
 
 ## Gdzie to się pojawia

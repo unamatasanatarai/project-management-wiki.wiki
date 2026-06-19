@@ -22,24 +22,32 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Wdrażanie nowego systemu CRM w dziale sprzedaży
 
-Zarząd firmy usługowej rozważa zakup platformy, outsourcing procesu albo budowę własnego narzędzia. Każda opcja ma inny koszt, wpływ na ludzi, ryzyko prawne i czas wdrożenia. „ADKAR” pomaga podjąć decyzję, która nie kończy się na wyborze technologii.
+#### A — Awareness (Świadomość)
+1. Zorganizuj spotkanie całego działu sprzedaży, aby otwarcie omówić powody zmiany (np. "Obecny system powoduje stratę 2 godzin dziennie na ręczne wprowadzanie danych").
+2. Przedstaw konkretne dane rynkowe pokazujące, jak konkurencja przyspieszyła po zmianie technologii.
 
-### Jak to wygląda w praktyce
+#### D — Desire (Pragnienie)
+1. Przeprowadź spotkania 1:1 z kluczowymi handlowcami, aby pokazać im osobiste korzyści ("Z nowym systemem twoje prowizje wzrosną, bo łatwiej zamkniesz leady").
+2. Mianuj wczesnych ambasadorów zmiany (tzw. "change champions"), którzy swoimi wynikami zachęcą resztę zespołu do korzystania z systemu.
 
-1. Zespół opisuje opcje i kryteria decyzji.
-2. Prawny lub compliance wskazuje ograniczenia i wymagane zgody.
-3. Liderzy operacyjni oceniają wpływ na proces oraz ludzi.
-4. Decyzja dostaje plan wdrożenia, mierniki i właściciela.
+#### K — Knowledge (Wiedza)
+1. Udostępnij krótkie, interaktywne szkolenia e-learningowe z najważniejszych funkcji (np. jak wygenerować ofertę).
+2. Przygotuj czytelną ściągę (One-Pager) z najważniejszymi skrótami klawiszowymi i procesami na pierwsze dni pracy.
 
-### Co to zmienia w pracy
+#### A — Ability (Umiejętność)
+1. Zaprojektuj okres próbny, w którym handlowcy realizują prawdziwe procesy sprzedażowe w środowisku testowym (Sandbox).
+2. Zapewnij dedykowane wsparcie (tzw. "Floor Walkerów" lub dedykowany kanał na Slacku), którzy na bieżąco pomagają przy pierwszych zacięciach.
 
-W praktyce hasło pomaga podjąć decyzję organizacyjną z pełnym kontekstem: cel, ograniczenia prawne, wpływ na ludzi, koszt i sposób wdrożenia. Dzięki temu strategia nie kończy się na wyborze narzędzia.
+#### R — Reinforcement (Utrwalenie)
+1. Wprowadź grywalizację — nagradzaj pracowników, którzy w pierwszym miesiącu poprawnie zmigrują 100% swoich klientów do nowego CRM.
+2. Zintegruj nowe zachowania w oficjalne procesy ocen pracowniczych, upewniając się, że nie ma powrotu do starego systemu (wyłączenie go).
 
-### Gdy tego zabraknie
-
-Bez tego organizacja może kupić narzędzie, ale nie zmienić procesu, odpowiedzialności ani sposobu mierzenia efektu.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Wykorzystanie ADKAR jako check-listy przed każdym etapem wdrożenia, upewniając się, że nie przeskakuje od razu do szkoleń (Knowledge) pomijając budowanie potrzeby (Awareness).
+2. Identyfikacja "wąskiego gardła" u opornych pracowników — sprawdzenie, na której konkretnie literze (np. Desire vs Ability) pracownik się blokuje.
+3. Ścisła współpraca z działem HR i komunikacji wewnętrznej w celu stworzenia skutecznego planu zarządzania zmianą.
 
 
 ## Gdzie to się pojawia

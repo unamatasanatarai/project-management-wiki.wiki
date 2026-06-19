@@ -16,17 +16,15 @@ W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo oc
 
 ## Jak to działa w praktyce
 
-Najpierw trzeba ustalić, w jakim procesie lub decyzji pojawia się SCAMPER. Potem zespół doprecyzowuje, jakie dane, kryteria, narzędzia lub odpowiedzialności są potrzebne, żeby użyć tego pojęcia świadomie, a nie tylko jako modnego skrótu.
+W praktyce SCAMPER wykorzystuje się podczas warsztatów kreatywnych (brainstormingu) lub spotkań typu problem-solving, gdy zespół utknął w martwym punkcie, szuka optymalizacji procesu lub pomysłu na nową funkcjonalność.
 
-Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checklistę, kryterium wyboru, element briefu, metrykę, prompt, wymaganie albo decyzję projektową. Wtedy SCAMPER staje się narzędziem pracy, a nie ozdobnym terminem w prezentacji.
+Działanie sprowadza się do trzech kroków:
+
+1. Zdefiniowanie problemu: Project Manager lub facylitator określa wyzwanie (np. zbyt drogi proces, brak materiałów od klienta, niska konwersja produktu).
+2. Zastosowanie 7 perspektyw: Zespół przechodzi po kolei przez każdą literę akronimu (Substitute, Combine, Adapt, Modify, Put to another use, Eliminate, Reverse), zadając pytania wymuszające nieszablonowe spojrzenie na problem (np. "Co możemy wyeliminować, aby przyspieszyć pracę?").
+3. Przełożenie na akcje: Wygenerowane pomysły są oceniane pod kątem wykonalności, a wybrane rozwiązania trafiają do backlogu jako konkretne zadania, zmiany w procedurach projektowych lub nowe wymagania dla produktu.
 
 ## Przykład z projektu
-
-### Warsztat projektowy
-
-Zespół przygotowuje inicjatywę związaną z obszarem: Marketing i Reklama. Podczas warsztatu pojawia się pojęcie SCAMPER, bo pomaga nazwać ważny element rozwiązania lub ryzyka. PM, lider biznesowy albo właściciel produktu zapisuje je w dokumentacji i doprecyzowuje, jak wpływa na zakres, decyzje oraz sposób mierzenia efektów.
-
-Dzięki temu uczestnicy spotkania mają wspólny język. Łatwiej ustalić, czy temat wymaga osobnej analizy, dodatkowych danych, konsultacji technicznej, decyzji zakupowej albo testu w małej skali.
 
 ### Klient opóźnia dostarczenie materiałów
 
@@ -75,22 +73,23 @@ Dzięki temu uczestnicy spotkania mają wspólny język. Łatwiej ustalić, czy 
 
 ## Gdzie to się pojawia
 
-* Warsztaty strategiczne, produktowe, sprzedażowe lub techniczne.
-* Dokumentacja wymagań, briefy, notatki projektowe i materiały decyzyjne.
-* Rozmowy z klientem, zespołem delivery, marketingiem, sprzedażą albo IT.
-* Ocena ryzyk, kosztów, wartości biznesowej i jakości rezultatów.
+* Warsztaty kreatywne (ideation) i sesje burzy mózgów przy projektowaniu nowych produktów, usług lub kampanii marketingowych.
+* Spotkania typu problem-solving i retrospektywy (np. podczas szukania wyjścia z impasu projektowego lub usprawniania niewydolnych procesów).
+* Faza Product Discovery oraz planowanie mapy drogowej (roadmapy) w celu znalezienia przewagi rynkowej.
+* Analiza i optymalizacja procesów wewnątrz zespołu delivery (np. poszukiwanie metod na skrócenie czasu dostarczania wartości lub ominięcie blokerów).
 
 ## Powiązania
 
-* [SPIN](SPIN) - powiązane pojęcie z tego samego obszaru: Marketing i Reklama.
-* [Kwiat lotosu](Kwiat-lotosu) - powiązane pojęcie z tego samego obszaru: Marketing i Reklama.
-* [AIDA](AIDA) - powiązane pojęcie z tego samego obszaru: Marketing i Reklama.
-* [PAS](PAS) - powiązane pojęcie z tego samego obszaru: Marketing i Reklama.
-* [KPI](KPI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
-* [ROI](ROI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
+* [SPIN](SPIN)
+* [Kwiat lotosu](Kwiat-lotosu)
+* [AIDA](AIDA)
+* [PAS](PAS)
+* [KPI](KPI)
+* [ROI](ROI)
 
 ## Typowe błędy / nieporozumienia
 
-* **Używanie skrótu bez wspólnej definicji.** Ten sam termin może znaczyć coś innego dla sprzedaży, IT, marketingu i zarządu, dlatego warto dopisać roboczą interpretację w dokumentacji projektu.
-* **Traktowanie pojęcia jako celu samego w sobie.** SCAMPER ma pomagać w decyzjach lub pracy operacyjnej, a nie zastępować analizę problemu, danych i odpowiedzialności.
-* **Brak przełożenia na działanie.** Jeśli po użyciu pojęcia nie wiadomo, kto co robi dalej, termin nie spełnił swojej funkcji.
+* **Zmuszanie zespołu do użycia każdej litery.** Próba wymyślania rozwiązań dla wszystkich 7 kategorii na siłę. Jeśli w danym problemie projektowym np. krok *Reverse* nie przynosi sensownych wniosków, należy go pominąć, zamiast frustrować uczestników spotkania.
+* **Brak weryfikacji wykonalności (sztuka dla sztuki).** Zakończenie pracy wyłącznie na wygenerowaniu pomysłów. Po użyciu SCAMPER niezbędny jest etap priorytetyzacji (np. matrycą Effort/Impact), aby odsiać pomysły nierealne w obecnym budżecie lub czasie.
+* **Traktowanie metody jako sztywnej checklisty.** Skupienie zespołu na odhaczaniu kolejnych liter akronimu zamiast na celu spotkania. SCAMPER to wyzwalacz kreatywności i innego spojrzenia na problem, a nie procedura audytowa.
+* **Brak przełożenia na Action Items.** Kończenie warsztatu ze stosem pomysłów na tablicy, bez przypisania konkretnych zadań (wymagań, zmian w procesie) do konkretnych osób i terminów.

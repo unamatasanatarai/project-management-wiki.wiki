@@ -33,24 +33,27 @@ Dobry QA angażuje się wcześnie. Jeśli tester widzi wymaganie dopiero po impl
 
 ## Przykład z projektu
 
-### Sytuacja
+### Od "klikacza na końcu" do "strażnika jakości od pierwszego dnia"
 
-W projekcie platformy self-service jest kilkanaście osób: biznes, UX, backend, frontend, QA, architektura, security i klient. „QA / Tester” nie oznacza tytułu na slajdzie, tylko zestaw decyzji, odpowiedzialności i momentów, w których ta rola musi być dostępna.
+#### Krok 1: Wypuszczanie bubli i obwinianie "ostatniego w łańcuchu"
+1. Firma tworzy aplikację bankową. Architekt wymyśla system, programiści piszą kod przez 3 miesiące, a na sam koniec (na tydzień przed wdrożeniem) zrzucają oprogramowanie na biurko osoby o tytule **QA (Quality Assurance) / Tester**.
+2. "Tester ma to po prostu przeklikać i dać zielone światło". Tester odpala formularz przelewu. Wpisuje "minus 100 zł" w pole kwoty. System natychmiast się zawiesza i psuje bazę danych. 
+3. Tester blokuje wdrożenie (Go-Live). Zarząd krzyczy na Testera: "Przez ciebie mamy opóźnienie!". Programiści muszą przepisać połowę architektury, bo nikt nie pomyślał o walidacji znaków ujemnych. Projekt traci miesiąc.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Wprowadzenie QA (Quality Assurance) do fazy Wymagań (Shift-Left Testing)
+1. Project Manager zmienia podejście z "Testowania na końcu (Quality Control)" na "Zapewnienie Jakości od początku (Quality Assurance)". Zaczyna zapraszać Testera (QA) już na pierwsze spotkania z Klientem, zanim programiści napiszą bodaj linijkę kodu.
+2. Gdy Analityk Biznesowy pisze wymaganie: "Użytkownik może zrobić przelew", Tester QA podnosi rękę na spotkaniu: "A co, jeśli użytkownik jest zablokowany przez komornika? A co jeśli wpisze literę A zamiast kwoty? A co jeśli zrobi przelew w niedzielę o 23:59 w sylwestra?".
+3. Analityk natychmiast uzupełnia dokumentację o przypadki brzegowe (Edge Cases), a programiści od razu piszą kod uwzględniający te pułapki. 
 
-1. Rola ma przypisany obszar odpowiedzialności w RACI.
-2. Zespół wie, które decyzje ta osoba może podjąć samodzielnie.
-3. Plan uwzględnia dostępność, zastępstwo i momenty akceptacji.
-4. Eskalacje trafiają do właściciela decyzji, a nie do „całego zespołu”.
+#### Krok 3: Zautomatyzowanie rutyny i eksploracyjne psujące klikanie
+1. Tester QA, zamiast w kółko ręcznie wpisywać "hasło123" przy każdym nowym wydaniu oprogramowania, pisze prosty skrypt automatyczny (Testy Automatyczne). System sam w nocy przeklikuje logowanie 1000 razy na różnych przeglądarkach.
+2. Mając darmowy czas w dzień, QA skupia się na tzw. Testach Eksploracyjnych (Exploratory Testing) – celowo wchodzi w oprogramowanie jak haker i próbuje je zepsuć, szukając nielogicznych dziur w procesie biznesowym ("Co się stanie, jak cofnę przeglądarkę po opłaceniu koszyka?").
+3. Aplikacja bankowa zostaje wdrożona w terminie. Użytkownicy nie potrafią zepsuć systemu, bo QA przewidział ich zachowania pół roku wcześniej.
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia stanowisko w odpowiedzialność: wiadomo, jakie decyzje należą do tej roli, kiedy jest potrzebna i gdzie kończy się jej mandat. Bez tego projekt ma ludzi, ale nie ma właścicieli decyzji.
-
-### Gdy tego zabraknie
-
-Bez tego praca wygląda na obsadzoną, ale decyzje krążą między ludźmi i blokują delivery.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Różnica między QC (Quality Control) a QA (Quality Assurance). Podstawowym błędem niedoświadczonych PM-ów jest mylenie tych ról. "Tester (QC)" to rzemieślnik na taśmie produkcyjnej, który uderza młotkiem w produkt, gdy ten zjedzie z taśmy, żeby sprawdzić, czy się nie rozpadnie. "QA (Quality Assurance)" to inżynier procesu, który stoi na początku taśmy i tak projektuje maszynę (np. wymuszając testy jednostkowe, procesy Review Code), żeby wadliwy produkt w ogóle na taśmie nie powstał. Jeśli twój zespół "znajduje bugi na samym końcu", to nie masz QA – masz jedynie Testerów.
+2. Szanuj "Prawo Veta" dla roli QA. W toksycznych kulturach korporacyjnych (tzw. Delivery Culture) programiści lub dyrektorzy wywierają presję na Testerach: "Dobra, wpisz w Excelu, że ten bug jest Mało Ważny (Minor), musimy to wypuścić dla prezesa dzisiaj". Dobry PM chroni obiektywizm Testera jak niepodległości. QA musi mieć absolutne "Prawo Veta" (Go/No-Go Decision). Jeśli QA mówi: "Ten błąd w koszyku powoduje ryzyko utraty pieniędzy", PM twardo blokuje wydanie (Release), ucinając presję zarządu, opierając się na rekomendacji jakościowej inżyniera.
+3. Planowanie środowisk Testowych. Jedną z najczęstszych przyczyn awarii harmonogramów jest sytuacja, gdzie masz w z zespołem świetnego Testera, ale nie ma on "gdzie" testować. PM ma obowiązek zagwarantować tzw. Środowiska Testowe (np. serwer UAT, środowisko QA), które są dokładnym odbiciem serwera Produkcyjnego, na którym klient używa aplikacji. Jeśli zmusisz QA do testowania aplikacji na "komputerze programisty" albo, o zgrozo, na "żywym systemie", twoje testy są bezwartościowe i klient natychmiast znajdzie usterki po wdrożeniu.
 
 
 ## Gdzie to się pojawia

@@ -24,24 +24,28 @@ Model governance projektuje się przed startem prac i opisuje w dokumencie (np. 
 
 ## Przykład z projektu
 
-### Sytuacja
+### Wdrożenie globalnego systemu ERP i "Rozmyta Odpowiedzialność"
 
-W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Governance Model” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+#### Krok 1: "Niech każdy robi swoje" i paraliż decyzyjny
+1. Globalna firma (10 krajów) wdraża nowy system finansowy. W każdym kraju wybrano lidera projektu. Projekt ma "Kick-off", zespół dostaje budżet i każdy rozchodzi się do pracy.
+2. Po 2 miesiącach wychodzi problem: Hiszpania chce procesować faktury w 3 dni, a Niemcy chcą procesu w 1 dzień. Nie potrafią się dogadać. Spotykają się ze sobą kilkukrotnie w gronie 15 osób, ale z żadnego spotkania nie wynika decyzja, bo nikt nie chce "ustąpić". 
+3. Projekt wisi, koszty rosną, a developerzy nie mają czego programować. To klasyczny brak tzw. "Governance" (Nadzoru).
 
-### Jak to wygląda w praktyce
+#### Krok 2: Ustanowienie Modelu Zarządzania (Governance Model)
+1. Do akcji wchodzi Program Manager. Przerywa prace i narzuca twardy dokument: **Governance Model**.
+2. W modelu określa 3 piętra władzy (Warstwy):
+   - **Poziom 1 (Operacyjny - Project Team):** Spotykają się co tydzień. Mają mandat na układanie przycisków w aplikacji i rozwiązywanie bugów.
+   - **Poziom 2 (Taktyczny - Change Advisory Board / PMO):** Spotykają się co miesiąc. Rozstrzygają, czy dany kraj dostanie swoją "własną customizację" czy ma się podporządkować standardowi.
+   - **Poziom 3 (Strategiczny - Steering Committee / Zarząd):** Spotykają się co kwartał. Akceptują zwiększenie budżetu o miliony i rozwiązują spory na poziomie CEO krajów. 
 
-1. PM wskazuje jednego właściciela decyzji po stronie klienta.
-2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
-3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
-4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+#### Krok 3: Przepchnięcie decyzji na właściwym piętrze
+1. Konflikt Hiszpania vs Niemcy uderza w ramy "Governance". Grupa operacyjna (Poziom 1) zgłasza: "Nie umiemy się dogadać, to wchodzi w ramy zmian procesu na cały kraj". 
+2. Temat eskalowany jest na Poziom 2 (Taktyczny). Przedstawiciele biznesu decydują o ujednoliceniu procesu (Głosowanie większościowe zawarte w strukturze). Niemcy muszą ustąpić, bo taka jest wola "Governance Board". Decyzja zapada w 2 godziny zamiast po 3 miesiącach kłótni.
 
-### Co to zmienia w pracy
-
-W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
-
-### Gdy tego zabraknie
-
-Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Powiązanie z RACI Matrix. "Governance" to filozofia. PM zamienia filozofię na arkusz, w którym wprost wpisuje, kto "Odpowiada za decyzję (A)", a kto jest tylko "Informowany (I)". Model Governance jest warty tyle, ile egzekwowanie przez PM-a ról na spotkaniach.
+2. Zmniejszanie liczby osób decyzyjnych. Częstym błędem korporacji jest wpisywanie do "Komitetu Sterującego" 20 osób (bo nikt nie chciał czuć się pominięty). 20 osób nigdy nic nie ustali. Twardy Governance Model ogranicza decyzyjnych "Sponsorów" do maksymalnie 3-5 osób, z wyraźnie zapisanym mandatem "Kto ma weto".
+3. Rytm spotkań (Cadence). Model nie działa bez kalendarza. PM wysyła z góry "cykliczne spotkania" (np. SteerCo w każdy ostatni czwartek kwartału). Bez tych żelaznych dat w kalendarzach zapracowanych dyrektorów próba zebrania zarządu na spotkanie decyzyjne i przepchnięcie ważnej zmiany do projektu zazwyczaj zajmuje tygodnie.
 
 
 ## Gdzie to się pojawia

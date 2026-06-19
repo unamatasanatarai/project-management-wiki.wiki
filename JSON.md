@@ -22,24 +22,28 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Połączenie zewnętrznej porównywarki ubezpieczeń z systemem banku
 
-Portal klienta ma wysłać zamówienie do ERP, pobrać status płatności i pokazać klientowi numer przesyłki. Na demo wszystko można zasymulować, ale produkcja wymaga formatów danych, obsługi błędów, limitów i monitoringu. „JSON” pokazuje, który element techniczny trzeba doprecyzować.
+#### Krok 1: Niezgodność formatów w starym systemie
+1. Bank wdraża nowoczesną porównywarkę ubezpieczeń, ale rdzeń systemu działa na starych serwerach używających "ciężkich" plików XML. 
+2. Próba przesłania danych o polisie z nowej aplikacji mobilnej do serwera kończy się timeoutami. Pliki XML zajmują dużo miejsca, aplikacja zużywa cały pakiet danych komórkowych klienta.
+3. Architekt zarządza: "Zmieniamy format wymiany danych z XML na nowoczesny JSON. Backend musi wystawić nowe API REST-owe".
 
-### Jak to wygląda w praktyce
+#### Krok 2: Ustalenie kontraktu w formacie JSON
+1. Zespoły Frontendu i Backendu siadają do napisania tzw. "Kontraktu". Ustalają, jak dokładnie będzie wyglądała struktura wiadomości w formacie JSON (JavaScript Object Notation).
+2. Ustalają, że informacja wysyłana z telefonu (Request) będzie wyglądać jak prosty tekst z nawiasami: 
+`{ "imie": "Jan", "nazwisko": "Kowalski", "wiek": 35 }`.
+3. To jest właśnie siła JSONa - jest w 100% czytelny dla maszyny (programiści mogą łatwo wyciągać z niego zmienne), ale jednocześnie bardzo czytelny dla PM-ów i analityków.
 
-1. Architekt zapisuje kontrakt techniczny albo diagram przepływu danych.
-2. Developerzy uzgadniają formaty, kody błędów i retry.
-3. QA testuje przypadki brzegowe, a nie tylko ścieżkę szczęśliwą.
-4. DevOps dodaje monitoring, logi i alerty dla produkcji.
+#### Krok 3: Analiza logów bez umiejętności programowania
+1. Zespół wdraża zmianę. Aplikacja przyspiesza trzykrotnie. Klienci są zadowoleni.
+2. Na UAT tester zgłasza defekt: "Dla klientów poniżej 18 roku życia system się zawiesza".
+3. PM (nawet bez biegłości w kodowaniu) prosi o logi. Dostrzega wpis wysłany z telefonu klienta w formacie JSON: `{ "imie": "Ania", "wiek": "brak_danych" }`. PM od razu widzi, że słowo w miejscu wieku zepsuło kalkulator na serwerze i tworzy proste zadanie dla zespołu: "Dodać walidację wieku w formularzu na Frontendzie".
 
-### Co to zmienia w pracy
-
-W praktyce hasło przekłada technologię na kontrakt pracy: dane wejściowe, format, błędy, limity, bezpieczeństwo i odpowiedzialność systemów. Dzięki temu rozwiązanie jest możliwe do utrzymania, a nie tylko do pokazania w demo.
-
-### Gdy tego zabraknie
-
-Bez tego integracja działa w prezentacji, ale na produkcji zaczyna gubić dane, ukrywać błędy albo wymagać ręcznego ratowania.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Zrozumienie potęgi "Kontraktu API". JSON jest językiem integracji. PM techniczny, prosząc zespół o "Integrację systemu A i B", musi dążyć do stworzenia specyfikacji na piśmie (np. z użyciem Swaggera), w której deweloperzy zdefiniują przykładowe JSON-y wchodzące i wychodzące. Integracje oparte o pliki płaskie (np. CSV rzucane na FTP) są zawsze bardziej problematyczne niż komunikacja oparta o ustandaryzowanego JSONa.
+2. "Wielkość" payloadu. Czasem PM oczekuje, że "Aplikacja natychmiast wygeneruje listę 10 000 klientów z całą historią". Zespół odpowiada: "Zrobimy to, ale Payload (czyli objętość JSON-a) będzie miał 50 Megabajtów. To zatnie telefon". PM musi wiedzieć, że JSON mimo swej lekkości rośnie przy gigantycznych ilościach danych i czasem biznes musi zgodzić się na opcję paginacji (Stronicowanie), zamiast żądać pobierania całych baz.
+3. Wyłapywanie braków w typach danych. Jako format, JSON wymaga dyscypliny w typach (String, Integer, Boolean). Poważne błędy rodzą się, gdy system A wysyła wiek jako liczbę `35`, a po przebudowie wysyła jako tekst `"35"`. Dla biznesu to bez różnicy, a dla serwera kończy się to błędem HTTP 500 (Błąd krytyczny). Dobry PM w takich transformacjach technologicznych zawsze kładzie ogromny nacisk na dokładne testy integracyjne, które sprawdzają właśnie formatowanie JSON-ów.
 
 
 ## Gdzie to się pojawia

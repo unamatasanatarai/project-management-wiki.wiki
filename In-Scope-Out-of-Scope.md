@@ -32,24 +32,27 @@ Out of Scope nie oznacza, że temat nigdy nie zostanie zrobiony. Oznacza, że ni
 
 ## Przykład z projektu
 
-### Sytuacja
+### Wdrażanie portalu pracowniczego i nierealne oczekiwania działu HR
 
-Klient zamawia portal self-service i mówi: „użytkownik ma widzieć swoje dokumenty”. Dopiero po analizie wychodzi, że dla finansów są to faktury, dla prawnego umowy, a dla supportu załączniki do zgłoszeń. „In Scope / Out of Scope” pomaga przełożyć tę niejasność na zakres, który da się zaprojektować, zbudować i odebrać.
+#### Krok 1: Zapisanie wymagań bez zdefiniowania granic (Brak Out-of-Scope)
+1. PM zbiera wymagania do stworzenia Intranetu dla 500 pracowników. Zapisuje w Scope (Zakresie): "Stworzenie bazy wiedzy, katalogu pracowników i systemu do składania wniosków urlopowych".
+2. Kontrakt zostaje podpisany na 200 tysięcy PLN. Prace ruszają.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Uderzenie w niezdefiniowane granice (Scope Creep)
+1. W połowie prac dział HR dzwoni do PM-a: "Super, że macie te wnioski urlopowe. A kiedy dorobicie system do obliczania ekwiwalentu za urlop z integracją z systemem kadrowym SAP?".
+2. PM odpowiada: "Tego nie było w umowie!". 
+3. HR oburzony krzyczy: "Przecież napisaliście 'System do urlopów'! Płacenie za nie to integralna część urlopów! To jest In Scope!". Zaczyna się walka o to, co biznes "miał na myśli", a co PM "wycenił".
 
-1. BA zapisuje konkretny element backlogu zamiast ogólnej potrzeby klienta.
-2. PO dopisuje kryteria akceptacji i przypadki brzegowe.
-3. QA na tej podstawie tworzy scenariusze testowe.
-4. PM widzi, czy temat zmienia zakres release’u albo wymaga CR-u.
+#### Krok 3: Naprawienie procesu przez listę "Out of Scope"
+1. PM tworzy nowy aneks do Karty Projektu (Project Charter) i wymusza stosowanie żelaznej praktyki. 
+2. Definiuje zakres (In Scope): "Elektroniczny obieg papierowego wniosku od pracownika do przełożonego".
+3. Kluczowe jest drugie zdanie. PM dopisuje twarde **Out of Scope (Wyłączone z zakresu)**: "Brak integracji z systemem SAP. Brak naliczania wynagrodzeń. Brak kalkulacji dni wolnych – pracownik wpisuje ilość dni ręcznie".
+4. Sponsor podpisuje ten dokument. Gdy HR następnym razem prosi o integrację z SAP, PM po prostu pokazuje palcem punkt w sekcji "Out of Scope" i mówi: "Możemy to zrobić. Koszt to 50 tysięcy, podpiszmy Change Request".
 
-### Co to zmienia w pracy
-
-Po takim przykładzie wiadomo, gdzie kończy się luźna potrzeba klienta, a zaczyna zakres możliwy do zaprojektowania, przetestowania i odebrania. Hasło działa jak filtr na niejasności: wymusza dopisanie wyjątków, kryteriów i odpowiedzialności zanim praca trafi do developmentu.
-
-### Gdy tego zabraknie
-
-Bez tego zespół buduje różne interpretacje tej samej potrzeby, a UAT zamienia się w listę odkrytych dopiero teraz założeń.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Lista Out-of-Scope chroni przed domysłami. Ludzie mają tendencję do nadinterpretacji zakresu "na swoją korzyść". Jeśli w Scope jest "Logowanie dla klientów", Biznes często zakłada, że to oznacza "Logowanie + Logowanie przez Facebooka + Reset Hasła + 2FA SMS-em". Wypisywanie czarno na białym w Out-of-Scope rzeczy pokrewnych ("Logowanie za pomocą Social Media jest wyłączone z zakresu") to najlepsza broń PM-a przed pracą za darmo.
+2. Definiowanie "Szarych stref" na etapie Discovery. Na warsztatach PM zadaje pytania prowokujące biznes do ujawnienia ukrytych pragnień. Np. "Widzę w zakresie Raport. Czy ten Raport będzie wysyłany automatycznie na maila prezesa w niedzielę w nocy?". Jeśli odpowiedź brzmi "O, to by było świetne!", a tego nie wyceniono, PM natychmiast odsyła ten pomysł do koszyka "Out-of-Scope" dla fazy pierwszej.
+3. Zasada "To jest MVP". Przy budowaniu innowacyjnych produktów, lista "Out of Scope" dla Pierwszej Wersji (MVP) zazwyczaj jest trzykrotnie dłuższa niż "In Scope". PM nie mówi biznesowi: "Nie zrobimy tego". Mówi: "To jest świetny pomysł, ale wrzucamy go do Backlogu na Fazę 2 (Out-of-Scope dla tej umowy). Najpierw skupmy się na szkielecie". To łagodzi negocjacje.
 
 
 ## Gdzie to się pojawia

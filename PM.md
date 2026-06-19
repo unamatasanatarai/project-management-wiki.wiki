@@ -33,24 +33,26 @@ Dobry PM nie tylko pyta „czy zadanie jest zrobione?”. Pyta też, czy projekt
 
 ## Przykład z projektu
 
-### Sytuacja
+### Syndrom ucinania głowy – gdy wszyscy zarządzają, czyli nikt nie zarządza
 
-W projekcie platformy self-service jest kilkanaście osób: biznes, UX, backend, frontend, QA, architektura, security i klient. „PM” nie oznacza tytułu na slajdzie, tylko zestaw decyzji, odpowiedzialności i momentów, w których ta rola musi być dostępna.
+#### Krok 1: Projekt-Frankenstein bez jednego "kierownika budowy"
+1. Korporacja finansowa uruchamia kluczowy projekt wdrożenia nowej aplikacji mobilnej dla klientów premium. Zespół liczy 15 programistów z działu IT, 4 menedżerów marketingu z Biznesu i 2 ekspertów z działu Prawnego. Zespół jest gigantyczny i wysokiej klasy.
+2. Mijają dwa miesiące. Nikt nie wie, kto płaci za serwery (bo Marketing mówi, że IT, a IT mówi, że nie ma budżetu). Prawnicy blokują wyjście z aplikacją, dopóki ktoś nie wymusi zgód na marketing, a programiści od dwóch tygodni stoją w miejscu, czekając na grafiki do przycisków, bo projektanci UX są na szkoleniu.
+3. Na spotkaniu zarządu wybucha krzyk. Wszyscy zwalają winę na wszystkich (Gra w "To nie mój dział"). Projekt nie ma jednego "właściciela". Nie ma "Tarczy i Miecza". Projekt zaczyna "tonąć", mimo że na pokładzie są wybitni pracownicy.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Powołanie i umocowanie twardego **PM-a (Project Managera)**
+1. Sponsor ze strony zarządu uderza pięścią w stół i mianuje nową osobę na twardą pozycję: **Kierownika Projektu (Project Managera)**. To on ma jednoznacznie spiąć te "Trzy silosy" w całość.
+2. PM natychmiast zatrzymuje wytwarzanie aplikacji i wprowadza ramy zarządzania. Organizuje Kick-off meeting, na którym ogłasza brutalną prawdę: "Od dzisiaj przez moje biurko przechodzą wszystkie zmiany w zakresie, harmonogram i budżet. Nie jesteście już działem IT i Marketingiem – jesteście Jednym Zespołem Projektowym, a ja odpowiadam za to, czy ten produkt dowiezie biznesową zmianę".
+3. PM powołuje macierz podziału odpowiedzialności (RACI). Sztywno rozdziela role. Od teraz, gdy prawnicy chcą zmienić funkcjonalność logowania, nie idą cicho do programisty przy kawie i nie wymuszają na nim zmiany w kodzie – idą do PM-a i wykazują "Change Request", a on sprawdza, czy firma ma na to czas i pieniądze. 
 
-1. Rola ma przypisany obszar odpowiedzialności w RACI.
-2. Zespół wie, które decyzje ta osoba może podjąć samodzielnie.
-3. Plan uwzględnia dostępność, zastępstwo i momenty akceptacji.
-4. Eskalacje trafiają do właściciela decyzji, a nie do „całego zespołu”.
+#### Krok 3: Stabilizacja delivery (Dowożenie na metę)
+1. Gdy wybucha pożar z powodu "wylatującego w powietrze" środowiska testowego na tydzień przed startem, nikt już nie szuka winnych. PM zwołuje grupę ratunkową, przerzuca ludzi z innego bloku zadań i opanowuje awarię.
+2. Aplikacja wchodzi na produkcję miesiąc po wymaganym terminie, ale jako stabilny i uregulowany prawnie produkt. Zarząd w końcu miał "jeden, wyznaczony telefon", pod który mógł zadzwonić i zapytać "Na jakim etapie jesteśmy?", zamiast pytać 15 różnych osób i otrzymywać 15 wykluczających się wersji historii.
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia stanowisko w odpowiedzialność: wiadomo, jakie decyzje należą do tej roli, kiedy jest potrzebna i gdzie kończy się jej mandat. Bez tego projekt ma ludzi, ale nie ma właścicieli decyzji.
-
-### Gdy tego zabraknie
-
-Bez tego praca wygląda na obsadzoną, ale decyzje krążą między ludźmi i blokują delivery.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Zasada jednego gardła do uściśnięcia ("One throat to choke"). Sponsorzy projektu i Zarząd powołują PM-a w jednym, okrutnym i bezlitosnym celu. Kiedy z projektem dzieje się najgorsze, brakuje budżetu, a wykonawca zwija żagle i pozywa firmę do sądu, Sponsor nie będzie ścigał szeregowych programistów za złą architekturę, nie będzie krzyczał na QA, że nie zgłosili błędu. Sponsor przyjdzie uścisnąć tylko jedną "szyję" – Project Managera. Bo PM jest Dyrektorem Generalnym swojego mikrobiznesu. Jego jedynym obowiązkiem jest zapobieganie awariom poprzez przewidywanie (Risk Management) oraz sprawienie, żeby cała ta maszyna "jechała do przodu" aż do mety, niezależnie kto zawinił. To on zarządza całością porażki.
+2. Eskalacja Mocy, czyli sztuka proszenia o "Nalot Zbrojny". Młodzi PM-owie myślą, że ich rolą jest być szefem. Błąd. PM w nowoczesnych korporacjach bardzo często nie ma władzy HR (Zarządzanie Matrycowe/Matrix Management) – nie może zatrudniać ani zwalniać ludzi w zespole, z którym musi dowieźć cel. Wielu inżynierów lub menedżerów liniowych go ignoruje z premedytacją ("Nie jesteś moim Szefem, więc nie będę robił dla Ciebie zadań"). Dobry PM w takiej chwili nie błaga, nie prosi 10 razy i nie grozi palcem, z uśmiechem się wycofuje, buduje teczkę "Impactu", idzie z nią do "Sponsora Projektu" – czyli np. Dyrektora Pionowego i prosi go o ostrą eskalację i zmuszenie upartego działu do poddania się procesowi projektu ("Skorzystanie z Żelaznej Pięści").
+3. Świadomość roli Tłumacza Językowego i zatykanie dziur w statku. Najbardziej praktycznym narzędziem w arsenale PM-a nie jest znajomość wzorów na zysk (NPV), czy malowanie wykresów w programie Jira. Narzędziem PM-a jest Umiejętność "Przełączania Kontekstu" (Context Switching). Gdy rozmawia rano ze sponsorem, musi mówić "Językiem Pieniędzy i Dat" ("Wdrożenie przesunie się o 2 tygodnie, co spali nam 10% budżetu rezerwowego"). Gdy pół godziny później schodzi porozmawiać z programistami (Dev-Teamem), ściąga krawat Pieniędzy i ubiera czapkę Problemów ("Słuchajcie, rozumiem wasz ból, musimy opanować ten dłóg technologiczny przy tym serwerze i kupić nam w ten sposób trochę czasu u biznesu. Pokażcie mi blokery"). PM to klej, który spaja tych dwóch potworów – Korporację i Technologię, upewniając się, że nie pożrą się nawzajem.
 
 
 ## Gdzie to się pojawia

@@ -22,24 +22,29 @@ Dobre użycie polega na przełożeniu definicji na konkretne zachowanie: checkli
 
 ## Przykład z projektu
 
-### Sytuacja
+### Jak "Zwykłe Pytanie do Bazy" obala mity biznesowe
 
-Zarząd patrzy na dashboard sprzedaży, ale sprzedaż liczy „aktywnego klienta” po ostatnim kontakcie, finanse po fakturze, a customer success po logowaniu do produktu. „SQL” pomaga ustalić jedną definicję liczby i decyzję, którą ta liczba ma wspierać.
+#### Krok 1: Wróżenie z Excela i "Chłopski Rozum" (Zarządzanie bez danych)
+1. Prezes sklepu internetowego zwołuje spotkanie kryzysowe. Mówi: "Mamy w tym miesiącu za mało zamówień. To na pewno przez to, że nasz nowy przycisk Koszyka na telefonach działa za wolno!".
+2. Dział IT chce powołać projekt za 500 000 złotych na gruntowną przebudowę (Refactoring) aplikacji mobilnej. 
+3. PM powstrzymuje decyzję. Pyta: "Czy mamy twarde dowody, że ludzie porzucają koszyk przez opóźnienia, czy to tylko nasze założenie?". Decydują się zapytać samej bazy danych.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Napisanie zapytania w SQL (Ekstrakcja prawdy)
+1. PM prosi Analityka Danych o wejście na serwer bazy danych firmy (np. PostgreSQL / MySQL) i napisanie zapytania **SQL**.
+2. Analityk pisze krótki, 10-linijkowy kod: 
+   `SELECT uzytkownik_id, urzadzenie, czas_ladowania FROM Zamowienia WHERE data_zakupu = '2024-05' AND status = 'Porzucone' GROUP BY urzadzenie;` 
+   *(Tłumaczenie: Wyciągnij mi porzucone koszyki z Maja i pogrupuj je na to, czy klient korzystał z komórki, czy z komputera).*
+3. Baza danych przeszukuje 5 milionów wierszy w ułamek sekundy i zwraca małą tabelkę z wynikiem.
 
-1. Analityk zapisuje definicję metryki i źródło danych.
-2. Właściciel danych akceptuje regułę liczenia.
-3. Dashboard pokazuje trend, próg alarmowy i możliwość drill-down.
-4. Decydenci wiedzą, jaką akcję podjąć po zmianie wskaźnika.
+#### Krok 3: Analiza danych i uratowanie budżetu projektu
+1. Twardy wynik (Raport z zapytania SQL) jest jednoznaczny. Na telefonach porzuca koszyk 15% ludzi, ale na Komputerach stacjonarnych robi to aż 65% klientów. 
+2. PM mówi do prezesa: "Nasze telefony działają świetnie. Koszyki uciekają na wielkich komputerach w biurach". 
+3. Po głębszej analizie okazuje się, że podłączenie do banku wygasło i komputery nie potrafią załadować "Płatności Ratalnych". IT naprawia podłączenie do banku w 3 godziny. Oszczędzono 500 000 złotych na błędnym przepisywaniu mobilnej aplikacji, a prawda leżała w jednej "kwerendzie".
 
-### Co to zmienia w pracy
-
-W praktyce hasło wymusza definicję liczby: źródło, sposób liczenia, częstotliwość odświeżania i decyzję, którą dana metryka ma wspierać. To oddziela dashboard użyteczny od ładnego zestawu wykresów.
-
-### Gdy tego zabraknie
-
-Bez tego każda liczba wymaga ręcznego tłumaczenia, a raport przestaje być podstawą decyzji.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Weryfikowanie logiki Biznesowej przed kodowaniem w IT (Data Profiling). Klienci korporacyjni uwielbiają mówić: "Zróbcie nam moduł do analizy klientów po ich kodzie pocztowym". PM, zanim da to programistom, prosi analityka o zrobienie "szybkiego SQL-a na Bazie Produkcyjnej". Analityk pisze kod, i wyskakuje mu: `Liczba rekordów gdzie kod_pocztowy is NULL: 80%`. Okazuje się, że przez lata nikt w firmie nie zmuszał ludzi do podawania kodu pocztowego. PM natychmiast ubija ten projekt z komentarzem: "Nie zbuduję wam modułu raportującego o czymś, co fizycznie nie istnieje w bazie".
+2. Wymuszanie twardych definicji metryk na spotkaniach. Gdy dyrektor Marketingu prosi PM-a o wyświetlenie na ekranie (Dashboardzie) wskaźnika: "Liczba Nowych Użytkowników", PM kategorycznie staje murem i mówi: "Zaraz każę programiście napisać pod to skrypt SQL, ale na litość, zdefiniuj mi co to jest NOWY użytkownik. Ten co wszedł na stronę? Ten co podał maila? A może ten co podał maila, wpłacił pieniądze i jest w firmie nie dłużej niż 30 dni?". Jeśli PM tego nie zrobi, programista w SQL-u przyjmie swoje własne założenia matematyczne. Pół roku później księgowość pokłóci się z marketingiem, bo każdemu w raportach będą wychodzić drastycznie różne liczby o firmie, mimo patrzenia w ten sam system.
+3. Świadomość optymalizacji i zabijania serwerów bazy (Performance Killers). SQL to broń obosieczna. Jeśli pracownik na infolinii kliknie "Pobierz raport wszystkich klientów z 10 lat posortowanych alfabetycznie", wysyła w tle do bazy potężnego potwora analitycznego (źle napisanego SQL-a). Taki skrypt potrafi "zablokować" całą macierz serwerów (Database Lock). Główna strona firmy pada i nikt nie może nic kupić. PM nadzorujący aplikacje biznesowe musi wymuszać na zespole programistycznym (Backend) limity: np. nikt nie może z aplikacji front-endowej puścić zapytania szerszego niż "Ostatnie 3 miesiące". PM chroni produkcję przed bezmyślnością użytkowników "Zbyt ciężkiego raportowania".
 
 
 ## Gdzie to się pojawia

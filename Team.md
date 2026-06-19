@@ -32,24 +32,26 @@ Zespół nie staje się skuteczny automatycznie przez przypisanie ludzi w planie
 
 ## Przykład z projektu
 
-### Sytuacja
+### Od Grupy Zleceniobiorców do Maszyny Projektowej
 
-W projekcie platformy self-service jest kilkanaście osób: biznes, UX, backend, frontend, QA, architektura, security i klient. „Team” nie oznacza tytułu na slajdzie, tylko zestaw decyzji, odpowiedzialności i momentów, w których ta rola musi być dostępna.
+#### Krok 1: Grupa Ludzi (Zbiór Jednostek)
+1. Project Manager startuje z nowym projektem. Dostaje 5 programistów i 2 testerów z różnych działów.
+2. Na spotkaniu PM mówi: "Janek robisz bazę danych, Anna ty interfejs. Widzimy się w piątek z wynikami".
+3. W piątek Janek zrobił bazę perfekcyjnie. Anna utknęła w połowie, bo nie dostała danych od Janka. Janek mówi: "To nie mój problem, mój task jest na zielono (Done). Ja idę do domu". Projekt się wali, bo nie istnieje **Zespół (Team)**, a jedynie "Grupa ludzi pracujących na tych samych biurkach".
 
-### Jak to wygląda w praktyce
+#### Krok 2: Integracja wokół Wspólnego Celu (Sprint Goal)
+1. PM zamyka "Grupę" w jednej sali i rysuje na tablicy cel na następne 2 tygodnie: "Chcemy, by klient mógł zapłacić kartą". 
+2. PM ucina cele indywidualne: "Nie obchodzi mnie czy Janek ma status 'Done', czy Anna ma status 'Done'. Obchodzi mnie, czy Mamy Zapłacony Koszyk. Jeśli Anna utknęła, Janek odkłada swoją robotę i jej pomaga".
+3. Premia (lub pochwała sponsora) jest uzależniona wyłącznie od dowiezienia całości, nie od pojedynczych biletów w Jirze.
 
-1. Rola ma przypisany obszar odpowiedzialności w RACI.
-2. Zespół wie, które decyzje ta osoba może podjąć samodzielnie.
-3. Plan uwzględnia dostępność, zastępstwo i momenty akceptacji.
-4. Eskalacje trafiają do właściciela decyzji, a nie do „całego zespołu”.
+#### Krok 3: Samodzielność w korygowaniu błędów (Storming -> Performing)
+1. Mijają 3 miesiące. Anna pisze zły kod. PM w ogóle się o tym nie dowiaduje, ponieważ Janek, czując odpowiedzialność za całość projektu, sam robi Code Review u Anny, zwraca jej uwagę na błędy, a potem wspólnie naprawiają problem, zanim kod wejdzie na produkcję.
+2. "Grupa Zleceniobiorców" przekształciła się w dojrzały, samodzielny **Zespól**. Posiadają odpowiedzialność zbiorową, dzielą się wiedzą bez przymusu ze strony kierownika.
 
-### Co to zmienia w pracy
-
-W praktyce hasło zamienia stanowisko w odpowiedzialność: wiadomo, jakie decyzje należą do tej roli, kiedy jest potrzebna i gdzie kończy się jej mandat. Bez tego projekt ma ludzi, ale nie ma właścicieli decyzji.
-
-### Gdy tego zabraknie
-
-Bez tego praca wygląda na obsadzoną, ale decyzje krążą między ludźmi i blokują delivery.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Świadomość Modelu Tuckmana (Forming, Storming, Norming, Performing). Młodzi kierownicy panikują, gdy w 3 tygodniu projektu ludzie w nowym zespole zaczynają na siebie krzyczeć, kłócić się o "Złe nazewnictwo zmiennych" i oskarżać o lenistwo. Wybitny PM wie, że to faza Faza "Stormingu" (Docierania się / Burzy) – absolutnie konieczny etap budowy zespołu (wg psychologii Tuckmana). Jeśli go stłumisz jako PM interweniując z pozycji siły, zespół nigdy nie wykształci własnych norm (Norming). Twoim zadaniem jest ułatwiać te spory, a nie je dusić, tak by doprowadzić ich do fazy "Performing" (Skutecznego, bezsłownego dowożenia).
+2. Tępić syndrom "To nie jest moje zadanie" (Silosowość zadaniowa). Kiedy słyszysz, że Frontend-owiec mówi o Backendowcu: "Oni nam nie dali API, więc u nas w zespole wszystko super, tylko ci drudzy zawalili", masz u siebie w zespole najgroźniejszego raka zarządzania projektami. Musisz to natychmiast, kategorycznie ucinać na spotkaniach stand-up. "Jesteśmy w jednej łodzi. Woda nie wlewa się tylko w sekcji backendu. Zatoniecie z nimi. Dlaczego do nich nie zadzwoniłeś, żeby to odblokować?". Buduj odpowiedzialność za Cel (Value Delivery), a nie za wykonanie zadania z listy (Task Execution).
+3. Chronienie zespołu przed ciągłą rotacją (Stable Teams). Wielkie korporacje uwielbiają model "Rzucania ludzi do gaszenia pożarów", traktując ich jak wymienne trybiki ("Zabierzmy Tomka z projektu X do Y na 2 tygodnie, bo tam się pali"). To zarzyna wydajność. Team by stał się wydajny potrzebuje zaufania, zgrania technicznego i wykształconych rytuałów. Wyciągnięcie chociaż jednej osoby niszczy ten ekosystem. Dobry PM walczy z zarządem jak lew o tzw. "Dedicated Teams" (Zespoły zablokowane na cały cykl życia projektu w stałym składzie). Lepszy jest zgrany, średni technicznie zespół od 5 arcymistrzów, którzy pracują ze sobą od wczoraj.
 
 
 ## Gdzie to się pojawia

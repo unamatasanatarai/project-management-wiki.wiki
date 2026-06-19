@@ -33,24 +33,30 @@ PM przegląda i aktualizuje Risk Register minimum raz na dwa tygodnie (lub w cyk
 
 ## Przykład z projektu
 
-### Sytuacja
+### Ocalenie projektu dzięki wczesnemu zdefiniowaniu "Planu Ewakuacji"
 
-Podczas migracji danych risk register zawiera wpis „duplikaty klientów uniemożliwią poprawne naliczenie rabatów”. To nie jest lista strachów, tylko narzędzie zarządzania: ryzyko ma prawdopodobieństwo, wpływ, ownera, reakcję i datę przeglądu.
+#### Krok 1: Ryzyka jako "Szepty w kuchni" (Zarządzanie przez Nadzieję)
+1. Zespół buduje gigantyczną platformę e-commerce. Za pół roku "Czarny Piątek" (Black Friday) – przewidują miliony wejść. Architekt systemu mówi cicho na spotkaniu: "Wiecie, jak ludzie zaczną kupować na raz, to ten stary serwer płatności może się po prostu spalić".
+2. Menedżer uspokaja: "Nie panikujmy, na pewno będzie dobrze, zresztą do tego czasu coś wymyślimy". Zapisuje w notatkach z zebrania, że "jest sprawa z płatnościami".
+3. Nadchodzi "Czarny Piątek". Płatności padają. Prezes firmy staje w obliczu milionowych strat. Wszyscy biegają w panice, bo nikt z zarządu nie wiedział, że istniał taki problem, nikt nie wyznaczył budżetu na naprawę i nikt nie znał procedury "co robić".
 
-### Jak to wygląda w praktyce
+#### Krok 2: Powołanie twardego "Rejestru Ryzyk" (Risk Register)
+1. Po naprawieniu awarii w nowym projekcie PM wymusza powołanie oficjalnego **Rejestru Ryzyk (Risk Register)**. Zakłada arkusz Excel i uczy zespół "Inżynierii Strachu".
+2. W nowym projekcie Architekt ponownie zgłasza obawę: "Nasz dostawca kurierski może strajkować w grudniu". PM nie kiwa głową, ale żąda wprowadzenia tego jako Twardego Bytu (Rekordu):
+   - **Opis:** Jeśli kurierzy zaczną strajkować w grudniu, przesyłki staną (Co i z jakiego powodu się wydarzy).
+   - **Prawdopodobieństwo i Skutek (Probability & Impact):** Prawdopodobieństwo (20%), Skutek (Milionowe kary). Kategoria ryzyka: WYSOKIE.
+   - **Właściciel (Owner):** Dyrektor Logistyki (Jan).
 
-1. Ownerem jest BA danych, nie „zespół”.
-2. Reakcja: profilowanie danych przed migracją próbną.
-3. Trigger eskalacji: ponad 3% rekordów bez jednoznacznego identyfikatora.
-4. Status wraca co tydzień do raportu programu.
+#### Krok 3: Plany Mitygacji (Mitigation) udowadniające zarządzanie
+1. PM zmusza Właściciela Ryzyka (Jana) do wypełnienia dwóch dodatkowych kolumn:
+   - **Plan Zapobiegawczy (Mitigation Plan):** "Już w listopadzie w ramach zabezpieczenia Jan podpisze awaryjne umowy B2B z dwoma mniejszymi dostawcami na 30% naszych paczek (Dywersyfikacja)".
+   - **Plan Reakcji na Wystąpienie (Contingency / Fallback Plan):** "Gdy 1 grudnia kurierzy jednak nie przyjadą (Ryzyko zmaterializowało się w Problem/Issue), Call Center ma gotowy szablon maila z bonem 50 zł dla każdego klienta z góry przygotowanym budżetem na uspokajanie gniewu".
+2. W grudniu wybucha strajk. Rejestr ryzyk w ułamku sekundy zmienia się w "Instrukcję przetrwania". 
 
-### Co to zmienia w pracy
-
-W praktyce hasło pomaga odróżnić potencjalne zagrożenie od problemu, który już boli projekt. Dobre użycie oznacza ownera, trigger eskalacji, plan reakcji i jasny wpływ na termin, koszt albo zakres.
-
-### Gdy tego zabraknie
-
-Bez risk register ryzyka są pamiętane w głowach ludzi, aż stają się kosztownymi problemami.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Wytyczenie wyraźnej różnicy między "Ryzykiem" (Risk) a "Problemem" (Issue). Zrozumienie tego ratuje PM-owi reputację. Często programiści na przeglądzie Rejestru Ryzyk dodają wpis: "Serwer testowy właśnie padł!". PM musi kategorycznie to usunąć z arkusza Ryzyk: "Błąd! Ryzyko to obawa przed czymś W PRZYSZŁOŚCI, co wciąż może się NIE WYDARZYĆ (Uncertainty). Padnięty serwer to twardy PROBLEM (Issue), którym zajmujemy się TU i TERAZ". Do zarządzania Problemami buduje się oddzielny rejestr (Issue Log). Rejestr Ryzyk nie służy do gaszenia pożarów, ale do rysowania map potencjalnych pożarów.
+2. Zmuszanie Zarządu do "Rezerwy na Ryzyka" (Risk Reserve). Po uzupełnieniu Rejestru Ryzyk na początku projektu o 30 zagrożeń, potężną matematyczną techniką PM-a (EMV - Expected Monetary Value) jest wyliczenie pieniędzy. Bierzesz Ryzyko na milion złotych (Straju) z szansą 20%. Mnożysz Milion razy 20% = 200 000 zł. Robisz tak dla całej listy ryzyk. PM wchodzi na zarząd podczas podpisywania kontraktu i mówi: "Projekt kosztuje milion, ale według Rejestru Ryzyk, musicie zamrozić na koncie prezesa Rezerwę Ryzyk (Contingency Reserve) w wysokości 450 tys. złotych, której nie dotykamy, chyba że te zjawiska uderzą". To oddziela nowicjuszy budujących wyceny "Na różowo" od profesjonalistów.
+3. Strategie reagowania (Akceptacja, Unikanie, Transfer, Mitygacja). W Rejestrze nie wystarczy napisać "Będziemy uważać". Profesjonalny PM narzuca twardą ramę odpowiedzi. Jeśli mamy ryzyko: "Hakerzy nas zaatakują", wybieramy strategię: 1. Unikanie (Avoidance - Zamykamy system i przechodzimy na ołówki - raczej niemożliwe), 2. Mitygacja (Zmniejszanie szansy - Zatrudniamy audytorów do sprawdzania luki w kodzie), 3. Transfer (Przerzucenie na kogoś - Kupujemy gigantyczną polisę ubezpieczeniową od Ataków Cybernetycznych). Często przy małych ryzykach (np. Pracownik zachoruje na katar na 2 dni), PM świadomie wybiera w Rejestrze opcję numer 4: "Akceptacja" (Accept) – "Nic z tym nie robimy, koszt naprawiania tego przed faktem jest droższy niż 2 dni absencji".
 
 ## Gdzie to się pojawia
 

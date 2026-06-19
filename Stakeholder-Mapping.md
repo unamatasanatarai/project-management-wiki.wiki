@@ -31,24 +31,32 @@ PM wraz z zespołem pre-sales lub kluczowymi analitykami rysuje układ współrz
 
 ## Przykład z projektu
 
-### Sytuacja
+### Zamiana "Spamu komunikacyjnego" na snajperskie zaangażowanie (Macierz Wpływ/Zainteresowanie)
 
-W projekcie enterprise biznes chce szybki start, IT wymaga przeglądu bezpieczeństwa, prawny poprawia zapisy RODO, a zakupy nie wystawiły jeszcze PO. „Stakeholder Mapping (Mapowanie interesariuszy)” porządkuje współpracę: kto decyduje, kto akceptuje i gdzie zostaje ślad ustaleń.
+#### Krok 1: Krzyk w pustym lesie (Komunikacja jednym kanałem)
+1. W gigantycznej firmie (10 000 pracowników) PM zaczyna wielką "Transformację Cyfrową" oznaczającą zwolnienie 10% ludzi przez automatyzację AI.
+2. PM zarządza "komunikacją" w najgorszy możliwy sposób: Raz w miesiącu wysyła do wszystkich 10 000 pracowników wielkiego, 5-stronicowego maila (Newsletter) z tytułem: "Ważne wieści o projekcie IT".
+3. Efekt? Szeregowy analityk jest przerażony plotkami o zwolnieniach (Ale nie rozumie technicznego bełkotu z maila), Dyrektor Finansowy ignoruje maila i co chwilę wydzwania do PM-a krzycząc, że nie wie gdzie ucieka jego budżet, a Prezes dowiaduje się o awariach przypadkiem na korytarzu. Taka komunikacja wywołuje chaos i paraliż.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Narysowanie Mapy (Grupowanie Interesariuszy w ćwiartki)
+1. PM zamyka się z zarządem na warsztaty. Rysuje na wielkiej tablicy siatkę (Matrix), gdzie w pionie ma **"Power/Wpływ" (Od zera do Dyktatora)**, a w poziomie **"Interest/Zainteresowanie" (Od wywalenia maila, do chorobliwej kontroli)**.
+2. PM fizycznie przykleja karteczki z nazwiskami ludzi/działów w odpowiednie ćwiartki:
+   - *Prezes Jan (High Power, High Interest)* – on może zabić projekt i domaga się informacji codziennie (Ląduje w Prawym Górnym Rogu - **Manage Closely**).
+   - *Związki Zawodowe (High Power, Low Interest)* – mało ich obchodzi kod aplikacji, ale jak zwalniamy ludzi, mogą zablokować wdrożenie prawnie (Lądują w Lewym Górnym Rogu - **Keep Satisfied**).
+   - *Dział Sprzedaży (Low Power, High Interest)* – nie płacą za to, ale będą tego używać, więc cały czas dopytują jak to będzie działać (Lądują w Prawym Dolnym Rogu - **Keep Informed**).
+   - *Pan Mietek z Ochrony (Low Power, Low Interest)* – aplikacja go nie dotyczy, nic nie może zablokować (Lewy Dolny Róg - **Monitor**).
 
-1. PM wskazuje jednego właściciela decyzji po stronie klienta.
-2. Ustalenia trafiają do MoM, action logu albo planu akceptacji.
-3. Eskalacja ma opisaną ścieżkę i warunek uruchomienia.
-4. Klient widzi konsekwencję braku decyzji dla terminu lub zakresu.
+#### Krok 3: Egzekucja taktyki "Snajperskiej"
+1. PM przestaje wysyłać gigantycznego maila do wszystkich. Do każdej grupy dobiera osobną "Broń komunikacyjną":
+   - **Manage Closely (Prezes):** Zamiast wysyłać maile, PM idzie do niego raz w tygodniu fizycznie z iPadem na 15 min kawy, pokazuje 3 główne liczby i pobiera decyzje.
+   - **Keep Satisfied (Związki):** PM organizuje jedno formalne spotkanie na kwartał z obietnicą braku zwolnień grupowych i zapewnia, że nie będzie ich męczył techniką. Uspokojeni - znikają z horyzontu.
+   - **Keep Informed (Sprzedawcy):** Dla nich robi godzinny webinar demo w sieci z działającym "Zabawkowym" oprogramowaniem. Otrzymują poczucie zadbania i włączenia.
+2. Emocje i chaos opadają. Każdy z 10 tysięcy ludzi dostaje dokładnie to, czego oczekuje w formacie (Mail/Spotkanie/Obiad), który jest do niego dostosowany, ani mniej ani więcej.
 
-### Co to zmienia w pracy
-
-W praktyce hasło stabilizuje współpracę: wiadomo, kto decyduje, kto akceptuje, kto ma być poinformowany i gdzie zostaje ślad ustaleń. To zmniejsza liczbę powrotów do tych samych tematów i chroni relację przed domysłami.
-
-### Gdy tego zabraknie
-
-Bez tego dostawca może wykonywać dobrą pracę, ale projekt traci tempo, bo każda decyzja wraca do innej osoby.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Ukrywanie Mapy przed ludźmi! To kardynalny, szkolny błąd. Macierz Stakeholder Mapping to narzędzie wewnętrzne, tajne (Czasami ściśle strzeżone). Gdy zaczniesz mapować interesariuszy w biurze na ścianie, a Dyrektor Marketingu przejdzie i zobaczy, że nakleiłeś jego twarz w kwadracie "Low Power" (Niski Wpływ) z czerwoną notatką "Nie ma ostatecznego zdania o budżecie", to masz zrujnowaną relację na całe życie firmy. To jest analityka władzy i polityki firmowej, którą trzyma się pod kluczem w teczce PM-a, a nie na tablicy w kuchni.
+2. Zmiana "Mocy" po przekroczeniu Rubikonu. Władza (Power) i Zainteresowanie to pojęcia płynne. Dyrektor Prawny może być w kwadracie "Monitor (Niski Wpływ/Zainteresowanie)" przez cały rok kodowania. Ale na miesiąc przed wdrożeniem na rynek całego produktu dla milionów klientów, rola prawnika magicznie przeskakuje w jedną noc do "Manage Closely (Wysoki Wpływ/Zainteresowanie)". Jeśli zlekceważysz ten transfer, Prawnik zatrzyma Go-Live projektu (Live Deployment), bo "Nie widział tekstów do Regulaminu od roku". PM musi przeglądać i "przesuwać karteczki" na matrycy co kilka miesięcy lub faz.
+3. Kategoryzacja wewnątrz zespołów (Złoty Środek Komunikacyjny). Używaj matrycy by nie zamęczyć ludzi "demokracją spotkań". Najgorsze co robi młody lider, to wrzucanie 30 osób do jednej sali by "Podjąć wspólną decyzję o wyglądzie przycisku". Zrób błyskawiczne mapowanie! Tylko dwóch Architektów ma kluczowy interes i wiedzę by decydować o przycisku (Manage Closely). Pięciu dyrektorów chce tylko wiedzieć, że działa (Keep Satisfied), więc zamiast robić spotkanie na 30 osób, rozmawiasz z dwoma ekspertami, podejmujecie kategoryczną decyzję przez 10 minut, a dla 28 pozostałych wysyłasz oficjalnego Slacka "Decyzja podjęta, wygląda tak". Oszczędzasz firmie 100 godzin bezsensownych dyskusji, bo poznałeś "Kto rządzi, a kto tylko chce wiedzieć".
 
 
 ## Gdzie to się pojawia

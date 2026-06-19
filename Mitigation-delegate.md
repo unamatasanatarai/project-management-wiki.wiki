@@ -22,24 +22,27 @@ Delegowanie nie oznacza „zapomnienia o temacie”. W praktyce PM:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Oddelegowanie audytu RODO do wyspecjalizowanego departamentu
 
-Migracja danych ma ruszyć w piątek, ale próbny eksport pokazuje duplikaty klientów, puste numery NIP i brak zgód marketingowych w 12% rekordów. „Mitigation: delegate” pomaga nazwać, czy to jeszcze ryzyko, już problem, blocker, czy temat do eskalacji.
+#### Krok 1: Identyfikacja ryzyka braku kompetencji w zespole technicznym
+1. Zespół (Scrum Team) tworzy zaawansowaną aplikację medyczną, która będzie przechowywać i przetwarzać skany rentgenowskie oraz historie chorób pacjentów (Dane Wrażliwe).
+2. PM zapisuje krytyczne ryzyko w Risk Register: "Aplikacja może łamać wymogi RODO (GDPR) lub standardy medyczne, co skutkować będzie wycofaniem jej z rynku przez regulatora i nałożeniem milionowych kar".
+3. PM ocenia kompetencje zespołu. Programiści doskonale znają Pythona i bazy danych, ale absolutnie nie znają prawniczych zawiłości i standardów ochrony zdrowia.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Użycie strategii "Delegate" (Delegowanie)
+1. Próba "Złagodzenia" (Reduce) ryzyka poprzez zmuszenie programistów do czytania ustaw medycznych byłaby stratą czasu i gigantycznym zagrożeniem.
+2. Zamiast tego PM decyduje się na strategię **Delegowania Ryzyka (Delegate)** wewnątrz struktury organizacyjnej firmy.
+3. Idzie do Departamentu Compliance (Zgodności/Bezpieczeństwa) w swojej korporacji i zgłasza: "Oddelegowuję do was audyt i zapewnienie zgodności tego modułu z prawem. Wy macie kompetencje, by ocenić ten aspekt, my dostarczymy wam infrastrukturę do testów".
 
-1. PM wpisuje temat do RAID logu albo risk register z konkretnym ownerem.
-2. Zespół określa wpływ na termin, koszt i jakość danych.
-3. Ustalany jest trigger eskalacji, np. próg błędnych rekordów.
-4. Plan reakcji trafia do statusu, a nie zostaje w rozmowie na Slacku.
+#### Krok 3: Pomyślna weryfikacja przez ekspertów
+1. Departament Compliance akceptuje to ryzyko i wyznacza Inspektora Ochrony Danych (DPO) jako Właściciela Ryzyka (Risk Ownera) dla tego konkretnego zagrożenia.
+2. DPO dołącza do zespołu na część etatu (part-time), nadzoruje szyfrowanie bazy danych i daje własnoręczny podpis pod dopuszczeniem oprogramowania medycznego do użytku.
+3. Zespół techniczny oddał odpowiedzialność merytoryczną komuś z wiedzą dziedzinową, chroniąc projekt przed amatorskimi błędami prawniczymi.
 
-### Co to zmienia w pracy
-
-W praktyce hasło pomaga odróżnić potencjalne zagrożenie od problemu, który już boli projekt. Dobre użycie oznacza ownera, trigger eskalacji, plan reakcji i jasny wpływ na termin, koszt albo zakres.
-
-### Gdy tego zabraknie
-
-Bez tego zespół długo „monitoruje sytuację”, aż temat blokuje testy, start produkcyjny albo relację z klientem.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Delegate to nie Transfer. Przeniesienie (Transfer) dotyczy zazwyczaj wyrzucenia ryzyka finansowego _całkowicie poza organizację_ (np. przez wykupienie polisy ubezpieczeniowej w zewnętrznym Towarzystwie, lub kary umowne z podwykonawcą). Delegowanie (Delegate) dotyczy przesunięcia odpowiedzialności za _zarządzanie ryzykiem do innej komórki_ wewnątrz tej samej organizacji, ponieważ mają oni niezbędne umiejętności do neutralizacji zagrożenia (np. przerzucenie ryzyka zrekrutowania złych ludzi z IT do działu HR).
+2. Wymóg posiadania Właściciela Ryzyka (Risk Owner). Delegowanie nie polega na puszczeniu maila "Do Wszystkich" z tekstem: "Martwcie się tym prawnicy". Oddelegowanie ryzyka uznaje się za skuteczne TYLKO wtedy, kiedy konkretna osoba z imienia i nazwiska (Jan Kowalski z departamentu Legal) formalnie zgodzi się pełnić funkcję "Risk Ownera" i weźmie na siebie odpowiedzialność za monitorowanie, czy ten problem nie wybuchnie. Bez przypisanego nazwiska, to nie jest delegowanie, to jest ignorowanie.
+3. Ustanowienie przepływu informacji (SLA na komunikację). Kiedy PM deleguje techniczne testy obciążeniowe zespołu z IT Developmentu do wyspecjalizowanego oddziału IT QA, musi ustawić kanał komunikacyjny. Kiedy ryzyko uderzy (np. serwery zaczną powoli przetwarzać dane), dział QA musi mieć twardo wpisane w swoje zadania powiadomienie PM-a o tym, że ryzyko materializuje się w problem w ciągu 24 godzin. Delegowanie to nie jest umywanie rąk. PM nadal odpowiada za dowóz projektu jako całości.
 
 
 ## Gdzie to się pojawia

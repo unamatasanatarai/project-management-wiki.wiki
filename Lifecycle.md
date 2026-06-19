@@ -31,24 +31,26 @@ Wybór lifecycle powinien zależeć od rodzaju pracy. Jeśli wymagania są stabi
 
 ## Przykład z projektu
 
-### Sytuacja
+### Zamknięcie budżetu po zakończeniu cyklu projektowego zamiast ciągłego "rzeźbienia"
 
-Firma wymienia system obsługi zamówień, bo chce skrócić czas obsługi z 3 dni do 4 godzin. „Lifecycle” pomaga połączyć codzienną pracę zespołu z celem projektu, zakresem, ograniczeniami i kryteriami sukcesu.
+#### Krok 1: Chaos między utrzymaniem (Operations) a projektem (Project)
+1. Zespół zbudował nową, świetną stronę internetową dla hurtowni budowlanej. Kod wszedł na serwer 1 września.
+2. W listopadzie zespół nadal zajmuje się wprowadzaniem małych poprawek: przesuwa logo o 2 piksele, aktualizuje opisy banerów. Księgowość wciąż księguje faktury inżynierów z kategorii "CAPEX" - czyli koszty tworzenia nowego oprogramowania.
+3. Dyrektor zauważa w Excelu, że projekt o nazwie "Nowa Strona", planowany na dwa miesiące i 50 tysięcy, kosztował już 100 tysięcy.
 
-### Jak to wygląda w praktyce
+#### Krok 2: Brutalne zrozumienie Cyklu Życia Projektu (Project Lifecycle)
+1. PM zatrzymuje prace na statusie. Odpala diagram i tłumaczy zespołowi: "Zakończyliśmy ostatnią fazę Projektowego Cyklu Życia (Closure Phase)". Oznacza to zamknięcie kontraktu, wypięcie ludzi z projektu, pożegnanie się i zdanie sprzętu. 
+2. PM mówi do działu e-commerce: "Produkt (strona internetowa) wchodzi teraz we własny Cykl Życia Produktu (Product Lifecycle), a dokładnie w fazę: Bieżące Utrzymanie i Obsługa Błędów (Maintenance & Support)". 
+3. Oznacza to, że nie finansujemy go z wielkiego, kapitałowego budżetu projektowego, a z comiesięcznego funduszu zaufania operacyjnego (OPEX).
 
-1. Sponsor potwierdza cel biznesowy i miernik sukcesu.
-2. PM opisuje zakres, ograniczenia i założenia startowe.
-3. Zespół wie, jakie deliverables są potrzebne do osiągnięcia rezultatu.
-4. Zmiany są oceniane przez wpływ na cel, nie tylko przez łatwość wykonania.
+#### Krok 3: Wyznaczenie granicy odpowiedzialności
+1. PM oficjalnie przekazuje uprawnienia i kody źródłowe do Administratora Systemów, rozwiązując zespół wdrożeniowy, który idzie robić kolejny, trudny projekt biznesowy. 
+2. Zwykłe zadania polegające na zresetowaniu hasła spadają na nowy zespół SLA/Support. Finanse wracają pod kontrolę.
 
-### Co to zmienia w pracy
-
-W praktyce hasło łączy codzienną pracę z celem projektu: zakresem, rezultatem, granicami i kryteriami sukcesu. Dzięki temu zespół nie myli dostarczenia artefaktu z osiągnięciem wartości biznesowej.
-
-### Gdy tego zabraknie
-
-Bez tego zespół dowozi aktywności, ale nikt nie potrafi powiedzieć, czy projekt poprawił wynik biznesowy.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Różnica między życiem Projektu a życiem Produktu. PM odpowiada za Cykl Życia Projektu (Project Lifecycle) - który ze swej natury M-U-S-I mieć twardy koniec i moment ucięcia finansowania. Z kolei Product Manager (właściciel wizji) prowadzi swój Cykl Życia Produktu (Product Lifecycle), który trwa przez lata. PM projektowy to "Akuszerka", Product Manager to "Wychowawca".
+2. Koniec prac deweloperskich to nie koniec projektu (Handover/Transition). Częsty błąd to zamknięcie projektu w momencie wrzucenia kodu na produkcję. Każdy klasyczny cykl ma fazę Transition (Przekazanie). Kod musi "Osiąść". Użytkownicy muszą zostać przeszkoleni z nowego logowania, a inżynierowie z DevOps muszą zatwierdzić, że system robi kopie zapasowe. Pominięcie tej fazy i ucieczka do kolejnego projektu skończy się lawiną maili wsparcia kierowaną prywatnie do programistów, zamiast do helpdesku.
+3. Decyzje typu Go/No-Go (Tollgates/Stage Gates). PM dzieląc cykl życia projektu na klasyczne fazy (Inicjacja, Planowanie, Egzekucja, Kontrola, Zamknięcie) uzyskuje niezwykle potężne narzędzie: tzw. "Bramki". Zarząd na końcu fazy planowania musi usiąść i przegłosować formalnie decyzję: "Mamy w Excelu harmonogram, to będzie kosztować 3 miliony. Wchodzimy w to?". Brak przejścia przez taką sformalizowaną bramkę cyklu skończy się spaleniem pieniędzy na projekty poboczne, których nikt nie traktuje poważnie.
 
 
 ## Gdzie to się pojawia

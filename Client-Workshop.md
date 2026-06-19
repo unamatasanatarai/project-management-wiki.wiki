@@ -27,24 +27,25 @@ Typowe kroki przy organizacji Client Workshop:
 
 ## Przykład z projektu
 
-### Sytuacja
+### Warsztaty koncepcyjne (Discovery Workshop) przed budową nowej platformy e-commerce
 
-Klient porównuje trzech dostawców systemu workflow. Każdy obiecuje podobny zakres, ale różnią się założeniami, wyłączeniami, modelem rozliczenia i odpowiedzialnością za integrację ERP. „Client Workshop” pomaga zamienić sprzedażową rozmowę w warunki, które da się podpisać i dowieźć.
+#### Krok 1: Określenie celu i agendy
+1. Zamiast wymieniać przez miesiąc 50 maili z "wymaganiami", PM proponuje "Zamknijmy się w sali na dwa dni i rozrysujmy to wspólnie".
+2. Agenda jest wysyłana tydzień wcześniej i jest brutalnie precyzyjna: "Dzień 1: Proces Koszyka i Płatności. Dzień 2: System Magazynowy i Zwroty. Obecność Dyrektora Logistyki drugiego dnia jest obowiązkowa".
 
-### Jak to wygląda w praktyce
+#### Krok 2: Prowadzenie warsztatu i facylitacja
+1. Na spotkaniu Analityk Biznesowy (BA) nie wyświetla tabeli w Excelu, lecz staje przy wielkiej tablicy lub w programie Miro, przyklejając wirtualne karteczki (Post-it notes).
+2. Kiedy dochodzi do dyskusji, "kto odpowiada za status 'Gotowe do wysyłki'", wywiązuje się kłótnia między działem Sprzedaży Klienta a jego działem Magazynu. PM (jako Facylitator) pozwala im się spierać przez 10 minut, ponieważ odkrywa w ten sposób luki w ich własnym, wewnętrznym procesie.
+3. Gdy dyskusja ucieka w detale typu "jaki odcień zieleni ma mieć przycisk PayU", PM odcina temat używając techniki "Parking Lot" (zapisuje go z boku tablicy), aby skupić się z powrotem na głównym procesie (Core Flow).
 
-1. Sprzedaż zapisuje założenia oferty i elementy poza zakresem.
-2. Delivery sprawdza, czy obiecany termin ma pokrycie w capacity.
-3. Prawny lub zakupy doprecyzowują odpowiedzialność stron.
-4. Finalny dokument oddziela cenę bazową od opcji dodatkowych.
+#### Krok 3: Podsumowanie (Output)
+1. Po 16 godzinach pracy, tablice są pełne schematów "co system ma robić krok po kroku".
+2. W ciągu 48 godzin od zakończenia warsztatu PM wysyła oficjalny "Workshop Summary Report", gdzie z karteczek powstają sformalizowane Epiki i User Stories w Jirze gotowe do wyceny technicznej.
 
-### Co to zmienia w pracy
-
-W praktyce hasło chroni obie strony transakcji: zakres, cena, założenia i wyłączenia są widoczne przed podpisaniem, a nie odkrywane w delivery. To szczególnie ważne, gdy presja sprzedażowa kusi do obietnic bez pokrycia.
-
-### Gdy tego zabraknie
-
-Bez tego można wygrać ofertę ceną, a potem przegrać projekt przez zakres, którego nikt nie wycenił ani nie wyłączył.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Narzucenie żelaznej zasady "Brak decydentów = odwołanie warsztatu". Jeśli Klient przysyła tylko stażystów, by "posłuchali i przekazali dalej", to wypracowane rozwiązania nie będą miały mocy sprawczej.
+2. Zastosowanie techniki "Timeboxing". PM dyscyplinuje grupę, stawiając fizyczny lub wirtualny zegar i mówiąc: "Na moduł zwrotów mamy równe 45 minut. Jeśli nie zdecydujemy, parkujemy temat i przesuwamy harmonogram".
+3. Twarde bronienie czasu przerw (Breaks). Warsztat to olbrzymi wysiłek mentalny. Bez przerw na kawę co 90 minut, wydajność Klienta spada do zera, a podpisywane zgody stają się bezwiedne (co zemści się na etapie UAT).
 
 
 ## Gdzie to się pojawia

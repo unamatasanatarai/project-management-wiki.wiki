@@ -34,24 +34,32 @@ Charter powinien być zatwierdzony przez sponsora lub właściwy organ decyzyjny
 
 ## Przykład z projektu
 
-### Sytuacja
+### Konstytucja i Tarcza Ochronna przeciwko Syndromowi "A kto Panu pozwolił?"
 
-Firma wymienia system obsługi zamówień, bo chce skrócić czas obsługi z 3 dni do 4 godzin. „Project Charter” pomaga połączyć codzienną pracę zespołu z celem projektu, zakresem, ograniczeniami i kryteriami sukcesu.
+#### Krok 1: Wymuszona robota po godzinach i "Projekt Zjawa"
+1. Pracownik IT o imieniu Adam dostaje polecenie od Dyrektora Finansów na korytarzu: "Słuchaj, zrób mi tam w wolnej chwili nowy system do obiegu faktur, bardzo to nam pomoże".
+2. Adam zaczyna pracę, mianuje siebie Project Managerem z ramienia IT i rozsyła maile do dyrektorów HR i Prawnego z żądaniem dostępu do poufnych danych finansowych. Odpowiedź z Działu Prawnego jest brutalna: "A Pan to w ogóle kto? Na jakiej podstawie prosi Pan o dostęp do krytycznych systemów finansowych? Jaki projekt? Zarząd niczego nam nie komunikował. Odrzucam wniosek".
+3. Adam odbija się od ściany w całej korporacji. Nikt nie chce mu dać budżetu, nikt nie daje mu ludzi do pomocy. Nikt go nie słucha, bo jego projekt oficjalnie "nie istnieje".
 
-### Jak to wygląda w praktyce
+#### Krok 2: Uderzenie pięścią w stół i spisanie "Karty Projektu"
+1. Adam idzie do Dyrektora Finansów (który to wymyślił) i mówi: "Koniec zabawy w korytarzowe zlecenia. Tworzymy formalny **Project Charter (Kartę Projektu)**".
+2. Dokument zawiera brutalne i zwięzłe fakty (Na zaledwie dwóch stronach A4):
+   - **Tytuł i Cel Biznesowy:** Zbudowanie systemu skracającego obieg faktury z 14 dni do 2.
+   - **Główny Sponsor Płacący (Executive Sponsor):** Dyrektor Finansowy.
+   - **Kierownik Projektu (Władza Wykonawcza):** Adam Nowak z działu IT (Formalnie wpisany z imienia i nazwiska).
+   - **Budżet i Zasoby:** 100 tys. PLN i oddelegowanie 2 programistów z Działu Prawnego na 10h/tydzień.
+   - **Wysokopoziomowe Kamienie Milowe:** Wersja Testowa: Marzec. Go-Live: Lipiec.
+3. Dyrektor Finansowy (Sponsor) przystawia pod dokumentem swój fizyczny (lub elektroniczny) autograf. Projekt zostaje "Narodzony" (Project Initiation).
 
-1. Sponsor potwierdza cel biznesowy i miernik sukcesu.
-2. PM opisuje zakres, ograniczenia i założenia startowe.
-3. Zespół wie, jakie deliverables są potrzebne do osiągnięcia rezultatu.
-4. Zmiany są oceniane przez wpływ na cel, nie tylko przez łatwość wykonania.
+#### Krok 3: Machanie dokumentem jak "Legitymacją Służbową" (Upełnomocnienie)
+1. Następnego dnia Adam wysyła oficjalnego maila do dyrektora Prawnego o dostęp do systemów, ale tym razem załącza do maila zeskanowany Project Charter.
+2. Dyrektor Prawny otwiera plik, widzi zatwierdzony budżet i upełnomocnienie z pieczątką od Dyrektora Finansów (który jest jego szefem). Blokada znika w ułamku sekundy. Prawnik odpina ludzi do pomocy, bo ma na to tzw. Podkładkę Finansową (Formalne Cover-Your-Ass).
+3. Project Charter staje się Konstytucją dającą Adamowi "Prawo do zadawania pytań i żądania pracy od ludzi" w organizacji.
 
-### Co to zmienia w pracy
-
-W praktyce hasło łączy codzienną pracę z celem projektu: zakresem, rezultatem, granicami i kryteriami sukcesu. Dzięki temu zespół nie myli dostarczenia artefaktu z osiągnięciem wartości biznesowej.
-
-### Gdy tego zabraknie
-
-Bez tego zespół dowozi aktywności, ale nikt nie potrafi powiedzieć, czy projekt poprawił wynik biznesowy.
+##### Najbardziej praktyczne działania PM-a w takiej sytuacji
+1. Project Charter zabezpiecza cię przed Syndromem Wrobionego Kierownika. Ogromny odsetek porażek w zarządzaniu bierze się z faktu, że ktoś dostał polecenie ustne i został wrobiony w dowiezienie kolosalnego wdrożenia, do którego nie dostał w ogóle pieniędzy i władzy nad rekrutacją (Responsibility bez Authority). Project Charter jest najważniejszym "cyrografem". Jako dojrzały Project Manager, powinieneś w pierwszej kolejności złożyć go przed Zarządem i twardo stwierdzić: "Podpiszcie. Bez podpisania tego, ja formalnie nie jestem PM-em i nie ruszę ani linijki kodu, bo ryzykuję własnym nazwiskiem w projekcie-widmo". To akt najwyższego profesjonalizmu.
+2. Zrozumienie, co NIE JEST Kartą Projektu (To nie jest harmonogram na 300 linii). Menedżerowie mają okrutną tendencję do mylenia Project Charteru ze "Szczegółowym Planem Projektu (Project Management Plan)". Zmuszają zespół na samym początku do rozpisania 100-stronicowej analizy Wymagań. Z definicji PMI (Project Management Institute) Karta Projektu musi mieścić się maksymalnie na 1-3 stronach (High-Level). Używa się w nim słów typu: "Budżet to MNIEJ WIĘCEJ Pół miliona, termin to ZROBIMY TO W OKOLICACH LATA, głównym ryzykiem jest BRAK WEJŚCIA NOWEJ USTAWY". Szczegółowe plany robi się długo PO zatwierdzeniu Charteta. Karta ma po prostu tylko i aż "Urodzić organizacyjnie nowy byt" by wpuścić go na tory budżetowe. 
+3. Brutalne wyznaczenie Sponsora (Kto nosi portfel?). Najlepszą wartością z pisania Charteru jest tzw. Moment Prawdy (Moment of Truth). Wiele projektów w firmie ma "Dwanaście Matek". Na spotkaniach o architekturze wypowiada się 10 dyrektorów i każdy myśli, że to on tu rządzi. Tworzenie dokumentu Project Charter wymusza wpisanie wprost w rubrykę "Project Sponsor" tylko JEDNEGO twardego nazwiska, które ryzykuje swoim własnym bonusem rocznym w przypadku wpadki (Z reguły ten, z którego budżetu zdejmujemy realne pieniądze za faktury). Dzięki temu podczas kłótni po dwóch miesiącach, PM wyciąga Charter i ucina dyskusję: "Panowie, zgodnie z dokumentem założycielskim właścicielem biznesowym jest Dyrektor Kowalski, to on ma z tym stracić lub zarobić, więc on w tej minucie wyda ostateczny wyrok".
 
 
 ## Gdzie to się pojawia
