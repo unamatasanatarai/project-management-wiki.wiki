@@ -1,9 +1,11 @@
 ## Start
 - [[Home]]
+- [Ścieżki nauki](Sciezki-nauki)
 - [Pełny słownik](Slownik)
 
 
 ## Fundamenty projektu
+- [[Asset]]
 - [[Business Case]]
 - [[Lifecycle]]
 - [[Milestone]]
@@ -19,6 +21,7 @@
 ## Zakres i wymagania
 - [[Acceptance Criteria]]
 - [[Backlog]]
+- [[Brief]]
 - [[Business Requirements]]
 - [[Epic]]
 - [[Feature]]
@@ -44,6 +47,7 @@
 - [Resource Planning / Allocation](Resource-Planning-Allocation)
 - [[Roadmap]]
 - [[Timeline]]
+- [Traffic Management](Traffic-Management)
 - [[WBS]]
 
 
@@ -57,6 +61,7 @@
 - [[Forecast]]
 - [[ROI]]
 - [T&M](T-and-M)
+- [[Timesheet]]
 
 
 ## Ryzyko i problemy
@@ -78,11 +83,14 @@
 - [[RAG Status]]
 - [[Status Report]]
 - [[Variance Analysis]]
+- [[WIP]]
 
 
 ## Klient i współpraca
+- [[ADP]]
 - [[Alignment Meeting]]
 - [Client / Customer](Client-Customer)
+- [Client Onboarding](Client-Onboarding)
 - [[Escalation]]
 - [[Expectation Management]]
 - [[Governance Model]]
@@ -174,16 +182,25 @@
 - [ACI](ACI)
 - [AIDA](AIDA)
 - [BAB](BAB)
+- [Brand Equity](Brand-Equity)
+- [Buyer Persona](Buyer-Persona)
 - [CTA](CTA)
+- [Customer Journey](Customer-Journey)
 - [FAB](FAB)
+- [Insight](Insight)
+- [Key Visual](Key-Visual)
 - [Kwiat lotosu](Kwiat-lotosu)
+- [Omnichannel](Omnichannel)
+- [OOH](OOH)
 - [PAS](PAS)
 - [PPC](PPC)
 - [RSA](RSA)
 - [SCAMPER](SCAMPER)
 - [SEO](SEO)
 - [SPIN](SPIN)
+- [Storyboard](Storyboard)
 - [USP](USP)
+- [UVP](UVP)
 
 ## Sprzedaż, Negocjacje i Customer Success
 - [B2B](B2B)
@@ -197,7 +214,9 @@
 - [IVR](IVR)
 - [LAER](LAER)
 - [MEDDIC](MEDDIC)
+- [Pitch](Pitch)
 - [SPANCO](SPANCO)
+- [Up-selling](Up-selling)
 - [VoC](VoC)
 - [ZOPA](ZOPA)
 
@@ -225,6 +244,7 @@
 
 ## Analityka i Dane
 - [ABCD](ABCD)
+- [Churn Rate](Churn-Rate)
 - [CSAT](CSAT)
 - [ERS](ERS)
 - [GA4](GA4)
@@ -233,9 +253,11 @@
 - [KPI](KPI)
 - [LTV](LTV)
 - [NCA](NCA)
+- [NPS](NPS)
 - [OCR](OCR)
 - [OKR](OKR)
 - [ROAS](ROAS)
+- [SOV](SOV)
 - [SQL](SQL)
 
 ## Technologie, Integracje i IT
@@ -277,6 +299,7 @@
 - [Action / Decision Log](Action-Decision-Log)
 - [ADK](ADK)
 - [ADKAR](ADKAR)
+- [ADP](ADP)
 - [AI](AI)
 - [AI slop](AI-slop)
 - [AIDA](AIDA)
@@ -286,6 +309,7 @@
 - [API](API)
 - [Approval / Sign-off](Approval-Sign-off)
 - [ASK](ASK)
+- [Asset](Asset)
 - [B2B](B2B)
 - [B2C](B2C)
 - [BA](BA)
@@ -300,12 +324,15 @@
 - [[Bid]]
 - [BIM](BIM)
 - [Blocker](Blocker)
+- [Brand Equity](Brand-Equity)
+- [Brief](Brief)
 - [Budget / BAC](Budget-BAC)
 - [Burn Rate](Burn-Rate)
 - [Burndown / Burnup Chart](Burndown-Burnup-Chart)
 - [Business Case](Business-Case)
 - [Business Requirements](Business-Requirements)
 - [Business Review / QBR](Business-Review-QBR)
+- [Buyer Persona](Buyer-Persona)
 - [C2PA](C2PA)
 - [Call / Discovery Call](Call-Discovery-Call)
 - [Capacity Planning](Capacity-Planning)
@@ -313,9 +340,11 @@
 - [CARE](CARE)
 - [CEIDG](CEIDG)
 - [Change Control](Change-Control)
+- [Churn Rate](Churn-Rate)
 - [CLI](CLI)
 - [Client / Customer](Client-Customer)
 - [Client Communication](Client-Communication)
+- [Client Onboarding](Client-Onboarding)
 - [Client Workshop](Client-Workshop)
 - [Commercials](Commercials)
 - [Compliance](Compliance)
@@ -333,6 +362,7 @@
 - [CSAT](CSAT)
 - [CSM](CSM)
 - [CTA](CTA)
+- [Customer Journey](Customer-Journey)
 - [Dashboard](Dashboard)
 - [Deliverable](Deliverable)
 - [Delivery Manager](Delivery-Manager)
@@ -382,6 +412,7 @@
 - [Human in the Loop](Human-in-the-Loop)
 - [Impediment](Impediment)
 - [In Scope / Out of Scope](In-Scope-Out-of-Scope)
+- [Insight](Insight)
 - [Invoice / PO](Invoice-PO)
 - [Issue](Issue)
 - [Iteration Plan](Iteration-Plan)
@@ -389,6 +420,7 @@
 - [IVR](IVR)
 - [JSON](JSON)
 - [Key Stakeholder](Key-Stakeholder)
+- [Key Visual](Key-Visual)
 - [Kick-off Meeting](Kick-off-Meeting)
 - [KPI](KPI)
 - [KRS](KRS)
@@ -423,9 +455,12 @@
 - [NDA](NDA)
 - [NFR](NFR)
 - [NLP](NLP)
+- [NPS](NPS)
 - [Objective](Objective)
 - [OCR](OCR)
 - [OKR](OKR)
+- [Omnichannel](Omnichannel)
+- [OOH](OOH)
 - [Osobista rada nadzorcza AI](Osobista-rada-nadzorcza-AI)
 - [Outcome](Outcome)
 - [PAS](PAS)
@@ -435,6 +470,7 @@
 - [PESTEL Analysis](PESTEL-Analysis)
 - [PERT](PERT)
 - [Phase](Phase)
+- [Pitch](Pitch)
 - [PM](PM)
 - [PMO](PMO)
 - [PO](PO)
@@ -490,6 +526,7 @@
 - [SME](SME)
 - [Solution Architect](Solution-Architect)
 - [SoW](SoW)
+- [SOV](SOV)
 - [SPANCO](SPANCO)
 - [SPI / CPI](SPI-CPI)
 - [SPICE](SPICE)
@@ -503,6 +540,7 @@
 - [Stakeholder Mapping](Stakeholder-Mapping)
 - [Status Report](Status-Report)
 - [Steering Committee](Steering-Committee)
+- [Storyboard](Storyboard)
 - [Success Criteria](Success-Criteria)
 - [SWOT](SWOT)
 - [SynthID](SynthID)
@@ -515,16 +553,20 @@
 - [Technical Requirements](Technical-Requirements)
 - [[Tender]]
 - [Timeline](Timeline)
+- [Timesheet](Timesheet)
 - [TL;DR](TL-DR)
 - [TMS](TMS)
 - [Touchpoint](Touchpoint)
 - [Traceability Matrix](Traceability-Matrix)
+- [Traffic Management](Traffic-Management)
 - [Triple Constraint](Triple-Constraint)
 - [UCP](UCP)
+- [Up-selling & Cross-selling](Up-selling)
 - [Use Case](Use-Case)
 - [User Story](User-Story)
 - [USP](USP)
 - [Utilization](Utilization)
+- [UVP](UVP)
 - [UX](UX)
 - [UX/UI Designer](UX-UI-Designer)
 - [VAC](VAC)
@@ -534,6 +576,7 @@
 - [VoC](VoC)
 - [VPC](VPC)
 - [WBS](WBS)
+- [WIP](WIP)
 - [WIZJA](WIZJA)
 - [Workshop](Workshop)
 - [ZOPA](ZOPA)
