@@ -7,8 +7,9 @@
 Jesteś tu nowy? Kliknij swoją rolę poniżej! Chcesz tylko coś odświeżyć? Wybierz ścieżkę tematyczną. A potem śmiało traktuj [Słownik](Slownik) jako ściągawkę na co dzień! 😊
 
 ## Spis treści
-* [Ścieżki tematyczne](#ścieżki-tematyczne)
-* [Ścieżki rolowe](#ścieżki-rolowe)
+
+* [Ścieżki tematyczne](#sciezki-tematyczne)
+* [Ścieżki rolowe](#sciezki-rolowe)
   * [Project Manager](#project-manager)
   * [Delivery Manager](#delivery-manager)
   * [Event Organizer](#event-organizer)
@@ -55,6 +56,7 @@ Poniżej znajdziesz dedykowane ścieżki wdrożeniowe dla konkretnych ról w org
 
 ### Project Manager
 > **Idealna ścieżka dla osób zarządzających codziennym delivery i harmonogramami.**
+
 1. [Role](Role) – zrozumienie kto za co odpowiada.
 2. [Fundamenty projektu](Fundamenty-projektu) oraz [Zakres i wymagania](Zakres-i-wymagania).
 3. [Planowanie i harmonogram](Planowanie-i-harmonogram).
@@ -63,6 +65,7 @@ Poniżej znajdziesz dedykowane ścieżki wdrożeniowe dla konkretnych ról w org
 
 ### Delivery Manager
 > **Ścieżka dla osób odpowiedzialnych za portfel projektów, eskalacje finansowe i najwyższy poziom satysfakcji klienta.**
+
 1. [Role](Role) (w szczególności Delivery Manager vs PM).
 2. [Budżet i finanse](Budzet-i-finanse).
 3. [Kontrola i raportowanie](Kontrola-i-raportowanie).
@@ -71,6 +74,7 @@ Poniżej znajdziesz dedykowane ścieżki wdrożeniowe dla konkretnych ról w org
 
 ### Event Organizer
 > **Dla osób organizujących wydarzenia, gdzie dominuje twardy deadline i praca z wieloma podwykonawcami.**
+
 1. [Planowanie i harmonogram](Planowanie-i-harmonogram).
 2. [Ryzyko i problemy](Ryzyko-i-problemy).
 3. [Budżet i finanse](Budzet-i-finanse).
@@ -78,6 +82,7 @@ Poniżej znajdziesz dedykowane ścieżki wdrożeniowe dla konkretnych ról w org
 
 ### Marketing Manager
 > **Osoba zarządzająca budżetami marketingowymi, nadzorująca kampanie i wskaźniki rentowności.**
+
 1. [Marketing i Reklama](Marketing-i-Reklama).
 2. [Analityka i Dane](Analityka-i-Dane).
 3. [Budżet i finanse](Budzet-i-finanse).
@@ -85,12 +90,14 @@ Poniżej znajdziesz dedykowane ścieżki wdrożeniowe dla konkretnych ról w org
 
 ### Marketing Strategist (Strateg)
 > **Ścieżka skoncentrowana na rozumieniu konsumenta, projektowaniu architektury marki i planowaniu pozycjonowania.**
+
 1. [Strategia, Zarządzanie i Prawo](Strategia-Zarzadzanie-i-Prawo).
 2. [Marketing i Reklama](Marketing-i-Reklama).
 3. **Kluczowe pojęcia:** [Insight](Insight), [Buyer Persona](Buyer-Persona), [Customer Journey](Customer-Journey), [UVP](UVP), [Brand Equity](Brand-Equity), [SOV](SOV).
 
 ### Communications Specialist
 > **Ekspert od komunikacji, copywritingu i PR-u, skupiony na dostarczaniu angażujących i spójnych komunikatów.**
+
 1. [Marketing i Reklama](Marketing-i-Reklama).
 2. [Sprzedaż, Negocjacje i Customer Success](Sprzedaz-Negocjacje-i-Customer-Success).
 3. **Kluczowe pojęcia:** [AIDA](AIDA), [UVP](UVP), [Insight](Insight), [Key Visual](Key-Visual), [Brief](Brief).

@@ -1,24 +1,50 @@
 ![Czytaj Wiki, bądź legendą!](look-at-me.png)
 
-Zacznij naukę od [https://unamatasanatarai.github.io/fiszki-flashcards-project-management/](https://unamatasanatarai.github.io/fiszki-flashcards-project-management/) ale pamiętaj, że niektóre terminy mogą mieć różne polskie odpowiedniki, które mogą się różnić w zależności od firmy i branży.
+Witamy w **Project Management Wiki** – kompendium wiedzy o zarządzaniu projektami, dostarczaniu oprogramowania (*delivery*) oraz pracy komercyjnej w branży IT i marketingu.
 
-## Zacznij tutaj
+---
 
-| Obszar | Do czego służy |
+## 🚀 Szybki Start
+
+Wybierz najwygodniejszy dla siebie sposób na poznawanie pojęć i rozwijanie kompetencji:
+
+> ### 🗺️ [Ścieżki nauki (Zalecane)](Sciezki-nauki)
+> **Jesteś tu nowy lub obejmujesz nową rolę?**  
+> Wejdź na [Ścieżki nauki](Sciezki-nauki) i wybierz dedykowany program wdrożeniowy dla swojej roli (np. *Project Manager*, *Delivery Manager*, *Marketing Strategist*) lub ścieżkę tematyczną.
+
+> ### 📖 [Pełny słownik haseł](Slownik)
+> **Szukasz konkretnego pojęcia lub potrzebujesz szybkiej ściągawki?**  
+> Przejdź do [Pełnego słownika](Slownik), gdzie znajdziesz wszystkie hasła w porządku alfabetycznym z odnośnikami do szczegółowych definicji.
+
+> ### 🎴 [Fiszki do nauki (Flashcards)](https://unamatasanatarai.github.io/fiszki-flashcards-project-management/)
+> **Chcesz szybko utrwalić wiedzę w interaktywny sposób?**  
+> Skorzystaj z [interaktywnych fiszek](https://unamatasanatarai.github.io/fiszki-flashcards-project-management/) do nauki pojęć projektowych.
+
+*Pamiętaj, że niektóre terminy mogą mieć różne polskie odpowiedniki w zależności od specyfiki firmy i branży.*
+
+---
+
+## 📂 Kategorie tematyczne
+
+Jeśli chcesz zgłębić konkretny obszar wiedzy, wybierz jedną z poniższych kategorii:
+
+| Obszar | Opis i zakres |
 | --- | --- |
-| [Zakupy i kontakt z klientem](Zakupy-i-kontakt-z-klientem) | Zapytania, oferty, kontrakty, warunki handlowe i pierwsze rozmowy z klientem. |
-| [Klient i współpraca](Klient-i-wspolpraca) | Interesariusze, ład zarządczy, komunikacja, akceptacje i praktyki współpracy. |
-| [Fundamenty projektu](Fundamenty-projektu) | Podstawowe pojęcia opisujące projekty, programy, portfele, rezultaty i nadzór. |
-| [Zakres i wymagania](Zakres-i-wymagania) | Kontrola zakresu, wymagania, backlog, priorytety i kryteria akceptacji. |
-| [Role](Role) | Najczęstsze role projektowe, produktowe, dostawcze, techniczne i związane z dostawcami. |
-| [Planowanie i harmonogram](Planowanie-i-harmonogram) | Plany, estymacje, zależności, terminy, capacity i kontrola harmonogramu. |
-| [Budżet i finanse](Budzet-i-finanse) | Budżet, prognozy kosztowe, modele rozliczeń, rezerwy i kontrola finansowa. |
-| [Kontrola i raportowanie](Kontrola-i-raportowanie) | Raportowanie, metryki, rejestry, odchylenia, audyty, zgodność i wnioski z realizacji. |
-| [Ryzyko i problemy](Ryzyko-i-problemy) | Ryzyka, problemy, blockery, impedimenty, rejestry ryzyk i strategie reakcji. |
+| 🤝 [Zakupy i kontakt z klientem](Zakupy-i-kontakt-z-klientem) | Zapytania ofertowe, oferty, kontrakty, warunki handlowe i pierwsze negocjacje. |
+| 🗣️ [Klient i współpraca](Klient-i-wspolpraca) | Zarządzanie oczekiwaniami, interesariusze, ład zarządczy i komunikacja. |
+| 🏗️ [Fundamenty projektu](Fundamenty-projektu) | Cykl życia projektów, programy, portfele, kamienie milowe i nadzór. |
+| 🎯 [Zakres i wymagania](Zakres-i-wymagania) | Zarządzanie zakresem, backlog, wymagania funkcjonalne i niefunkcjonalne. |
+| 👥 [Role](Role) | Odpowiedzialności i zadania ról (PM, Delivery Manager, Architect, PO i inne). |
+| 📅 [Planowanie i harmonogram](Planowanie-i-harmonogram) | Szacowanie pracochłonności, zależności, ścieżka krytyczna i osie czasu. |
+| 💰 [Budżet i finanse](Budzet-i-finanse) | Kontrola kosztów, prognozowanie finansowe, rezerwy i modele rozliczeń. |
+| 📊 [Kontrola i raportowanie](Kontrola-i-raportowanie) | Metryki, statusy, dashboardy, wnioski (*lessons learned*) i zgodność. |
+| ⚠️ [Ryzyko i problemy](Ryzyko-i-problemy) | Identyfikacja ryzyk, strategie mitigacji, usuwanie blockerów i problemów. |
 
-## Szybka nawigacja
+---
 
-- [Pełny słownik](Slownik) - wszystkie hasła alfabetycznie, z linkami do dedykowanych stron.
-- [Ścieżki nauki](Sciezki-nauki) - proponowana kolejność czytania dla osób na różnych poziomach.
-- [Jak rozwijać wiki](Contributing) - zasady dodawania i utrzymywania haseł.
+## ✍️ Rozwój Wiki
+
+Wspólnie budujemy to repozytorium! Jeśli chcesz dodać nowe hasło, poprawić definicję lub rozwinąć istniejące materiały, zapoznaj się z przewodnikiem:
+* 🛠️ **[Jak rozwijać wiki (Contributing)](Contributing)**
+
 

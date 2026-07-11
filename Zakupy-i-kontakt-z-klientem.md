@@ -9,6 +9,7 @@ Zapytania, oferty, kontrakty, warunki handlowe i pierwsze rozmowy z klientem.
 | Hasło | Krótka definicja |
 | --- | --- |
 | [BAFO](BAFO) | Best and Final Offer — finalna wersja oferty składana po zakończeniu negocjacji handlowych. Zawiera ostateczne warunki cenowe, zakres i warunki współpracy przed podjęciem decyzji przez klienta. |
+| [Bid](Bid) | Całokształt działań dostawcy mających na celu przygotowanie dokumentacji, wyceny oraz złożenie formalnej odpowiedzi na ogłoszony przetarg, a także sama złożona oferta. |
 | [Call / Discovery Call](Call-Discovery-Call) | Wstępna rozmowa z klientem mająca na celu poznanie jego potrzeb biznesowych, problemów, oczekiwań i ograniczeń projektowych. Discovery Call pomaga doprecyzować scope, ryzyka oraz przygotować adekwatną ofertę lub estymację. |
 | [Client Workshop](Client-Workshop) | Warsztat roboczy z klientem służący zbieraniu wymagań, definiowaniu scope, mapowaniu procesów lub wypracowaniu koncepcji produktu. Ułatwia alignment interesariuszy i redukuje ryzyko błędnego zrozumienia wymagań. |
 | [Commercials](Commercials) | Warunki handlowe współpracy obejmujące pricing, model rozliczeń, terminy płatności, rabaty, limity budżetowe i warunki fakturowania. Commercials są kluczowym elementem negocjacji między klientem a dostawcą. |
@@ -26,7 +27,7 @@ Zapytania, oferty, kontrakty, warunki handlowe i pierwsze rozmowy z klientem.
 | [Rate Card](Rate-Card) | Tabela stawek określająca koszt pracy poszczególnych ról lub kompetencji, np. PM, Developer, QA czy Architect. Najczęściej używana w modelu Time & Materials do estymacji budżetu i wyceny zasobów projektowych. |
 | [SLA](SLA) | Service Level Agreement — dokument definiujący mierzalne parametry jakości usług, np. uptime, response time, resolution time czy dostępność supportu. SLA zawiera KPI, poziomy priorytetów incydentów oraz konsekwencje za niedotrzymanie uzgodnionych poziomów usług. |
 | [SoW](SoW) | Statement of Work — dokument definiujący szczegółowy zakres prac, deliverables, harmonogram, odpowiedzialności, kryteria akceptacji i sposób rozliczenia projektu. SoW ogranicza ryzyko scope creep i stanowi operacyjny załącznik do kontraktu lub MSA. |
-| [Tender / Bid](Tender-Bid) | Oferta przetargowa składana przez dostawcę w odpowiedzi na ITT, RFP lub RFQ. Zawiera zakres prac, harmonogram, koszty, model delivery, ryzyka i warunki handlowe. Wygrany bid często staje się podstawą negocjacji kontraktu. |
+| [Tender](Tender) | Formalna, wysoce uregulowana prawnie i proceduralnie metoda zakupu usług, produktów lub systemów IT. Polega na ogłoszeniu zapotrzebowania i zaproszeniu rynku do składania konkurencyjnych ofert. |
 | [Vendor Evaluation](Vendor-Evaluation) | Proces oceny dostawców pod kątem kompetencji, jakości usług, doświadczenia, stabilności finansowej, zgodności technologicznej i ryzyka współpracy. Często oparty o scoring, referencje, PoC lub due diligence. |
 
 ## Powiązane obszary

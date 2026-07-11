@@ -93,6 +93,7 @@
 
 
 ## Zakupy i kontakt z klientem
+- [[Bid]]
 - [[Contract]]
 - [[ITT]]
 - [[MSA]]
@@ -102,6 +103,7 @@
 - [[RFQ]]
 - [[SLA]]
 - [[SoW]]
+- [[Tender]]
 - [[Vendor Evaluation]]
 
 
@@ -295,6 +297,7 @@
 - [BATNA](BATNA)
 - [BCG Matrix](BCG-Matrix)
 - [Benefits Realization](Benefits-Realization)
+- [[Bid]]
 - [BIM](BIM)
 - [Blocker](Blocker)
 - [Budget / BAC](Budget-BAC)
@@ -510,7 +513,7 @@
 - [Team Lead](Team-Lead)
 - [Technical Lead / Architect](Technical-Lead-Architect)
 - [Technical Requirements](Technical-Requirements)
-- [Tender / Bid](Tender-Bid)
+- [[Tender]]
 - [Timeline](Timeline)
 - [TL;DR](TL-DR)
 - [TMS](TMS)
