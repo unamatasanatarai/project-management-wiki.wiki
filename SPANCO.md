@@ -35,12 +35,12 @@ Działanie dzieli się na trzy kroki:
 
 #### Krok 2: Wprowadzenie matematycznej ramy decyzyjnej (SPANCO)
 1. Dyrektor sprzedaży zarządza twardą zmianę procedury. Używa systemu CRM (np. Salesforce), gdzie każdy nowy klient (szansa sprzedażowa) musi zostać ręcznie wpisany w twardy lejek **SPANCO**:
-   - **S (Suspect / Podejrzany):** Handlowiec spisał numer telefonu z internetu. Szansa na sukces: 0%.
-   - **P (Prospect / Zainteresowany):** Był krótki telefon, klient wysłał maila: "Fajne to wasze oprogramowanie, proszę o folder". Szansa na sukces: 10%.
-   - **A (Approach / Złożenie oferty):** Połączyliśmy funkcje z ich potrzebą, oficjalnie wysłaliśmy dokument PDF z ofertą. Szansa na sukces: 25%.
-   - **N (Negotiation / Negocjacje):** Klient powiedział "Tak, bierzemy", dyskutujemy tylko, czy zejdą z ceny 5%. Szansa na sukces: 50%.
-   - **C (Close / Zamknięcie):** Warunki dogadane, uścisk dłoni, czekamy na prawników. Szansa na sukces: 75%.
-   - **O (Order / Zamówienie):** Podpis na papierze, faktura wisi, projekt startuje. Szansa na sukces: 100%.
+    - **S (Suspect / Podejrzany):** Handlowiec spisał numer telefonu z internetu. Szansa na sukces: 0%.
+    - **P (Prospect / Zainteresowany):** Był krótki telefon, klient wysłał maila: "Fajne to wasze oprogramowanie, proszę o folder". Szansa na sukces: 10%.
+    - **A (Approach / Złożenie oferty):** Połączyliśmy funkcje z ich potrzebą, oficjalnie wysłaliśmy dokument PDF z ofertą. Szansa na sukces: 25%.
+    - **N (Negotiation / Negocjacje):** Klient powiedział "Tak, bierzemy", dyskutujemy tylko, czy zejdą z ceny 5%. Szansa na sukces: 50%.
+    - **C (Close / Zamknięcie):** Warunki dogadane, uścisk dłoni, czekamy na prawników. Szansa na sukces: 75%.
+    - **O (Order / Zamówienie):** Podpis na papierze, faktura wisi, projekt startuje. Szansa na sukces: 100%.
 
 #### Krok 3: Zarządzanie "Prawdopodobieństwem", a nie "Przeczuciami"
 1. Kiedy kolejny raz CEO pyta o zyski na koniec miesiąca, dyrektor sprzedaży nie opowiada anegdotek ze spotkań. Wypuszcza raport CRM: "Mamy w lejku "N" szansę na milion, co daje matematyczne prognozowanie wygranej (Forecast) na poziomie 500 tys. Oraz 5 klientów w kroku "P", co daje prognozowanie marne 10% z drugiego miliona. Matematycznie możemy liczyć tylko na 600 tys. przychodu". 
