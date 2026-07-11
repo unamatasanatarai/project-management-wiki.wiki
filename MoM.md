@@ -17,6 +17,7 @@ W codziennej dynamice projektów IT ludzie odbywają dziesiątki spotkań, z kt�
 PM lub wyznaczony analityk/koordynator prowadzi notatki na żywo w trakcie spotkania. MoM musi zostać zredagowany i wysłany maksymalnie w ciągu 24 godzin od zakończenia spotkania (zasada *strike while the iron is hot*), dopóki ludzie pamiętają kontekst.
 
 Konstrukcja profesjonalnego MoM:
+
 1. **Metadane:** Data, nazwa spotkania, lista obecnych (i nieobecnych kluczowych osób).
 2. **Key Decisions (Decyzje):** Twarda lista tego, co postanowiono (np. „Decyzja: Rezygnujemy z integracji z PayU na rzecz Stripe”).
 3. **Action Items (Akcje):** Tabela zawierająca kolumny: Co trzeba zrobić (zaczynając od czasownika), Kto odpowiada (jedna osoba z imienia i nazwiska), Do kiedy (konkretna data).

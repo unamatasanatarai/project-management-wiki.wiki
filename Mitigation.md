@@ -19,6 +19,7 @@ Identyfikacja ryzyka bez przypisanego działania mitygacyjnego jest bezużyteczn
 W praktyce mitygacja polega na dobraniu odpowiedniej strategii do zidentyfikowanego ryzyka, wpisaniu jej do rejestru ryzyk (Risk Register), przypisaniu właściciela (Risk Owner) oraz określeniu budżetu lub czasu na jej wykonanie.
 
 Podstawowe strategie mitygacji (odpowiedzi na ryzyko) to:
+
 * **Avoid (Unikanie):** Całkowite wyeliminowanie zagrożenia.
 * **Reduce (Redukcja):** Obniżenie szansy na wystąpienie lub skali zniszczeń.
 * **Transfer (Przeniesienie):** Oddanie skutków finansowych/prawnych podmiotowi trzeciemu.

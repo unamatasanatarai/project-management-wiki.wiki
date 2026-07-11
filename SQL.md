@@ -38,6 +38,7 @@ Działanie dzieli się na trzy kroki:
 2. Analityk pisze krótki, 10-linijkowy kod: 
    `SELECT uzytkownik_id, urzadzenie, czas_ladowania FROM Zamowienia WHERE data_zakupu = '2024-05' AND status = 'Porzucone' GROUP BY urzadzenie;` 
    *(Tłumaczenie: Wyciągnij mi porzucone koszyki z Maja i pogrupuj je na to, czy klient korzystał z komórki, czy z komputera).*
+
 3. Baza danych przeszukuje 5 milionów wierszy w ułamek sekundy i zwraca małą tabelkę z wynikiem.
 
 #### Krok 3: Analiza danych i uratowanie budżetu projektu

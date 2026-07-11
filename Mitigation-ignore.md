@@ -13,6 +13,7 @@ Mitigation: ignore (ignorowanie ryzyka) to pasywne podejście polegające na bra
 W profesjonalnym zarządzaniu projektami w środowisku enterprise strategia „ignore” **nie powinna istnieć jako oficjalna, akceptowana metoda**. 
 
 Pojawia się ona w projektach wyłącznie jako antywzorzec (anti-pattern) wynikający z:
+
 * Braku dojrzałości projektowej zespołu lub PM-a.
 * Przeciążenia pracą (brak czasu na Risk Management).
 * Świadomego „zamiatania problemów pod dywan” przed klientem lub zarządem w nadziei, że „jakoś to będzie”.

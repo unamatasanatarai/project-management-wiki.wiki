@@ -36,6 +36,7 @@ Działanie dzieli się na trzy kroki:
 1. PM analizuje najdłuższą ścieżkę logiki:
    Ścieżka A: Programowanie (4t) -> Testy (2t) -> Publikacja = 6 tygodni.
    Ścieżka B: Grafika (3t) -> Testy (2t) -> Publikacja = 5 tygodni.
+
 2. Ścieżką krytyczną jest Ścieżka A (6 tygodni). To absolutne minimum, by wydać grę. Zadania graficzne i muzyczne mają tzw. "zapas czasu" (Float/Slack).
 
 #### Krok 3: Reakcja na opóźnienia i ochrona ścieżki

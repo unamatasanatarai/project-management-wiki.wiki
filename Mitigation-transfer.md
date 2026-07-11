@@ -15,6 +15,7 @@ Strategia transfer istnieje po to, aby chronić stabilność finansową projektu
 ## Jak to działa w praktyce
 
 Przeniesienie ryzyka w środowisku enterprise realizuje się najczęściej poprzez:
+
 * **Zapisy w kontraktach (np. [Fixed Price]):** Zlecenie prac dostawcy zewnętrznemu za z góry określoną kwotę. Jeśli dostawca nie doszacuje prac i spędzi nad projektem dwa razy więcej czasu, koszty roboczogodzin pokrywa on, a nie klient.
 * **Polisy ubezpieczeniowe:** Ubezpieczenie projektu od opóźnień, katastrof czy błędów krytycznych (np. ubezpieczenie OC zawodowe deweloperów / firmy IT).
 * **Gwarancje i umowy [SLA (Service Level Agreement)]:** Zapisy w umowie z dostawcą chmury (np. AWS, Azure), gdzie w przypadku awarii infrastruktury dostawca płaci kary umowne pokrywające straty biznesowe projektu.

@@ -5,6 +5,7 @@
 ## Definicja
 
 SPI i CPI to dwa kluczowe wskaźniki efektywności wyliczane w metodzie Earned Value Management (EVM), służące do matematycznej oceny stanu zdrowia projektu w kwestii harmonogramu i budżetu:
+
 * **CPI (Cost Performance Index):** Wskaźnik efektywności kosztowej. Mierzy wartość wykonanej pracy w stosunku do realnie poniesionych kosztów (CPI = EV / AC).
 * **SPI (Schedule Performance Index):** Wskaźnik efektywności harmonogramu. Mierzy tempo realizacji prac w stosunku do założeń planu (SPI = EV / PV).
 

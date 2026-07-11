@@ -37,6 +37,7 @@ Działanie dzieli się na trzy kroki:
 1. Zespoły Frontendu i Backendu siadają do napisania tzw. "Kontraktu". Ustalają, jak dokładnie będzie wyglądała struktura wiadomości w formacie JSON (JavaScript Object Notation).
 2. Ustalają, że informacja wysyłana z telefonu (Request) będzie wyglądać jak prosty tekst z nawiasami: 
 `{ "imie": "Jan", "nazwisko": "Kowalski", "wiek": 35 }`.
+
 3. To jest właśnie siła JSONa - jest w 100% czytelny dla maszyny (programiści mogą łatwo wyciągać z niego zmienne), ale jednocześnie bardzo czytelny dla PM-ów i analityków.
 
 #### Krok 3: Analiza logów bez umiejętności programowania

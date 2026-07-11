@@ -11,6 +11,7 @@ Retainer to stała cykliczna opłata za rezerwację określonej dostępności ze
 ## Po co to istnieje
 
 Te modele rozliczeń istnieją po to, aby uprościć finanse i planowanie operacyjne, gdy tradycyjny Fixed Price lub luźny Time & Materials się nie sprawdzają.
+
 * **Retainer** daje dostawcy gwarancję stabilnego przychodu i pozwala utrzymać dedykowany zespół na wyłączność klienta (np. w fazie utrzymania systemu / L3 support). Klient z kolei ma pewność, że deweloperzy będą dla niego dostępni w ułamku sekundy, gdy pojawi się awaria.
 * **Unit Rate** upraszcza i drastycznie skraca proces wyceny w długofalowych projektach. Zamiast negocjować cenę za każdą małą zmianę, strony umawiają się na stały koszt jednostkowy.
 

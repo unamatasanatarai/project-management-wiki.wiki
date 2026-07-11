@@ -15,6 +15,7 @@ Strategia reduce istnieje po to, aby sprowadzić ryzyko do poziomu akceptowalneg
 ## Jak to działa w praktyce
 
 Redukcja ryzyka wymaga zaplanowania konkretnych zadań, które zespół musi wykonać w ramach bieżących prac. Przykłady działań redukcyjnych w IT to:
+
 * **Obniżanie prawdopodobieństwa:** Dodatkowe szkolenia dla zespołu, wprowadzenie code review, wdrożenie automatycznych testów regresji, przeprowadzenie warsztatów doprecyzowujących wymagania ([Refinement / Grooming](Refinement-Grooming)).
 * **Obniżanie wpływu:** Tworzenie regularnych backupów danych, projektowanie architektury w oparciu o mikroserwisy (awaria jednego nie kładzie całości), zakontraktowanie zapasowego dewelopera na kluczowe wdrożenie.
 

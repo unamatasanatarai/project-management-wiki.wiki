@@ -80,5 +80,6 @@ W codziennej pracy PM używa PERT w arkuszach kalkulacyjnych podczas agregacji d
 ## Różnica między PERT a estymacją trójpunktową (Three-Point Estimation)
 
 Choć oba podejścia wymagają podania trzech wartości ($o, m, p$), różnią się rozkładem prawdopodobieństwa i końcowym wzorem:
+
 * **Tradycyjna estymacja trójpunktowa** najczęściej stosuje prosty rozkład trójkątny (średnia arytmetyczna: $(o + m + p) / 3$). Zakłada, że każdy scenariusz jest tak samo prawdopodobny.
 * **PERT** stosuje rozkład Beta, mocniej premiując scenariusz najbardziej prawdopodobny ($m$). Jest dokładniejszy w sytuacjach, gdzie prawdopodobieństwo sukcesu skupia się wokół jednej wartości, ale istnieje „długi ogon” nieprzewidzianych ryzyk.

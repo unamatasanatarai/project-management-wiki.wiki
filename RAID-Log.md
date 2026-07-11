@@ -5,6 +5,7 @@
 ## Definicja
 
 RAID Log to centralne narzędzie zarządzania projektowego służące do rejestrowania, monitorowania i kontrolowania czterech kluczowych obszarów ryzyka i operacji. Skrót RAID oznacza:
+
 * **R (Risks):** Ryzyka – potencjalne zdarzenia, które mogą negatywnie wpłynąć na projekt (przyszłość).
 * **A (Actions):** Akcje – konkretne zadania do wykonania ustalone przez zespół (teraźniejszość).
 * **I (Issues):** Problemy – realne awarie i trudności, które już wystąpiły i uderzyły w projekt (przeszłość/teraźniejszość).

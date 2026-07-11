@@ -35,6 +35,7 @@ Działanie dzieli się na trzy kroki:
 
 #### Krok 2: Mapowanie ról w komitecie decyzyjnym (DMU Mapping)
 PM razem z zespołem rozpisuje układ sił u klienta na stole rozwijając uczestników komitetu:
+
 1. **User (Użytkownicy końcowi)**: Kierowcy ciężarówek. Chcą tylko dużych przycisków w aplikacji.
 2. **Influencer (Ekspert techniczny)**: Główny architekt bezpieczeństwa. Nie kupi niczego, co nie ma szyfrowania AES-256. To on może zablokować proces na etapie analizy ryzyka.
 3. **Buyer (Kupujący/Zakupy)**: Szef działu Procurement. Zupełnie nie obchodzą go funkcje aplikacji, zależy mu na renegocjacji stawek za licencje, by zrealizować roczny KPI cięcia kosztów operacyjnych.

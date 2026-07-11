@@ -35,6 +35,7 @@ Działanie dzieli się na trzy kroki:
 
 #### Krok 2: Zbudowanie idealnego promptu systemowego
 PM tłumaczy ten skrótowiec i wymusza na zespole tworzenie zapytań o stałym szkielecie:
+
 1. **D (Data - Dane):** "Firma to Kowalski i Syn, branża logistyczna. Nasz system kosztuje 10 tys. zł rocznie. Mają problem z gubieniem paczek."
 2. **E (Exact task - Dokładne zadanie):** "Napisz spersonalizowanego maila sprzedażowego (Cold Email) proponującego nasze narzędzie."
 3. **L (Limits - Ograniczenia):** "Nie przekraczaj 150 słów. Nigdy nie obiecuj darmowych testów ani zniżek. Nie wymyślaj żadnych danych finansowych, których nie ma w sekcji Data."

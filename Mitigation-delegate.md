@@ -15,6 +15,7 @@ Strategia delegate opiera się na zasadzie, że ryzykiem powinna zarządzać oso
 ## Jak to działa w praktyce
 
 Delegowanie nie oznacza „zapomnienia o temacie”. W praktyce PM:
+
 1. Identyfikuje ryzyko, którego zespół projektowy nie potrafi lub nie powinien sam mitygować.
 2. Formalnie przekazuje ryzyko do innej jednostki (np. zespołu Security, działu prawnego, Core Infrastructure).
 3. Przypisuje w [Risk Register](Risk-Register) nowego właściciela ryzyka (Risk Owner) z tamtego zespołu.

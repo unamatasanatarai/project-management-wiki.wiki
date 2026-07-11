@@ -5,6 +5,7 @@
 ## Definicja
 
 OKR to zwinna metoda zarządzania i wyznaczania celów, która łączy ambicje strategiczne organizacji z codzienną pracą zespołów. Składa się z dwóch elementów:
+
 * **Objective (Cel):** Jakościowy, inspirujący i angażujący opis tego, co chcemy osiągnąć (dokąd idziemy?).
 * **Key Results (Kluczowe Rezultaty):** Kwalifikowalne, mierzalne wskaźniki sukcesu, które weryfikują, czy cel został zrealizowany (jak zmierzymy, że tam dotarliśmy?).
 

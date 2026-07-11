@@ -15,6 +15,7 @@ Contingency plan istnieje po to, aby drastycznie skrócić czas reakcji w momenc
 ## Jak to działa w praktyce
 
 Dla kluczowych ryzyk w projekcie PM tworzy sekcję „Contingency Plan” w rejestrze ryzyk. Prawidłowy plan awaryjny musi zawierać:
+
 * **Trigger (Wyzwalacz):** Jasny, mierzalny warunek, który decyduje o wdrożeniu planu (np. „jeśli dostawca spóźni się z dostawą komponentu o więcej niż 5 dni roboczych”).
 * **Kroki operacyjne:** Kto, co i w jakiej kolejności ma zrobić.
 * **Właściciel:** Osoba odpowiedzialna za odpalenie i nadzór nad planem awaryjnym.

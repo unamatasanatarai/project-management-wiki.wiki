@@ -15,6 +15,7 @@ Negocjacje umów w sektorze enterprise trwają miesiącami, ponieważ angażują
 ## Jak to działa w praktyce
 
 Podczas wejścia do nowego klienta, Account Executive oraz dział prawny negocjują treść MSA. Ustala się tam kluczowe parametry ramowe:
+
 * Kto odpowiada za błędy w oprogramowaniu i do jakiej kwoty (Liability),
 * W którym momencie prawa autorskie do kodu przechodzą na klienta (zazwyczaj po opłaceniu faktury),
 * Jakie są standardowe terminy płatności (np. Net 30/60 dni),
