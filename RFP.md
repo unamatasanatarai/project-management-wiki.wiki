@@ -58,8 +58,11 @@ Działanie dzieli się na trzy kroki:
 * [RFI](RFI) – Luźne zapytanie o informacje, które zazwyczaj poprzedza wysłanie RFP.
 * [Proposal](Proposal) – Oficjalna i szczegółowa odpowiedź dostawcy na dokument RFP.
 * [RFQ](RFQ) – Zapytanie uproszczone, skupione wyłącznie na cenie, stosowane dla prostych zakupów.
+* [Pitch](Pitch)
+* [ITT](ITT)
 
 ## Typowe błędy / nieporozumienia
 
 * **Odpowiadanie na tzw. „ustawione RFP”:** Sytuacja, w której klient napisał RFP pod konkretnego, zaprzyjaźnionego dostawcę, a inne firmy zaprasza tylko po to, by dopełnić procedur korporacyjnych (zasada 3 ofert). Doświadczony zespół pre-sales potrafi wykryć takie RFP po zbyt specyficznych wymaganiach i podejmuje decyzję o rezygnacji z udziału (No-Bid Decision), oszczędzając czas inżynierów.
 * **Ignorowanie wymagań formalnych:** Skupienie się na genialnej koncepcji technicznej, przy jednoczesnym niedołączeniu wymaganego zaświadczenia o niekaralności lub sformatowaniu wyceny niezgodnie z arkuszem klienta. Prawnicy klienta odrzucą taką ofertę na etapie weryfikacji formalnej, bez czytania części technicznej.
+* **Brak weryfikacji szans na wygraną.** Odpowiadanie na każde otrzymane RFP pochłania dziesiątki godzin pracy zespołu. Doświadczony PM/Account kwalifikuje leady (np. metodą BANT), odrzucając te RFP, których firma nie ma szans wygrać.
