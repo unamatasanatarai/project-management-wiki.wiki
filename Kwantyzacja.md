@@ -1,12 +1,12 @@
 # Kwantyzacja
 
-[Strona główna](Home) | [Pełny słownik](Slownik) | [AI, Agenci i Prompting](AI-Agenci-i-Prompting)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [AI, Agenty i Prompting](AI-Agenty-i-Prompting)
 
 ## Definicja
 
 Kwantyzacja. Technika zmniejszania precyzji wag modelu, co redukuje jego wymagania sprzętowe, np. ilość pamięci RAM. Dzięki temu duże modele można uruchamiać na słabszym sprzęcie przy zachowaniu większości ich możliwości.
 
-**Kategoria:** [AI, Agenci i Prompting](AI-Agenci-i-Prompting)
+**Kategoria:** [AI, Agenty i Prompting](AI-Agenty-i-Prompting)
 
 ## Po co to istnieje
 
@@ -54,10 +54,10 @@ Działanie dzieli się na trzy kroki:
 
 ## Powiązania
 
-* [C2PA](C2PA) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [Context docs](Context-docs) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [AI slop](AI-slop) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [Osobista rada nadzorcza AI](Osobista-rada-nadzorcza-AI) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
+* [C2PA](C2PA) - powiązane pojęcie z tego samego obszaru: AI, Agenty i Prompting.
+* [Context docs](Context-docs) - powiązane pojęcie z tego samego obszaru: AI, Agenty i Prompting.
+* [AI slop](AI-slop) - powiązane pojęcie z tego samego obszaru: AI, Agenty i Prompting.
+* [Osobista rada nadzorcza AI](Osobista-rada-nadzorcza-AI) - powiązane pojęcie z tego samego obszaru: AI, Agenty i Prompting.
 * [KPI](KPI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
 * [ROI](ROI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
 

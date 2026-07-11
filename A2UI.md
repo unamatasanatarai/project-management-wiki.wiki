@@ -1,12 +1,12 @@
 # A2UI
 
-[Strona główna](Home) | [Pełny słownik](Slownik) | [AI, Agenci i Prompting](AI-Agenci-i-Prompting)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [AI, Agenty i Prompting](AI-Agenty-i-Prompting)
 
 ## Definicja
 
 Agent-to-User Interface. Paradygmat interakcji, w którym asystent AI dynamicznie generuje interfejs graficzny dla użytkownika. Zamiast stałego menu, system tworzy na żywo potrzebne tabele, wykresy i suwaki. Zwiększa to szybkość i przejrzystość prezentacji danych.
 
-**Kategoria:** [AI, Agenci i Prompting](AI-Agenci-i-Prompting)
+**Kategoria:** [AI, Agenty i Prompting](AI-Agenty-i-Prompting)
 
 ## Po co to istnieje
 

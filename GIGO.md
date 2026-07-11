@@ -1,12 +1,12 @@
 # GIGO
 
-[Strona główna](Home) | [Pełny słownik](Slownik) | [AI, Agenci i Prompting](AI-Agenci-i-Prompting)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [AI, Agenty i Prompting](AI-Agenty-i-Prompting)
 
 ## Definicja
 
 Garbage In, Garbage Out. Fundamentalna zasada informatyki i AI mówiąca, że jakość wyników zależy bezpośrednio od jakości danych wejściowych. Błędne dane lub źle napisany prompt prowadzą do słabych rezultatów generowanych przez model. Nawet najbardziej zaawansowana AI nie naprawi niepoprawnych informacji wejściowych. Zasada jest kluczowa podczas projektowania systemów analitycznych i agentów AI.
 
-**Kategoria:** [AI, Agenci i Prompting](AI-Agenci-i-Prompting)
+**Kategoria:** [AI, Agenty i Prompting](AI-Agenty-i-Prompting)
 
 ## Po co to istnieje
 
@@ -55,10 +55,10 @@ Działanie dzieli się na trzy kroki:
 
 ## Powiązania
 
-* [C2PA](C2PA) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [Kwantyzacja](Kwantyzacja) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [Context docs](Context-docs) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [AI slop](AI-slop) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
+* [C2PA](C2PA) - powiązane pojęcie z tego samego obszaru: AI, Agenty i Prompting.
+* [Kwantyzacja](Kwantyzacja) - powiązane pojęcie z tego samego obszaru: AI, Agenty i Prompting.
+* [Context docs](Context-docs) - powiązane pojęcie z tego samego obszaru: AI, Agenty i Prompting.
+* [AI slop](AI-slop) - powiązane pojęcie z tego samego obszaru: AI, Agenty i Prompting.
 * [KPI](KPI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
 * [ROI](ROI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
 

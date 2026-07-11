@@ -1,12 +1,12 @@
 # Human in the Loop
 
-[Strona główna](Home) | [Pełny słownik](Slownik) | [AI, Agenci i Prompting](AI-Agenci-i-Prompting)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [AI, Agenty i Prompting](AI-Agenty-i-Prompting)
 
 ## Definicja
 
 Human in the Loop. Mechanizm nadzoru, w którym człowiek zatwierdza lub koryguje wyniki generowane przez AI przed ich wdrożeniem. Pozwala ograniczać halucynacje modeli i błędne decyzje automatyczne. Jest szczególnie ważny w medycynie, finansach i prawie. Każda krytyczna decyzja wymaga akceptacji użytkownika lub eksperta.
 
-**Kategoria:** [AI, Agenci i Prompting](AI-Agenci-i-Prompting)
+**Kategoria:** [AI, Agenty i Prompting](AI-Agenty-i-Prompting)
 
 ## Po co to istnieje
 
@@ -55,10 +55,10 @@ Działanie dzieli się na trzy kroki:
 
 ## Powiązania
 
-* [C2PA](C2PA) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [Kwantyzacja](Kwantyzacja) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [Context docs](Context-docs) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [AI slop](AI-slop) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
+* [C2PA](C2PA) - powiązane pojęcie z tego samego obszaru: AI, Agenty i Prompting.
+* [Kwantyzacja](Kwantyzacja) - powiązane pojęcie z tego samego obszaru: AI, Agenty i Prompting.
+* [Context docs](Context-docs) - powiązane pojęcie z tego samego obszaru: AI, Agenty i Prompting.
+* [AI slop](AI-slop) - powiązane pojęcie z tego samego obszaru: AI, Agenty i Prompting.
 * [KPI](KPI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
 * [ROI](ROI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
 

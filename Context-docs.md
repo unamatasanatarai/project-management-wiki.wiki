@@ -1,12 +1,12 @@
 # Context docs
 
-[Strona główna](Home) | [Pełny słownik](Slownik) | [AI, Agenci i Prompting](AI-Agenci-i-Prompting)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [AI, Agenty i Prompting](AI-Agenty-i-Prompting)
 
 ## Definicja
 
 Context Documents. Zewnętrzne pliki, np. dokumenty PDF, notatki lub dane z dysku, służące do zasilania promptu konkretną wiedzą. Pozwalają budować bazę wiedzy, dzięki której AI opiera odpowiedzi na dostarczonych materiałach zamiast na wiedzy ogólnej.
 
-**Kategoria:** [AI, Agenci i Prompting](AI-Agenci-i-Prompting)
+**Kategoria:** [AI, Agenty i Prompting](AI-Agenty-i-Prompting)
 
 ## Po co to istnieje
 

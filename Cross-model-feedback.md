@@ -1,12 +1,12 @@
 # Cross model feedback
 
-[Strona główna](Home) | [Pełny słownik](Slownik) | [AI, Agenci i Prompting](AI-Agenci-i-Prompting)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [AI, Agenty i Prompting](AI-Agenty-i-Prompting)
 
 ## Definicja
 
 Cross Model Feedback. Metoda poprawy jakości odpowiedzi AI poprzez użycie jednego modelu do oceny pracy drugiego modelu. Pozwala wykrywać błędy, niespójności i halucynacje generowane przez szybsze lub tańsze systemy. Często stosuje się model bardziej zaawansowany do recenzji wyników modelu ekonomicznego. Zwiększa jakość odpowiedzi i bezpieczeństwo automatyzacji.
 
-**Kategoria:** [AI, Agenci i Prompting](AI-Agenci-i-Prompting)
+**Kategoria:** [AI, Agenty i Prompting](AI-Agenty-i-Prompting)
 
 ## Po co to istnieje
 

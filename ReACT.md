@@ -1,12 +1,12 @@
 # ReACT
 
-[Strona główna](Home) | [Pełny słownik](Slownik) | [AI, Agenci i Prompting](AI-Agenci-i-Prompting)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [AI, Agenty i Prompting](AI-Agenty-i-Prompting)
 
 ## Definicja
 
 Reasoning and Acting. Architektura działania agentów AI łącząca logiczne wnioskowanie z wykonywaniem akcji. Model analizuje problem krok po kroku i samodzielnie korzysta z narzędzi, np. API czy wyszukiwarki. Pomaga rozwiązywać zawiłe problemy badawcze.
 
-**Kategoria:** [AI, Agenci i Prompting](AI-Agenci-i-Prompting)
+**Kategoria:** [AI, Agenty i Prompting](AI-Agenty-i-Prompting)
 
 ## Po co to istnieje
 
@@ -55,14 +55,14 @@ Działanie dzieli się na trzy kroki:
 
 * W potężnych frameworkach do budowania aplikacji agentowych (np. LangChain, LlamaIndex, AutoGPT).
 * W pracy programistów AI podczas uzbrajania botów obsługi klienta w uprawnienia do "Modyfikacji systemów CRM".
-* W systemach cyberbezpieczeństwa, gdzie agenci ReACT sami patrolują logi sieci i zamykają podatne porty firewalli.
+* W systemach cyberbezpieczeństwa, gdzie agenty ReACT same patrolują logi sieci i zamykają podatne porty firewalli.
 
 ## Powiązania
 
-* [C2PA](C2PA) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [Kwantyzacja](Kwantyzacja) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [Context docs](Context-docs) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [AI slop](AI-slop) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
+* [C2PA](C2PA) - powiązane pojęcie z tego samego obszaru: AI, Agenty i Prompting.
+* [Kwantyzacja](Kwantyzacja) - powiązane pojęcie z tego samego obszaru: AI, Agenty i Prompting.
+* [Context docs](Context-docs) - powiązane pojęcie z tego samego obszaru: AI, Agenty i Prompting.
+* [AI slop](AI-slop) - powiązane pojęcie z tego samego obszaru: AI, Agenty i Prompting.
 * [KPI](KPI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
 * [ROI](ROI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
 

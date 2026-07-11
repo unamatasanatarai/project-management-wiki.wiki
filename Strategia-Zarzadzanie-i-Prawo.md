@@ -31,4 +31,4 @@ Pojęcia wspierające decyzje strategiczne, zarządzanie organizacją, zmianą i
 
 ## Powiązane obszary
 
-[Fundamenty projektu](Fundamenty-projektu) | [Kontrola i raportowanie](Kontrola-i-raportowanie) | [AI, Agenci i Prompting](AI-Agenci-i-Prompting)
+[Fundamenty projektu](Fundamenty-projektu) | [Kontrola i raportowanie](Kontrola-i-raportowanie) | [AI, Agenty i Prompting](AI-Agenty-i-Prompting)

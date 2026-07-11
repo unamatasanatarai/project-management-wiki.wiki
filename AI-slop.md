@@ -1,12 +1,12 @@
 # AI slop
 
-[Strona główna](Home) | [Pełny słownik](Slownik) | [AI, Agenci i Prompting](AI-Agenci-i-Prompting)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [AI, Agenty i Prompting](AI-Agenty-i-Prompting)
 
 ## Definicja
 
 Artificial Intelligence Slop. Termin określający niskiej jakości treści generowane masowo przez AI, które zaśmiecają internet. Są tworzone bez istotnego nadzoru człowieka i często zawierają błędy lub są pozbawione wartości merytorycznej.
 
-**Kategoria:** [AI, Agenci i Prompting](AI-Agenci-i-Prompting)
+**Kategoria:** [AI, Agenty i Prompting](AI-Agenty-i-Prompting)
 
 ## Po co to istnieje
 

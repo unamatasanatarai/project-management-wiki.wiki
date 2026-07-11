@@ -1,12 +1,12 @@
 # SynthID
 
-[Strona główna](Home) | [Pełny słownik](Slownik) | [AI, Agenci i Prompting](AI-Agenci-i-Prompting)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [AI, Agenty i Prompting](AI-Agenty-i-Prompting)
 
 ## Definicja
 
 Synthetic Identifier. Technologia niewidzialnego znaku wodnego dodawanego do obrazów i materiałów wideo generowanych przez AI. Wprowadza specjalny szum niewidoczny dla ludzkiego oka, który pozwala zweryfikować autentyczność treści. Ułatwia wykrywanie materiałów wygenerowanych sztucznie oraz ogranicza dezinformację. Jest stosowana m.in. do oznaczania treści tworzonych przez modele generatywne.
 
-**Kategoria:** [AI, Agenci i Prompting](AI-Agenci-i-Prompting)
+**Kategoria:** [AI, Agenty i Prompting](AI-Agenty-i-Prompting)
 
 ## Po co to istnieje
 
@@ -56,10 +56,10 @@ Działanie dzieli się na trzy kroki:
 
 ## Powiązania
 
-* [C2PA](C2PA) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [Kwantyzacja](Kwantyzacja) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [Context docs](Context-docs) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
-* [AI slop](AI-slop) - powiązane pojęcie z tego samego obszaru: AI, Agenci i Prompting.
+* [C2PA](C2PA) - powiązane pojęcie z tego samego obszaru: AI, Agenty i Prompting.
+* [Kwantyzacja](Kwantyzacja) - powiązane pojęcie z tego samego obszaru: AI, Agenty i Prompting.
+* [Context docs](Context-docs) - powiązane pojęcie z tego samego obszaru: AI, Agenty i Prompting.
+* [AI slop](AI-slop) - powiązane pojęcie z tego samego obszaru: AI, Agenty i Prompting.
 * [KPI](KPI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
 * [ROI](ROI) - istniejące hasło wiki, które może pomagać w ocenie lub wdrożeniu tego pojęcia.
 

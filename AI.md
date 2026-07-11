@@ -1,12 +1,12 @@
 # AI
 
-[Strona główna](Home) | [Pełny słownik](Slownik) | [AI, Agenci i Prompting](AI-Agenci-i-Prompting)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [AI, Agenty i Prompting](AI-Agenty-i-Prompting)
 
 ## Definicja
 
 Artificial Intelligence. Technologia umożliwiająca maszynom wykonywanie zadań wymagających ludzkiego myślenia. Obejmuje analizę danych, rozpoznawanie obrazów oraz generowanie treści. Służy do automatyzacji procesów w biznesie, medycynie i obsłudze klienta.
 
-**Kategoria:** [AI, Agenci i Prompting](AI-Agenci-i-Prompting)
+**Kategoria:** [AI, Agenty i Prompting](AI-Agenty-i-Prompting)
 
 ## Po co to istnieje
 

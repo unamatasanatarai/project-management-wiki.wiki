@@ -25,7 +25,7 @@ Działanie dzieli się na trzy kroki:
 
 ## Przykład z projektu
 
-### Autonomiczne opłacanie infrastruktury chmurowej przez agentów AI
+### Autonomiczne opłacanie infrastruktury chmurowej przez agenty AI
 
 #### A — Agent (Autonomiczna jednostka decyzyjna)
 1. Agent DevOps analizuje obciążenie serwerów i w okresie szczytowego ruchu sam decyduje o konieczności zakupu dodatkowych zasobów obliczeniowych.

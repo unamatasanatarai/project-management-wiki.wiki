@@ -245,7 +245,8 @@ Jeśli pojęcie pochodzi z korpo/enterprise:
 
 * tłumacz na „co to realnie robi w projekcie”,
 * nie kopiuj definicji vendorów,
-* redukuj abstrakcję do decyzji operacyjnych.
+* redukuj abstrakcję do decyzji operacyjnych,
+* angielski termin „AI Agents” tłumaczymy jako „**Agenty AI**” (forma niemęskoosobowa, np. „wielozadaniowe agenty”, a nie „agenci”).
 
 ---
 

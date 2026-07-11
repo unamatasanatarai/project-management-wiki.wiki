@@ -1,4 +1,4 @@
-# AI, Agenci i Prompting
+# AI, Agenty i Prompting
 
 Pojęcia związane z praktycznym użyciem AI, agentów, modeli językowych i promptowania.
 

@@ -1,12 +1,12 @@
 # C2PA
 
-[Strona główna](Home) | [Pełny słownik](Slownik) | [AI, Agenci i Prompting](AI-Agenci-i-Prompting)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [AI, Agenty i Prompting](AI-Agenty-i-Prompting)
 
 ## Definicja
 
 Coalition for Content Provenance and Authenticity. Standard umożliwiający sprawdzenie historii edycji oraz narzędzi użytych do stworzenia danego pliku. Buduje zaufanie do pochodzenia i autentyczności treści cyfrowych.
 
-**Kategoria:** [AI, Agenci i Prompting](AI-Agenci-i-Prompting)
+**Kategoria:** [AI, Agenty i Prompting](AI-Agenty-i-Prompting)
 
 ## Po co to istnieje
 

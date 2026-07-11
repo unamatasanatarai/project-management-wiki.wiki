@@ -36,4 +36,4 @@ Techniczne pojęcia dotyczące integracji, systemów IT, formatów danych i narz
 
 ## Powiązane obszary
 
-[AI, Agenci i Prompting](AI-Agenci-i-Prompting) | [Analityka i Dane](Analityka-i-Dane) | [Zakres i wymagania](Zakres-i-wymagania)
+[AI, Agenty i Prompting](AI-Agenty-i-Prompting) | [Analityka i Dane](Analityka-i-Dane) | [Zakres i wymagania](Zakres-i-wymagania)

@@ -1,12 +1,12 @@
 # DELTA
 
-[Strona główna](Home) | [Pełny słownik](Slownik) | [AI, Agenci i Prompting](AI-Agenci-i-Prompting)
+[Strona główna](Home) | [Pełny słownik](Slownik) | [AI, Agenty i Prompting](AI-Agenty-i-Prompting)
 
 ## Definicja
 
 Data, Exact task, Limits, Tone, Action. Framework służący do inżynierii i projektowania skutecznych promptów dla modeli językowych. Wymaga zdefiniowania danych wejściowych, dokładnego zadania, ograniczeń, tonu i końcowej akcji. Zapobiega powstawaniu halucynacji.
 
-**Kategoria:** [AI, Agenci i Prompting](AI-Agenci-i-Prompting)
+**Kategoria:** [AI, Agenty i Prompting](AI-Agenty-i-Prompting)
 
 ## Po co to istnieje
 

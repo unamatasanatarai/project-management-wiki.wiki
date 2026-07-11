@@ -148,7 +148,7 @@
 - [[Steering Committee]]
 
 
-## AI, Agenci i Prompting
+## AI, Agenty i Prompting
 - [A2A](A2A)
 - [A2UI](A2UI)
 - [ADK](ADK)
