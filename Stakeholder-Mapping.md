@@ -34,16 +34,16 @@ Działanie dzieli się na trzy kroki:
 #### Krok 2: Narysowanie Mapy (Grupowanie Interesariuszy w ćwiartki)
 1. PM zamyka się z zarządem na warsztaty. Rysuje na wielkiej tablicy siatkę (Matrix), gdzie w pionie ma **"Power/Wpływ" (Od zera do Dyktatora)**, a w poziomie **"Interest/Zainteresowanie" (Od wywalenia maila, do chorobliwej kontroli)**.
 2. PM fizycznie przykleja karteczki z nazwiskami ludzi/działów w odpowiednie ćwiartki:
-   - *Prezes Jan (High Power, High Interest)* – on może zabić projekt i domaga się informacji codziennie (Ląduje w Prawym Górnym Rogu - **Manage Closely**).
-   - *Związki Zawodowe (High Power, Low Interest)* – mało ich obchodzi kod aplikacji, ale jak zwalniamy ludzi, mogą zablokować wdrożenie prawnie (Lądują w Lewym Górnym Rogu - **Keep Satisfied**).
-   - *Dział Sprzedaży (Low Power, High Interest)* – nie płacą za to, ale będą tego używać, więc cały czas dopytują jak to będzie działać (Lądują w Prawym Dolnym Rogu - **Keep Informed**).
-   - *Pan Mietek z Ochrony (Low Power, Low Interest)* – aplikacja go nie dotyczy, nic nie może zablokować (Lewy Dolny Róg - **Monitor**).
+    - *Prezes Jan (High Power, High Interest)* – on może zabić projekt i domaga się informacji codziennie (Ląduje w Prawym Górnym Rogu - **Manage Closely**).
+    - *Związki Zawodowe (High Power, Low Interest)* – mało ich obchodzi kod aplikacji, ale jak zwalniamy ludzi, mogą zablokować wdrożenie prawnie (Lądują w Lewym Górnym Rogu - **Keep Satisfied**).
+    - *Dział Sprzedaży (Low Power, High Interest)* – nie płacą za to, ale będą tego używać, więc cały czas dopytują jak to będzie działać (Lądują w Prawym Dolnym Rogu - **Keep Informed**).
+    - *Pan Mietek z Ochrony (Low Power, Low Interest)* – aplikacja go nie dotyczy, nic nie może zablokować (Lewy Dolny Róg - **Monitor**).
 
 #### Krok 3: Egzekucja taktyki "Snajperskiej"
 1. PM przestaje wysyłać gigantycznego maila do wszystkich. Do każdej grupy dobiera osobną "Broń komunikacyjną":
-   - **Manage Closely (Prezes):** Zamiast wysyłać maile, PM idzie do niego raz w tygodniu fizycznie z iPadem na 15 min kawy, pokazuje 3 główne liczby i pobiera decyzje.
-   - **Keep Satisfied (Związki):** PM organizuje jedno formalne spotkanie na kwartał z obietnicą braku zwolnień grupowych i zapewnia, że nie będzie ich męczył techniką. Uspokojeni - znikają z horyzontu.
-   - **Keep Informed (Sprzedawcy):** Dla nich robi godzinny webinar demo w sieci z działającym "Zabawkowym" oprogramowaniem. Otrzymują poczucie zadbania i włączenia.
+    - **Manage Closely (Prezes):** Zamiast wysyłać maile, PM idzie do niego raz w tygodniu fizycznie z iPadem na 15 min kawy, pokazuje 3 główne liczby i pobiera decyzje.
+    - **Keep Satisfied (Związki):** PM organizuje jedno formalne spotkanie na kwartał z obietnicą braku zwolnień grupowych i zapewnia, że nie będzie ich męczył techniką. Uspokojeni - znikają z horyzontu.
+    - **Keep Informed (Sprzedawcy):** Dla nich robi godzinny webinar demo w sieci z działającym "Zabawkowym" oprogramowaniem. Otrzymują poczucie zadbania i włączenia.
 2. Emocje i chaos opadają. Każdy z 10 tysięcy ludzi dostaje dokładnie to, czego oczekuje w formacie (Mail/Spotkanie/Obiad), który jest do niego dostosowany, ani mniej ani więcej.
 
 ##### Najbardziej praktyczne działania PM-a w takiej sytuacji

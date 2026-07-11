@@ -35,11 +35,11 @@ Działanie dzieli się na trzy kroki:
 
 #### Krok 2: Zbudowanie Prompta z użyciem metodyki SPICE
 1. Firma zatrudnia Prompt Engineera (albo PM uczy zespół). Wdrażają żelazną zasadę dla systemów generujących tekst – każdy prompt musi mieć 5 składowych (S-P-I-C-E):
-   - **S (Setting - Otoczenie):** "Jesteśmy ekskluzywną agencją PR, obsługującą klientów Premium na rynku europejskim".
-   - **P (Persona - Rola AI):** "Jesteś dyplomatycznym, uprzejmym Dyrektorem Obsługi Klienta (Key Account Manager). Twoim celem jest ściągnięcie długu, ale z utrzymaniem doskonałych relacji przyjacielskich".
-   - **I (Information - Twarde dane):** "Faktura nr 2024/05 opiewa na 50 000 złotych. Termin minął 14 dni temu. Klient nazywa się Jan Kowalski".
-   - **C (Context - Kontekst Sytuacyjny):** "Jan to stary znajomy naszego prezesa, grają razem w golfa w każdy piątek, pewnie po prostu zapomniał zapłacić w nawale pracy".
-   - **E (Execution - Wykonanie):** "Napisz krótkiego maila na 3-4 zdania. Użyj luźnego tonu, wpleć żart o golfie na koniec. Nie używaj słowa 'Windykacja' i 'Dług'".
+    - **S (Setting - Otoczenie):** "Jesteśmy ekskluzywną agencją PR, obsługującą klientów Premium na rynku europejskim".
+    - **P (Persona - Rola AI):** "Jesteś dyplomatycznym, uprzejmym Dyrektorem Obsługi Klienta (Key Account Manager). Twoim celem jest ściągnięcie długu, ale z utrzymaniem doskonałych relacji przyjacielskich".
+    - **I (Information - Twarde dane):** "Faktura nr 2024/05 opiewa na 50 000 złotych. Termin minął 14 dni temu. Klient nazywa się Jan Kowalski".
+    - **C (Context - Kontekst Sytuacyjny):** "Jan to stary znajomy naszego prezesa, grają razem w golfa w każdy piątek, pewnie po prostu zapomniał zapłacić w nawale pracy".
+    - **E (Execution - Wykonanie):** "Napisz krótkiego maila na 3-4 zdania. Użyj luźnego tonu, wpleć żart o golfie na koniec. Nie używaj słowa 'Windykacja' i 'Dług'".
 
 #### Krok 3: Generowanie bezpiecznych i kontrolowanych wyników
 1. Model AI analizuje matrycę SPICE i generuje: "Cześć Janie, sprawdzając papiery zauważyłem, że faktura 2024/05 na 50 tys. gdzieś nam umknęła. Zerknij w wolnej chwili do księgowości, pewnie zagubiła się w biurokracji. Do zobaczenia na polu golfowym w piątek!".

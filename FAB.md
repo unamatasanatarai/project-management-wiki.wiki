@@ -34,9 +34,9 @@ Działanie dzieli się na trzy kroki:
 
 #### Krok 2: Użycie języka korzyści (Model FAB)
 1. Sprzedawca z IT zmienia narrację i używa struktury FAB. Zamiast opowiadać o technologii, konstruuje wypowiedź z 3 warstw:
-   - **(F) Feature (Cecha technologiczna):** "Nasz system obsługuje automatyczne pobieranie środków z karty (Recurring Billing)."
-   - **(A) Advantage (Zaleta/Zastosowanie):** "To oznacza, że pana klienci nie muszą co miesiąc pamiętać o logowaniu się i ręcznym wykonywaniu przelewu za pana usługi."
-   - **(B) Benefit (Ostateczna korzyść dla Prezesa):** "Dzięki temu wyeliminuje pan zatory płatnicze. Każdego 1-go dnia miesiąca gotówka po prostu automatycznie wpłynie na pana konto firmowe, co zdejmie pracę z pana księgowości, i da panu spokojny sen o płynność finansową."
+    - **(F) Feature (Cecha technologiczna):** "Nasz system obsługuje automatyczne pobieranie środków z karty (Recurring Billing)."
+    - **(A) Advantage (Zaleta/Zastosowanie):** "To oznacza, że pana klienci nie muszą co miesiąc pamiętać o logowaniu się i ręcznym wykonywaniu przelewu za pana usługi."
+    - **(B) Benefit (Ostateczna korzyść dla Prezesa):** "Dzięki temu wyeliminuje pan zatory płatnicze. Każdego 1-go dnia miesiąca gotówka po prostu automatycznie wpłynie na pana konto firmowe, co zdejmie pracę z pana księgowości, i da panu spokojny sen o płynność finansową."
 
 #### Krok 3: Decyzja oparta o wartość
 1. Prezes natychmiast "kupuje" to rozwiązanie. Nie interesuje go już, czy pod spodem jest Java, Python, mikroserwisy czy monolit. Interesuje go to, że zyska stały, zautomatyzowany przepływ gotówki (Cashflow), co było jego największą bolączką (Pain point).

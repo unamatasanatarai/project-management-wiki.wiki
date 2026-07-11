@@ -39,9 +39,9 @@ Działanie opiera się na 6 precyzyjnych pytaniach. Jeśli na którekolwiek z ni
 #### Krok 2: Wdrożenie kwalifikacji MEDDIC
 1. Dyrektor Sprzedaży zmusza zespół do oceny każdego Leada za pomocą ramy MEDDIC, zanim inżynierowie napiszą choćby linijkę kodu z budżetu Pre-sales.
 2. Handlowiec w kolejnym potencjalnym kontrakcie zmuszony jest odpowiedzieć na trudne pytania:
-   - **M (Metrics):** "Czy Bank X pokazał nam twarde liczby? Np. że tracą milion złotych kwartalnie bez naszego systemu?". (Odpowiedź: Nie, po prostu chcieli nową technologię).
-   - **E (Economic Buyer):** "Z kim rozmawiałeś? Z analitykiem, czy z osobą trzymającą budżet?". (Rozmawiał z analitykiem bez mocy decyzyjnej).
-   - **C (Champion):** "Kto wewnątrz tego Banku położy na szali swoją karierę i zaryzykuje konflikt z zarządem, by wymusić na nich zakup naszego rozwiązania?". (Odpowiedź: Nikt. Nie mamy tam 'Bohatera').
+    - **M (Metrics):** "Czy Bank X pokazał nam twarde liczby? Np. że tracą milion złotych kwartalnie bez naszego systemu?". (Odpowiedź: Nie, po prostu chcieli nową technologię).
+    - **E (Economic Buyer):** "Z kim rozmawiałeś? Z analitykiem, czy z osobą trzymającą budżet?". (Rozmawiał z analitykiem bez mocy decyzyjnej).
+    - **C (Champion):** "Kto wewnątrz tego Banku położy na szali swoją karierę i zaryzykuje konflikt z zarządem, by wymusić na nich zakup naszego rozwiązania?". (Odpowiedź: Nikt. Nie mamy tam 'Bohatera').
 
 #### Krok 3: Skupienie na rokujących kontraktach
 1. Dzięki MEDDIC firma IT natychmiast klasyfikuje ten entuzjastyczny Lead jako "Śmieciowy" (Low Probability).

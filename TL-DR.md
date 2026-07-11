@@ -46,9 +46,9 @@ Działanie dzieli się na trzy kroki:
 ##### Najbardziej praktyczne działania PM-a w takiej sytuacji
 1. Executive Summary to nie to samo co TL;DR. Executive Summary ("Streszczenie menedżerskie") w dokumentach formalnych i ofertach przetargowych, to wciąż zazwyczaj strona-dwie eleganckiego tekstu A4 z ładnymi grafikami o "wizji rynkowej". **TL;DR (Too Long, Didn't Read)** jest o wiele bardziej agresywne. To informacja wyciśnięta z wody. Ma być tak brutalnie krótka, by odbiorca przeczytał ją jednym ruchem oka i zobaczył w niej twardy wektor – decyzję do podjęcia. TL;DR to najpotężniejsza broń operacyjna przy eskalacji do szczebla Dyrektor / VP / C-Level (Oni nie mają litości dla 30-stronicowych analiz).
 2. Technika "Co? Dlaczego? Decyzja" (What/Why/Action). Pisząc dobre TL;DR w mailach (Albo np. na karcie w Jirze, na kanałach konwersacyjnych Slack/Teams), powinieneś stosować zawsze 3 żelazne punkty:
-   - *Co się stało?* (Mamy awarię procesora w koszyku dla klienta).
-   - *Dlaczego ma cię to obchodzić?* (Nie możemy przyjmować płatności z Niemiec, kosztuje nas to 10k Euro na dobę).
-   - *Czego wymagam jako akcji?* (Sponsor musi zatwierdzić budżet na nadgodziny dla dev-opsów na już!).
+    - *Co się stało?* (Mamy awarię procesora w koszyku dla klienta).
+    - *Dlaczego ma cię to obchodzić?* (Nie możemy przyjmować płatności z Niemiec, kosztuje nas to 10k Euro na dobę).
+    - *Czego wymagam jako akcji?* (Sponsor musi zatwierdzić budżet na nadgodziny dla dev-opsów na już!).
 3. Zasada pierwszego akapitu (Odwrócona Piramida). Zapożyczone z dobrego, ostrego dziennikarstwa. Nie prowadź narracji w mailach eskalacyjnych chronologicznie, typu budowanie napięcia ("Pewnego dnia w serwerowni w Monachium wydarzyła się tragedia, od początku narastało obciążenie prądem na bramkach..."). Najważniejszą, najdroższą i krytyczną biznesowo sprawę kładź na samej górze w TL;DR. Resztę argumentacji chowaj niżej do swobodnej weryfikacji przez odbiorcę. PM szanujący czas Sponsora buduje zaufanie o wiele silniej niż PM, który produkuje perfekcyjne wypracowania.
 
 

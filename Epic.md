@@ -39,9 +39,9 @@ Działanie dzieli się na trzy kroki:
 
 #### Krok 3: Rozbicie (Decomposition) Epica na User Stories
 1. Zespół techniczny rozbija wielkiego "Epica" na serię wykonalnych "User Stories":
-   - "Jako użytkownik chcę kliknąć 'Usuń moje konto', aby zanonimizować moje dane".
-   - "Jako marketingowiec muszę zebrać checkboxy zgody przy rejestracji".
-   - "Jako administrator potrzebuję narzędzia do eksportu danych klienta do pliku ZIP".
+    - "Jako użytkownik chcę kliknąć 'Usuń moje konto', aby zanonimizować moje dane".
+    - "Jako marketingowiec muszę zebrać checkboxy zgody przy rejestracji".
+    - "Jako administrator potrzebuję narzędzia do eksportu danych klienta do pliku ZIP".
 2. Te mniejsze zadania trafiają do różnych sprintów na przestrzeni kolejnych 3 miesięcy. Sponsor śledzi na wykresie ogólny postęp Epica (np. "Epic RODO jest ukończony w 45%").
 
 ##### Najbardziej praktyczne działania PM-a w takiej sytuacji

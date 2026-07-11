@@ -45,10 +45,10 @@ Działanie dzieli się na trzy kroki:
 
 ##### Najbardziej praktyczne działania PM-a w takiej sytuacji
 1. Zasada czterech guzików (Go, Kill, Hold, Recycle). Młodzi kierownicy traktują bramki (Stage Gates) jako nudne spotkania statusowe (Spotkania pokazujące, co zrobiono). To krytyczny błąd! Komitet na bramce nie spotyka się, by słuchać czy PM był zajęty, lecz by "Pociągnąć za dźwignię". Zarząd po prezentacji PM-a w punkcie kontrolnym ma tylko 4 wyjścia:
-   - **GO**: Dają zielone światło i pieniądze na start następnej Fazy.
-   - **KILL**: Zabijają projekt. Bierzemy straty na klatę i się rozchodzimy (Najważniejsza, a najrzadziej używana decyzja).
-   - **HOLD**: Wstrzymują projekt (Np. czekamy na decyzję Sejmu ws. nowej ustawy podatkowej).
-   - **RECYCLE (Rework)**: Zarząd cofa PM-a do poprzedniej fazy ("Wasz biznesplan jest za słaby, wracajcie do Fazy Analizy i policzcie to jeszcze raz").
+    - **GO**: Dają zielone światło i pieniądze na start następnej Fazy.
+    - **KILL**: Zabijają projekt. Bierzemy straty na klatę i się rozchodzimy (Najważniejsza, a najrzadziej używana decyzja).
+    - **HOLD**: Wstrzymują projekt (Np. czekamy na decyzję Sejmu ws. nowej ustawy podatkowej).
+    - **RECYCLE (Rework)**: Zarząd cofa PM-a do poprzedniej fazy ("Wasz biznesplan jest za słaby, wracajcie do Fazy Analizy i policzcie to jeszcze raz").
 2. Twarde określenie "Deliverables" na wlocie do Bramki. PM nie może wejść na Komitet Sterujący (Gate) i rzucić z uśmiechem: "Słuchajcie, chłopaki z IT piszą kod i jest super, dajcie kasę na wdrożenie". Brama to strażnik graniczny, który żąda dokumentów. PM musi wcześniej zdefiniować w metodyce firmy, że np. Wejście w "Gate 3" wymaga: 1. Podpisanego przez prawników kontraktu, 2. Tabeli z oszacowanym ryzykiem, 3. Pozytywnego audytu bezpieczeństwa, 4. Wyliczonego wskaźnika ROI. Jeśli brakuje chociaż jednego "kwitu", projekt nie ma prawa przekroczyć szlabanu.
 3. Oddzielenie zespołu pracującego (Team) od zespołu decyzyjnego (Gatekeepers). W procesie Stage-Gate (wynalezionym przez Roberta Coopera do produkcji nowych produktów), zespół deweloperski to "Wioślarze". Ale ci, którzy stoją na Bramkach i decydują o Go/Kill, to Zarząd, Dyrektorzy Finansowi lub niezależny organ (PMO). Nie możesz pozwolić, by zespół programistów decydował, czy projekt opłaca się wypuścić na rynek – oni zawsze zagłosują na "GO", bo są zakochani w swoim kodzie i technologii. Bramka wymaga bezwzględnego, chłodnego oka Inwestora.
 

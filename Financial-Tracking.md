@@ -36,9 +36,9 @@ Działanie dzieli się na trzy kroki:
 #### Krok 2: Wdrożenie twardego kontrolingu (Financial Tracking)
 1. PM włącza na siebie odpowiedzialność finansową (np. co piątek po południu).
 2. Buduje arkusz kosztów w Excelu / narzędziu PPM z podziałem na: 
-   - **Baseline Budget** (Zatwierdzony plan: 1.5M PLN).
-   - **Actuals** (Zakrapiane księgowo wydatki do dzisiaj: 1.0M PLN).
-   - **EAC - Estimate at Completion** (Nowy szacunek kosztu całkowitego na bazie bieżącego tempa: 2.5M PLN).
+    - **Baseline Budget** (Zatwierdzony plan: 1.5M PLN).
+    - **Actuals** (Zakrapiane księgowo wydatki do dzisiaj: 1.0M PLN).
+    - **EAC - Estimate at Completion** (Nowy szacunek kosztu całkowitego na bazie bieżącego tempa: 2.5M PLN).
 
 #### Krok 3: Działania korygujące
 1. Widząc, że projekt zakończy się gigantyczną stratą, PM nie czeka do końca roku.

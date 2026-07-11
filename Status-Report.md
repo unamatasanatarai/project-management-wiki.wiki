@@ -34,9 +34,9 @@ Działanie dzieli się na trzy kroki:
 #### Krok 2: Wprowadzenie wskaźników RAG (Red-Amber-Green)
 1. Zastępczy PM formatuje Status Report jak deskę rozdzielczą w samochodzie. Wyrzuca listę tego "Co Tomek zrobił".
 2. Wstawia na samą górę trzy gigantyczne "Żarówki" zwane RAG:
-   - **Czas (Schedule): CZERWONY** (Jesteśmy spóźnieni o 4 tygodnie).
-   - **Budżet (Cost): ŻÓŁTY** (Zostało nam 10% bufora pieniężnego).
-   - **Zakres (Scope): ZIELONY** (Dostarczamy dokładnie to, co w umowie).
+    - **Czas (Schedule): CZERWONY** (Jesteśmy spóźnieni o 4 tygodnie).
+    - **Budżet (Cost): ŻÓŁTY** (Zostało nam 10% bufora pieniężnego).
+    - **Zakres (Scope): ZIELONY** (Dostarczamy dokładnie to, co w umowie).
 3. Prezes otwiera maila, w sekundę widzi wielką Czerwoną Lampkę i natychmiast czyta sekcję pod spodem.
 
 #### Krok 3: Eskalacja przez sekcję "Wymagane Decyzje"

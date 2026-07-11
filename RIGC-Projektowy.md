@@ -35,10 +35,10 @@ Działanie dzieli się na trzy kroki:
 
 #### Krok 2: Chłodny prysznic z tablicą RIGC (Kwalifikacja Inicjatywy)
 1. PM zwołuje warsztaty z prezesem i inżynierem danych. Wyciąga twardą macierz oceny, czyli framework **RIGC**:
-   - **R (Relevant):** Czy problem psujących się lodówek blokuje cele firmy na ten rok? (Odpowiedź: Nie, naszą bolączką jest logistyka ciężarówek, a nie chłodnia).
-   - **I (Impactful):** Czy to rozwiązanie obniży koszty bardziej niż będzie kosztować? (Odpowiedź: Oszczędzimy 5 tys zł rocznie na mrożonkach, a zespół Data Science weźmie milion. Brak Impactu).
-   - **G (Grounded in Data):** Czy mamy na tyle bogate zbiory danych, by nakarmić AI? (Odpowiedź: Nie mamy żadnych czujników telemetrycznych, zeszyty mechanika są puste).
-   - **C (Compatible):** Czy nasza infrastruktura udźwignie ten system? (Odpowiedź: W piwnicy stoją serwery z lat 90-tych, AI musiałoby działać na kartkach).
+    - **R (Relevant):** Czy problem psujących się lodówek blokuje cele firmy na ten rok? (Odpowiedź: Nie, naszą bolączką jest logistyka ciężarówek, a nie chłodnia).
+    - **I (Impactful):** Czy to rozwiązanie obniży koszty bardziej niż będzie kosztować? (Odpowiedź: Oszczędzimy 5 tys zł rocznie na mrożonkach, a zespół Data Science weźmie milion. Brak Impactu).
+    - **G (Grounded in Data):** Czy mamy na tyle bogate zbiory danych, by nakarmić AI? (Odpowiedź: Nie mamy żadnych czujników telemetrycznych, zeszyty mechanika są puste).
+    - **C (Compatible):** Czy nasza infrastruktura udźwignie ten system? (Odpowiedź: W piwnicy stoją serwery z lat 90-tych, AI musiałoby działać na kartkach).
 
 #### Krok 3: Zabicie projektu i przeniesienie sił na prawdziwy problem
 1. PM zarysowuje wszystkie 4 obszary RIGC na Czerwono. Raport z warsztatów jest druzgocący. 

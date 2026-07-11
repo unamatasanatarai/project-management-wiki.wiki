@@ -35,10 +35,10 @@ Działanie dzieli się na trzy kroki:
 
 #### Krok 2: Uruchomienie "Hamulca" (Framework SWOT)
 1. Doświadczony Project Manager / Analityk Biznesowy uspokaja emocje. Rozkłada na stole cztery wielkie arkusze papieru z napisami S-W-O-T. Rozpoczyna analizę biznesowo-techniczną tego pomysłu w odniesieniu do ICH firmy:
-   - **S (Strengths - Mocne strony Wewnętrzne):** Mamy świetny, lojalny zespół 200 ludzi, którzy uwielbiają się uczyć nowych rzeczy. (Przewaga organizacyjna firmy).
-   - **W (Weaknesses - Słabe strony Wewnętrzne):** Nasi programiści kodują od 10 lat tylko w Javie. Nauka nowej technologii od zera sprawi, że przez pierwsze 6 miesięcy ich wydajność (Velocity) spadnie o 50%, a my nie dowieziemy obecnych projektów.
-   - **O (Opportunities - Szanse Zewnętrzne/Rynkowe):** Przejście na nową chmurę pozwoliłoby nam wejść na rynki bankowe w Szwajcarii, gdzie firmy płacą trzykrotnie większe stawki za ten rodzaj usług (Perspektywa wielkich pieniędzy).
-   - **T (Threats - Zagrożenia Zewnętrzne/Rynkowe):** Technologia "Y" to nowy startup, ma dopiero 2 lata. Może w każdej chwili zbankrutować, a wtedy nasza firma zostanie z umiejętnościami, których nikt nie potrzebuje.
+    - **S (Strengths - Mocne strony Wewnętrzne):** Mamy świetny, lojalny zespół 200 ludzi, którzy uwielbiają się uczyć nowych rzeczy. (Przewaga organizacyjna firmy).
+    - **W (Weaknesses - Słabe strony Wewnętrzne):** Nasi programiści kodują od 10 lat tylko w Javie. Nauka nowej technologii od zera sprawi, że przez pierwsze 6 miesięcy ich wydajność (Velocity) spadnie o 50%, a my nie dowieziemy obecnych projektów.
+    - **O (Opportunities - Szanse Zewnętrzne/Rynkowe):** Przejście na nową chmurę pozwoliłoby nam wejść na rynki bankowe w Szwajcarii, gdzie firmy płacą trzykrotnie większe stawki za ten rodzaj usług (Perspektywa wielkich pieniędzy).
+    - **T (Threats - Zagrożenia Zewnętrzne/Rynkowe):** Technologia "Y" to nowy startup, ma dopiero 2 lata. Może w każdej chwili zbankrutować, a wtedy nasza firma zostanie z umiejętnościami, których nikt nie potrzebuje.
 
 #### Krok 3: Decyzja oparta na kalkulacji, nie na emocjach
 1. Zarząd patrzy na planszę SWOT. Entuzjazm zostaje zgaszony przez blokery w kwadracie "Weaknesses".

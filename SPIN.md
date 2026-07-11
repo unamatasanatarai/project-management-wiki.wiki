@@ -35,10 +35,10 @@ Działanie dzieli się na trzy kroki:
 
 #### Krok 2: Użycie struktury SPIN (Wyciąganie bólu na powierzchnię)
 1. Inny handlowiec (lub Pre-sales/PM) jedzie do tej samej fabryki. Zamyka laptopa. Zaczyna przeprowadzać wywiad metodą zadawania 4 rodzajów pytań (**SPIN**):
-   - **S (Situation - Pytania o Sytuację):** "Jak dzisiaj zamawiacie drewno z magazynu na linię produkcyjną?". (Odp: "Majster dzwoni z hali do biura po deskę").
-   - **P (Problem - Pytania o Problemy):** "A czy zdarza się, że ktoś nie odbierze telefonu albo wpisze zły rodzaj deski w Excelu?". (Odp: "No, czasem przywiozą złą paletę na produkcję").
-   - **I (Implication - Pytania o Konsekwencje):** (TUTAJ JEST MAGIA) "Co się dzieje finansowo z firmą, jeśli przywiozą wam złe palety na halę o 14:00?". (Odp dyrektora: "Ehh... cała linia produkcyjna staje na 2 godziny. Pracownicy grają w karty, a my płacimy im za czas. Dodatkowo opóźniają się dostawy, za co płacimy 50 000 zł kar umownych sieciom meblowym rocznie... tracimy przez te telefony około 300 000 zł rocznie!").
-   - **N (Need-payoff - Pytania o Użyteczność):** "Gdyby majster miał na hali wodoodporny tablet z dużym czerwonym guzikiem, który automatycznie wysyła wózek po deskę bez dzwonienia, ile pieniędzy udałoby się wam uratować?". (Odp: "Wszystkie! Zaoszczędzilibyśmy fortunę").
+    - **S (Situation - Pytania o Sytuację):** "Jak dzisiaj zamawiacie drewno z magazynu na linię produkcyjną?". (Odp: "Majster dzwoni z hali do biura po deskę").
+    - **P (Problem - Pytania o Problemy):** "A czy zdarza się, że ktoś nie odbierze telefonu albo wpisze zły rodzaj deski w Excelu?". (Odp: "No, czasem przywiozą złą paletę na produkcję").
+    - **I (Implication - Pytania o Konsekwencje):** (TUTAJ JEST MAGIA) "Co się dzieje finansowo z firmą, jeśli przywiozą wam złe palety na halę o 14:00?". (Odp dyrektora: "Ehh... cała linia produkcyjna staje na 2 godziny. Pracownicy grają w karty, a my płacimy im za czas. Dodatkowo opóźniają się dostawy, za co płacimy 50 000 zł kar umownych sieciom meblowym rocznie... tracimy przez te telefony około 300 000 zł rocznie!").
+    - **N (Need-payoff - Pytania o Użyteczność):** "Gdyby majster miał na hali wodoodporny tablet z dużym czerwonym guzikiem, który automatycznie wysyła wózek po deskę bez dzwonienia, ile pieniędzy udałoby się wam uratować?". (Odp: "Wszystkie! Zaoszczędzilibyśmy fortunę").
 
 #### Krok 3: Udowodnienie wartości przed ceną
 1. Handlowiec, po zadaniu pytań 'N', w końcu może otworzyć laptopa.

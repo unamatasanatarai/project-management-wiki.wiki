@@ -34,10 +34,10 @@ Działanie dzieli się na trzy kroki:
 #### Krok 2: Ustanowienie Cennika (Rate Card)
 1. Przy przedłużaniu umowy PM z pomocą Działu Zakupów (Procurement) wprowadza twardy załącznik do umowy: **Rate Card**.
 2. Wymusza na dostawcy rozpisanie stawek według siatki kompetencji (Seniority):
-   - Junior Developer: 100 zł / godz.
-   - Mid Developer: 150 zł / godz.
-   - Senior Developer: 250 zł / godz.
-   - Solution Architect: 400 zł / godz.
+    - Junior Developer: 100 zł / godz.
+    - Mid Developer: 150 zł / godz.
+    - Senior Developer: 250 zł / godz.
+    - Solution Architect: 400 zł / godz.
 3. Dodatkowo PM wpisuje zasadę: "Zakaz wprowadzania Juniorów bez mojej zgody. Maksymalny udział Juniorów w zespole (Blend Rate) to 20%".
 
 #### Krok 3: Płatność za jakość, a nie za "Sztukę"

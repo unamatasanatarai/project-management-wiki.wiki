@@ -37,10 +37,10 @@ Działanie dzieli się na trzy kroki:
 #### Krok 2: Ustanowienie "Definition of Ready" (DoR)
 1. PM zatrzymuje ten szkodliwy proces i wymusza spisanie z zespołem listę kontrolną "DoR".
 2. Zespół ustala: "Nie przyjmiemy do sprintu żadnego zadania, jeśli nie spełnia ono 4 punktów":
-   - Zadanie ma napisany jasny cel biznesowy (User Story).
-   - Zawiera konkretne Kryteria Akceptacji.
-   - Posiada podpiętą, ostateczną makietę graficzną (UX/UI).
-   - Usunięto z niego zewnętrzne blokery (np. mamy już klucze do API lub dostęp do serwera klienta).
+    - Zadanie ma napisany jasny cel biznesowy (User Story).
+    - Zawiera konkretne Kryteria Akceptacji.
+    - Posiada podpiętą, ostateczną makietę graficzną (UX/UI).
+    - Usunięto z niego zewnętrzne blokery (np. mamy już klucze do API lub dostęp do serwera klienta).
 
 #### Krok 3: Ochrona czasu zespołu (Gatekeeping)
 1. Na kolejnym planowaniu PO przynosi zadanie "Integracja z mapami Google", ale przyznaje, że klient nie potwierdził jeszcze, czy chce piny na mapie zielone czy niebieskie.

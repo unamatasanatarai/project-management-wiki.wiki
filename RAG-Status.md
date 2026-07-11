@@ -34,9 +34,9 @@ Działanie dzieli się na trzy kroki:
 #### Krok 2: Standaryzacja mechaniki RAG (Red-Amber-Green) bez emocji
 1. PMO (Project Management Office) interweniuje. Dyrektor PMO wyrzuca raporty opisowe do kosza i wprowadza twarde algorytmy na wskaźnik **RAG Status**. PM nie może już sobie wybierać koloru "na czuja".
 2. Wprowadzono twarde zasady:
-   - **Zielony (Green):** Zmiana kosztów/czasu w granicach 0-5%. Brak krytycznych blokad.
-   - **Bursztynowy/Żółty (Amber/Yellow):** Zmiana kosztów/czasu o 5-10%. Wystąpił problem, ale zespół projektowy posiada samodzielny plan naprawczy (Mitigation Plan) i nie potrzebuje jeszcze interwencji z góry.
-   - **Czerwony (Red):** Przekroczenie o ponad 10%. Zespół jest całkowicie zablokowany, budżet się skończył. Wymagana natychmiastowa eskalacja i decyzja prezesa (Sponsora).
+    - **Zielony (Green):** Zmiana kosztów/czasu w granicach 0-5%. Brak krytycznych blokad.
+    - **Bursztynowy/Żółty (Amber/Yellow):** Zmiana kosztów/czasu o 5-10%. Wystąpił problem, ale zespół projektowy posiada samodzielny plan naprawczy (Mitigation Plan) i nie potrzebuje jeszcze interwencji z góry.
+    - **Czerwony (Red):** Przekroczenie o ponad 10%. Zespół jest całkowicie zablokowany, budżet się skończył. Wymagana natychmiastowa eskalacja i decyzja prezesa (Sponsora).
 
 #### Krok 3: Prawidłowe użycie koloru Czerwonego jako "Pistoletu Sygnałowego"
 1. PM w systemie CRM rzetelnie oblicza opóźnienie i wpisuje twardy raport Czerwony (Red). Serce mu bije, bo spodziewa się zwolnienia.

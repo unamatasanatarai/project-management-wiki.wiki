@@ -40,8 +40,8 @@ Działanie dzieli się na trzy kroki:
 
 #### Krok 3: Wyłączenie "ładnych" reklam i skalowanie "brzydkich", ale zyskownych
 1. PM widzi na pulpicie dwie reklamy:
-   - Reklama A (Piękne wideo z modelką): Kosztowała 1000 zł, przyniosła 500 zł sprzedaży. **ROAS = 0.5 (Stratna, zarabia 50 groszy z każdej wydanej złotówki)**.
-   - Reklama B (Brzydkie zdjęcie buta na białym tle z napisem "-20%"): Kosztowała 1000 zł, przyniosła 5000 zł sprzedaży. **ROAS = 5.0 (Zyskowna, zarabia 5 zł z każdej wydanej złotówki)**.
+    - Reklama A (Piękne wideo z modelką): Kosztowała 1000 zł, przyniosła 500 zł sprzedaży. **ROAS = 0.5 (Stratna, zarabia 50 groszy z każdej wydanej złotówki)**.
+    - Reklama B (Brzydkie zdjęcie buta na białym tle z napisem "-20%"): Kosztowała 1000 zł, przyniosła 5000 zł sprzedaży. **ROAS = 5.0 (Zyskowna, zarabia 5 zł z każdej wydanej złotówki)**.
 2. PM natychmiast wyłącza Reklamę A pomimo tego, że miała dużo lajków, a cały budżet przesuwa na Reklamę B. Firma zaczyna zarabiać realne pieniądze.
 
 ##### Najbardziej praktyczne działania PM-a w takiej sytuacji

@@ -37,11 +37,11 @@ Działanie dzieli się na trzy kroki:
 #### Krok 2: Ustanowienie "Definition of Done" (DoD)
 1. PM zwołuje zespół i wspólnie spisują listę wymagań jakościowych, którą **każde** zadanie w projekcie musi przejść, zanim zostanie oznaczone jako zakończone.
 2. Ich nowe DoD to 5 punktów:
-   - Kod przeszedł Code Review przez inną osobę.
-   - Nowa funkcja ma napisany przynajmniej 1 test automatyczny.
-   - Funkcja przeszła testy manualne u inżyniera QA na urządzeniu mobilnym.
-   - Dokumentacja w Confluence została zaktualizowana.
-   - Kod został zdeployowany na środowisko testowe (Staging).
+    - Kod przeszedł Code Review przez inną osobę.
+    - Nowa funkcja ma napisany przynajmniej 1 test automatyczny.
+    - Funkcja przeszła testy manualne u inżyniera QA na urządzeniu mobilnym.
+    - Dokumentacja w Confluence została zaktualizowana.
+    - Kod został zdeployowany na środowisko testowe (Staging).
 
 #### Krok 3: Praca z nowym kontraktem
 1. Programista przy kolejnym zadaniu kończy pisać kod, ale nie zmienia statusu na "Gotowe". Wie, że zgodnie z DoD, dopóki tester (QA) nie potwierdzi działania na komórce, a on sam nie napisze testu automatycznego, zadanie wciąż traktowane jest jako "W toku" (In Progress).

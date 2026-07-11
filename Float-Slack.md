@@ -31,8 +31,8 @@ Działanie dzieli się na trzy kroki:
 #### Krok 1: Zrozumienie współzależności i ścieżki krytycznej
 1. PM zarządza otwarciem nowej serwerowni w biurowcu.
 2. Zbudował wykres Gantta, na którym jasno widać dwie równoległe ścieżki zadań.
-   - Ścieżka A (Ścieżka Krytyczna): Położenie okablowania światłowodowego -> Czas: 10 dni.
-   - Ścieżka B: Montaż obudów szaf (Racków) -> Czas: 4 dni.
+    - Ścieżka A (Ścieżka Krytyczna): Położenie okablowania światłowodowego -> Czas: 10 dni.
+    - Ścieżka B: Montaż obudów szaf (Racków) -> Czas: 4 dni.
 
 #### Krok 2: Identyfikacja rezerwy (Float)
 1. Uruchomienie serwerów wymaga zakończenia ZARÓWNO Ścieżki A, jak i Ścieżki B.

@@ -37,9 +37,9 @@ Działanie dzieli się na trzy kroki:
 1. W nowym projekcie PM używa radykalnej granularności (rozdrabniania). 
 2. Tworzy duży, wartościowy biznesowo **Task**: "Zabezpieczenie kontraktów z Influencerami". Taki task to rezultat dla klienta.
 3. Natychmiast jednak PM wraz z zespołem tnie tego Taska na części pierwsze – w środku budują twardą hierarchię tzw. **Subtasków (Podzadań)**. Task staje się "Matką", z którego wyrastają "Dzieci" (Subtaski):
-   - Subtask 1: "Znaleźć kontakty do managerów i wysłać 20 maili ofertowych" (Owner: Ania z PR).
-   - Subtask 2: "Dostać od działu prawnego wzór umowy NDA z klauzulami kary" (Owner: Piotr).
-   - Subtask 3: "Skonfigurować z IT bramkę płatności zaliczkowych" (Owner: Kamil).
+    - Subtask 1: "Znaleźć kontakty do managerów i wysłać 20 maili ofertowych" (Owner: Ania z PR).
+    - Subtask 2: "Dostać od działu prawnego wzór umowy NDA z klauzulami kary" (Owner: Piotr).
+    - Subtask 3: "Skonfigurować z IT bramkę płatności zaliczkowych" (Owner: Kamil).
 
 #### Krok 3: Atomowe raportowanie postępu (Burn-down kontrola)
 1. Kiedy mija pierwszy tydzień, PM robi przegląd (Status/Stand-up). Wielki Task "Zabezpieczenie Kontraktów" nadal nie jest zrobiony (Jest "In Progress"), ale PM widzi strukturę podrzędną (Subtaski). 

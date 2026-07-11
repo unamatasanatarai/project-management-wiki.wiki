@@ -30,17 +30,17 @@ Działanie dzieli się na trzy kroki:
 
 #### Krok 1: Klasyczne reklamy "Na Sztywno" (Expanded Text Ads)
 1. Marketer tworzy reklamę w Google dla warsztatu samochodowego. Wpisuje na stałe:
-   - Nagłówek 1: "Szybka naprawa samochodów"
-   - Nagłówek 2: "Zadzwoń teraz"
-   - Opis: "Najlepsze ceny w mieście, otwarte 24/7."
+    - Nagłówek 1: "Szybka naprawa samochodów"
+    - Nagłówek 2: "Zadzwoń teraz"
+    - Opis: "Najlepsze ceny w mieście, otwarte 24/7."
 2. Reklama jest sztywna. Wyświetla się dokładnie w takiej postaci wszystkim szukającym. 
 3. Konkurencja obniża ceny, a reklama marketera przestaje działać, bo nikt nie klika. Aby sprawdzić nowe hasło, marketer musi ręcznie usunąć starą reklamę i napisać nową od zera.
 
 #### Krok 2: Uruchomienie formatu Elastycznego (RSA)
 1. Marketer zatrudnia nową agencję (lub doświadczonego specjalistę). Ekspert przerzuca budżet na nowy format: **RSA (Responsive Search Ads)**.
 2. Zamiast budować jeden betonowy tekst, ekspert "ładuje do maszyny" różne klocki Lego:
-   - 10 różnych nagłówków (np. "Naprawa Aut", "Tani Mechanik", "Wymiana Opon", "Odbierzemy Twoje Auto").
-   - 4 różne opisy.
+    - 10 różnych nagłówków (np. "Naprawa Aut", "Tani Mechanik", "Wymiana Opon", "Odbierzemy Twoje Auto").
+    - 4 różne opisy.
 3. System AI Google zaczyna żonglować tymi tekstami. W zależności od tego, kto wpisuje hasło w wyszukiwarkę, maszyna na żywo układa z tych klocków inną reklamę, szukając idealnego dopasowania.
 
 #### Krok 3: Optymalizacja przez uczenie maszynowe

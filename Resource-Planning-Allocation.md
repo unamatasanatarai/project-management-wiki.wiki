@@ -36,14 +36,14 @@ Działanie dzieli się na trzy kroki:
 #### Krok 2: Wejście twardej matematyki (Resource Planning)
 1. Doświadczony PM wprowadza w firmie proces **Resource Planning & Allocation**. Koniec z wróżeniem z fusów.
 2. PM rysuje dwa zbiory danych:
-   - **Podaż (Capacity/Supply):** Firma ma 5 programistów. Przyjmując urlopy i szkolenia, mają oni łącznie dostępnych 600 roboczogodzin w miesiącu do sprzedaży.
-   - **Popyt (Demand):** Utrzymanie starych klientów pożera 400 roboczogodzin. 
+    - **Podaż (Capacity/Supply):** Firma ma 5 programistów. Przyjmując urlopy i szkolenia, mają oni łącznie dostępnych 600 roboczogodzin w miesiącu do sprzedaży.
+    - **Popyt (Demand):** Utrzymanie starych klientów pożera 400 roboczogodzin. 
 3. Wynik równania (Net Capacity): Na nowy system ERP zostało fizycznie tylko 200 godzin (czyli 1,2 etatu ludzkiego). PM oficjalnie zgłasza do Zarządu: "Firma nie posiada mocy przerobowych, aby wystartować z tym projektem od jutra".
 
 #### Krok 3: Decyzje Alokacyjne (Resolution)
 1. Ponieważ nie da się nagiąć fizyki, zarząd musi podjąć decyzję z zakresu Alokacji Zasobów. Wybiera dwie ścieżki:
-   - Część starych, mało dochodowych klientów zostaje "zdegradowana" – odcinają od nich 2 seniorów, zwalniając 300 godzin.
-   - PM na te wolne miejsca przydziela 2 freelancerów (Zasoby Zewnętrzne), łatając braki.
+    - Część starych, mało dochodowych klientów zostaje "zdegradowana" – odcinają od nich 2 seniorów, zwalniając 300 godzin.
+    - PM na te wolne miejsca przydziela 2 freelancerów (Zasoby Zewnętrzne), łatając braki.
 2. Projekt ERP startuje bezpiecznie, a zespół nie pracuje po nocach, bo cyfry w arkuszu alokacji zgadzają się na 100%.
 
 ##### Najbardziej praktyczne działania PM-a w takiej sytuacji

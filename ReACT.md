@@ -36,11 +36,11 @@ Działanie dzieli się na trzy kroki:
 #### Krok 2: Wdrożenie wzorca ReACT (Reasoning + Acting)
 1. Inżynierowie AI oraz PM zmieniają architekturę bota, wyposażając go w logikę **ReACT** oraz tzw. Narzędzia (Tools/Functions).
 2. Kiedy teraz pada to samo pytanie ("Zresetuj mi hasło"), bot uruchamia pętlę rozumowania wewnętrznego (Reasoning):
-   - *Myśl (Thought):* Użytkownik prosi o reset hasła. Aby to zrobić, muszę użyć narzędzia 'Reset_Password_API'. Najpierw jednak muszę znać jego ID pracownika.
-   - *Akcja (Act):* Bot pyta użytkownika: "Podaj swój numer pracownika". (Użytkownik podaje numer 1234).
-   - *Myśl (Thought):* Mam numer. Teraz użyję narzędzia 'Reset_Password_API(1234)'.
-   - *Akcja (Act):* W tle (niewidocznie) bot wysyła sygnał do bazy danych, która fizycznie zmienia hasło.
-   - *Obserwacja (Observe):* API zwraca odpowiedź "Sukces. Nowe hasło to: X8#mP".
+    - *Myśl (Thought):* Użytkownik prosi o reset hasła. Aby to zrobić, muszę użyć narzędzia 'Reset_Password_API'. Najpierw jednak muszę znać jego ID pracownika.
+    - *Akcja (Act):* Bot pyta użytkownika: "Podaj swój numer pracownika". (Użytkownik podaje numer 1234).
+    - *Myśl (Thought):* Mam numer. Teraz użyję narzędzia 'Reset_Password_API(1234)'.
+    - *Akcja (Act):* W tle (niewidocznie) bot wysyła sygnał do bazy danych, która fizycznie zmienia hasło.
+    - *Obserwacja (Observe):* API zwraca odpowiedź "Sukces. Nowe hasło to: X8#mP".
 3. Bot kończy pętlę i odpowiada człowiekowi: "Zresetowałem Twoje hasło na serwerze. Nowe hasło to X8#mP".
 
 #### Krok 3: Agent przejmujący realną pracę

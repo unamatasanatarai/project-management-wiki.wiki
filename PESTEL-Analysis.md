@@ -35,12 +35,12 @@ Działanie dzieli się na trzy kroki:
 
 #### Krok 2: Badanie 6 Wymiarów Środowiska Zewnętrznego 
 1. PM zwołuje warsztat i na wielkiej tablicy rysuje 6 kolumn: Political, Economic, Social, Technological, Environmental, Legal. Burza mózgów startuje:
-   - **(P)olitical** - W roku wyborczym miasto naciska na strefy wolne od hałasu, by zadowolić starszych wyborców.
-   - **(E)conomic** - Szaleje inflacja, ludzi może być nie stać na płacenie za hulajnogę, gdy obok stoi tańszy rower miejski.
-   - **(S)ocial** - Młodzież uwielbia nowinki, więc adopcja społeczna byłaby gigantyczna (Pozytywny sygnał!).
-   - **(T)echnological** - Baterie litowo-jonowe szybko tanieją, więc elektryczna konkurencja za chwilę zetnie ceny o połowę.
-   - **(E)nvironmental** - Hulajnogi spalinowe kopcą i generują miniaturowy ślad węglowy, aktywiści przykleją się do biura.
-   - **(L)egal** - Za pół roku wchodzi nowa dyrektywa Unijna zakazująca wjazdu jakimkolwiek pojazdom spalinowym do historycznych centrów miast w całej Europie.
+    - **(P)olitical** - W roku wyborczym miasto naciska na strefy wolne od hałasu, by zadowolić starszych wyborców.
+    - **(E)conomic** - Szaleje inflacja, ludzi może być nie stać na płacenie za hulajnogę, gdy obok stoi tańszy rower miejski.
+    - **(S)ocial** - Młodzież uwielbia nowinki, więc adopcja społeczna byłaby gigantyczna (Pozytywny sygnał!).
+    - **(T)echnological** - Baterie litowo-jonowe szybko tanieją, więc elektryczna konkurencja za chwilę zetnie ceny o połowę.
+    - **(E)nvironmental** - Hulajnogi spalinowe kopcą i generują miniaturowy ślad węglowy, aktywiści przykleją się do biura.
+    - **(L)egal** - Za pół roku wchodzi nowa dyrektywa Unijna zakazująca wjazdu jakimkolwiek pojazdom spalinowym do historycznych centrów miast w całej Europie.
 
 #### Krok 3: Pivot ratujący przed bankructwem
 1. Analiza litery **L (Prawne)** w połączeniu z literą **E (Środowisko)** wywołała szok na sali obrad. Zespół zorientował się, że ich "wspaniały pomysł" za pół roku będzie w 100% nielegalny w centrach największych miast.

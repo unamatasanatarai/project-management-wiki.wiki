@@ -37,10 +37,10 @@ Działanie dzieli się na trzy kroki:
 #### Krok 2: Wprowadzenie Analityka Biznesowego i klasyfikacji Wymagań
 1. PM wstrzymuje chaotyczne programowanie. Wynajmuje Analityka Biznesowego (BA), który ma "wydobyć" (Elicitation) z asystentek prawdziwe potrzeby.
 2. BA organizuje warsztaty z użytkownikami, zamieniając "Chcemy, by było fajnie", na kategoryczne i twarde **Requirements (Wymagania)** rozbite na dwie klasy:
-   - **Wymagania Funkcjonalne (Co system robi):** 
+    - **Wymagania Funkcjonalne (Co system robi):** 
      - *REQ-01:* System musi pozwalać pracownikowi złożyć wniosek urlopowy jednym kliknięciem. 
      - *REQ-02:* System musi automatycznie zaciągnąć ilość pozostałych dni z bazy płacowej.
-   - **Wymagania Niefunkcjonalne (Jak dobrze system to robi / NFR):** 
+    - **Wymagania Niefunkcjonalne (Jak dobrze system to robi / NFR):** 
      - *NFR-01:* Strona główna musi załadować się w czasie poniżej 1.5 sekundy. 
      - *NFR-02:* Aplikacja musi obsłużyć 500 użytkowników logujących się jednocześnie o 8:00 rano bez zawieszenia serwera.
 

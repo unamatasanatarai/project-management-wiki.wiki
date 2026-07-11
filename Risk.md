@@ -35,13 +35,13 @@ Działanie dzieli się na trzy kroki:
 1. Dobry PM podczas wyceny (Estimation) kategorycznie odmawia podania "sztywnej" kwoty na podstawie samej listy funkcji.
 2. Zwołuje zebranie (Risk Workshop). Zadaje inżynierom, prawnikom i biznesowi jedno pytanie: "Co może pójść nie tak? Bądźcie pesymistami".
 3. Powstaje lista Ryzyk, którym przypisuje się dwa parametry:
-   - **Ryzyko A (Zmiana prawa ubezpieczeniowego):** Skutek (Impact) to uderzenie w budżet o dodatkowe 200 000 zł. Prawdopodobieństwo (Probability), że ustawa przejdzie przez sejm, wynosi 50%.
-   - **Ryzyko B (Odejście Głównego Architekta z firmy):** Skutek (Opóźnienie o 1 miesiąc i rekrutacja kosztująca 50 000 zł). Prawdopodobieństwo wynosi 20%.
+    - **Ryzyko A (Zmiana prawa ubezpieczeniowego):** Skutek (Impact) to uderzenie w budżet o dodatkowe 200 000 zł. Prawdopodobieństwo (Probability), że ustawa przejdzie przez sejm, wynosi 50%.
+    - **Ryzyko B (Odejście Głównego Architekta z firmy):** Skutek (Opóźnienie o 1 miesiąc i rekrutacja kosztująca 50 000 zł). Prawdopodobieństwo wynosi 20%.
 
 #### Krok 3: Wyliczenie Rezerwy i wliczenie w kontrakt (EMV)
 1. PM zdejmuje "Strach" z projektu i nakłada na niego twardą matematykę zwaną **Wartością Oczekiwaną (EMV - Expected Monetary Value)**. 
-   - Ryzyko A: 200 000 zł x 50% = 100 000 zł
-   - Ryzyko B: 50 000 zł x 20% = 10 000 zł
+    - Ryzyko A: 200 000 zł x 50% = 100 000 zł
+    - Ryzyko B: 50 000 zł x 20% = 10 000 zł
 2. PM sumuje te kwoty (110 000 zł) i wchodzi do sponsora. Mówi: "Projekt kosztuje 500 000 zł za samo kodowanie. Ale matematyczna Rezerwa na Ryzyka wynosi 110 000 zł. Budżet, pod którym się podpisuję, to 610 000 zł". Jeśli ryzykownie wydarzenia nie nadejdą – firma oszczędza pieniądze. Jeśli nadejdą – PM ma z czego zapłacić bez błagania o "Dokapitalizowanie".
 
 ##### Najbardziej praktyczne działania PM-a w takiej sytuacji

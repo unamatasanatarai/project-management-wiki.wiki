@@ -37,10 +37,10 @@ Działanie dzieli się na trzy kroki:
 1. PM rozumie swój błąd - nie dostosował poziomu abstrakcji do odbiorców. Zarząd nie zarządza pracą techniczną, tylko strategicznym budżetem i ryzykiem czasowym (tzw. Time-to-Market).
 2. PM wraca do biurka i tworzy **Milestone Plan**. Ukrywa wszystkie 1500 technicznych zadań. W zamian na nowej, prostej osi czasu w PowerPoincie (lub na poziomie tzw. "Epików" w Jira) nanosi zaledwie 5 kluczowych, krytycznych dat (Kamieni Milowych).
 3. Kamienie mają jasne, biznesowe nazwy, zdefiniowane kryteria ukończenia i konkretne daty. Nie mają "Czasu trwania" (Duration = 0) - to twarde punkty graniczne, np.:
-   - 15 marca: "Zatwierdzenie architektury serwerów przez dział Bezpieczeństwa (Security Sign-off)".
-   - 30 maja: "Zakończenie migracji danych historycznych (Dane czytelne dla biznesu)".
-   - 1 sierpnia: "Zakończenie testów UAT (User Acceptance Testing) - System gotowy na błędy klienta".
-   - 15 września: "Go-Live - Wyłączenie starych serwerów i przejście w 100% na nową chmurę".
+    - 15 marca: "Zatwierdzenie architektury serwerów przez dział Bezpieczeństwa (Security Sign-off)".
+    - 30 maja: "Zakończenie migracji danych historycznych (Dane czytelne dla biznesu)".
+    - 1 sierpnia: "Zakończenie testów UAT (User Acceptance Testing) - System gotowy na błędy klienta".
+    - 15 września: "Go-Live - Wyłączenie starych serwerów i przejście w 100% na nową chmurę".
 
 #### Krok 3: Zarządzanie oczekiwaniami na odpowiednim poziomie
 1. Na następnym spotkaniu Komitetu Sterującego PM pokazuje wyłącznie te 5 punktów.

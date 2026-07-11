@@ -34,9 +34,9 @@ Działanie dzieli się na trzy kroki:
 #### Krok 2: Zdefiniowanie Service Level Agreement (SLA)
 1. PM z prawnikami renegocjuje umowę wsparcia, wprowadzając sztywny załącznik **SLA**.
 2. Wprowadza matematyczne definicje i ramy czasowe, np. dla Błędu Krytycznego (Critical / Priority 1):
-   - **Czas Reakcji (Time to Respond):** Dostawca musi odebrać telefon i potwierdzić przyjęcie zgłoszenia w ciągu 15 minut (24/7/365).
-   - **Czas Naprawy (Time to Resolve):** System musi wstać w maksymalnie 4 godziny.
-   - **Dostępność Systemu (Uptime):** System musi działać przez 99,9% czasu w skali miesiąca (Może leżeć tylko ok. 43 minuty miesięcznie).
+    - **Czas Reakcji (Time to Respond):** Dostawca musi odebrać telefon i potwierdzić przyjęcie zgłoszenia w ciągu 15 minut (24/7/365).
+    - **Czas Naprawy (Time to Resolve):** System musi wstać w maksymalnie 4 godziny.
+    - **Dostępność Systemu (Uptime):** System musi działać przez 99,9% czasu w skali miesiąca (Może leżeć tylko ok. 43 minuty miesięcznie).
 
 #### Krok 3: Egzekucja przez Kary Finansowe (SLA Credits)
 1. Rok później sytuacja się powtarza. Błąd zatrzymuje ciężarówki o 10:00. 

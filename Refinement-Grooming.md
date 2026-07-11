@@ -37,15 +37,15 @@ Działanie dzieli się na trzy kroki:
 1. Scrum Master mówi: "Nigdy więcej wrzucania czarnych skrzynek do Sprintu". Ustala spotkanie "Refinement", które odbywa się ZAWSZE w środku trwającego sprintu, ale dotyczy przyszłych zadań.
 2. PO wyświetla na projektorze duże zadanie: "Obsługa wielu walut w sklepie".
 3. Zespół (Programiści, Tester, UX) zaczynają "Czesać" (Grooming) ten temat jak gęsty dywan. Zadają ostre pytania:
-   - Deweloper: "Skąd bierzemy kursy walut? NBP czy Europejski Bank Centralny?" (PO: "Sprawdzę z finansami").
-   - Tester: "A co jak płatność w Euro zostanie odrzucona po 3 dniach?" (PO: "Dobre pytanie, dopisuję to do kryteriów akceptacji").
-   - UX: "Jakie waluty mają się pojawić w menu dropdown? Tylko EUR i USD, czy 150 innych?" (PO: "Tylko 3 główne").
+    - Deweloper: "Skąd bierzemy kursy walut? NBP czy Europejski Bank Centralny?" (PO: "Sprawdzę z finansami").
+    - Tester: "A co jak płatność w Euro zostanie odrzucona po 3 dniach?" (PO: "Dobre pytanie, dopisuję to do kryteriów akceptacji").
+    - UX: "Jakie waluty mają się pojawić w menu dropdown? Tylko EUR i USD, czy 150 innych?" (PO: "Tylko 3 główne").
 
 #### Krok 3: Pokrojenie Słonia i "Definition of Ready"
 1. Po godzinie gorącej dyskusji zadanie "Obsługa wielu walut" zostaje pocięte z jednego olbrzyma (Epic) na 3 malutkie zadania (User Stories):
-   - Wdrożenie API z kursami NBP.
-   - Dodanie wyboru waluty (EUR/USD/GBP) w koszyku.
-   - Obsługa błędu odrzuconej płatności w Euro.
+    - Wdrożenie API z kursami NBP.
+    - Dodanie wyboru waluty (EUR/USD/GBP) w koszyku.
+    - Obsługa błędu odrzuconej płatności w Euro.
 2. Zespół nakłada na nie estymaty. Dopiero tak pocięte i "Oczyszczone" tematy mogą poczekać na kolejny Sprint Planning.
 
 ##### Najbardziej praktyczne działania PM-a/Scrum Mastera w takiej sytuacji

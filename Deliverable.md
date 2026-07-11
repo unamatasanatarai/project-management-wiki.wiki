@@ -36,9 +36,9 @@ Działanie dzieli się na trzy kroki:
 #### Krok 2: Ustalenie twardych produktów prac (Deliverables)
 1. PM zmusza zespół do zdefiniowania "Co konkretnie ma wyjść z tej fazy?".
 2. Wpisują do harmonogramu (WBS), że produktem fazy Analizy są 3 konkretne "Deliverables": 
-   - D1: Dokument Specyfikacji Wymagań (BRD) liczący minimum 30 stron.
-   - D2: Interaktywny prototyp aplikacji (Makiety UX w narzędziu Figma).
-   - D3: Zatwierdzony Log Architektury (Architecture Decision Log).
+    - D1: Dokument Specyfikacji Wymagań (BRD) liczący minimum 30 stron.
+    - D2: Interaktywny prototyp aplikacji (Makiety UX w narzędziu Figma).
+    - D3: Zatwierdzony Log Architektury (Architecture Decision Log).
 
 #### Krok 3: Weryfikacja i Akceptacja (Sign-off)
 1. Faza kończy się nie wtedy, gdy "minie miesiąc" albo "zespół jest zmęczony analizą".

@@ -36,9 +36,9 @@ Działanie dzieli się na trzy kroki:
 #### Krok 2: Wprowadzenie Wymagań Funkcjonalnych (Functional Requirements)
 1. PM zatrzymuje prace i uczy zespół pisania twardych Wymagań Funkcjonalnych w oparciu o format "System MUSI...".
 2. Rozbijają ogólne "kupowanie z koszyka" na listę konkretnych reguł biznesowych:
-   - FR1: "System musi pozwalać na dodanie maksymalnie 99 sztuk tego samego produktu".
-   - FR2: "System musi zablokować przycisk 'Kup', jeśli użytkownik wprowadzi wartość ujemną".
-   - FR3: "System musi naliczyć darmową dostawę, jeśli suma produktów w koszyku przekroczy 200 PLN".
+    - FR1: "System musi pozwalać na dodanie maksymalnie 99 sztuk tego samego produktu".
+    - FR2: "System musi zablokować przycisk 'Kup', jeśli użytkownik wprowadzi wartość ujemną".
+    - FR3: "System musi naliczyć darmową dostawę, jeśli suma produktów w koszyku przekroczy 200 PLN".
 
 #### Krok 3: Testowanie oparte na wymaganiach (Traceability)
 1. Testerzy (QA) nie "klikają po aplikacji na oślep", szukając błędów. Biorą listę FR (Functional Requirements) i dla każdego wymagania piszą przypadek testowy (Test Case).

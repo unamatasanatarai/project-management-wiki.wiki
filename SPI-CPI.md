@@ -36,17 +36,17 @@ Działanie dzieli się na trzy kroki:
 #### Krok 2: Wprowadzenie żelaznej metodologii EVM (Earned Value Management)
 1. Project Manager (lub PMO) mówi: Koniec z relacjami "Na słowo". Wprowadzamy wskaźniki **CPI (Cost Performance Index)** i **SPI (Schedule Performance Index)**.
 2. Pod koniec miesiąca PM bierze 3 twarde dane z systemu JIRA oraz z działu księgowości:
-   - Ile kosztowała praca, którą faktycznie dowieźliśmy i działa? (EV - Earned Value: np. 2 miliony zł).
-   - Ile pieniędzy realnie wypłynęło z konta firmowego na wypłaty dla inżynierów? (AC - Actual Cost: 3 miliony zł).
-   - Ile pracy zakładaliśmy z góry, że dowieziemy na ten dzień? (PV - Planned Value: 4 miliony zł).
+    - Ile kosztowała praca, którą faktycznie dowieźliśmy i działa? (EV - Earned Value: np. 2 miliony zł).
+    - Ile pieniędzy realnie wypłynęło z konta firmowego na wypłaty dla inżynierów? (AC - Actual Cost: 3 miliony zł).
+    - Ile pracy zakładaliśmy z góry, że dowieziemy na ten dzień? (PV - Planned Value: 4 miliony zł).
 
 #### Krok 3: Analiza wskaźników przez Zarząd
 1. Z tych trzech liczb PM wpisuje na slajdzie tylko dwa proste ułamki:
-   - **CPI (Wydajność Kosztowa)** = EV / AC = 2M / 3M = **0.66**
-   - **SPI (Wydajność Czasowa)** = EV / PV = 2M / 4M = **0.50**
+    - **CPI (Wydajność Kosztowa)** = EV / AC = 2M / 3M = **0.66**
+    - **SPI (Wydajność Czasowa)** = EV / PV = 2M / 4M = **0.50**
 2. Wyjaśnia Zarządowi legendę tych liczb: "Wskaźnik 1.0 to perfekcja (Jedziemy zgodnie z planem). Każdy ułamek poniżej 1.0 to strata. 
-   - Wskaźnik CPI = 0.66 oznacza, że z każdej wydanej złotówki w tym projekcie, wraca do nas tylko 66 groszy wypracowanej wartości (Przepalamy budżet).
-   - Wskaźnik SPI = 0.50 oznacza, że zespół porusza się w tempie 50% tego, co zostało ułożone w harmonogramie. Projekt jest opóźniony o połowę.".
+    - Wskaźnik CPI = 0.66 oznacza, że z każdej wydanej złotówki w tym projekcie, wraca do nas tylko 66 groszy wypracowanej wartości (Przepalamy budżet).
+    - Wskaźnik SPI = 0.50 oznacza, że zespół porusza się w tempie 50% tego, co zostało ułożone w harmonogramie. Projekt jest opóźniony o połowę.".
 3. Status natychmiast zmienia kolor z zielonego na głęboką czerwień, a Zarząd wie z dokładnością do złotówki, jak wielka jest skala tragedii w 4. miesiącu i odcina finansowanie, minimalizując straty.
 
 ##### Najbardziej praktyczne działania PM-a w takiej sytuacji

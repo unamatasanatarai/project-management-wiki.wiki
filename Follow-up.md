@@ -39,8 +39,8 @@ Działanie dzieli się na trzy kroki:
 #### Krok 3: Wprowadzenie obowiązku zrobienia "Follow-upu"
 1. PM wprowadza twardą zasadę. Z każdego spotkania projektowego, z każdych ustaleń korytarzowych wychodzi "Follow-up" na maila do wszystkich uczestników.
 2. Po kolejnym spotkaniu, PM pisze w mailu z listą DW (CC): 
-   - "Potwierdzam podjęte decyzje: My szyfrujemy dane, Wy odblokowujecie port 443."
-   - "Action items: Jan Kowalski przekaże nam certyfikaty do piątku."
+    - "Potwierdzam podjęte decyzje: My szyfrujemy dane, Wy odblokowujecie port 443."
+    - "Action items: Jan Kowalski przekaże nam certyfikaty do piątku."
 3. Jeśli klient nie odpisze (co oznacza akceptację w kulturze korporacyjnej) i certyfikaty nie nadejdą, w piątek rano dostaje drugiego Follow-upa ("Hi Jan, just checking in on the certificates..."). Nikt nie ma wątpliwości, po czyjej stronie leży piłka (i odpowiedzialność).
 
 ##### Najbardziej praktyczne działania PM-a w takiej sytuacji

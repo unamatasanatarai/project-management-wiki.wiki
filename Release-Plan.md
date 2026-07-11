@@ -37,10 +37,10 @@ Działanie dzieli się na trzy kroki:
 1. PM przejmuje kontrolę. Cofa system do starej wersji i ogłasza 3-tygodniowe zamrożenie prac (Code Freeze).
 2. PM rysuje w Excelu potężny dokument zarządzający: **Release Plan**. To nie jest plan programowania, to plan zsynchronizowanego ataku całej firmy.
 3. W planie pojawiają się twarde kamienie milowe (Milestones):
-   - Tydzień 1: Przeszkolenie całego Call Center na środowisku testowym. (Dział Szkoleń).
-   - Tydzień 2: Wygenerowanie poprawionych linków (Dział Marketingu).
-   - Tydzień 3 - Środa: Przekierowanie ruchu po cichu dla 5% wybranych, "bezpiecznych" klientów (Canary Release).
-   - Tydzień 3 - Piątek noc: Całkowity "Cut-over" (Odcięcie starego systemu).
+    - Tydzień 1: Przeszkolenie całego Call Center na środowisku testowym. (Dział Szkoleń).
+    - Tydzień 2: Wygenerowanie poprawionych linków (Dział Marketingu).
+    - Tydzień 3 - Środa: Przekierowanie ruchu po cichu dla 5% wybranych, "bezpiecznych" klientów (Canary Release).
+    - Tydzień 3 - Piątek noc: Całkowity "Cut-over" (Odcięcie starego systemu).
 
 #### Krok 3: Egzekucja ze sztabem kryzysowym (Go/No-Go)
 1. Podczas nocy wdrożeniowej (Release Night) wszyscy menedżerowie siedzą na tzw. Moście Konferencyjnym (War Room). PM odhacza kolejne punkty ze skryptu z dokładnością co do minuty.

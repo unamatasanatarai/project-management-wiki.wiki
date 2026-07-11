@@ -48,10 +48,10 @@ Działanie dzieli się na trzy kroki:
 ##### Najbardziej praktyczne działania PM-a w takiej sytuacji
 1. Różnica między listą życzeń a Dokumentem Żyjącym. Product Backlog to nie jest jednorazowy dokument w Wordzie "Załącznik nr 1 do Umowy" napisany na początku projektu, wyryty w kamieniu i schowany do szuflady. Backlog z definicji musi żyć (Dynamiczny Artefakt). Jeśli PM na "Status Callu" w siódmym miesiącu projektu informuje, że "Nic się w backlogu nie zmieniło od początku startu" – to znaczy, że u sterów stoją nieudacznicy nieczytający warunków na rynku. Świetnie zarządzany Backlog codziennie pulsuje: na miejsce nr 11 wskakuje nagła nowa wytyczna prawna z Unii Europejskiej, na miejsce nr 12 wchodzi błąd wykryty przez klientów wczoraj na Facebooku, a dotychczasowe wspaniałe wizje o nowych modułach spadają w "nizinę".
 2. Używanie "DEEP" jako miernika kontroli pożaru. Genialny Project Manager patrząc w ekran monitora z Backlogiem, używa akronimu DEEP stworzonego przez Romana Pichlera, aby sprawdzić "czy ten produkt wyleci w powietrze".
-   - **D**etailed Appropriately (Mocno szczegółowy na górze, mglisty na dole).
-   - **E**stimated (Każde zadanie obiecane zespołowi na ten tydzień w ogóle ma policzone fizyczne roboczogodziny).
-   - **E**mergent (Wyłaniający się i dopasowujący do realiów z klientami).
-   - **P**rioritized (Jeśli nie wiadomo od góry do dołu, co robić jutro rano - patrz j.w. "Problem priorytetów" - to znaczy, że nie mamy w organizacji Backlogu, tylko poemat liryczny).
+    - **D**etailed Appropriately (Mocno szczegółowy na górze, mglisty na dole).
+    - **E**stimated (Każde zadanie obiecane zespołowi na ten tydzień w ogóle ma policzone fizyczne roboczogodziny).
+    - **E**mergent (Wyłaniający się i dopasowujący do realiów z klientami).
+    - **P**rioritized (Jeśli nie wiadomo od góry do dołu, co robić jutro rano - patrz j.w. "Problem priorytetów" - to znaczy, że nie mamy w organizacji Backlogu, tylko poemat liryczny).
 3. Technika "Definition of Ready" jako tarcza ochronna dla ludzi. W patologicznym Backlogu PM otwiera pierwsze od góry zdanie od Zarządu i widzi polecenie: "Zrobić raport o klientach". Kiedy programista to bierze "do serca", nie wie jakich klientach i gdzie to wypluć i dlaczego, musi krążyć od biurka do biurka wyrywając włosy z głowy. Świetny PM wymusza na Biznesie i Analitykach wypełnienie rygorystycznego "Definition of Ready (Gotowy do Pracy)". Do każdego biletu u góry backlogu doczepia szablon: Musisz mi drogi biznesie wypełnić Makietę, Musisz wpisać z jakiej Bazy Danych pobierasz klientów i wypisać twardo, że plik ma wypluwać PDF i wysyłać to na e-mail o 21:00. Jeśli handlowiec wrzuci mi taki bilet "Z pustym statusem", ja w roli PM z uśmiechem na ustach wrzucę go do zamrażarki i mój człowiek w piwnicy IT nie kiwnie nawet przy tym palcem. Brutalna i twarda weryfikacja na bramce (Gatekeeping) czyni Product Backlog "Gotowym Operacyjnie".
 
 

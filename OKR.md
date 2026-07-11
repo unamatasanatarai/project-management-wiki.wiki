@@ -36,11 +36,11 @@ Działanie dzieli się na trzy kroki:
 #### Krok 2: Wprowadzenie ram zarządzania celami (Metodologii OKR)
 1. Prezes (C-Level Executive) uderza pięścią w stół i kasuje sztywny "roczny plan funkcji (Roadmapę)" narzucony zespołowi, wdrażając metodę **Objectives and Key Results (OKR)** na ten kwartał.
 2. Wspólnie ustalają na wielkim warsztacie korporacyjnym "Gwiazdę Północną":
-   - **O (Objective/Cel):** Zbudować najbardziej angażującą i wciągającą platformę dziennikarską na rynku, na której czytelnicy uwielbiają zostawiać pieniądze za jakość (Uwaga: Cel musi być jakościowy, inspirujący, wyznaczający kierunek niczym kompas. Nie ma w nim liczb).
+    - **O (Objective/Cel):** Zbudować najbardziej angażującą i wciągającą platformę dziennikarską na rynku, na której czytelnicy uwielbiają zostawiać pieniądze za jakość (Uwaga: Cel musi być jakościowy, inspirujący, wyznaczający kierunek niczym kompas. Nie ma w nim liczb).
 3. "Jak udowodnimy, że staliśmy się wciągający?". Prezes dopina twarde liczby (KR):
-   - **KR 1:** Zwiększyć średni czas przebywania czytelnika w artykule z 2 minut do 4 minut.
-   - **KR 2:** Zwiększyć współczynnik konwersji (z darmowego wpisu na płatną prenumeratę) z 1% do 3%.
-   - **KR 3:** Zmniejszyć wskaźnik porzucania koszyka na bramce płatniczej o 20%.
+    - **KR 1:** Zwiększyć średni czas przebywania czytelnika w artykule z 2 minut do 4 minut.
+    - **KR 2:** Zwiększyć współczynnik konwersji (z darmowego wpisu na płatną prenumeratę) z 1% do 3%.
+    - **KR 3:** Zmniejszyć wskaźnik porzucania koszyka na bramce płatniczej o 20%.
 
 #### Krok 3: Autonomia zespołu w poszukiwaniu sposobów na wyniki
 1. Od teraz PM i Product Owner schodzą do zespołu programistów. Nie przynoszą im listy zadań (User Story) zatytułowanych: "Musicie zrobić guzik logowania by Facebook". Przynoszą im tablicę OKR-ów na bieżący kwartał (Q3).

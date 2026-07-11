@@ -36,10 +36,10 @@ Działanie dzieli się na trzy kroki:
 #### Krok 2: Przygotowanie "Eskalacji" (Escalation)
 1. PM nie zrzuca po prostu problemu na przełożonego, wysyłając maila "Szefie, nie chcą nam dać Janka, zrób coś".
 2. Pisze formalną Eskalację do Komitetu Sterującego (Sponsora), stosując format: 
-   - **Problem:** Brak dostępności eksperta Jana blokuje integrację płatności.
-   - **Skutki (Impact):** Każdy tydzień zwłoki opóźnia kampanię o 150 tys. PLN.
-   - **Opcje do wyboru:** Opcja A (przenieść Jana do nas na 3 dni i opóźnić projekt tamtego działu). Opcja B (kupić konsultanta zewnętrznego za 20 tys. PLN, czekać 3 tygodnie na onboarding).
-   - **Rekomendacja:** Proszę o decyzję w stronę Opcji A.
+    - **Problem:** Brak dostępności eksperta Jana blokuje integrację płatności.
+    - **Skutki (Impact):** Każdy tydzień zwłoki opóźnia kampanię o 150 tys. PLN.
+    - **Opcje do wyboru:** Opcja A (przenieść Jana do nas na 3 dni i opóźnić projekt tamtego działu). Opcja B (kupić konsultanta zewnętrznego za 20 tys. PLN, czekać 3 tygodnie na onboarding).
+    - **Rekomendacja:** Proszę o decyzję w stronę Opcji A.
 
 #### Krok 3: Rozwiązanie na poziomie zarządczym
 1. Na Komitecie Sterującym (Steering Committee) sponsorzy patrzą na biznesowy wpływ (Impact). 

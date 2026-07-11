@@ -36,9 +36,9 @@ Działanie dzieli się na trzy kroki:
 #### Krok 2: Wprowadzenie twardego podziału na Fazy i Bramki Decyzyjne (Phases)
 1. Gdy do zespołu wchodzi "Starszy PM po przejściach", aby uratować umowę z inwestorem, nakazuje absolutne wstrzymanie kodu (Code Freeze) i "rozkrojenie Słonia" na mniejsze, bezpieczne etapy operacyjne – **Fazy (Phases)**.
 2. Przedstawia Inwestorowi całkowicie nowy plan z twardymi zaporami (Tollgates):
-   - **Faza 1 (Wizja i Technologia - tzw. Proof of Concept):** Tylko jeden dron, podłączony kablem do laptopa na pustym boisku musi wysłać jeden sygnał "Jestem tutaj". Jeśli to nie zadziała w miesiąc za 50 tysięcy złotych – natychmiast ubijamy (Zamykamy) cały dwuletni projekt ratując miliony. 
-   - **Faza 2 (Core System):** Dron musi przelecieć nad uprawą z iPada i wyrzucić bezpiecznie nawozy, bez żadnego skomplikowanego systemu do generowania faktur w tle (Minimum Viable Product).
-   - **Faza 3 (Dodatki - Skalowanie):** Integracja fakturowania i panel do obsługi księgowej (The "Nice to haves").
+    - **Faza 1 (Wizja i Technologia - tzw. Proof of Concept):** Tylko jeden dron, podłączony kablem do laptopa na pustym boisku musi wysłać jeden sygnał "Jestem tutaj". Jeśli to nie zadziała w miesiąc za 50 tysięcy złotych – natychmiast ubijamy (Zamykamy) cały dwuletni projekt ratując miliony. 
+    - **Faza 2 (Core System):** Dron musi przelecieć nad uprawą z iPada i wyrzucić bezpiecznie nawozy, bez żadnego skomplikowanego systemu do generowania faktur w tle (Minimum Viable Product).
+    - **Faza 3 (Dodatki - Skalowanie):** Integracja fakturowania i panel do obsługi księgowej (The "Nice to haves").
 
 #### Krok 3: Odbudowa zaufania przez wyizolowany dowóz wartości
 1. Sponsor łagodzi nerwy i zgadza się opłacić małą Fazę numer 1. Zespół przestaje biegać jak we mgle i po miesiącu wykonuje poprawny start drona na lokalnym testowisku. 

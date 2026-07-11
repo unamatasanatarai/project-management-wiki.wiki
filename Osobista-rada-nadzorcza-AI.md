@@ -35,9 +35,9 @@ Działanie dzieli się na trzy kroki:
 #### Krok 2: Powołanie wirtualnej "Osobistej Rady Nadzorczej AI"
 1. PM włącza najmocniejszy model językowy (np. ChatGPT Plus / Claude Opus) i tworzy architekturę "Zarządu AI" z wykorzystaniem tzw. Person (Role-playing).
 2. Otwiera konwersację z potężnym Promptem Systemowym powołującym trzech wirtualnych ekspertów. 
-   - Ekspert 1: "Prawnik korporacyjny specjalizujący się w unijnym prawie medycznym MDR/RODO (szuka ryzyka)".
-   - Ekspert 2: "Dyrektor Finansowy z 20 letnim stażem z Wall Street (broni gotówki, nienawidzi abonamentów)".
-   - Ekspert 3: "Główny Architekt IT z Doliny Krzemowej (skupiony na szybkości i skalowaniu globalnym)".
+    - Ekspert 1: "Prawnik korporacyjny specjalizujący się w unijnym prawie medycznym MDR/RODO (szuka ryzyka)".
+    - Ekspert 2: "Dyrektor Finansowy z 20 letnim stażem z Wall Street (broni gotówki, nienawidzi abonamentów)".
+    - Ekspert 3: "Główny Architekt IT z Doliny Krzemowej (skupiony na szybkości i skalowaniu globalnym)".
 3. Wrzuca do Chata opisaną sytuację z dylematem: "Chmura vs Lokalne serwery", wydając komendę: "Wykonajcie brutalną debatę między sobą. Znajdźcie najgorsze luki w swoich planach i wypracujcie kompromis".
 
 #### Krok 3: Syntetyczna analiza wielu punktów widzenia

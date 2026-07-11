@@ -36,9 +36,9 @@ Działanie dzieli się na trzy kroki:
 #### Krok 2: Wdrożenie Frameworku RIA (Role, Instruction, Attributes)
 1. PM wkracza do akcji i wdraża standard "Prompt Engineeringu", wymuszając przebudowanie "Mózgu" bota za pomocą architektury **RIA**.
 2. Zespół tworzy nowy, precyzyjny prompt systemowy, rozbity na 3 twarde sekcje:
-   - **R (Role / Rola):** "Jesteś Głównym Specjalistą ds. Kadr (Senior HR Partner) w dużej korporacji finansowej w Polsce." (AI dostaje kręgosłup psychologiczny i autorytet).
-   - **I (Instruction / Instrukcja):** "Twoim jedynym zadaniem jest sprawdzanie w bazie danych liczby dni urlopowych pracownika. Jeśli pracownik poda numer ID, wykonaj zapytanie API. Jeśli nie poda, poproś go TYLKO o ten numer." (AI dostaje twardą listę operacji i ograniczeń).
-   - **A (Attributes / Atrybuty):** "Masz być maksymalnie zwięzły. Używaj tonu chłodno-profesjonalnego, bez emoji. Odpowiedź ma zawierać w punktach: Liczbę dni dostępnych, liczbę dni zaległych, link do wniosku." (AI otrzymuje ramy formatowania).
+    - **R (Role / Rola):** "Jesteś Głównym Specjalistą ds. Kadr (Senior HR Partner) w dużej korporacji finansowej w Polsce." (AI dostaje kręgosłup psychologiczny i autorytet).
+    - **I (Instruction / Instrukcja):** "Twoim jedynym zadaniem jest sprawdzanie w bazie danych liczby dni urlopowych pracownika. Jeśli pracownik poda numer ID, wykonaj zapytanie API. Jeśli nie poda, poproś go TYLKO o ten numer." (AI dostaje twardą listę operacji i ograniczeń).
+    - **A (Attributes / Atrybuty):** "Masz być maksymalnie zwięzły. Używaj tonu chłodno-profesjonalnego, bez emoji. Odpowiedź ma zawierać w punktach: Liczbę dni dostępnych, liczbę dni zaległych, link do wniosku." (AI otrzymuje ramy formatowania).
 
 #### Krok 3: Precyzyjny wypluw i wzrost satysfakcji użytkowników
 1. Pracownik loguje się i pisze ponownie: "Ile mam jeszcze urlopu?".

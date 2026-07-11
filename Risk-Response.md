@@ -34,10 +34,10 @@ Działanie dzieli się na trzy kroki:
 #### Krok 2: Uruchomienie procesu Risk Response
 1. PM zwołuje Zarząd i sponsora na zebranie decyzyjne. Kładzie na stół wycenę strat (np. 1 milion złotych) i żąda wyboru strategii postępowania z ryzykiem (Risk Response Strategy).
 2. PM proponuje cztery możliwe Odpowiedzi (Zgodnie z metodologią PMI):
-   - **Avoid (Unikanie):** "Wyłączamy sklep na cały grudzień". (Biznes odrzuca: Straty będą równe 100%).
-   - **Transfer (Przeniesienie):** "Kupujemy ubezpieczenie od strajków logistycznych". (Biznes odrzuca: Składka ubezpieczeniowa jest droższa niż potencjalna kara).
-   - **Accept (Akceptacja):** "Nie robimy nic, jak strajk uderzy, to poniesiemy karę". (Biznes odrzuca: Szkody wizerunkowe pogrzebią markę).
-   - **Mitigate (Mitygacja - łagodzenie):** "Wydajemy teraz 50 tys. złotych, by zintegrować dwóch małych, alternatywnych przewoźników i puszczamy przez nich paczki, gdy duży zawiedzie". (Biznes akceptuje tę strategię).
+    - **Avoid (Unikanie):** "Wyłączamy sklep na cały grudzień". (Biznes odrzuca: Straty będą równe 100%).
+    - **Transfer (Przeniesienie):** "Kupujemy ubezpieczenie od strajków logistycznych". (Biznes odrzuca: Składka ubezpieczeniowa jest droższa niż potencjalna kara).
+    - **Accept (Akceptacja):** "Nie robimy nic, jak strajk uderzy, to poniesiemy karę". (Biznes odrzuca: Szkody wizerunkowe pogrzebią markę).
+    - **Mitigate (Mitygacja - łagodzenie):** "Wydajemy teraz 50 tys. złotych, by zintegrować dwóch małych, alternatywnych przewoźników i puszczamy przez nich paczki, gdy duży zawiedzie". (Biznes akceptuje tę strategię).
 
 #### Krok 3: Przekucie strategii w "Plan Akcji" (Action Plan)
 1. Skoro wybrano Mitygację, PM natychmiast zamienia tę decyzję na zadania w Jirze.
@@ -47,8 +47,8 @@ Działanie dzieli się na trzy kroki:
 ##### Najbardziej praktyczne działania PM-a w takiej sytuacji
 1. Zasada "Właściciel Ryzyka = Właściciel Budżetu". Błędem nowicjuszy jest to, że PM przypisuje sobie wymyślanie "Odpowiedzi na Ryzyko". PM jest od koordynacji, nie od płacenia. Jeśli ryzykiem jest "Zbyt wolny serwer w chmurze", a odpowiedzią (Mitygacją) jest "Kupujemy mocniejszy serwer", to Właścicielem Ryzyka (Risk Owner) w Excelu musi być Dyrektor IT, który złoży fizyczny podpis, bo to on musi wysupłać dodatkowe pieniądze ze swojego działu. Bez podpisu dyrektora, strategia jest tylko pustym życzeniem.
 2. Odróżnienie "Planu Mitygacji" od "Planu Awaryjnego" (Contingency). W zarządzaniu odpowiedzią na ryzyko często stosuje się te dwie metody ZBIEGIEM: 
-   - **Mitygacja** to coś, co robisz TERAZ, by uderzenie bolało mniej (np. zakładasz hełm). W projekcie IT to np. integracja drugiego kuriera w listopadzie.
-   - **Contingency (Plan Awaryjny/Plan B)** to pociągnięcie za hamulec, gdy zjawisko wystąpi. W projekcie IT to np. komunikat na głównej stronie sklepu w grudniu: "Przepraszamy, darmowa dostawa wyłączona z powodu strajku". PM musi wymuszać na zespole budowanie "Planów B".
+    - **Mitygacja** to coś, co robisz TERAZ, by uderzenie bolało mniej (np. zakładasz hełm). W projekcie IT to np. integracja drugiego kuriera w listopadzie.
+    - **Contingency (Plan Awaryjny/Plan B)** to pociągnięcie za hamulec, gdy zjawisko wystąpi. W projekcie IT to np. komunikat na głównej stronie sklepu w grudniu: "Przepraszamy, darmowa dostawa wyłączona z powodu strajku". PM musi wymuszać na zespole budowanie "Planów B".
 3. Stosowanie strategii "Akceptacji" dla błahostek (Risk Tolerance). Menedżerowie mają tendencję do "Mitygowania" każdego najmniejszego problemu. "Co jeśli programista zachoruje? Zróbmy 3 kopie jego wiedzy!". Kopiowanie wiedzy zajmuje miesiąc, a choroba tydzień. Profesjonalny PM potrafi wejść na spotkanie i autorytatywnie powiedzieć: "Mamy w rejestrze wpis: Ryzyko, że strona załaduje się 2 sekundy wolniej. Moją oficjalną odpowiedzią jest **Akceptacja**. Nie wydamy 100 tysięcy złotych na optymalizację serwerów, by walczyć o 2 sekundy w mało ważnej aplikacji".
 
 

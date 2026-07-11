@@ -34,8 +34,8 @@ Działanie dzieli się na trzy kroki:
 #### Krok 2: Analiza kosztów reakcji (Cost-Benefit Analysis)
 1. PM organizuje Komitet Sterujący (Steering Committee) ze Sponsorem (Dyrektorem Logistyki). 
 2. PM przedstawia opcje przeciwdziałania (Mitigacji):
-   - **Opcja A (Uniknięcie - Avoid):** Przesuwamy start systemu na 1 lutego, żeby zdążyć z instrukcjami. Koszt: 100 tys. PLN za podwójne księgowanie w styczniu.
-   - **Opcja B (Złagodzenie - Mitigate):** Zlecamy błyskawiczne napisanie instrukcji zewnętrznej agencji z zewnątrz na cito (overtime). Koszt: 40 tys. PLN ekstra.
+    - **Opcja A (Uniknięcie - Avoid):** Przesuwamy start systemu na 1 lutego, żeby zdążyć z instrukcjami. Koszt: 100 tys. PLN za podwójne księgowanie w styczniu.
+    - **Opcja B (Złagodzenie - Mitigate):** Zlecamy błyskawiczne napisanie instrukcji zewnętrznej agencji z zewnątrz na cito (overtime). Koszt: 40 tys. PLN ekstra.
 3. Dyrektor Logistyki patrzy na zestawienie kosztów. "100 tysięcy to absurd. 40 tysięcy to za dużo za pliki PDF, których i tak nikt w magazynie nie przeczyta od razu w pierwszym tygodniu, bo będą się uczyć systemu, klikając go z pomocą naszych liderów zmian. System musi wystartować 1 stycznia".
 
 #### Krok 3: Akceptacja ryzyka na twardo (Acceptance Strategy)

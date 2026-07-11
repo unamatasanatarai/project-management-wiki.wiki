@@ -37,9 +37,9 @@ Działanie dzieli się na trzy kroki:
 1. Do akcji wchodzi Architekt IT / Tech Lead. Patrzy na zdanie "szybko aktualizować trasę" i zgrzyta zębami.
 2. Wraz z zespołem siada do przetłumaczenia tej poezji na **Technical Requirements (Wymagania Techniczne)**. Co to znaczy "szybko"? W świecie inżynierii to słowo nie istnieje. 
 3. Powstaje dokument techniczny precyzujący "Miękkie wymaganie biznesowe" na twarde wymogi NFR (Non-Functional Requirements) i techniczne ramy projektu:
-   - *Technical Requirement 1 (Architektura):* "System musi przetworzyć i wysłać nowy wektor trasy GPS do 200 milisekund (ms) po otrzymaniu sygnału z centrali".
-   - *Technical Requirement 2 (Infrastruktura):* "Rozwiązanie musi być oparte o mikroserwisy (Microservices Architecture), gdzie moduł mapy jest izolowany i auto-skaluje się na platformie Kubernetes do obciążenia 10 000 użytkowników na sekundę".
-   - *Technical Requirement 3 (Ograniczenia Sprzętowe):* "Aplikacja kuriera nie może obciążyć jego baterii w telefonie o więcej niż 15% na godzinę działania przy włączonym GPS".
+    - *Technical Requirement 1 (Architektura):* "System musi przetworzyć i wysłać nowy wektor trasy GPS do 200 milisekund (ms) po otrzymaniu sygnału z centrali".
+    - *Technical Requirement 2 (Infrastruktura):* "Rozwiązanie musi być oparte o mikroserwisy (Microservices Architecture), gdzie moduł mapy jest izolowany i auto-skaluje się na platformie Kubernetes do obciążenia 10 000 użytkowników na sekundę".
+    - *Technical Requirement 3 (Ograniczenia Sprzętowe):* "Aplikacja kuriera nie może obciążyć jego baterii w telefonie o więcej niż 15% na godzinę działania przy włączonym GPS".
 
 #### Krok 3: Porażenie Prądem (Zderzenie z kosztorysem)
 1. Architekt wraca z Wymaganiami Technicznymi do PM-a i wycenia ich stworzenie na 300 000 zł i 4 miesiące pisania bardzo trudnego, optymalizowanego kodu (w C++ pod Kubernetes).

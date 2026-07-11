@@ -36,10 +36,10 @@ Działanie dzieli się na trzy kroki:
 #### Krok 2: Konstrukcja twardego profilu psychologicznego ("Persony")
 1. PM z zespołem UX (User Experience) przerywają sprint i zapraszają 10 różnych użytkowników w wieku 18 lat na darmową pizzę w zamian za krótkie warsztaty i pytania o to, jak kupują (User Research). 
 2. Na bazie zebranych insightów tworzą **Personę**, twardy profil reprezentatywny z własnym nazwiskiem. Nadają jej cechy:
-   - **Imię:** Kamil ("Swipe-Maniak"), 19 lat, student pracujący w kawiarni.
-   - **Urządzenie:** Pęknięty ekran iPhone 11, słaba bateria, powiadomienia wyciszone.
-   - **Ból i Problem:** Nienawidzi logować się za pomocą "Twardego PINU z SMS-a", bo zazwyczaj ma brudne ręce z pracy w kawiarni. Bankowość to dla niego zło konieczne ("Zapłać BLIK i wyjdź w 5 sekund"). 
-   - **Słownictwo:** Nie wie co to "Prolongata kapitału". Chce widzieć, "Ile zostało mu kasy do wydania w ten weekend w klubie".
+    - **Imię:** Kamil ("Swipe-Maniak"), 19 lat, student pracujący w kawiarni.
+    - **Urządzenie:** Pęknięty ekran iPhone 11, słaba bateria, powiadomienia wyciszone.
+    - **Ból i Problem:** Nienawidzi logować się za pomocą "Twardego PINU z SMS-a", bo zazwyczaj ma brudne ręce z pracy w kawiarni. Bankowość to dla niego zło konieczne ("Zapłać BLIK i wyjdź w 5 sekund"). 
+    - **Słownictwo:** Nie wie co to "Prolongata kapitału". Chce widzieć, "Ile zostało mu kasy do wydania w ten weekend w klubie".
 
 #### Krok 3: Przefiltrowanie zaległego kodu przez profil Kamila
 1. Zespół UX wywiesza wydrukowaną i piękną graficznie "Personę Kamila" na drzwiach wejściowych do pokoju deweloperów. 

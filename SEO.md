@@ -37,9 +37,9 @@ Działanie dzieli się na trzy kroki:
 1. PM zatrudnia agencję / specjalistę **SEO**. 
 2. Specjalista mówi: "Google nie ma oczu. Nie widzi animacji. Widzi kod i powiązania semantyczne". 
 3. PM zleca programistom tzw. "Optymalizację techniczną" (Technical SEO):
-   - Zamieniają obrazkowe tytuły usług na tekstowe nagłówki kodowane z hierarchią (Tagi H1 i H2 w HTML-u).
-   - "Odchudzają" gigantyczne filmy do lekkich, ułamkowych plików, by strona wczytała się w 1 sekundę na komórce (Dla wyszukiwarek czas wczytywania to krytyczny czynnik przyznawania punktów rankingowych).
-   - Tworzą "Przyjazne linki" – zamiast `kancelaria.pl/?page=45` mamy czytelne dla maszyny `kancelaria.pl/uslugi/prawo-rodzinne-warszawa`.
+    - Zamieniają obrazkowe tytuły usług na tekstowe nagłówki kodowane z hierarchią (Tagi H1 i H2 w HTML-u).
+    - "Odchudzają" gigantyczne filmy do lekkich, ułamkowych plików, by strona wczytała się w 1 sekundę na komórce (Dla wyszukiwarek czas wczytywania to krytyczny czynnik przyznawania punktów rankingowych).
+    - Tworzą "Przyjazne linki" – zamiast `kancelaria.pl/?page=45` mamy czytelne dla maszyny `kancelaria.pl/uslugi/prawo-rodzinne-warszawa`.
 
 #### Krok 3: Tworzenie i optymalizacja treści (Content SEO)
 1. Po naprawie "fundamentów technicznych", kancelaria zaczyna regularnie publikować specjalistyczne, unikalne i długie artykuły prawnicze. Odpowiada na w nich na pytania najczęściej zadawane przez internautów (np. "Ile kosztuje rozwód w 2024 roku?").

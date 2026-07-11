@@ -40,9 +40,9 @@ Działanie dzieli się na trzy kroki:
 
 #### Krok 3: Ujawnienie katastrofy przez EVM
 1. Audytor zderza te 3 wskaźniki na nowym raporcie:
-   - **PV** (Plan) = 300 tys. PLN
-   - **AC** (Ile wydano) = 300 tys. PLN
-   - **EV** (Co fizycznie zbudowano) = 150 tys. PLN
+    - **PV** (Plan) = 300 tys. PLN
+    - **AC** (Ile wydano) = 300 tys. PLN
+    - **EV** (Co fizycznie zbudowano) = 150 tys. PLN
 2. Z raportu jasno wynika, że firma przepaliła 300 tys. złotych, budując maszyny o wartości zaledwie 150 tys. Projekt ma gigantyczne opóźnienie harmonogramowe (brakuje 150 tys. wypracowanej wartości) i jest koszmarnie nieefektywny kosztowo (wydaje 2x więcej za to samo).
 
 ##### Najbardziej praktyczne działania PM-a w takiej sytuacji

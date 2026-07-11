@@ -36,11 +36,11 @@ Działanie dzieli się na trzy kroki:
 #### Krok 2: Uderzenie pięścią w stół i spisanie "Karty Projektu"
 1. Adam idzie do Dyrektora Finansów (który to wymyślił) i mówi: "Koniec zabawy w korytarzowe zlecenia. Tworzymy formalny **Project Charter (Kartę Projektu)**".
 2. Dokument zawiera brutalne i zwięzłe fakty (Na zaledwie dwóch stronach A4):
-   - **Tytuł i Cel Biznesowy:** Zbudowanie systemu skracającego obieg faktury z 14 dni do 2.
-   - **Główny Sponsor Płacący (Executive Sponsor):** Dyrektor Finansowy.
-   - **Kierownik Projektu (Władza Wykonawcza):** Adam Nowak z działu IT (Formalnie wpisany z imienia i nazwiska).
-   - **Budżet i Zasoby:** 100 tys. PLN i oddelegowanie 2 programistów z Działu Prawnego na 10h/tydzień.
-   - **Wysokopoziomowe Kamienie Milowe:** Wersja Testowa: Marzec. Go-Live: Lipiec.
+    - **Tytuł i Cel Biznesowy:** Zbudowanie systemu skracającego obieg faktury z 14 dni do 2.
+    - **Główny Sponsor Płacący (Executive Sponsor):** Dyrektor Finansowy.
+    - **Kierownik Projektu (Władza Wykonawcza):** Adam Nowak z działu IT (Formalnie wpisany z imienia i nazwiska).
+    - **Budżet i Zasoby:** 100 tys. PLN i oddelegowanie 2 programistów z Działu Prawnego na 10h/tydzień.
+    - **Wysokopoziomowe Kamienie Milowe:** Wersja Testowa: Marzec. Go-Live: Lipiec.
 3. Dyrektor Finansowy (Sponsor) przystawia pod dokumentem swój fizyczny (lub elektroniczny) autograf. Projekt zostaje "Narodzony" (Project Initiation).
 
 #### Krok 3: Machanie dokumentem jak "Legitymacją Służbową" (Upełnomocnienie)

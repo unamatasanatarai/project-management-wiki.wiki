@@ -36,11 +36,11 @@ Działanie dzieli się na trzy kroki:
 #### Krok 2: Uruchomienie metody W.I.Z.J.A
 1. Nowy Dyrektor Innowacji zatrzymuje chaos. Uruchamia ustrukturyzowany, 5-etapowy proces planowania przed uruchomieniem jakiegokolwiek kodu: Metodę **WIZJA**.
 2. Kolejno przepracowuje z zarządem litery:
-   - **(W)yzwanie:** Prezesie, jaki problem biznesowy rozwiązujemy? (Ustalają, że problemem nie jest "Brak AI", tylko wolna odpowiedź z systemu Helpdesk na telefony klientów).
-   - **(I)nformacja:** Skąd AI weźmie wiedzę? (Audyt danych: Dokumentacja procedur Helpdesku jest w starych PDF-ach. Model nie potrafi ich czytać. Trzeba najpierw ustrukturyzować dane bazowe).
-   - **(Z)espół:** Kto będzie tego używał? Zwalniamy ludzi, czy asystent jest tylko radarem dla pracownika? (Decyzja: AI to "Co-pilot", zawsze klika wyślij człowiek).
-   - **(J)ak to wdrożyć:** Architektura. Czy piszemy własny model językowy za 10 milionów dolarów (Open Source LLM na własnych serwerach), czy kupujemy dostęp z zewnątrz przez API u Microsoftu?
-   - **(A)naliza:** Jakie będą KPI sukcesu tego eksperymentu za 3 miesiące? (Skrócenie średniego czasu rozmowy telefonicznej - AHT o 25%).
+    - **(W)yzwanie:** Prezesie, jaki problem biznesowy rozwiązujemy? (Ustalają, że problemem nie jest "Brak AI", tylko wolna odpowiedź z systemu Helpdesk na telefony klientów).
+    - **(I)nformacja:** Skąd AI weźmie wiedzę? (Audyt danych: Dokumentacja procedur Helpdesku jest w starych PDF-ach. Model nie potrafi ich czytać. Trzeba najpierw ustrukturyzować dane bazowe).
+    - **(Z)espół:** Kto będzie tego używał? Zwalniamy ludzi, czy asystent jest tylko radarem dla pracownika? (Decyzja: AI to "Co-pilot", zawsze klika wyślij człowiek).
+    - **(J)ak to wdrożyć:** Architektura. Czy piszemy własny model językowy za 10 milionów dolarów (Open Source LLM na własnych serwerach), czy kupujemy dostęp z zewnątrz przez API u Microsoftu?
+    - **(A)naliza:** Jakie będą KPI sukcesu tego eksperymentu za 3 miesiące? (Skrócenie średniego czasu rozmowy telefonicznej - AHT o 25%).
 
 #### Krok 3: Zamknięte granice i sukces MVP
 1. Mając opracowany i zatwierdzony plan strategiczny W.I.Z.J.A, IT wchodzi do działania. Odcina dostęp pracownikom do publicznych "Otwartych botów". 

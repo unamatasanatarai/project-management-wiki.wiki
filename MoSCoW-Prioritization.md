@@ -36,10 +36,10 @@ Działanie dzieli się na trzy kroki:
 #### Krok 2: Brutalna priorytetyzacja techniką MoSCoW
 1. PM zwołuje spotkanie zarządcze, wyświetla tablicę Miro z 50 wymysłami i zmusza uczestników do posortowania ich do czterech brutalnych przegródek metody MoSCoW (Must, Should, Could, Won't).
 2. Tłumaczy zasady:
-   - **Must-have (Musimy to mieć):** Funkcje bez których aplikacja jest bezużyteczna z definicji. Do tego koszyka trafia zaledwie 8 elementów (np. Koszyk Sklepowy, Płatność Kartą, Baza Adresowa, Integracja z ERP magazyniera). Jeśli tego zabraknie, odwołujemy premierę projektu.
-   - **Should-have (Powinniśmy):** Ważne, przyniosą olbrzymią wartość biznesową (np. BLIK, Powiadomienia e-mail o dostawie), ale w razie pożaru z terminami... aplikacja i tak zadziała bez nich. Jeśli zabraknie budżetu na "Should", PM dowozi rozwiązanie tzw. "obejściem" (Workaround) - np. zamiast ładnego BLIK-a na kliknięcie, programuje zwykły przelew bankowy na konto.
-   - **Could-have (Moglibyśmy):** Słodkie dodatki, których zrobienie jest trywialne lub miłe (np. Dark Mode, Animacje podczas wpisywania kodu zniżkowego). PM weźmie te zadania do sprintu tylko w sytuacji, w której programiści zgłoszą, że skończyli wszystko z M i S, i mają wolne moce przerobowe. Szansa wynosi 5%.
-   - **Won't-have (Nie będzie tego):** Skaner twarzy, rozbudowane gry zrabatowane. Elementy wyrzucone z tzw. Scope'u (Zakresu) na dany rok wdrożeniowy (Out of Scope). Być może projekt powróci do tego "w Fazie 2 w styczniu".
+    - **Must-have (Musimy to mieć):** Funkcje bez których aplikacja jest bezużyteczna z definicji. Do tego koszyka trafia zaledwie 8 elementów (np. Koszyk Sklepowy, Płatność Kartą, Baza Adresowa, Integracja z ERP magazyniera). Jeśli tego zabraknie, odwołujemy premierę projektu.
+    - **Should-have (Powinniśmy):** Ważne, przyniosą olbrzymią wartość biznesową (np. BLIK, Powiadomienia e-mail o dostawie), ale w razie pożaru z terminami... aplikacja i tak zadziała bez nich. Jeśli zabraknie budżetu na "Should", PM dowozi rozwiązanie tzw. "obejściem" (Workaround) - np. zamiast ładnego BLIK-a na kliknięcie, programuje zwykły przelew bankowy na konto.
+    - **Could-have (Moglibyśmy):** Słodkie dodatki, których zrobienie jest trywialne lub miłe (np. Dark Mode, Animacje podczas wpisywania kodu zniżkowego). PM weźmie te zadania do sprintu tylko w sytuacji, w której programiści zgłoszą, że skończyli wszystko z M i S, i mają wolne moce przerobowe. Szansa wynosi 5%.
+    - **Won't-have (Nie będzie tego):** Skaner twarzy, rozbudowane gry zrabatowane. Elementy wyrzucone z tzw. Scope'u (Zakresu) na dany rok wdrożeniowy (Out of Scope). Być może projekt powróci do tego "w Fazie 2 w styczniu".
 
 #### Krok 3: Zarządzanie "wąskim gardłem" (Choke Point) i dowiezienie projektu
 1. Rozpoczyna się programowanie. W październiku dwóch z czterech inżynierów łapie covida. Zdolność przewozowa projektu (Velocity) spada o 50%.

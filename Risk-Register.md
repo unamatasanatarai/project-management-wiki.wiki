@@ -36,14 +36,14 @@ Działanie dzieli się na trzy kroki:
 #### Krok 2: Powołanie twardego "Rejestru Ryzyk" (Risk Register)
 1. Po naprawieniu awarii w nowym projekcie PM wymusza powołanie oficjalnego **Rejestru Ryzyk (Risk Register)**. Zakłada arkusz Excel i uczy zespół "Inżynierii Strachu".
 2. W nowym projekcie Architekt ponownie zgłasza obawę: "Nasz dostawca kurierski może strajkować w grudniu". PM nie kiwa głową, ale żąda wprowadzenia tego jako Twardego Bytu (Rekordu):
-   - **Opis:** Jeśli kurierzy zaczną strajkować w grudniu, przesyłki staną (Co i z jakiego powodu się wydarzy).
-   - **Prawdopodobieństwo i Skutek (Probability & Impact):** Prawdopodobieństwo (20%), Skutek (Milionowe kary). Kategoria ryzyka: WYSOKIE.
-   - **Właściciel (Owner):** Dyrektor Logistyki (Jan).
+    - **Opis:** Jeśli kurierzy zaczną strajkować w grudniu, przesyłki staną (Co i z jakiego powodu się wydarzy).
+    - **Prawdopodobieństwo i Skutek (Probability & Impact):** Prawdopodobieństwo (20%), Skutek (Milionowe kary). Kategoria ryzyka: WYSOKIE.
+    - **Właściciel (Owner):** Dyrektor Logistyki (Jan).
 
 #### Krok 3: Plany Mitygacji (Mitigation) udowadniające zarządzanie
 1. PM zmusza Właściciela Ryzyka (Jana) do wypełnienia dwóch dodatkowych kolumn:
-   - **Plan Zapobiegawczy (Mitigation Plan):** "Już w listopadzie w ramach zabezpieczenia Jan podpisze awaryjne umowy B2B z dwoma mniejszymi dostawcami na 30% naszych paczek (Dywersyfikacja)".
-   - **Plan Reakcji na Wystąpienie (Contingency / Fallback Plan):** "Gdy 1 grudnia kurierzy jednak nie przyjadą (Ryzyko zmaterializowało się w Problem/Issue), Call Center ma gotowy szablon maila z bonem 50 zł dla każdego klienta z góry przygotowanym budżetem na uspokajanie gniewu".
+    - **Plan Zapobiegawczy (Mitigation Plan):** "Już w listopadzie w ramach zabezpieczenia Jan podpisze awaryjne umowy B2B z dwoma mniejszymi dostawcami na 30% naszych paczek (Dywersyfikacja)".
+    - **Plan Reakcji na Wystąpienie (Contingency / Fallback Plan):** "Gdy 1 grudnia kurierzy jednak nie przyjadą (Ryzyko zmaterializowało się w Problem/Issue), Call Center ma gotowy szablon maila z bonem 50 zł dla każdego klienta z góry przygotowanym budżetem na uspokajanie gniewu".
 2. W grudniu wybucha strajk. Rejestr ryzyk w ułamku sekundy zmienia się w "Instrukcję przetrwania". 
 
 ##### Najbardziej praktyczne działania PM-a w takiej sytuacji

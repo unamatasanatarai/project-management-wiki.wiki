@@ -38,9 +38,9 @@ Działanie dzieli się na trzy kroki:
 1. PM zamyka Excela i wyciąga wirtualną tablicę (Miro/Mural). Buduje na niej trzy gigantyczne kolumny (Now / Next / Later – Teraz, Następnie, Później).
 2. Zamiast terminów technologicznych (np. "Migracja bazy SQL"), używa Języka Korzyści Biznesowych.
 3. Przypina kolorowe klocki:
-   - **Now (Q1):** Logowanie bez haseł (Biometria) oraz Szybki podgląd portfela dla Klientów VIP.
-   - **Next (Q2):** Moduł samodzielnego kupowania akcji bez dzwonienia do brokera.
-   - **Later (Q3/Q4):** Algorytmy sztucznej inteligencji podpowiadające inwestycje.
+    - **Now (Q1):** Logowanie bez haseł (Biometria) oraz Szybki podgląd portfela dla Klientów VIP.
+    - **Next (Q2):** Moduł samodzielnego kupowania akcji bez dzwonienia do brokera.
+    - **Later (Q3/Q4):** Algorytmy sztucznej inteligencji podpowiadające inwestycje.
 
 #### Krok 3: Narzędzie polityczne do zarządzania oczekiwaniami
 1. Miesiąc później do PM-a przychodzi dyrektor Sprzedaży: "Musimy natychmiast, w tym tygodniu dodać do aplikacji Czatbota, bo konkurencja to ma!".

@@ -36,9 +36,9 @@ Działanie dzieli się na trzy kroki:
 #### Krok 2: Ustanowienie Modelu Zarządzania (Governance Model)
 1. Do akcji wchodzi Program Manager. Przerywa prace i narzuca twardy dokument: **Governance Model**.
 2. W modelu określa 3 piętra władzy (Warstwy):
-   - **Poziom 1 (Operacyjny - Project Team):** Spotykają się co tydzień. Mają mandat na układanie przycisków w aplikacji i rozwiązywanie bugów.
-   - **Poziom 2 (Taktyczny - Change Advisory Board / PMO):** Spotykają się co miesiąc. Rozstrzygają, czy dany kraj dostanie swoją "własną customizację" czy ma się podporządkować standardowi.
-   - **Poziom 3 (Strategiczny - Steering Committee / Zarząd):** Spotykają się co kwartał. Akceptują zwiększenie budżetu o miliony i rozwiązują spory na poziomie CEO krajów. 
+    - **Poziom 1 (Operacyjny - Project Team):** Spotykają się co tydzień. Mają mandat na układanie przycisków w aplikacji i rozwiązywanie bugów.
+    - **Poziom 2 (Taktyczny - Change Advisory Board / PMO):** Spotykają się co miesiąc. Rozstrzygają, czy dany kraj dostanie swoją "własną customizację" czy ma się podporządkować standardowi.
+    - **Poziom 3 (Strategiczny - Steering Committee / Zarząd):** Spotykają się co kwartał. Akceptują zwiększenie budżetu o miliony i rozwiązują spory na poziomie CEO krajów. 
 
 #### Krok 3: Przepchnięcie decyzji na właściwym piętrze
 1. Konflikt Hiszpania vs Niemcy uderza w ramy "Governance". Grupa operacyjna (Poziom 1) zgłasza: "Nie umiemy się dogadać, to wchodzi w ramy zmian procesu na cały kraj". 

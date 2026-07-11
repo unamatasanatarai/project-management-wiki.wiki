@@ -36,9 +36,9 @@ Działanie dzieli się na trzy kroki:
 #### Krok 2: Tworzenie dokumentacji (Use Case'u)
 1. Nowy analityk wstrzymuje chaotyczne wdrożenia. Siada i pisze dla tej funkcji metodyczny **Use Case (Przypadek Użycia)** oznaczony numerem UC-04: "Odwołanie kursu w trakcie trwania".
 2. Rozbija tę sytuację na twarde sekcje (Standard UML):
-   - *Aktor:* Kierowca.
-   - *Warunek Początkowy (Precondition):* Kurs został zaakceptowany i kierowca jest w drodze.
-   - *Główny Przepływ (Happy Path):* Kierowca klika 'Odwołaj'. System wyświetla 3 powody (Awaria, Korek, Klient pijany). Kierowca wybiera powód. System anuluje kurs i przekazuje to klientowi.
+    - *Aktor:* Kierowca.
+    - *Warunek Początkowy (Precondition):* Kurs został zaakceptowany i kierowca jest w drodze.
+    - *Główny Przepływ (Happy Path):* Kierowca klika 'Odwołaj'. System wyświetla 3 powody (Awaria, Korek, Klient pijany). Kierowca wybiera powód. System anuluje kurs i przekazuje to klientowi.
 3. Analityk dodaje jednak kluczową sekcję: *Przepływy Alternatywne/Wyjątki (Exceptions)*: "Jeśli kierowca odwołuje 3 kursy z rzędu bez powodu, system automatycznie blokuje jego konto na 24h i nakłada flagę w systemie u operatorów".
 
 #### Krok 3: Realizacja z perspektywy całościowej

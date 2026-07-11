@@ -41,9 +41,9 @@ Działanie dzieli się na trzy kroki:
 
 #### Krok 2: Alternatywy i Koszty (Ile?)
 1. Business Case prezentuje 3 opcje:
-   - Zrobienie niczego (Strata rzędu 500k PLN rocznie).
-   - Wdrożenie gotowego rozwiązania Salesforce (Wysokie koszty licencyjne, mało dopasowane do branży).
-   - Budowa własnego, prostego systemu (Jednorazowy koszt inwestycji: 150 000 PLN na deweloperów z czasem wdrożenia rzędu 4 miesięcy).
+    - Zrobienie niczego (Strata rzędu 500k PLN rocznie).
+    - Wdrożenie gotowego rozwiązania Salesforce (Wysokie koszty licencyjne, mało dopasowane do branży).
+    - Budowa własnego, prostego systemu (Jednorazowy koszt inwestycji: 150 000 PLN na deweloperów z czasem wdrożenia rzędu 4 miesięcy).
 
 #### Krok 3: Oczekiwany Zwrot z Inwestycji (Kiedy?)
 1. Zbudowanie własnego systemu wygeneruje jednorazowy koszt, ale ujednolici bazę. Skróci to pracę o 3h na osobę.

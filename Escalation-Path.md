@@ -36,9 +36,9 @@ Działanie dzieli się na trzy kroki:
 #### Krok 2: Ustanowienie "Ścieżki Eskalacji" (Escalation Path)
 1. Na spotkaniu naprawczym Steering Committee, obie firmy ustalają twardą i spisaną na dokumencie matrycę "Ścieżki Eskalacji".
 2. Matryca mówi jasno, do kogo trafia problem w zależności od czasu jego trwania i natury sporu:
-   - Poziom 1 (Operacyjny, 48h): Rozwiązuje Project Manager (Dostawca) z Product Ownerem (Klient).
-   - Poziom 2 (Taktyczny, Tydzień): Eskalacja do Dyrektora Delivery i Sponsora Biznesowego.
-   - Poziom 3 (Strategiczny, Zagrożenie Kontraktu): Eskalacja do CEO obu firm.
+    - Poziom 1 (Operacyjny, 48h): Rozwiązuje Project Manager (Dostawca) z Product Ownerem (Klient).
+    - Poziom 2 (Taktyczny, Tydzień): Eskalacja do Dyrektora Delivery i Sponsora Biznesowego.
+    - Poziom 3 (Strategiczny, Zagrożenie Kontraktu): Eskalacja do CEO obu firm.
 
 #### Krok 3: Działanie z nowymi regułami
 1. Gdy kolejnym razem inny dział nie dostarcza zgód prawnych w ciągu 48 godzin, PM powołuje się na dokument: "Zgodnie z naszą Ścieżką Eskalacji, przekazuję ten problem do mojego i Twojego Dyrektora na Poziom 2".

@@ -34,10 +34,10 @@ Działanie dzieli się na trzy kroki:
 #### Krok 2: Chłodne powstrzymanie pożaru i procesowanie formalnego "Proposal"
 1. Dyrektor Operacyjny (COO) odrzuca korytarzowe szaleństwo. Aby zapobiec katastrofie finansowej, uruchamia w firmie twardy cykl ofertowania, zwołując specjalny "Bid Team" (Zespół Przetargowy). Prawdziwy dokument **Proposal (Oferta Techniczno-Handlowa)** jest tak samo ryzykowny, jak podpisanie weksla in blanco.
 2. Zbiera architekta, programistę Security, prawnika i wyznaczonego Project Managera (PM). Tworzą solidną Konstytucję (Proposala):
-   - **Executive Summary:** My Agencja obiecujemy wam Bank wdrożenie systemu z zachowaniem reżimu ISO-27001 i zysku z oszczędności biurowych w rok.
-   - **Technical Solution (Architektura):** Twardy diagram serwerów w chmurze dedykowanej ze Szwajcarii (rozwiązując problem prawny).
-   - **Implementation Approach (Podejście i Harmonogram):** Pracujemy w SAFe Agile, Bank musi wydelegować do nas swoich 2 dyrektorów (Zależności). Startujemy w Styczniu, kończymy Core System w Czerwcu.
-   - **Costing & Licensing:** Moduł A kosztuje 5 milionów (Time & Material), Prawnicy 2 miliony (Fixed Price). Dodatkowo licencja chmury to 100 tysięcy MIESIĘCZNIE na plecach Banku.
+    - **Executive Summary:** My Agencja obiecujemy wam Bank wdrożenie systemu z zachowaniem reżimu ISO-27001 i zysku z oszczędności biurowych w rok.
+    - **Technical Solution (Architektura):** Twardy diagram serwerów w chmurze dedykowanej ze Szwajcarii (rozwiązując problem prawny).
+    - **Implementation Approach (Podejście i Harmonogram):** Pracujemy w SAFe Agile, Bank musi wydelegować do nas swoich 2 dyrektorów (Zależności). Startujemy w Styczniu, kończymy Core System w Czerwcu.
+    - **Costing & Licensing:** Moduł A kosztuje 5 milionów (Time & Material), Prawnicy 2 miliony (Fixed Price). Dodatkowo licencja chmury to 100 tysięcy MIESIĘCZNIE na plecach Banku.
 3. Tak skonstruowany, 30-stronicowy formalny PDF, staje się wiążącą, żelazną ofertą dla klienta.
 
 #### Krok 3: Obrona ceny i kontraktowanie "Jeden do Jednego"

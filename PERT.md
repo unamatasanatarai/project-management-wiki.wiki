@@ -36,9 +36,9 @@ Działanie dzieli się na trzy kroki:
 #### Krok 2: Użycie techniki PERT w celu wprowadzenia matematyki do zgadywania
 1. PM postanawia skorzystać z metody statystycznej **PERT (Program Evaluation and Review Technique)**, aby zminimalizować ryzyko nietrafionego szacunku. Zamiast prosić o "jeden czas", PM zmusza Administratora do podania trzech różnych scenariuszy (Trzypunktowe Szacowanie).
 2. Odpytuje eksperta:
-   - "Jaki jest czas **Optymistyczny** ($o$), jeśli wiatr będzie nam wiał w plecy i skrypty nie napotkają żadnego błędu?" Odpowiedź: **10 dni.**
-   - "Jaki jest czas **Pesymistyczny** ($p$), jeśli padnie nam stary serwer podczas kopiowania, wybuchnie pożar i będziemy musieli dzwonić do supportu z Indii?" Odpowiedź: aż **40 dni.**
-   - "Jaki jest czas **Najbardziej Prawdopodobny** ($m$), na podstawie Twojego doświadczenia z tego typu starymi systemami?" Odpowiedź: **15 dni.**
+    - "Jaki jest czas **Optymistyczny** ($o$), jeśli wiatr będzie nam wiał w plecy i skrypty nie napotkają żadnego błędu?" Odpowiedź: **10 dni.**
+    - "Jaki jest czas **Pesymistyczny** ($p$), jeśli padnie nam stary serwer podczas kopiowania, wybuchnie pożar i będziemy musieli dzwonić do supportu z Indii?" Odpowiedź: aż **40 dni.**
+    - "Jaki jest czas **Najbardziej Prawdopodobny** ($m$), na podstawie Twojego doświadczenia z tego typu starymi systemami?" Odpowiedź: **15 dni.**
 3. PM zamiast brać 15 dni w ciemno, podstawia wartości do wzoru PERT ($TE = (o + 4m + p) / 6$).
 
 #### Krok 3: Obliczenie Oczekiwanego Czasu i obrona przed Zarządem

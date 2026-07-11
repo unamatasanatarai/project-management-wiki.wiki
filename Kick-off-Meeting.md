@@ -40,10 +40,10 @@ Działanie dzieli się na trzy kroki:
 
 #### Krok 3: Agenda profesjonalnego Kick-offu
 1. PM prowadzi spotkanie według ścisłej agendy:
-   - **Cel Biznesowy (Why):** Sponsor przez 5 minut mówi, dlaczego wydajemy te miliony i co to zmieni w firmie.
-   - **Zakres (What):** PM jasno określa, co jest In-Scope, a co Out-of-Scope.
-   - **Role i Obowiązki (Who):** PM pokazuje diagram. "Zespołem polskim zarządza Anna. Akceptacji kodu z Indii dokonuje Thomas z Niemiec. Nikt nie kontaktuje się z biznesem bez wiedzy Anny".
-   - **Metodyka (How):** "Pracujemy w Scrumie. Mamy spotkania codziennie o 10:00 w Teams. Statusy wysyłam w piątki".
+    - **Cel Biznesowy (Why):** Sponsor przez 5 minut mówi, dlaczego wydajemy te miliony i co to zmieni w firmie.
+    - **Zakres (What):** PM jasno określa, co jest In-Scope, a co Out-of-Scope.
+    - **Role i Obowiązki (Who):** PM pokazuje diagram. "Zespołem polskim zarządza Anna. Akceptacji kodu z Indii dokonuje Thomas z Niemiec. Nikt nie kontaktuje się z biznesem bez wiedzy Anny".
+    - **Metodyka (How):** "Pracujemy w Scrumie. Mamy spotkania codziennie o 10:00 w Teams. Statusy wysyłam w piątki".
 2. Po Kick-offie każdy uczestnik wychodzi z jednym obrazem projektu w głowie. Zespół przestaje błądzić i zaczyna pracować.
 
 ##### Najbardziej praktyczne działania PM-a w takiej sytuacji

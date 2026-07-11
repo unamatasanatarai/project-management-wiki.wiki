@@ -36,10 +36,10 @@ Działanie dzieli się na trzy kroki:
 #### Krok 2: Przejście do Pancerza RIGC (Role, Instruction, Grounding, Constraints)
 1. Inżynierzy ds. Promtów oraz PM wyrzucają naiwny tekst do kosza. Zdają sobie sprawę, że w zastosowaniach korporacyjnych samo "Kim jesteś i co masz robić" to prośba o samobójstwo biznesowe.
 2. Wprowadzają absolutnie kluczowe dwie dodatkowe kotwice systemu i budują matrycę **RIGC**:
-   - **R (Role):** Jesteś Senior Compliance Officerem w Banku. 
-   - **I (Instruction):** Weryfikuj nadsyłane fragmenty regulaminów pod kątem klauzul abuzywnych.
-   - **G (Grounding):** OPŁACAJ SIĘ WYŁĄCZNIE NA ŹRÓDŁACH WEWNĘTRZNYCH PODANYCH W TAGACH `<DOCUMENT>`. Ignoruj swoją zewnętrzną wiedzę historyczną o prawie amerykańskim. Używaj tylko polskiego Dz.U. załączonego do bazy RAG. 
-   - **C (Constraints):** Ograniczenia absolutne: 1. Maksymalnie 300 słów. 2. Zakaz formułowania końcowych rekomendacji ("Czy to wygramy?"). Masz tylko wskazywać ryzyka. 3. Format odpowiedzi to Markdown ze ścisłą listą punktowaną. 4. Zawsze używaj języka polskiego.
+    - **R (Role):** Jesteś Senior Compliance Officerem w Banku. 
+    - **I (Instruction):** Weryfikuj nadsyłane fragmenty regulaminów pod kątem klauzul abuzywnych.
+    - **G (Grounding):** OPŁACAJ SIĘ WYŁĄCZNIE NA ŹRÓDŁACH WEWNĘTRZNYCH PODANYCH W TAGACH `<DOCUMENT>`. Ignoruj swoją zewnętrzną wiedzę historyczną o prawie amerykańskim. Używaj tylko polskiego Dz.U. załączonego do bazy RAG. 
+    - **C (Constraints):** Ograniczenia absolutne: 1. Maksymalnie 300 słów. 2. Zakaz formułowania końcowych rekomendacji ("Czy to wygramy?"). Masz tylko wskazywać ryzyka. 3. Format odpowiedzi to Markdown ze ścisłą listą punktowaną. 4. Zawsze używaj języka polskiego.
 
 #### Krok 3: Twardy oficer operacyjny (Utrzymanie jakości)
 1. Pracownik pyta: "Czy wygramy z UOKiK, jeśli zastosujemy tę klauzulę z USA w naszym polskim regulaminie?".

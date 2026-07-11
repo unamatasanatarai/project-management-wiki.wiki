@@ -34,11 +34,11 @@ Działanie dzieli się na trzy kroki:
 #### Krok 2: Stworzenie Statement of Work (Wykonawczego Opisu Zakresu)
 1. PM z ramienia dostawcy, wspólnie z analitykami, spisuje dokument wykonawczy podlegający pod tamtą główną umowę (tzw. Zlecenie/**SoW**).
 2. SoW zawiera twarde, operacyjne konkrety:
-   - **Zakres (Scope):** "Wybudujemy ekran logowania oraz historię przelewów".
-   - **Harmonogram (Timeline):** "Prace potrwają od 1 Kwietnia do 30 Czerwca".
-   - **Skład Zespołu (Resources):** "1 PM, 2 Developerów iOS, 1 Tester".
-   - **Budżet (Cost):** "Zlecenie jest w modelu Time & Material, z czapką finansową (Cap) na maksymalnie 300 000 zł".
-   - **Kryteria Akceptacji:** "Odbiór nastąpi po przejściu 90% testów UAT w środowisku Banku".
+    - **Zakres (Scope):** "Wybudujemy ekran logowania oraz historię przelewów".
+    - **Harmonogram (Timeline):** "Prace potrwają od 1 Kwietnia do 30 Czerwca".
+    - **Skład Zespołu (Resources):** "1 PM, 2 Developerów iOS, 1 Tester".
+    - **Budżet (Cost):** "Zlecenie jest w modelu Time & Material, z czapką finansową (Cap) na maksymalnie 300 000 zł".
+    - **Kryteria Akceptacji:** "Odbiór nastąpi po przejściu 90% testów UAT w środowisku Banku".
 
 #### Krok 3: Prawno-finansowy start pracy
 1. Ten kilkustronicowy dokument (SoW) podpisują dyrektorzy operacyjni (a nie prezesi). 
