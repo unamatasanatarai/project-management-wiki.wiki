@@ -10,9 +10,8 @@ Model Context Protocol. Ustandaryzowany protokół bezpiecznej komunikacji dla d
 
 ## Po co to istnieje
 
-MCP istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: AI, Agenci i Prompting. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+MCP istnieje po to, aby ustandaryzować i zabezpieczyć sposób, w jaki sztuczna inteligencja łączy się z bazami danych i dyskami organizacji. Ułatwia wdrażanie asystentów AI z dostępem do firmowego kontekstu bez narażania infrastruktury na wycieki.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Ustandaryzowany protokół bezpiecznej komunikacji dla dużych modeli językowych. Pozwala AI na pobieranie szerszego kontekstu bezpośrednio ze środowiska użytkownika. Ułatwia integrację modeli z firmowymi dyskami i bazami danych.
 
 ## Jak to działa w praktyce
 

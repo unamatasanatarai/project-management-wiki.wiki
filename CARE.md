@@ -10,9 +10,8 @@ Connect, Answer, Respect, Engage. Strategia budowania wiarygodności i relacji w
 
 ## Po co to istnieje
 
-CARE istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Sprzedaż, Negocjacje i Customer Success. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+CARE istnieje po to, aby ustrukturyzować nowoczesną sprzedaż B2B w mediach społecznościowych. Przenosi punkt ciężkości z inwazyjnego namawiania do zakupu (cold calling) na budowanie zaufania, edukację klienta i pozycjonowanie się w roli eksperta.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Strategia budowania wiarygodności i relacji w sprzedaży B2B (social selling). Polega na merytorycznym angażowaniu się w dyskusje i odpowiadaniu na pytania. Odrzuca agresywną sprzedaż na rzecz edukacji klienta.
 
 ## Jak to działa w praktyce
 

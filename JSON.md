@@ -10,9 +10,8 @@ JavaScript Object Notation. Lekki, czytelny format tekstowy do zapisu i wymiany 
 
 ## Po co to istnieje
 
-JSON istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Technologie, Integracje i IT. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+JSON istnieje po to, aby dać programistom i systemom lekki, błyskawiczny w przesyłaniu i łatwy do zrozumienia przez człowieka format wymiany danych. Wyparł cięższe standardy, stając się uniwersalnym językiem komunikacji w nowoczesnych usługach sieciowych API.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Lekki, czytelny format tekstowy do zapisu i wymiany danych strukturalnych w parach klucz-wartość. Jest powszechnie używany w API i integracjach między aplikacjami, bo łatwo przetwarzają go zarówno ludzie, jak i systemy.
 
 ## Jak to działa w praktyce
 

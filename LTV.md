@@ -10,9 +10,8 @@ Lifetime Value. Całkowita wartość klienta w czasie. Prognozowany zysk, jaki k
 
 ## Po co to istnieje
 
-LTV istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Analityka i Dane. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Wskaźnik LTV istnieje po to, aby ukazać menedżerom prawdziwą, długofalową wartość zdobycia klienta, nieograniczoną wyłącznie do pierwszej transakcji. Pozwala strategicznie ustalać progi rentowności kosztów pozyskania (CAC), chroniąc przed niedoinwestowaniem marketingu produktów abonamentowych (SaaS).
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Całkowita wartość klienta w czasie. Prognozowany zysk, jaki klient przyniesie firmie przez cały okres trwania relacji (np. lata subskrypcji). Pomaga ocenić opłacalność kosztów pozyskania klienta.
 
 ## Jak to działa w praktyce
 

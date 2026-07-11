@@ -10,9 +10,8 @@ Zone Of Possible Agreement. Strefa możliwego porozumienia w negocjacjach. Nakł
 
 ## Po co to istnieje
 
-ZOPA istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Sprzedaż, Negocjacje i Customer Success. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Koncepcja ZOPA istnieje po to, aby wyznaczyć handlowcom fizyczne granice, w obrębie których warto marnować czas na targowanie. Jeśli oczekiwania stron w ogóle się nie nakładają (brak ZOPA), negocjacje należy natychmiast przerwać, oszczędzając zasoby na bardziej obiecujących klientów.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Strefa możliwego porozumienia w negocjacjach. Nakładający się obszar pomiędzy maksymalną ceną, jaką kupujący może zapłacić, a minimalną ceną, za jaką sprzedający jest gotów oddać produkt. Warunkuje sukces transakcji.
 
 ## Jak to działa w praktyce
 

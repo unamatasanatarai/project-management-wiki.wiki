@@ -10,9 +10,8 @@ Agent Development Kit. Pakiet gotowych bibliotek i narzędzi programistycznych d
 
 ## Po co to istnieje
 
-ADK istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: AI, Agenci i Prompting. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Framework ADK istnieje po to, aby uprościć, ustandaryzować i przyspieszyć produkcję wewnętrznych asystentów oraz agentów firmowych. Zdejmując z deweloperów potrzebę żmudnego pisania skryptów integracyjnych od zera, umożliwia błyskawiczne wdrażanie wartościowych automatyzacji.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Pakiet gotowych bibliotek i narzędzi programistycznych do budowania autonomicznych asystentów AI. Dostarcza moduły do zarządzania pamięcią bota i łączenia go z zewnętrznym oprogramowaniem. Przyspiesza wdrażanie automatyzacji firmowych.
 
 ## Jak to działa w praktyce
 

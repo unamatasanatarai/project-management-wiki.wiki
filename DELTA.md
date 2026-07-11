@@ -10,9 +10,8 @@ Data, Exact task, Limits, Tone, Action. Framework służący do inżynierii i pr
 
 ## Po co to istnieje
 
-DELTA istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: AI, Agenci i Prompting. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+DELTA istnieje po to, aby ułatwić tworzenie bezpiecznych, precyzyjnych i powtarzalnych instrukcji (promptów) dla sztucznej inteligencji. Narzucając ramy zadania i ograniczenia, zapobiega niekontrolowanym halucynacjom modelu w środowisku produkcyjnym.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Framework służący do inżynierii i projektowania skutecznych promptów dla modeli językowych. Wymaga zdefiniowania danych wejściowych, dokładnego zadania, ograniczeń, tonu i końcowej akcji. Zapobiega powstawaniu halucynacji.
 
 ## Jak to działa w praktyce
 

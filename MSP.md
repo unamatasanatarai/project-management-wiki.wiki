@@ -10,9 +10,8 @@ Małe i Średnie Przedsiębiorstwa. Dominujący podmiot w gospodarce napędzają
 
 ## Po co to istnieje
 
-MŚP istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Strategia, Zarządzanie i Prawo. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+MŚP (Małe i Średnie Przedsiębiorstwa) istnieje w słowniku po to, aby zdefiniować kluczowy segment rynku o specyficznych potrzebach. Projekty dedykowane MŚP wymagają zupełnie innej dynamiki, krótszego cyklu decyzyjnego i wyższej elastyczności niż rozwiązania dla korporacji.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Dominujący podmiot w gospodarce napędzający wpływy z podatków. Charakteryzuje się brakiem biurokracji, elastycznością oraz szybkim wdrażaniem innowacji rynkowych. Zapewnia miejsca pracy dla milionów osób.
 
 ## Jak to działa w praktyce
 

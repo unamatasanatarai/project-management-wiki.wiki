@@ -10,9 +10,8 @@ Generative Artificial Intelligence. Podzbiór sztucznej inteligencji skoncentrow
 
 ## Po co to istnieje
 
-GenAI istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Technologie, Integracje i IT. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Generatywna Sztuczna Inteligencja (GenAI) istnieje po to, aby uwolnić niespotykane dotąd na skalę globalną moce do automatycznego wytwarzania całkowicie nowych obiektów kreatywnych (kodu, grafiki, opowiadań, dokumentacji). Drastycznie obniża czas i barierę wejścia dla innowacji w przedsiębiorstwach.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Podzbiór sztucznej inteligencji skoncentrowany na tworzeniu nowych treści, takich jak tekst, obraz, kod, dźwięk i wideo. Automatyzuje pracę kreatywną oraz analityczną, ale wymaga świadomego nadzoru, aby zachować jakość i unikalną wartość firmy.
 
 ## Jak to działa w praktyce
 

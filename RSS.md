@@ -10,9 +10,8 @@ Really Simple Syndication. Format oparty na języku XML służący do automatycz
 
 ## Po co to istnieje
 
-RSS istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Technologie, Integracje i IT. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+RSS istnieje po to, aby umożliwić użytkownikom i maszynom (w tym analitycznym modelom AI) sprawne monitorowanie i agregację setek źródeł informacyjnych naraz, bez marnowania czasu na ręczne odświeżanie stron w poszukiwaniu najnowszych nagłówków.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Format oparty na języku XML służący do automatycznego subskrybowania aktualności internetowych. Pozwala czytnikom i botom pobierać nowe treści z portali bez konieczności fizycznego odwiedzania stron.
 
 ## Jak to działa w praktyce
 

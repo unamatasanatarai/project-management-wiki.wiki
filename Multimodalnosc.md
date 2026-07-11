@@ -10,9 +10,8 @@ Multimodalność. Zdolność nowoczesnych modeli AI do jednoczesnego przetwarzan
 
 ## Po co to istnieje
 
-Multimodalność istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: AI, Agenci i Prompting. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Multimodalność w architekturach AI istnieje po to, aby znieść barierę rozumienia otaczającego świata tylko na podstawie tekstu. Pozwalając maszynom 'widzieć' i 'słyszeć' poprzez przetwarzanie obrazów, filmów i głosu jednocześnie, umożliwia tworzenie wszechstronnych asystentów robotycznych.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Zdolność nowoczesnych modeli AI do jednoczesnego przetwarzania i generowania różnych typów danych. Oznacza możliwość pracy z tekstem, obrazami, dźwiękiem oraz materiałami wideo w ramach jednego systemu.
 
 ## Jak to działa w praktyce
 

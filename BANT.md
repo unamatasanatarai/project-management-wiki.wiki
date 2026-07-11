@@ -10,9 +10,8 @@ Budget, Authority, Need, Timing. Klasyczny model kwalifikacji potencjalnych klie
 
 ## Po co to istnieje
 
-BANT istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Sprzedaż, Negocjacje i Customer Success. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+BANT istnieje po to, aby ustrzec handlowców przed przepalaniem czasu na rozmowy z osobami, które i tak nic nie kupią. Służy jako brutalny filtr weryfikujący gotowość do transakcji, zanim zespół zaangażuje się w kosztowny proces ofertowania.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Klasyczny model kwalifikacji potencjalnych klientów w sprzedaży B2B. Weryfikuje budżet klienta, decyzyjność rozmówcy, realną potrzebę oraz harmonogram zakupu. Chroni handlowców przed marnowaniem czasu.
 
 ## Jak to działa w praktyce
 

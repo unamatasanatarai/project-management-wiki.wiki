@@ -10,9 +10,8 @@ Role, Instruction, Attributes. Metoda tworzenia promptów polegająca na zdefini
 
 ## Po co to istnieje
 
-RIA istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Technologie, Integracje i IT. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+RIA istnieje po to, aby ujednolicić sposób komunikacji zespołu z modelami językowymi. Narzuca strukturę (rola, zadanie, atrybuty), co pozwala wyeliminować przypadkowe, chaotyczne odpowiedzi AI i zagwarantować powtarzalną, wysoką jakość wyników pracy.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Metoda tworzenia promptów polegająca na zdefiniowaniu roli asystenta, konkretnego zadania do wykonania oraz atrybutów, jakimi ma się cechować odpowiedź (np. styl i ton). Pomaga uzyskać powtarzalne i wysokiej jakości rezultaty pracy z modelami takimi jak Gemini [Historia rozmowy].
 
 ## Jak to działa w praktyce
 

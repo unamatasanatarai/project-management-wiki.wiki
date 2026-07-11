@@ -10,9 +10,8 @@ Customer Satisfaction Score. Liczbowy wskaźnik satysfakcji klienta, zwykle mier
 
 ## Po co to istnieje
 
-CSAT istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Analityka i Dane. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Badanie CSAT istnieje po to, aby dostarczyć organizacjom stały, liczbowy puls satysfakcji użytkowników na poszczególnych etapach ich podróży (Customer Journey). Stanowi system wczesnego ostrzegania – szybkie reagowanie na negatywny wynik zapobiega masowym utratom subskrybentów.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Liczbowy wskaźnik satysfakcji klienta, zwykle mierzony krótką ankietą po kontakcie z obsługą, zakupie lub wdrożeniu produktu. Pozwala monitorować jakość doświadczenia klienta, wykrywać problemy procesowe i ograniczać ryzyko utraty klientów.
 
 ## Jak to działa w praktyce
 

@@ -10,9 +10,8 @@ Strengths, Weaknesses, Opportunities, Threats. Narzędzie analizy kompetencji, k
 
 ## Po co to istnieje
 
-SWOT istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Strategia, Zarządzanie i Prawo. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+SWOT istnieje po to, aby błyskawicznie zmapować pozycję strategiczną projektu, pracownika lub całej firmy na tle rynku. Pomaga podjąć decyzję, w które obszary inwestować (szanse, mocne strony), a gdzie szukać partnerstw lub redukować ryzyko (słabości, zagrożenia).
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Narzędzie analizy kompetencji, które w kontekście AI pozwala zidentyfikować mocne i słabe strony pracownika (wewnętrzne) oraz szanse i zagrożenia rynkowe (zewnętrzne). Pomaga uświadomić sobie, w których obszarach sztuczna inteligencja jest szansą na przewagę konkurencyjną.
 
 ## Jak to działa w praktyce
 

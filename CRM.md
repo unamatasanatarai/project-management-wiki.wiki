@@ -10,9 +10,8 @@ Customer Relationship Management. System informatyczny do zarządzania relacjami
 
 ## Po co to istnieje
 
-CRM istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Sprzedaż, Negocjacje i Customer Success. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Systemy CRM istnieją po to, aby uwolnić kapitał informacyjny firmy od pamięci i notatników pojedynczych pracowników. Gwarantują transparentność lejka sprzedażowego, ciągłość relacji z partnerami handlowymi i optymalizację wysiłków obsługi klienta w wielkich działach.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. System informatyczny do zarządzania relacjami z klientami. Gromadzi całą historię interakcji, statusy transakcji oraz harmonogramy zadań w jednym miejscu. Zapobiega utracie danych po odejściu pracowników.
 
 ## Jak to działa w praktyce
 

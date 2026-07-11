@@ -10,9 +10,8 @@ Google Cloud Platform. Platforma chmurowa Google dostarczająca moc obliczeniow�
 
 ## Po co to istnieje
 
-GCP istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Technologie, Integracje i IT. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Google Cloud Platform istnieje po to, aby zdjąć z firm ciężar kupowania, utrzymywania i chłodzenia fizycznych serwerów. Umożliwia błyskawiczne, globalne skalowanie usług IT oraz dostęp do najbardziej zaawansowanych algorytmów uczenia maszynowego w modelu abonamentowym.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Platforma chmurowa Google dostarczająca moc obliczeniową, przestrzeń dyskową, bazy danych i usługi AI. Pozwala skalować zasoby bez budowy własnej infrastruktury oraz rozliczać się za faktyczne użycie.
 
 ## Jak to działa w praktyce
 

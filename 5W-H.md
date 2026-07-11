@@ -10,9 +10,8 @@ Who, What, When, Where, Why, How. Klasyczna technika zbierania kompletnych infor
 
 ## Po co to istnieje
 
-5W+H istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Marketing i Reklama. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+5W+H istnieje po to, aby uchronić zespół przed pominięciem kluczowych informacji podczas analizy wymagań lub profilowania rynku. Zadanie sześciu fundamentalnych pytań gwarantuje kompletność danych niezbędnych do zaplanowania skutecznej kampanii lub projektu.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Klasyczna technika zbierania kompletnych informacji. Odpowiada na pytania: Kto, Co, Kiedy, Gdzie, Dlaczego i Jak. Wykorzystywana do precyzyjnego profilowania grup docelowych oraz planowania kampanii marketingowych.
 
 ## Jak to działa w praktyce
 

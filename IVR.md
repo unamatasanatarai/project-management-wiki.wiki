@@ -10,9 +10,8 @@ Interactive Voice Response. Interaktywne menu głosowe w centralach telefoniczny
 
 ## Po co to istnieje
 
-IVR istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Sprzedaż, Negocjacje i Customer Success. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+IVR istnieje po to, aby odciążyć ludzkich konsultantów od rutynowego przełączania rozmów telefonicznych do odpowiednich działów. Skraca czas obsługi i pozwala na zautomatyzowane zarządzanie pierwszą linią kontaktu w centrach telefonicznych (Call Center).
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Interaktywne menu głosowe w centralach telefonicznych (wybór opcji za pomocą klawiatury telefonicznej). Służy do automatycznego sortowania połączeń. Obecnie zastępowane inteligentnymi botami głosowymi AI.
 
 ## Jak to działa w praktyce
 

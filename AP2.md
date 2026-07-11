@@ -10,9 +10,8 @@ Agent Payment Protocol. Protokół płatności automatycznych przeznaczony dla a
 
 ## Po co to istnieje
 
-AP2 istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Technologie, Integracje i IT. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Protokół AP2 istnieje po to, aby usunąć ostatnią barierę przed pełną autonomią sztucznej inteligencji w biznesie, czyli płatności. Umożliwiając autoryzowanym maszynom dokonywanie mikropłatności B2B w czasie rzeczywistym, drastycznie upraszcza proces zaopatrzenia systemowego.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Protokół płatności automatycznych przeznaczony dla autonomicznych botów zakupowych. Umożliwia maszynom realizowanie transakcji B2B bez udziału człowieka. Skraca czas operacyjny i obniża prowizje.
 
 ## Jak to działa w praktyce
 

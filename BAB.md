@@ -10,9 +10,8 @@ Before, After, Bridge. Konwersyjna technika narracyjna oparta na kontraście. Po
 
 ## Po co to istnieje
 
-BAB istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Marketing i Reklama. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Framework BAB istnieje po to, aby stworzyć mocny kontrast emocjonalny w komunikacji reklamowej. Ukazując drastyczną różnicę między problematycznym stanem obecnym (Before) a idealną przyszłością (After), pozycjonuje ofertę (Bridge) jako jedyny logiczny sposób na ucieczkę od problemów.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Konwersyjna technika narracyjna oparta na kontraście. Pokazuje negatywną sytuację obecną klienta, wizję idealnej przyszłości oraz reklamowany produkt jako jedyny pomost do jej osiągnięcia. Buduje silne powiązanie z marką.
 
 ## Jak to działa w praktyce
 

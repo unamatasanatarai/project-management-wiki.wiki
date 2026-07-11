@@ -10,9 +10,8 @@ Context Documents. Zewnętrzne pliki, np. dokumenty PDF, notatki lub dane z dysk
 
 ## Po co to istnieje
 
-Context docs istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: AI, Agenci i Prompting. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Context documents istnieją po to, aby w pełni kontrolować wiedzę, na której opiera się model sztucznej inteligencji. Zabezpieczają organizację przed wymyślaniem faktów (halucynacjami), zmuszając AI do pracy wyłącznie w oparciu o zatwierdzone, specyficzne dla firmy źródła.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Zewnętrzne pliki, np. dokumenty PDF, notatki lub dane z dysku, służące do zasilania promptu konkretną wiedzą. Pozwalają budować bazę wiedzy, dzięki której AI opiera odpowiedzi na dostarczonych materiałach zamiast na wiedzy ogólnej.
 
 ## Jak to działa w praktyce
 

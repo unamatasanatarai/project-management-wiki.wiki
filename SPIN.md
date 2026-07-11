@@ -10,9 +10,8 @@ Situation, Problem, Implication, Need-payoff. Framework sprzedażowy oparty na z
 
 ## Po co to istnieje
 
-SPIN istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Marketing i Reklama. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Metodyka SPIN istnieje po to, aby wyeliminować nachalną sprzedaż polegającą na wciskaniu produktu. Zastępuje ją strategicznym zadawaniem pytań, które sprawiają, że klient sam uświadamia sobie powagę swoich problemów i dochodzi do wniosku, że potrzebuje Twojego rozwiązania.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Framework sprzedażowy oparty na zadawaniu pytań sytuacyjnych, problemowych, o konsekwencje oraz o wartość rozwiązania. Pomaga klientowi samodzielnie zrozumieć skalę problemu i potrzebę zakupu. Technika jest szeroko wykorzystywana w sprzedaży B2B i konsultingu. Zwiększa skuteczność rozmów handlowych bez agresywnej sprzedaży.
 
 ## Jak to działa w praktyce
 

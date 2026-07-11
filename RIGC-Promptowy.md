@@ -10,9 +10,8 @@ Role, Instruction, Grounding, Constraints. Framework budowy skutecznego promptu,
 
 ## Po co to istnieje
 
-RIGC (Promptowy) istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Technologie, Integracje i IT. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+RIGC (Promptowy) istnieje po to, aby sprowadzić inżynierię promptów do powtarzalnego, technicznego schematu. Jasne zdefiniowanie roli, instrukcji, faktów (grounding) i twardych barier zabezpiecza automatyzacje LLM przed nieprzewidywalnymi wynikami w rozwiązaniach B2B.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Framework budowy skutecznego promptu, często stosowany zamiennie z RIA. Pozwala na nadanie modelowi roli (Role), przekazanie instrukcji (Instruction), osadzenie w faktach (Grounding) oraz określenie ograniczeń (Constraints) [Historia rozmowy].
 
 ## Jak to działa w praktyce
 

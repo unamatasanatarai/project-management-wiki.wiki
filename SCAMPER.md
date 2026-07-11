@@ -10,9 +10,8 @@ Substitute, Combine, Adapt, Modify, Put to another use, Eliminate, Reverse. Meto
 
 ## Po co to istnieje
 
-SCAMPER istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Marketing i Reklama. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Metoda SCAMPER istnieje po to, aby przełamać blokadę twórczą (writer's block) podczas pracy nad innowacjami. Podając listę 7 gotowych soczewek do modyfikacji asortymentu (np. co mogę wyeliminować? co mogę połączyć?), służy jako pragmatyczne narzędzie optymalizacji produktów.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Metoda siedmiu pytań służąca do generowania innowacji i ulepszania produktów. Pomaga krok po kroku modyfikować, łączyć lub eliminować cechy asortymentu w celu stworzenia przewagi rynkowej.
 
 ## Jak to działa w praktyce
 

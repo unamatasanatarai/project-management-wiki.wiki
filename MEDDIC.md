@@ -10,9 +10,8 @@ Metrics, Economic Buyer, Decision Criteria, Decision Process, Identify Pain, Cha
 
 ## Po co to istnieje
 
-MEDDIC istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Sprzedaż, Negocjacje i Customer Success. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+MEDDIC istnieje po to, aby uporządkować i ustabilizować sprzedaż zaawansowanych systemów B2B o wartości milionów dolarów. Daje rygorystyczną listę kontrolną, która zapobiega utracie wielomiesięcznych negocjacji z powodu przeoczenia kluczowego kryterium decyzyjnego.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Zaawansowana struktura zarządzania procesem sprzedaży w dużych przetargach korporacyjnych. Pomaga zidentyfikować decydentów, kryteria wyboru i kluczowe problemy klienta. Zwiększa szanse na wygranie umów.
 
 ## Jak to działa w praktyce
 

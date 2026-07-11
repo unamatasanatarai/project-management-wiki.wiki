@@ -10,9 +10,8 @@ Application Programming Interface. Interfejs programistyczny umożliwiający aut
 
 ## Po co to istnieje
 
-API istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Technologie, Integracje i IT. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+API istnieje po to, aby różne, niezależne od siebie systemy informatyczne mogły płynnie i bezpiecznie wymieniać się informacjami. Jest fundamentem nowoczesnej automatyzacji, umożliwiając tworzenie ekosystemów usług bez ręcznego przepisywania danych.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Interfejs programistyczny umożliwiający automatyczną wymianę danych między różnymi systemami informatycznymi. Jest fundamentem integracji usług, płatności, logistyki, chmury i narzędzi AI bez ręcznego przenoszenia informacji.
 
 ## Jak to działa w praktyce
 

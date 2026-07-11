@@ -10,9 +10,8 @@ Command Line Interface. Interfejs linii komend służący do zarządzania serwer
 
 ## Po co to istnieje
 
-CLI istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Technologie, Integracje i IT. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+CLI istnieje po to, aby umożliwić inżynierom i administratorom maksymalnie wydajne, masowe zarządzanie środowiskami serwerowymi bez obciążania ich zasobów graficznym interfejsem. Jest niezastąpione w pracy z chmurą i automatyzacją infrastruktury (DevOps).
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Interfejs linii komend służący do zarządzania serwerami za pomocą tekstowych poleceń. Pozwala administratorom na masowe zarządzanie systemami Linux w chmurze. Nie obciąża serwera grafiką.
 
 ## Jak to działa w praktyce
 

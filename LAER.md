@@ -10,9 +10,8 @@ Listen, Acknowledge, Explore, Respond. Sformalizowany model obsługi obiekcji i 
 
 ## Po co to istnieje
 
-LAER istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Sprzedaż, Negocjacje i Customer Success. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Metoda LAER istnieje po to, aby dezaktywować negatywne emocje rozgoryczonych klientów podczas załamań w obsłudze klienta. Wymuszając aktywne słuchanie i szczere zrozumienie skarg, chroni markę przed wizerunkowymi stratami i potrafi obrócić błąd w lojalizację kontrahenta.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Sformalizowany model obsługi obiekcji i trudnych sytuacji z klientem. Nakazuje wysłuchać pretensji, uznać emocje rozmówcy, głęboko zbadać problem i udzielić rzeczowej odpowiedzi. Pomaga budować relacje.
 
 ## Jak to działa w praktyce
 

@@ -10,9 +10,8 @@ Virtual Private Cloud. Wirtualna chmura prywatna wydzielona wewnątrz chmury pub
 
 ## Po co to istnieje
 
-VPC istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Technologie, Integracje i IT. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+VPC istnieje po to, aby firmy mogły bezpiecznie korzystać z nieskończonej skalowalności publicznej chmury obliczeniowej (takiej jak AWS czy GCP), zachowując jednak militarny poziom izolacji i prywatności na poziomie sieci, kluczowy dla zgodności operacyjnej i ochrony przed atakami.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Wirtualna chmura prywatna wydzielona wewnątrz chmury publicznej. Tworzy w pełni wyizolowaną i bezpieczną przestrzeń sieciową dla firmy. Chroni poufne bazy danych i systemy AI przed atakami hakerów.
 
 ## Jak to działa w praktyce
 

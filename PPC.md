@@ -10,9 +10,8 @@ Pay Per Click. Model rozliczeń reklamowych, w którym reklamodawca płaci wył�
 
 ## Po co to istnieje
 
-PPC istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Marketing i Reklama. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Model rozliczeniowy PPC istnieje po to, aby całkowicie wyeliminować zgadywanie i ryzyko związane z tradycyjnymi, zasięgowymi formami reklamy (np. billboardy, gazety). Daje marketerom absolutną kontrolę nad budżetem, bo płacą wyłącznie wtedy, gdy użytkownik rzeczywiście zainteresuje się i kliknie w ofertę.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Model rozliczeń reklamowych, w którym reklamodawca płaci wyłącznie za fizyczne kliknięcie użytkownika w link lub baner. Umożliwia precyzyjne mierzenie efektywności oraz pełną kontrolę nad budżetem w systemach typu Google Ads.
 
 ## Jak to działa w praktyce
 

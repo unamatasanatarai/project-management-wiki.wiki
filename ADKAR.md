@@ -10,9 +10,8 @@ Awareness, Desire, Knowledge, Ability, Reinforcement. Psychologiczny model zarz�
 
 ## Po co to istnieje
 
-ADKAR istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Strategia, Zarządzanie i Prawo. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Model ADKAR istnieje po to, aby skutecznie zarządzać ludzkim oporem i psychologią w trakcie wdrażania transformacji cyfrowych i AI. Skupiając się na jednostkach i ich świadomości, chęciach oraz umiejętnościach, minimalizuje ryzyko sabotażu nowych procesów organizacyjnych.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Psychologiczny model zarządzania zmianą, który opisuje pięć etapów niezbędnych do skutecznego wdrożenia AI w organizacji. Według materiałów, każda osoba w firmie (pracownik, lider, szef) musi przejść przez te kroki, aby nowa technologia stała się trwałym elementem pracy.
 
 ## Jak to działa w praktyce
 

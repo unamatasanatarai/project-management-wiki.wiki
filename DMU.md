@@ -10,9 +10,8 @@ Decision Making Unit. Komitet decyzyjny wewnątrz firmy klienta. Grupa osób o r
 
 ## Po co to istnieje
 
-DMU istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Sprzedaż, Negocjacje i Customer Success. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+DMU istnieje po to, aby uświadomić zespołom sprzedażowym B2B, że w korporacjach nie sprzedaje się produktu jednemu człowiekowi. Wymusza dostosowanie argumentacji biznesowej do różnych perspektyw (np. księgowego, inżyniera, dyrektora), które muszą wspólnie zaakceptować wydatek.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Komitet decyzyjny wewnątrz firmy klienta. Grupa osób o różnych rolach (np. księgowy, inżynier, szef zakupów), które wspólnie zatwierdzają zakup skomplikowanego systemu IT. Wymaga dopasowania komunikacji do każdego uczestnika.
 
 ## Jak to działa w praktyce
 

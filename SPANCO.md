@@ -10,9 +10,8 @@ Suspect, Prospect, Approach, Negotiation, Close, Order. Standaryzacja etapów pe
 
 ## Po co to istnieje
 
-SPANCO istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Sprzedaż, Negocjacje i Customer Success. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Framework SPANCO istnieje po to, aby wprowadzić żelazną dyscyplinę w procesach sprzedaży korporacyjnej. Pozwalając prześledzić dokładną ścieżkę leada – od pierwszego przypuszczenia (Suspect) aż po domknięcie zamówienia (Order) – ułatwia zarządzanie i optymalizację lejka konwersji.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Standaryzacja etapów pełnego cyklu sprzedaży. Pozwala menedżerom audytować lejek sprzedażowy i wykrywać luki w efektywności zespołu. Służy do optymalizacji przychodów firmy.
 
 ## Jak to działa w praktyce
 

@@ -10,9 +10,8 @@ Wyzwanie, Informacja, Zespół, Jak to wdrożyć, Analiza. Zorganizowany proces 
 
 ## Po co to istnieje
 
-WIZJA istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: AI, Agenci i Prompting. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+WIZJA istnieje po to, aby dać kadrze zarządzającej poukładany plan działania podczas transformacji AI. Przenosi dyskusję o sztucznej inteligencji ze sfery abstrakcji do konkretnych decyzji biznesowych, budowania zespołów i mierzenia zwrotu z inwestycji.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Zorganizowany proces strategiczny dla zarządów transformujących firmę za pomocą generatywnej sztucznej inteligencji. Służy do oceny gotowości baz danych oraz planowania pierwszych wersji produktów typu MVP.
 
 ## Jak to działa w praktyce
 

@@ -10,9 +10,8 @@ Small Language Model. Kompaktowy i zoptymalizowany model językowy o niskich wym
 
 ## Po co to istnieje
 
-SLM istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: AI, Agenci i Prompting. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Małe modele językowe (SLM) istnieją po to, aby dostarczać możliwości AI w miejscach, gdzie użycie wielkich modeli chmurowych (jak GPT-4) jest niemożliwe ze względów finansowych, opóźnień sieciowych (latency) lub ze względu na krytyczny wymóg zachowania poufności danych na urządzeniu.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Kompaktowy i zoptymalizowany model językowy o niskich wymaganiach sprzętowych. Może funkcjonować lokalnie na komputerach i urządzeniach mobilnych bez połączenia z chmurą. Gwarantuje wysoki poziom prywatności danych.
 
 ## Jak to działa w praktyce
 

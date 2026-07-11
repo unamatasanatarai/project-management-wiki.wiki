@@ -10,9 +10,8 @@ Kwiat lotosu. Technika kreatywnego myślenia służąca do rozwijania i porządk
 
 ## Po co to istnieje
 
-Kwiat lotosu istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Marketing i Reklama. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Technika Kwiatu Lotosu istnieje po to, aby wymusić ustrukturyzowane, nieliniowe wychodzenie poza utarte schematy myślowe. W projektowaniu i marketingu zapobiega szybkiemu wyczerpaniu się pomysłów, prowokując zespół do zgłębiania coraz bardziej szczegółowych koncepcji.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Technika kreatywnego myślenia służąca do rozwijania i porządkowania pomysłów wokół jednego centralnego zagadnienia. Polega na tworzeniu ośmiu powiązanych tematów, które następnie rozwija się jako kolejne centra analizy. Metoda pomaga generować innowacyjne rozwiązania i strukturyzować burze mózgów. Jest wykorzystywana w strategii, marketingu i projektowaniu produktów.
 
 ## Jak to działa w praktyce
 

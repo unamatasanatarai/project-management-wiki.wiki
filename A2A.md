@@ -10,9 +10,8 @@ Agent-to-Agent. Model architektury rozproszonej oparty na bezpośredniej komunik
 
 ## Po co to istnieje
 
-A2A istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: AI, Agenci i Prompting. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Architektura Agent-to-Agent (A2A) istnieje po to, aby rozwiązywać wieloetapowe i skomplikowane procesy bez nadzoru człowieka. Budując roje wyspecjalizowanych mikromaszyn współpracujących ze sobą i negocjujących parametry, uwalnia się operacyjną wąskie gardła w skali korporacyjnej.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Model architektury rozproszonej oparty na bezpośredniej komunikacji między autonomicznymi jednostkami AI. Boty mogą samodzielnie wymieniać informacje, negocjować parametry i realizować zadania bez udziału człowieka. Umożliwia budowanie złożonych ekosystemów.
 
 ## Jak to działa w praktyce
 

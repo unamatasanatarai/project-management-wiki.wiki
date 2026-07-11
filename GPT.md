@@ -10,9 +10,8 @@ Generative Pre-trained Transformer. Akronim opisujący generatywne modele AI opa
 
 ## Po co to istnieje
 
-GPT istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Technologie, Integracje i IT. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+GPT istnieje po to, aby masowo generować, analizować i przekształcać tekst w sposób niemal ludzki, rewolucjonizując sposób, w jaki pracujemy. Stanowi uniwersalny fundament do budowania asystentów AI, automatyzacji obsługi klienta i przyspieszania zadań analitycznych.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Akronim opisujący generatywne modele AI oparte na architekturze Transformer [18], [22]. Choć kojarzony z konkretną firmą, w materiałach odnosi się do technologii pozwalającej na tworzenie wszechstronnych asystentów wymagających nadzoru [18].
 
 ## Jak to działa w praktyce
 

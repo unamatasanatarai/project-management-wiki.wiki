@@ -10,9 +10,8 @@ Features, Advantages, Benefits. Model prezentacji oferty sprzedażowej. Przekła
 
 ## Po co to istnieje
 
-FAB istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Marketing i Reklama. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+FAB istnieje po to, aby oduczyć handlowców prezentowania 'suchej specyfikacji technicznej'. Wymusza przetłumaczenie każdego parametru na konkretną, namacalną korzyść biznesową lub emocjonalną, która realnie przekona klienta do zakupu.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Model prezentacji oferty sprzedażowej. Przekłada suche cechy techniczne produktu na jego zalety użytkowe i ostateczne korzyści dla klienta. Przenosi ciężar argumentacji z parametrów na emocjonalne zyski nabywcy.
 
 ## Jak to działa w praktyce
 

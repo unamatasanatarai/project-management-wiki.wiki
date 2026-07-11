@@ -10,9 +10,8 @@ Highest Paid Person's Opinion. Syndrom podejmowania decyzji w oparciu o zdanie n
 
 ## Po co to istnieje
 
-HiPPO istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Strategia, Zarządzanie i Prawo. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+HiPPO istnieje w żargonie biznesowym po to, aby ostrzegać zespoły przed toksycznym modelem podejmowania decyzji projektowych. Przypomina o konieczności opierania się na obiektywnych metrykach i danych, a nie na autorytecie czy stanowisku osoby forsowującej dany pomysł.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Syndrom podejmowania decyzji w oparciu o zdanie najwyżej opłacanej osoby w firmie (np. prezesa). Ignoruje twarde metryki i analizy danych specjalistów. Często generuje duże straty inwestycyjne.
 
 ## Jak to działa w praktyce
 

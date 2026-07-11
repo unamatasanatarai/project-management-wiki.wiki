@@ -10,9 +10,8 @@ User Experience. Ogół wrażeń użytkownika podczas interakcji z aplikacją lu
 
 ## Po co to istnieje
 
-UX istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Technologie, Integracje i IT. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+UX (User Experience) istnieje po to, aby zatrzymać klienta w produkcie cyfrowym. Zła użyteczność i frustrujący interfejs oznaczają utraconą konwersję i porzucone koszyki; UX gwarantuje, że proces zakupowy i obsługa będą płynne i intuicyjne.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Ogół wrażeń użytkownika podczas interakcji z aplikacją lub stroną internetową. Skupia się na ergonomii, intuicyjności menu i eliminacji frustracji. Zwiększa retencję i zapobiega porzucaniu koszyków.
 
 ## Jak to działa w praktyce
 

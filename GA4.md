@@ -10,9 +10,8 @@ Google Analytics 4. Platforma analityczna Google do śledzenia zachowań użytko
 
 ## Po co to istnieje
 
-GA4 istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Analityka i Dane. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+GA4 istnieje po to, aby dostarczyć marketerom precyzyjne narzędzie do mierzenia podróży klienta w cyfrowym świecie, bez naruszania przepisów o ochronie prywatności. Uczenie maszynowe wypełnia w nim luki po zablokowanych plikach cookies.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Platforma analityczna Google do śledzenia zachowań użytkowników na stronach i w aplikacjach. Wykorzystywana do łączenia danych między różnymi urządzeniami przy użyciu uczenia maszynowego. Działa zgodnie z RODO.
 
 ## Jak to działa w praktyce
 

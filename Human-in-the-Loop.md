@@ -10,9 +10,8 @@ Human in the Loop. Mechanizm nadzoru, w którym człowiek zatwierdza lub koryguj
 
 ## Po co to istnieje
 
-Human in the Loop istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: AI, Agenci i Prompting. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Zasada Human-in-the-Loop istnieje po to, aby ustrzec firmy przed prawnymi, finansowymi i wizerunkowymi katastrofami wynikającymi z halucynacji w pełni autonomicznych maszyn (AI). Zapewnia ostateczny nadzór człowieka w sprawach o podwyższonym ryzyku, chroniąc integralność systemu.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Mechanizm nadzoru, w którym człowiek zatwierdza lub koryguje wyniki generowane przez AI przed ich wdrożeniem. Pozwala ograniczać halucynacje modeli i błędne decyzje automatyczne. Jest szczególnie ważny w medycynie, finansach i prawie. Każda krytyczna decyzja wymaga akceptacji użytkownika lub eksperta.
 
 ## Jak to działa w praktyce
 

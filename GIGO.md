@@ -10,9 +10,8 @@ Garbage In, Garbage Out. Fundamentalna zasada informatyki i AI mówiąca, że ja
 
 ## Po co to istnieje
 
-GIGO istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: AI, Agenci i Prompting. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Zasada GIGO (Garbage In, Garbage Out) istnieje po to, aby bezustannie przypominać analitykom danych, inżynierom promptów i naukowcom, że żadna zaawansowana technologia, na czele z AI, nie naprawi u źródła uszkodzonych, błędnych i stronniczych barier danych (tzw. zanieczyszczeń wejściowych).
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Fundamentalna zasada informatyki i AI mówiąca, że jakość wyników zależy bezpośrednio od jakości danych wejściowych. Błędne dane lub źle napisany prompt prowadzą do słabych rezultatów generowanych przez model. Nawet najbardziej zaawansowana AI nie naprawi niepoprawnych informacji wejściowych. Zasada jest kluczowa podczas projektowania systemów analitycznych i agentów AI.
 
 ## Jak to działa w praktyce
 

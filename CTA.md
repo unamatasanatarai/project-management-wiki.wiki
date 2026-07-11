@@ -10,9 +10,8 @@ Call To Action. Wezwanie do działania. Wyróżniający się element interaktywn
 
 ## Po co to istnieje
 
-CTA istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Marketing i Reklama. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+CTA istnieje po to, aby wyeliminować domysły po stronie użytkownika. Jasne wezwanie do działania to element, który bezpośrednio monetyzuje ruch na stronie, popychając odwiedzającego do podjęcia decyzji o zakupie lub rejestracji w ułamku sekundy.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Wezwanie do działania. Wyróżniający się element interaktywny w kampaniach reklamowych i na stronach internetowych, najczęściej w formie przycisku (np. Kup Teraz). Ma na celu natychmiastowe skłonienie użytkownika do wykonania akcji.
 
 ## Jak to działa w praktyce
 

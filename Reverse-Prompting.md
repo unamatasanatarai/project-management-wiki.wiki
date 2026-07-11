@@ -10,9 +10,8 @@ Reverse Prompting. Technika odwróconego promptowania polegająca na analizie go
 
 ## Po co to istnieje
 
-Reverse Prompting istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: AI, Agenci i Prompting. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Reverse Prompting istnieje po to, aby zautomatyzować proces inżynierii wstecznej w tworzeniu treści. Pozwala 'rozszyfrować', jakich poleceń użyto do wygenerowania świetnej grafiki lub tekstu, dając twórcom gotowy przepis na odtworzenie pożądanego efektu w swoich projektach.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Technika odwróconego promptowania polegająca na analizie gotowego tekstu, obrazu lub grafiki przez AI w celu odtworzenia promptu źródłowego. Pozwala zrozumieć styl i strukturę wygenerowanej treści. Ułatwia tworzenie nowych materiałów o podobnym klimacie i estetyce. Jest wykorzystywana w generowaniu obrazów, marketingu i analizie treści AI.
 
 ## Jak to działa w praktyce
 

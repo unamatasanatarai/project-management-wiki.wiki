@@ -10,9 +10,8 @@ Attitude, Skills, Knowledge (Postawy, Umiejętności, Wiedza). Model kompetencji
 
 ## Po co to istnieje
 
-ASK istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Strategia, Zarządzanie i Prawo. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Model kompetencji ASK istnieje po to, aby zwrócić uwagę menedżerów szkoleniowych, że sama wiedza (Knowledge) i narzędzia techniczne (Skills) to za mało. W dobie gwałtownej cyfryzacji (AI), najważniejszą cechą warunkującą przetrwanie staje się odpowiednia postawa (Attitude) wobec zmiany.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Model kompetencji, w którym materiały kładą największy nacisk na zmianę postaw (Attitude) wobec AI. Uświadomienie sobie nieuchronności postępu technologicznego i otwartość na naukę są kluczowe dla efektywnego funkcjonowania w zmiennym świecie.
 
 ## Jak to działa w praktyce
 

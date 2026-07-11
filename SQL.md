@@ -10,9 +10,8 @@ Structured Query Language. Strukturalny język zapytań służący do zarządzan
 
 ## Po co to istnieje
 
-SQL istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Analityka i Dane. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+SQL istnieje po to, aby zapewnić ustandaryzowany, niezwykle szybki sposób komunikacji z relacyjnymi bazami danych. Jest narzędziem absolutnie niezbędnym dla analityków i inżynierów do operowania na milionach rekordów firmowych przy tworzeniu raportów.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Strukturalny język zapytań służący do zarządzania bazami danych. Pozwala analitykom na błyskawiczne przeszukiwanie, filtrowanie i agregowanie milionów rekordów z relacyjnych tabel serwerowych.
 
 ## Jak to działa w praktyce
 

@@ -10,9 +10,8 @@ Retrieval-Augmented Generation. Architektura, w której model AI przed wygenerow
 
 ## Po co to istnieje
 
-RAG istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Technologie, Integracje i IT. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+RAG istnieje po to, aby wyeliminować zjawisko halucynacji w modelach językowych poprzez zmuszenie AI do opierania się na twardych, firmowych faktach. Dzięki temu rozwiązania bazujące na LLM stają się bezpieczne i użyteczne w profesjonalnych środowiskach korporacyjnych.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Architektura, w której model AI przed wygenerowaniem odpowiedzi korzysta z zewnętrznej bazy wiedzy, np. dokumentów firmowych lub procedur. Dzięki temu odpowiedzi są bardziej oparte na sprawdzonych faktach i mniej podatne na halucynacje.
 
 ## Jak to działa w praktyce
 

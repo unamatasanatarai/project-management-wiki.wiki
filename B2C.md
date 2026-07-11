@@ -10,9 +10,8 @@ Business to Consumer. Sprzedaż skierowana bezpośrednio do ostatecznego klienta
 
 ## Po co to istnieje
 
-B2C istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Sprzedaż, Negocjacje i Customer Success. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Kategoria B2C istnieje po to, aby wyznaczyć specyficzne granice w projektowaniu procesów sprzedażowych i marketingowych. Przypomina, że konsument końcowy podejmuje decyzje emocjonalnie i szybko, co wymaga błyskawicznych, intuicyjnych ścieżek zakupowych (np. płatności jednym kliknięciem).
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Sprzedaż skierowana bezpośrednio do ostatecznego klienta indywidualnego. Proces zakupowy opiera się na szybkich, często emocjonalnych decyzjach. Charakteryzuje się dużą liczbą transakcji i prostymi interfejsami sklepów.
 
 ## Jak to działa w praktyce
 

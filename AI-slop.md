@@ -10,9 +10,8 @@ Artificial Intelligence Slop. Termin określający niskiej jakości treści gene
 
 ## Po co to istnieje
 
-AI slop istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: AI, Agenci i Prompting. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+AI slop istnieje jako pojęcie po to, aby uświadomić zespołom ryzyko związane z bezrefleksyjnym generowaniem spamu i treści niskiej jakości. Przypomina o konieczności zachowania nadzoru (Human-in-the-Loop) nad generatywną sztuczną inteligencją w celu ochrony reputacji marki.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Termin określający niskiej jakości treści generowane masowo przez AI, które zaśmiecają internet. Są tworzone bez istotnego nadzoru człowieka i często zawierają błędy lub są pozbawione wartości merytorycznej.
 
 ## Jak to działa w praktyce
 

@@ -10,9 +10,8 @@ Optical Character Recognition. Technologia rozpoznawania tekstu ze skanów, zdj�
 
 ## Po co to istnieje
 
-OCR istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Technologie, Integracje i IT. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+OCR istnieje po to, aby zdigitalizować papierowy obieg dokumentów w organizacjach. Przekształcając fizyczne skany i zdjęcia na przeszukiwalny tekst, dramatycznie skraca czas potrzebny na wprowadzanie faktur i rozliczanie umów przez działy back-office.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Technologia rozpoznawania tekstu ze skanów, zdjęć lub dokumentów fizycznych i konwertowania go do postaci cyfrowej. Przyspiesza pracę back-office, księgowości i obsługi klienta, ograniczając ręczne przepisywanie danych.
 
 ## Jak to działa w praktyce
 

@@ -10,9 +10,8 @@ Relevant, Impactful, Grounded in Data, Compatible. Autorski framework służący
 
 ## Po co to istnieje
 
-RIGC (Projektowy) istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Strategia, Zarządzanie i Prawo. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+RIGC (Projektowy) istnieje po to, aby obiektywnie ocenić sens biznesowy i techniczny wdrażania AI w konkretnym procesie. Służy jako filtr, który szybko ucina pomysły innowacyjne, ale pozbawione wpływu na wyniki lub niemożliwe do zrealizowania ze względów technicznych.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Autorski framework służący do oceny, czy dany problem biznesowy nadaje się do rozwiązania przez AI. Pomaga sprawdzić, czy projekt jest istotny, ma realny wpływ na cele, posiada odpowiednią bazę danych i jest technicznie zgodny z systemami firmy.
 
 ## Jak to działa w praktyce
 

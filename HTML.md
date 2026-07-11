@@ -10,9 +10,8 @@ HyperText Markup Language. Fundament strukturalny każdej strony internetowej. D
 
 ## Po co to istnieje
 
-HTML istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Technologie, Integracje i IT. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Standard HTML istnieje po to, aby połączyć chaotyczną zawartość informacyjną światowej sieci w uniwersalny, uporządkowany strukturą język znaczników. Bez niego żadna przeglądarka internetowa, od mobilnych smartfonów po laptopy korporacyjne, nie wiedziałaby, w jaki sposób wyrenderować strony WWW.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Fundament strukturalny każdej strony internetowej. Definiuje układ bloków, tekstów i grafik wyświetlanych przez przeglądarkę użytkownika. Współpracuje z front-endowymi aplikacjami deweloperskimi.
 
 ## Jak to działa w praktyce
 

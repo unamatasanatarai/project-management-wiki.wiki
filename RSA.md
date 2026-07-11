@@ -10,9 +10,8 @@ Responsive Search Ads. Elastyczne reklamy tekstowe w wyszukiwarce Google. Reklam
 
 ## Po co to istnieje
 
-RSA istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Marketing i Reklama. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Format RSA (Responsive Search Ads) istnieje po to, aby maksymalizować zyski z reklamy poprzez zautomatyzowane testy (A/B testing) obsługiwane przez uczenie maszynowe. Zwalnia marketera z obowiązku zgadywania skutecznych tekstów i pozwala algorytmom samodzielnie dostosowywać i wyświetlać idealną kombinację nagłówka do użytkownika.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Elastyczne reklamy tekstowe w wyszukiwarce Google. Reklamodawca wprowadza wiele nagłówków i opisów, a system AI automatycznie testuje ich kombinacje. Dopasowuje treść reklamy do konkretnego zapytania użytkownika.
 
 ## Jak to działa w praktyce
 

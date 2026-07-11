@@ -10,9 +10,8 @@ Denial of Wallet. Typ ataku cybernetycznego polegający na generowaniu ogromnych
 
 ## Po co to istnieje
 
-DoW istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Technologie, Integracje i IT. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Pojęcie Denial of Wallet istnieje po to, aby uświadomić inżynierom i menedżerom nowe, katastrofalne zagrożenia w świecie usług chmurowych opartych na zużyciu. Klasyfikuje ataki, które nie niszczą serwerów, lecz drenują budżet firmy miliardami fałszywych, kosztownych zapytań do API.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Typ ataku cybernetycznego polegający na generowaniu ogromnych kosztów korzystania z usług AI lub chmurowych. Napastnik wymusza nadmierne zużycie tokenów, mocy obliczeniowej lub płatnych zapytań API. Może prowadzić do drastycznego wzrostu rachunków finansowych firmy. Atak często wykorzystuje pętle agentów AI lub masowe automatyczne zapytania.
 
 ## Jak to działa w praktyce
 

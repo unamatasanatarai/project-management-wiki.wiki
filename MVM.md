@@ -10,9 +10,8 @@ Minimum Viable Model. Koncepcja budowy najprostszego możliwego modelu AI, któr
 
 ## Po co to istnieje
 
-MVM istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Technologie, Integracje i IT. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Minimum Viable Model (MVM) istnieje po to, aby tanio i szybko zwalidować, czy zgromadzone dane firmowe w ogóle nadają się do trenowania sztucznej inteligencji. Zapobiega przepalaniu budżetów na skomplikowane architektury IT, zanim udowodni się ich podstawową użyteczność.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Koncepcja budowy najprostszego możliwego modelu AI, który pozwala sprawdzić, czy dane w ogóle zawierają użyteczne sygnały. Zaleca się zaczynanie od MVM (np. prostych drzew decyzyjnych), aby uniknąć kosztownego inwestowania w skomplikowane systemy, które mogą nie przynieść wartości.
 
 ## Jak to działa w praktyce
 

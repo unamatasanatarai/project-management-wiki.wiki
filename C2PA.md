@@ -10,9 +10,8 @@ Coalition for Content Provenance and Authenticity. Standard umożliwiający spra
 
 ## Po co to istnieje
 
-C2PA istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: AI, Agenci i Prompting. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Standard C2PA istnieje po to, aby ocalić zaufanie społeczne do treści cyfrowych w erze fotorealistycznej, generatywnej sztucznej inteligencji. Wpięcie kryptograficznej metki do plików ułatwia natychmiastowe obnażenie faktu manipulacji przy użyciu AI, chroniąc przed dezinformacją np. w mediach.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Standard umożliwiający sprawdzenie historii edycji oraz narzędzi użytych do stworzenia danego pliku. Buduje zaufanie do pochodzenia i autentyczności treści cyfrowych.
 
 ## Jak to działa w praktyce
 

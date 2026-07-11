@@ -10,9 +10,8 @@ Private Branch Exchange. Prywatna centrala telefoniczna działająca wewnątrz p
 
 ## Po co to istnieje
 
-PBX istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Technologie, Integracje i IT. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+PBX istnieje po to, aby firmy mogły profesjonalnie i efektywnie kosztowo zarządzać dużym wolumenem połączeń wewnętrznych i zewnętrznych. Zaawansowane kierowanie ruchem redukuje czas oczekiwania klienta na infolinii i podnosi standard obsługi.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Prywatna centrala telefoniczna działająca wewnątrz przedsiębiorstwa. Odpowiada za inteligentny routing połączeń, zarządzanie numerami wewnętrznymi i optymalizację kosztów. Zapobiega rezygnacjom klientów z oczekiwania.
 
 ## Jak to działa w praktyce
 

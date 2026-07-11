@@ -10,9 +10,8 @@ Problem, Agitation, Solution. Psychologiczny szkielet tekstów reklamowych nasta
 
 ## Po co to istnieje
 
-PAS istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Marketing i Reklama. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+PAS istnieje po to, aby wykorzystać psychologię ludzkiego unikania straty w komunikacji marketingowej. Koncentrując się najpierw na bólu (problemie), reklama buduje o wiele silniejszą motywację do natychmiastowego sięgnięcia po rozwiązanie (produkt).
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Psychologiczny szkielet tekstów reklamowych nastawiony na szybką sprzedaż. Polega na wskazaniu konkretnego problemu klienta, potęgowaniu jego negatywnych skutków oraz przedstawieniu produktu jako jedynego rozwiązania. Podnosi wskaźniki konwersji.
 
 ## Jak to działa w praktyce
 

@@ -10,9 +10,8 @@ Large Language Model. Duży model językowy trenowany na ogromnych zbiorach dany
 
 ## Po co to istnieje
 
-LLM istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Technologie, Integracje i IT. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Duże Modele Językowe (LLM) istnieją po to, aby po raz pierwszy w historii umożliwić komputerom zaawansowane wnioskowanie, rozumienie i tworzenie ludzkiej komunikacji tekstowej. Stanowią rewolucyjny interfejs pomiędzy chaosem ludzkiej mowy a zorganizowanym, twardym programowaniem korporacyjnym.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Duży model językowy trenowany na ogromnych zbiorach danych tekstowych, zdolny do rozumienia kontekstu i generowania naturalnych odpowiedzi. Stanowi silnik asystentów AI i wymaga precyzyjnych promptów, aby dostarczać wartościowe wyniki.
 
 ## Jak to działa w praktyce
 

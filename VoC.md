@@ -10,9 +10,8 @@ Voice of Customer. Metodologia zbierania opinii, recenzji i zgłoszeń od użytk
 
 ## Po co to istnieje
 
-VoC istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Sprzedaż, Negocjacje i Customer Success. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Programy VoC istnieją po to, aby wyeliminować zgadywanie podczas projektowania nowych funkcji w produktach IT. Oparcie roadmapy o twarde, jakościowe opinie z pierwszej ręki pozwala na budowanie funkcji, za które klienci faktycznie chcą płacić, redukując churn.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Metodologia zbierania opinii, recenzji i zgłoszeń od użytkowników. Służy do ulepszania oprogramowania i produktów na bazie realnych problemów klientów. Eliminuje zgadywanie deweloperów i zmniejsza liczbę zwrotów.
 
 ## Jak to działa w praktyce
 

@@ -10,9 +10,8 @@ Building Information Modeling. Trójwymiarowe, cyfrowe modelowanie informacji o 
 
 ## Po co to istnieje
 
-BIM istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Technologie, Integracje i IT. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+BIM istnieje po to, aby wyeliminować kosztowne kolizje i pomyłki na etapie realizacji inwestycji budowlanych. Współdzielony, trójwymiarowy model zapewnia, że architekci, inżynierowie i wykonawcy pracują na jednym, spójnym źródle prawdy (Single Source of Truth).
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Trójwymiarowe, cyfrowe modelowanie informacji o budynku. Zaawansowany proces inżynieryjny pozwalający na koordynację planów konstrukcyjnych, kosztów i harmonogramów. Zapobiega konfliktom na placu budowy.
 
 ## Jak to działa w praktyce
 

@@ -10,9 +10,8 @@ Best Alternative To a Negotiated Agreement. Najlepsza alternatywa dla negocjowan
 
 ## Po co to istnieje
 
-BATNA istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Sprzedaż, Negocjacje i Customer Success. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+BATNA istnieje po to, aby zabezpieczyć zespół projektowy lub handlowy przed podjęciem tragicznych z punktu widzenia finansów ustępstw z desperacji. Wyliczona z wyprzedzeniem zimna alternatywa stanowi psychologiczną zbroję przy trudnym stole negocjacyjnym.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Najlepsza alternatywa dla negocjowanego porozumienia. Absolutna linia ewakuacyjna określana przed wejściem na negocjacje. Chroni przed zaakceptowaniem złych warunków i daje silny lewar psychologiczny.
 
 ## Jak to działa w praktyce
 

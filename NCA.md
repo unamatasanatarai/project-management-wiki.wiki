@@ -10,9 +10,8 @@ New Customer Acquisition. Strategia i metryka skupiona wyłącznie na pozyskiwan
 
 ## Po co to istnieje
 
-NCA istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Analityka i Dane. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Wskaźnik NCA istnieje po to, aby zmusić działy marketingu do prawdziwej ekspansji rynkowej. Oddzielenie pozyskiwania nowych klientów od podtrzymywania obecnych zapobiega sztucznemu pompowaniu wyników kampaniami kierowanymi do lojalnej bazy (retention).
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Strategia i metryka skupiona wyłącznie na pozyskiwaniu całkowicie nowych klientów. Zapobiega zjawisku kanibalizacji budżetu przez reklamy trafiające do osób już lojalnych wobec marki.
 
 ## Jak to działa w praktyce
 

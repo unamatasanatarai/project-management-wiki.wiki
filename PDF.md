@@ -10,9 +10,8 @@ Portable Document Format. Uniwersalny format zapisu dokumentów uniemożliwiają
 
 ## Po co to istnieje
 
-PDF istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Technologie, Integracje i IT. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+PDF istnieje po to, aby zagwarantować stuprocentową integralność i wierność wizualną dokumentom rozsyłanym na różne komputery i drukarki, eliminując problem "rozsypania się fontów" znany z plików tekstowych (np. Word). Stanowi globalny standard archiwizacji biznesowej.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Uniwersalny format zapisu dokumentów uniemożliwiający łatwą edycję treści. Gwarantuje niezmienny układ graficzny na każdym urządzeniu i systemie operacyjnym. Stanowi standard dla faktur i umów prawnych.
 
 ## Jak to działa w praktyce
 

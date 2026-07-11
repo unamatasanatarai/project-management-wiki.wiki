@@ -10,9 +10,8 @@ Artificial Intelligence. Technologia umożliwiająca maszynom wykonywanie zadań
 
 ## Po co to istnieje
 
-AI istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: AI, Agenci i Prompting. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Sztuczna Inteligencja (AI) istnieje jako parasolowa dziedzina po to, aby rozwiązywać problemy przerastające proste reguły programistyczne (if/else). Służy do analizy petabajtów danych, budowania wnioskowań i naśladowania ludzkiej kognicji, aby przyspieszyć automatyzację i wydajność wszystkich procesów produkcyjnych i myślowych.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Technologia umożliwiająca maszynom wykonywanie zadań wymagających ludzkiego myślenia. Obejmuje analizę danych, rozpoznawanie obrazów oraz generowanie treści. Służy do automatyzacji procesów w biznesie, medycynie i obsłudze klienta.
 
 ## Jak to działa w praktyce
 

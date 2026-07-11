@@ -10,9 +10,8 @@ Natural Language Processing. Dziedzina z pogranicza informatyki i lingwistyki za
 
 ## Po co to istnieje
 
-NLP istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: AI, Agenci i Prompting. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+NLP istnieje po to, aby umożliwić komputerom rozumienie, analizowanie i syntetyzowanie języka ludzkiego. Jest to absolutny fundament działania nowoczesnych chatbotów, wyszukiwarek kontekstowych oraz systemów do masowej analizy opinii klientów.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Dziedzina z pogranicza informatyki i lingwistyki zajmująca się analizą i przetwarzaniem ludzkiej mowy przez komputery. Odpowiada za analizę składni, tłumaczenia automatyczne oraz ocenę emocjonalnego sentymentu. Jest fundamentem chatbotów.
 
 ## Jak to działa w praktyce
 

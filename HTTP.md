@@ -10,9 +10,8 @@ Hypertext Transfer Protocol. Podstawowy protokół przesyłania danych w sieci i
 
 ## Po co to istnieje
 
-HTTP istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Technologie, Integracje i IT. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+HTTP istnieje po to, aby zapewnić uniwersalny standard wymiany informacji w sieci. Dzięki ujednoliceniu żądań i odpowiedzi, przeglądarki, serwery oraz API mogą bezproblemowo komunikować się ze sobą, niezależnie od użytych technologii i platform.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Podstawowy protokół przesyłania danych w sieci internetowej. Definiuje standard wysyłania żądań przez przeglądarkę i odbierania bezstanowych odpowiedzi z serwera. Służy do obsługi stron oraz REST API.
 
 ## Jak to działa w praktyce
 

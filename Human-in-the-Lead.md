@@ -10,9 +10,8 @@ Human in the Lead. Model współpracy z AI, w którym człowiek pozostaje głów
 
 ## Po co to istnieje
 
-Human in the Lead istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: AI, Agenci i Prompting. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Podejście Human in the Lead istnieje po to, aby ustalić niepodważalną strukturę odpowiedzialności w erze sztucznej inteligencji. Maszyny (AI) dostają rolę narzędzi ułatwiających, podczas gdy człowiek staje się świadomym liderem projektu, co gwarantuje kontrolę etyczną, biznesową i strategiczną.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Model współpracy z AI, w którym człowiek pozostaje głównym liderem i właścicielem całego procesu. Odpowiada za projektowanie workflow, wybór narzędzi, dostarczanie danych i ocenę ryzyka. AI pełni rolę wsparcia operacyjnego, a nie samodzielnego decydenta. Koncepcja podkreśla pełną odpowiedzialność człowieka za końcowe rezultaty.
 
 ## Jak to działa w praktyce
 

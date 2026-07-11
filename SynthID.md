@@ -10,9 +10,8 @@ Synthetic Identifier. Technologia niewidzialnego znaku wodnego dodawanego do obr
 
 ## Po co to istnieje
 
-SynthID istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: AI, Agenci i Prompting. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+SynthID istnieje po to, aby zwalczać rosnący problem dezinformacji i podróbek generowanych przez AI (deepfake). Niewidzialny znak wodny pozwala zweryfikować, czy dany plik wideo lub obraz został stworzony przez maszynę, gwarantując autentyczność oryginalnych treści.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Technologia niewidzialnego znaku wodnego dodawanego do obrazów i materiałów wideo generowanych przez AI. Wprowadza specjalny szum niewidoczny dla ludzkiego oka, który pozwala zweryfikować autentyczność treści. Ułatwia wykrywanie materiałów wygenerowanych sztucznie oraz ogranicza dezinformację. Jest stosowana m.in. do oznaczania treści tworzonych przez modele generatywne.
 
 ## Jak to działa w praktyce
 

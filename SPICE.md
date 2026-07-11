@@ -10,9 +10,8 @@ Setting, Persona, Information, Context, Execution. Zaawansowana metodyka formuł
 
 ## Po co to istnieje
 
-SPICE istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: AI, Agenci i Prompting. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Metodologia SPICE istnieje po to, aby przenieść inżynierię promptów (tworzenie zapytań do AI) z poziomu nieustrukturyzowanego czatu do profesjonalnego projektowania rozwiązań operacyjnych. Określając wszystkie kluczowe elementy otoczenia (kontekst, rola, zadanie), zabezpiecza organizację przed chaosem poznawczym LLM.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Zaawansowana metodyka formułowania zapytania do modeli AI. Określa otoczenie, rolę systemu, szczegółowe zasoby informacji, kontekst sytuacyjny oraz sposób wykonania zadania. Standaryzuje działanie modeli w firmach.
 
 ## Jak to działa w praktyce
 

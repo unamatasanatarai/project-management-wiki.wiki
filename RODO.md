@@ -10,9 +10,8 @@ Rozporządzenie o Ochronie Danych Osobowych. Europejskie regulacje prawne chroni
 
 ## Po co to istnieje
 
-RODO istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Strategia, Zarządzanie i Prawo. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+RODO istnieje po to, aby chronić prawo obywateli do prywatności w cyfrowym świecie i ukrócić samowolkę korporacji handlujących danymi osobowymi. Narzuca rygorystyczne standardy bezpieczeństwa (compliance), których złamanie grozi gigantycznymi karami finansowymi dla firmy.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Europejskie regulacje prawne chroniące prywatność obywateli w sieci. Zakazują profilowania użytkowników bez ich wyraźnej zgody. Przewidują potężne kary finansowe liczone od obrotu firm.
 
 ## Jak to działa w praktyce
 

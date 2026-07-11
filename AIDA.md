@@ -10,9 +10,8 @@ Attention, Interest, Desire, Action. Klasyczny model komunikacji marketingowej o
 
 ## Po co to istnieje
 
-AIDA istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Marketing i Reklama. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+AIDA istnieje po to, aby przypominać marketerom o konieczności przeprowadzania klienta przez naturalne etapy psychologiczne przed poproszeniem o portfel. Chroni przed błędem agresywnej sprzedaży produktu osobom, które nie są nawet świadome, dlaczego miałyby się nim interesować.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Klasyczny model komunikacji marketingowej opisujący etapy decyzji klienta w lejku zakupowym. Nakazuje przyciągnąć uwagę, wzbudzić zainteresowanie, wywołać pożądanie i skłonić do działania. Stosowany w reklamach i na stronach sprzedażowych.
 
 ## Jak to działa w praktyce
 

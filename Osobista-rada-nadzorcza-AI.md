@@ -10,9 +10,8 @@ Osobista rada nadzorcza AI. Koncepcja stworzenia zespołu wyspecjalizowanych asy
 
 ## Po co to istnieje
 
-Osobista rada nadzorcza AI istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: AI, Agenci i Prompting. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Koncepcja Osobistej rady nadzorczej AI istnieje po to, aby zredukować ryzyko podejmowania jednostronnych, błędnych decyzji biznesowych. Symulowanie spojrzenia wielu różnych 'ekspertów AI' (np. prawnika, krytyka) pozwala przetestować plany przed ich faktycznym wdrożeniem.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Koncepcja stworzenia zespołu wyspecjalizowanych asystentów AI, z których każdy pełni inną rolę ekspercką, np. stratega, krytyka lub specjalisty IT. Pozwala użytkownikowi uzyskać wielostronną konsultację problemu przed podjęciem decyzji.
 
 ## Jak to działa w praktyce
 

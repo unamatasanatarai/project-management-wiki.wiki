@@ -10,9 +10,8 @@ Effective Revenue Share. Wskaźnik określający efektywny udział kosztów rekl
 
 ## Po co to istnieje
 
-ERS istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Analityka i Dane. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+ERS istnieje po to, aby chronić marżę zysku w projektach e-commerce. Kontrolując, jaki procent przychodów zjadają same wydatki marketingowe, pozwala na utrzymanie rentowności sklepu i zapobiega wpadnięciu w spiralę nierentownego skalowania.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Wskaźnik określający efektywny udział kosztów reklamy w przychodzie. Pokazuje, jaki procent zarobionej marży pochłonęły działania marketingowe. Pomaga kontrolować progi opłacalności e-commerce.
 
 ## Jak to działa w praktyce
 

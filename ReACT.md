@@ -10,9 +10,8 @@ Reasoning and Acting. Architektura działania agentów AI łącząca logiczne wn
 
 ## Po co to istnieje
 
-ReACT istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: AI, Agenci i Prompting. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Architektura ReACT istnieje po to, aby przełamać statyczną naturę odpowiedzi dużych modeli językowych (które po prostu generują tekst). Narzuca modelom pętlę logiczną: przemyśl problem, uruchom narzędzie, zobacz wynik i ponownie przemyśl. To podstawa działania zaawansowanych autonomicznych agentów.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Architektura działania agentów AI łącząca logiczne wnioskowanie z wykonywaniem akcji. Model analizuje problem krok po kroku i samodzielnie korzysta z narzędzi, np. API czy wyszukiwarki. Pomaga rozwiązywać zawiłe problemy badawcze.
 
 ## Jak to działa w praktyce
 

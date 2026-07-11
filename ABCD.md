@@ -10,9 +10,8 @@ Attract, Brand, Connect, Direct. Framework Google do tworzenia skutecznych rekla
 
 ## Po co to istnieje
 
-ABCD istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Analityka i Dane. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Standard ABCD istnieje po to, aby zapewnić powtarzalny framework dla tworzenia rentownych reklam wideo na YouTube. Eliminuje domysły w pracy kreatywnej, wskazując konkretnie na uwarunkowania ludzkiej uwagi: wczesne logo, krótka fabuła, widoczne wezwanie (call to action).
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Framework Google do tworzenia skutecznych reklam wideo, szczególnie na YouTube. Zakłada szybkie przyciągnięcie uwagi, wyraźną ekspozycję marki, zbudowanie emocjonalnego połączenia i jasne wezwanie do działania.
 
 ## Jak to działa w praktyce
 

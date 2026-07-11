@@ -10,9 +10,8 @@ Transport Management System. Informatyczny system zarządzania transportem i spe
 
 ## Po co to istnieje
 
-TMS istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Technologie, Integracje i IT. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+TMS istnieje po to, aby radykalnie obniżyć koszty transportu i logistyki w łańcuchach dostaw. Automatyzuje skomplikowane procesy planowania tras, załadunków i śledzenia floty, na które ludzki dyspozytor potrzebowałby godzin.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Informatyczny system zarządzania transportem i spedycją. Służy do optymalizacji załadunku naczep, planowania tras i śledzenia przesyłek. Redukuje koszty logistyczne w branży e-commerce.
 
 ## Jak to działa w praktyce
 

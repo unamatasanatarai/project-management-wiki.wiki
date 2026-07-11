@@ -10,9 +10,8 @@ App Campaigns for Installs. Zautomatyzowane kampanie Google nastawione na instal
 
 ## Po co to istnieje
 
-ACI istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Marketing i Reklama. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+ACI istnieje po to, aby maksymalnie zautomatyzować i uprościć proces pozyskiwania użytkowników aplikacji mobilnych. Zdejmuje z marketerów ciężar ręcznej optymalizacji stawek, powierzając dystrybucję algorytmom nastawionym na konwersje.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Zautomatyzowane kampanie Google nastawione na instalację aplikacji mobilnych. System samodzielnie dystrybuuje reklamy w sieciach Google Play, YouTube i wyszukiwarce. Wymaga od dewelopera jedynie podstawowych materiałów graficznych.
 
 ## Jak to działa w praktyce
 

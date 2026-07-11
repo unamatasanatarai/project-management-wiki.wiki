@@ -10,9 +10,8 @@ Kwantyzacja. Technika zmniejszania precyzji wag modelu, co redukuje jego wymagan
 
 ## Po co to istnieje
 
-Kwantyzacja istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: AI, Agenci i Prompting. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Kwantyzacja istnieje po to, aby ogromne, niezwykle drogie w utrzymaniu modele AI mogły działać na standardowym sprzęcie komercyjnym. Obniża barierę wejścia dla firm, pozwalając na wdrażanie zaawansowanej analityki bez budowania gigantycznych serwerowni.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Technika zmniejszania precyzji wag modelu, co redukuje jego wymagania sprzętowe, np. ilość pamięci RAM. Dzięki temu duże modele można uruchamiać na słabszym sprzęcie przy zachowaniu większości ich możliwości.
 
 ## Jak to działa w praktyce
 

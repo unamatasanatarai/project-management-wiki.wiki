@@ -10,9 +10,8 @@ Software Development Kit. Pakiet gotowych narzędzi i bibliotek programistycznyc
 
 ## Po co to istnieje
 
-SDK istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Technologie, Integracje i IT. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+SDK istnieje po to, aby dramatycznie przyspieszyć proces tworzenia oprogramowania. Zamiast pisać trudne integracje (np. płatności, logowania) od zera, programiści korzystają z gotowych klocków (bibliotek) od dostawców, co zmniejsza ryzyko błędów i skraca czas wdrożenia na rynek (Time to Market).
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Pakiet gotowych narzędzi i bibliotek programistycznych dostarczany przez twórców danej platformy. Przyspiesza pisanie kodu i dodawanie nowych modułów do aplikacji mobilnych. Ułatwia certyfikację w sklepach.
 
 ## Jak to działa w praktyce
 

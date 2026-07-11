@@ -10,9 +10,8 @@ Business to Business. Model transakcji handlowych realizowanych wyłącznie pomi
 
 ## Po co to istnieje
 
-B2B istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Sprzedaż, Negocjacje i Customer Success. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+Kategoria B2B istnieje po to, aby podkreślić strategiczne różnice w relacjach handlowych między firmami. Przypomina, że decyzje są tu racjonalne, opierają się na wskaźnikach zwrotu (ROI), wymagają budowania zaufania wieloosobowych komitetów zakupowych (DMU) i długich procesów negocjacyjnych.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Model transakcji handlowych realizowanych wyłącznie pomiędzy firmami. Charakteryzuje się długim cyklem sprzedaży, obecnością komitetów decyzyjnych oraz racjonalną argumentacją opartą na zwrocie z inwestycji (ROI).
 
 ## Jak to działa w praktyce
 

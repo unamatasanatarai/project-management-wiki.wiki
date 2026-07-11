@@ -10,9 +10,8 @@ Centralna Ewidencja i Informacja o Działalności Gospodarczej. Publiczny system
 
 ## Po co to istnieje
 
-CEIDG istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Strategia, Zarządzanie i Prawo. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+CEIDG istnieje po to, aby zdemokratyzować i odciążyć proces prowadzenia małego biznesu w Polsce. Centralizuje wszelkie formalności związane z otwieraniem, zawieszaniem i zamykaniem firm w jednym cyfrowym rejestrze, eliminując większość biurokracji urzędowej.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Publiczny system rejestracji jednoosobowych firm w Polsce. Umożliwia szybkie, darmowe i w pełni internetowe założenie oraz prowadzenie działalności bez osobowości prawnej.
 
 ## Jak to działa w praktyce
 

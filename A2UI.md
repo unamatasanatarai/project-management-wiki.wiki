@@ -10,9 +10,8 @@ Agent-to-User Interface. Paradygmat interakcji, w którym asystent AI dynamiczni
 
 ## Po co to istnieje
 
-A2UI istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: AI, Agenci i Prompting. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+A2UI istnieje po to, aby zastąpić sztywne, tradycyjne interfejsy aplikacji rozwiązaniami, które dopasowują się do bieżących potrzeb użytkownika w czasie rzeczywistym. Dynamicznie wygenerowane elementy pozwalają na błyskawiczne i czytelne prezentowanie złożonych analiz.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Paradygmat interakcji, w którym asystent AI dynamicznie generuje interfejs graficzny dla użytkownika. Zamiast stałego menu, system tworzy na żywo potrzebne tabele, wykresy i suwaki. Zwiększa to szybkość i przejrzystość prezentacji danych.
 
 ## Jak to działa w praktyce
 

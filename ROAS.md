@@ -10,9 +10,8 @@ Return On Ad Spend. Wskaźnik zwrotu z wydatków reklamowych. Informuje dokładn
 
 ## Po co to istnieje
 
-ROAS istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Analityka i Dane. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+ROAS istnieje po to, aby bezlitośnie ocenić finansową opłacalność poszczególnych kampanii reklamowych. Pomaga marketerom błyskawicznie przesuwać budżet z nierentownych kreacji do tych, które gwarantują najlepszy zwrot z zainwestowanej w nie złotówki.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Wskaźnik zwrotu z wydatków reklamowych. Informuje dokładnie, ile przychodu wygenerowała każda złotówka zainwestowana w kampanię marketingową. Służy do szybkiego wyłączania stratnych kreacji.
 
 ## Jak to działa w praktyce
 

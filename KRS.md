@@ -10,9 +10,8 @@ Krajowy Rejestr Sądowy. Publiczny rejestr urzędowy zawierający oficjalne dane
 
 ## Po co to istnieje
 
-KRS istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Strategia, Zarządzanie i Prawo. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+KRS istnieje po to, aby zapewnić transparentność i jawność obrotu gospodarczego w przypadku większych spółek. Stanowi fundament bezpiecznych kontraktów B2B, pozwalając każdej stronie na bezpłatną weryfikację uprawnień osób podpisujących umowy (zasada reprezentacji).
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Publiczny rejestr urzędowy zawierający oficjalne dane o spółkach handlowych i fundacjach. Pozwala zweryfikować tożsamość członków zarządu, status prawny oraz zadłużenia kontrahenta. Zwiększa zaufanie transakcyjne.
 
 ## Jak to działa w praktyce
 

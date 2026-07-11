@@ -10,9 +10,8 @@ Too Long; Didn't Read. Standard umieszczania ultrakrótkiego podsumowania najwa�
 
 ## Po co to istnieje
 
-TL;DR istnieje po to, żeby ułatwić szybkie nazwanie konkretnego zjawiska, narzędzia lub sposobu pracy w obszarze: Strategia, Zarządzanie i Prawo. Dzięki temu zespół może rozmawiać precyzyjniej, bez każdorazowego tłumaczenia całego kontekstu od początku.
+TL;DR istnieje po to, aby szanować czas decydentów i menedżerów w organizacjach. Wymusza destylowanie długich dokumentów analitycznych do kilku najważniejszych punktów, umożliwiając szybkie podjęcie decyzji bez konieczności czytania wielostronicowych raportów.
 
-W praktyce hasło pomaga uporządkować decyzje, wymagania, komunikację albo ocenę jakości pracy. Standard umieszczania ultrakrótkiego podsumowania najważniejszych faktów na samym początku długiego dokumentu lub maila. Pozwala menedżerom na błyskawiczne zapoznanie się z esencją sprawy.
 
 ## Jak to działa w praktyce
 
