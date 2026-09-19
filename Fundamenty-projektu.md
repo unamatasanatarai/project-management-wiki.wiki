@@ -19,7 +19,9 @@ Podstawowe pojęcia opisujące projekty, programy, portfele, rezultaty i nadzór
 | [Outcome](Outcome) | Biznesowy efekt lub zmiana osiągnięta dzięki wdrożeniu projektu, np. wzrost sprzedaży, redukcja kosztów lub poprawa efektywności operacyjnej. Outcome koncentruje się na wartości biznesowej, a nie samym deliverable. |
 | [PMO](PMO) | Project Management Office — jednostka organizacyjna odpowiedzialna za standaryzację metod zarządzania projektami, governance, raportowanie oraz wsparcie PM-ów i portfolio management. |
 | [Phase](Phase) | Wydzielony etap projektu posiadający określony cel, deliverables i kryteria zakończenia. Fazy pomagają kontrolować postęp projektu i ograniczać ryzyko delivery. |
+| [POC](POC) | Proof of Concept. Wczesny prototyp realizowany w celu zweryfikowania wykonalności technologicznej lub architektury rozwiązania. |
 | [Portfolio](Portfolio) | Całość projektów, programów i inicjatyw organizacji zarządzanych w celu realizacji strategii biznesowej oraz optymalizacji inwestycji, priorytetów i alokacji zasobów. |
+| [POV](POV) | Proof of Value. Pilotażowe wdrożenie realizowane na danych klienta w celu udowodnienia biznesowego zwrotu z inwestycji (ROI). |
 | [Program](Program) | Zbiór powiązanych projektów zarządzanych wspólnie w celu osiągnięcia korzyści strategicznych i synergii niemożliwych do uzyskania przy niezależnym zarządzaniu projektami. |
 | [Project Charter](Project-Charter) | Dokument formalnie inicjujący projekt, definiujący cele biznesowe, zakres wysokiego poziomu, sponsorów, kluczowych interesariuszy oraz uprawnienia PM-a do prowadzenia projektu. |
 | [Project](Project) | Tymczasowe przedsięwzięcie realizowane w celu dostarczenia unikalnego produktu, usługi lub rezultatu. Projekt posiada określony zakres, budżet, harmonogram, zasoby i jasno zdefiniowany początek oraz koniec. |

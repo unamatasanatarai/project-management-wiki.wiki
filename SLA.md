@@ -57,6 +57,12 @@ Działanie dzieli się na trzy kroki:
 
 ## Powiązania
 
+* [SLI](SLI) – Surowy pomiar poziomu usługi stanowiący podstawę weryfikacji zapisów SLA.
+* [SLO](SLO) – Wewnętrzny cel zespołu inżynieryjnego ustalany na bardziej rygorystycznym poziomie niż umowa SLA.
+* [EB](EB) – Budżet błędów wyliczany bezpośrednio z progu celu SLO.
+* [MTTR](MTTR) – Średni czas naprawy wpływa na zdolność dotrzymania gwarancji czasowych w SLA.
+* [RTO](RTO) – Docelowy czas odzyskania sprawności systemu określony polityką SLA i BCP.
+* [RPO](RPO) – Maksymalna akceptowalna utrata danych w ramach umowy wsparcia.
 * [KPI](KPI) – Wskaźniki takie jak Response Time czy Uptime to metryki KPI, które stanowią treść SLA.
 * [Blocker](Blocker) – Zgłoszenie o statusie Blocker na produkcji automatycznie aktywuje najwyższy priorytet czasowy w matrycy SLA.
 

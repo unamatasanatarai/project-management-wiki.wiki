@@ -59,8 +59,11 @@ Działanie dzieli się na trzy kroki:
 
 ## Powiązania
 
+* [DoR](DoR) - określa gotowość do startu pracy (DoD określa ukończenie).
+* [TDD](TDD) – pisanie testów jednostkowych stanowiące warunek jakości w DoD.
+* [BDD](BDD) – automatyczne scenariusze testowe weryfikowane przed zamknięciem zadania.
+* [CI-CD](CI-CD) – automatyczny rurociąg sprawdzający spełnienie kryteriów DoD (build & test).
 * [Acceptance Criteria](Acceptance-Criteria) - warunki odbioru konkretnego elementu.
-* [DoR](DoR) - określa gotowość do startu pracy.
 * [QA / Tester](QA-Tester) - pomaga weryfikować jakość i testy.
 * [User Story](User-Story) - DoD często stosuje się do user stories.
 * [Sprint Backlog](Sprint-Backlog) - elementy sprintu powinny spełnić DoD.

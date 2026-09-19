@@ -56,6 +56,10 @@ Działanie dzieli się na trzy kroki:
 
 ## Powiązania
 
+* [POC](POC) – Dowód wykonalności technicznej (poprzedza MVP).
+* [POV](POV) – Dowód wartości biznesowej przed wdrożeniem na dużą skalę.
+* [MMP](MMP) – Minimalny produkt rynkowy (gotowy do sprzedaży dla masowego klienta).
+* [RAT](RAT) – Testowanie najbardziej ryzykownych założeń bez budowania oprogramowania.
 * [MoSCoW Prioritization](MoSCoW-Prioritization) - pomaga wybrać Must-have dla MVP.
 * [Outcome](Outcome) - MVP powinno sprawdzać konkretny efekt.
 * [Feature](Feature) - MVP składa się z minimalnego zestawu features.

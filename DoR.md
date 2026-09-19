@@ -62,7 +62,8 @@ Działanie dzieli się na trzy kroki:
 
 * [Refinement / Grooming](Refinement-Grooming) - główny moment sprawdzania DoR.
 * [User Story](User-Story) - DoR często stosuje się do user stories.
-* [Acceptance Criteria](Acceptance-Criteria) - częsty warunek gotowości.
+* [Acceptance Criteria](Acceptance-Criteria) - częsty warunek gotowości w DoR.
+* [BDD](BDD) – scenariusze biznesowe jako forma zdefiniowania wymagań przed startem prac.
 * [DoD](DoD) - określa zakończenie pracy.
 * [Product Backlog](Product-Backlog) - elementy backlogu dojrzewają do spełnienia DoR.
 * [BA](BA) - BA pomaga doprecyzować elementy przed developmentem.
